@@ -556,7 +556,7 @@
 </section>
 <div id="work"></div>
 <section class="fun" id="fun" aria-label="Independent projects">
-  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, and research</p></div>
+  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, research, and a tool</p></div>
   <div class="tiles" id="funTiles"></div>
 </section>
 <section class="words" id="words" aria-label="Recommendations">
@@ -777,7 +777,7 @@ const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme === 'ging
 const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
-  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
+  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/design-canvas.webp']: [920, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
   [M + 'fun/voynich-research.webp']: [1200, 360, 720], 'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
@@ -1021,6 +1021,7 @@ const TIPS = {
     'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
     Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
     'Voynich Research': `I trained a model to trace the manuscript, then opened the words to people for review. The research follows the pictures, writing, scribes and proposed readings.`,
+    'Design Canvas': `I built a board that lays HTML prototypes side by side, to edit and comment on them as HTML and CSS.`,
   },
 };
 
@@ -1108,6 +1109,7 @@ const FUN = [
   { name: 'The Point at Infinity', href: 'https://youtu.be/M_cSeqG8PEk', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
   { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
   { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
+  { name: 'Design Canvas', href: '/design-canvas/', img: 'media/fun/design-canvas.webp', d: 'screen', stat: 'HTML prototypes on one board, to edit and comment on' },
 ];
 document.getElementById('funTiles').innerHTML = FUN.map(f => `<a class="tile-link" href="${f.href}"${f.href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${tile(f, 'Fun').replace('</h3>', '</h3><span class="go" aria-hidden="true">↗</span>')}</a>`).join('');
 document.getElementById('work').innerHTML = ROLES.map(r => `
