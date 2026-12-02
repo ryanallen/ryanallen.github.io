@@ -341,8 +341,6 @@
   .fun .tile .stage { grid-row: 2; aspect-ratio: 16 / 9; }
   .fun .tile .stat { position: static; grid-row: 3; padding: 0 22px 20px; align-self: end; }
   .fun .tile .device.screen { width: 76%; margin-top: 0; }
-  .spacewar-art { display: grid; place-items: center; }
-  .spacewar-art img { position: relative; width: 94%; image-rendering: pixelated; filter: none; }
   .aip { position: absolute; inset: 0; display: grid; gap: 10px; align-content: start; padding: 18% 9% 0; }
   .aip-prompt { position: relative; display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 999px; background: #1a1a1c;
     box-shadow: inset 0 0 0 1px rgba(159,232,232,.35), 0 0 18px rgba(159,232,232,.12); }
@@ -558,7 +556,7 @@
 </section>
 <div id="work"></div>
 <section class="fun" id="fun" aria-label="Independent projects">
-  <div class="words-head"><h2>Independent projects</h2><p class="caps">Games, tools, and research</p></div>
+  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, and research</p></div>
   <div class="tiles" id="funTiles"></div>
 </section>
 <section class="words" id="words" aria-label="Recommendations">
@@ -779,7 +777,7 @@ const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme === 'ging
 const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
-  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/walletwars.webp']: [1400, 360, 720], [M + 'fun/design-canvas.webp']: [920, 360, 720], [M + 'fun/chenrezig.webp']: [1382, 360, 720], [M + 'fun/vigil.webp']: [1040, 360, 720],
+  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
   [M + 'fun/voynich-research.webp']: [1200, 360, 720], 'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
@@ -1020,12 +1018,9 @@ const TIPS = {
     Hiring: `I helped build the team that made the work.`,
   },
   Fun: {
-    'Spacewar Live': `I brought a DOS classic into the browser to play together online.`,
+    'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
+    Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
     'Voynich Research': `I trained a model to trace the manuscript, then opened the words to people for review. The research follows the pictures, writing, scribes and proposed readings.`,
-    'Wallet Wars': `I made a trading game with rent due and a wallet to work with.`,
-    Vigil: `A night watch I wrote and designed. At 03:12 you're the only person awake at Home on Earth, keeping watch over nine places run almost entirely by robots. Three people went into a new cut on 16 Psyche. Their cameras are still on. When their reports stop, you choose how far to send the last robot.`,
-    Chenrezig: `I ray traced a Tibetan prayer-wheel temple in one hand-written page, with no 3D library, for H.E. Garchen Rinpoche's Chenrezig empowerment.`,
-    'Design Canvas': `I built a board that lays HTML prototypes side by side, to edit and comment on them as HTML and CSS.`,
   },
 };
 
@@ -1110,12 +1105,9 @@ function tile(t, role) {
   return `<article class="tile${t.logo ? ' has-logo' : ''}${t.stat ? ' has-stat' : ''}" data-motion="${motion}" aria-describedby="${tipId}"${role === 'Fun' ? '' : ' tabindex="0"'}><div class="stage">${body}</div><h3>${t.name}</h3>${t.logo ? `<img class="tile-logo" src="media/logos/${t.logo}.svg" alt="${t.logo}" loading="lazy">` : ''}${t.stat ? `<div class="stat caps">${t.stat}</div>` : ''}<p class="tile-tip" id="${tipId}">${tip}</p></article>`;
 }
 const FUN = [
-  { name: 'Vigil', href: '/vigil/', img: 'media/fun/vigil.webp', d: 'screen', stat: 'Their cameras are still on' },
-  { name: 'Spacewar Live', href: 'https://spacewarlive.com/', art: '<div class="art spacewar-art"><img src="media/fun/spacewar-title.png" alt="" loading="lazy"></div>', stat: 'A remake of the 1985 DOS Spacewar, online in your browser' },
+  { name: 'The Point at Infinity', href: 'https://youtu.be/M_cSeqG8PEk', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
+  { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
   { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
-  { name: 'Wallet Wars', href: '/walletwars/', img: 'media/fun/walletwars.webp', d: 'screen', stat: 'A terminal crypto trading game. You found a wallet; rent is due' },
-  { name: 'Design Canvas', href: '/design-canvas/', img: 'media/fun/design-canvas.webp', d: 'screen', stat: 'HTML prototypes on one board, to edit and comment on' },
-  { name: 'Chenrezig', href: '/chenrezig/', img: 'media/fun/chenrezig.webp', d: 'screen', stat: 'A prayer-wheel temple, ray traced in one page with no 3D library' },
 ];
 document.getElementById('funTiles').innerHTML = FUN.map(f => `<a class="tile-link" href="${f.href}"${f.href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${tile(f, 'Fun').replace('</h3>', '</h3><span class="go" aria-hidden="true">↗</span>')}</a>`).join('');
 document.getElementById('work').innerHTML = ROLES.map(r => `
