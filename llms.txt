@@ -17,7 +17,7 @@ Ryan designs products from the first idea to production code: research, UX, AI p
 
 ## Independent projects
 
-- [The Point at Infinity](https://ryanallen.com/the-point-at-infinity/): A film Ryan asked Opus to make, telling him the point of it all in extreme detail, drawn in points and lines of light on the GPU with a score made from the same clock as the picture. The page has the film, fifteen Shorts cut from it and the [script](https://ryanallen.com/the-point-at-infinity/script/).
+- [The Point at Infinity](https://ryanallen.com/the-point-at-infinity/): A film about the point of it all. Ryan wrote the script, and Claude and Codex built a GPU engine on his PC that draws every frame in points and lines of light, with music synthesized in Python. No generated imagery. The page has the film, fifteen Shorts cut from it and the [script](https://ryanallen.com/the-point-at-infinity/script/).
 - [Observer](https://ryanallen.com/observer/): An interactive horror piece in the browser. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and the player lives the minds of Lovecraft's witnesses.
 - [Voynich Research](https://ryanallen.com/voynich/research.html): Ryan trained a model to trace the Voynich manuscript. People are checking thousands of words, and the research examines its pictures, writing, scribes and proposed readings. [Trace the Voynich](https://ryanallen.com/voynich/) invites people to help correct the tracing.
 - [Design Canvas](https://ryanallen.com/design-canvas/): A board that lays HTML prototypes side by side, to view, play, edit and comment on them as HTML and CSS, with every edit written back into the prototype.

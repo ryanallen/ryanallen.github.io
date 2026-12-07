@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Point at Infinity, a film by Ryan Allen</title>
-<meta name="description" content="A film Ryan asked Opus to make, telling him the point of it all in extreme detail, drawn in points and lines of light. Watch the film, the fifteen Shorts cut from it, and read every line it says.">
+<meta name="description" content="A film by Ryan Allen about the point of it all, drawn in points and lines of light by a GPU engine Claude and Codex built for it. Watch the film, the fifteen Shorts cut from it, and read every line it says.">
 <link rel="canonical" href="https://ryanallen.com/the-point-at-infinity/">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Ryan Allen">
@@ -22,7 +22,7 @@
 <meta name="twitter:creator" content="@ryanallencom">
 <link rel="icon" href="/favicon.ico">
 <link rel="preload" href="/media/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"The Point at Infinity","description":"A film Ryan asked Opus to make, telling him the point of it all in extreme detail, drawn in points and lines of light on the GPU with a score made from the same clock as the picture.","thumbnailUrl":"https://ryanallen.com/the-point-at-infinity/media/og.jpg","embedUrl":"https://www.youtube.com/embed/M_cSeqG8PEk","contentUrl":"https://www.youtube.com/watch?v=M_cSeqG8PEk","uploadDate":"2026-11-23","author":{"@type":"Person","name":"Ryan Allen","url":"https://ryanallen.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"The Point at Infinity","description":"A film by Ryan Allen about the point of it all. He wrote the script, and Claude and Codex built a GPU engine on his PC that draws every frame in points and lines of light, with music synthesized from the same clock as the picture.","thumbnailUrl":"https://ryanallen.com/the-point-at-infinity/media/og.jpg","embedUrl":"https://www.youtube.com/embed/M_cSeqG8PEk","contentUrl":"https://www.youtube.com/watch?v=M_cSeqG8PEk","uploadDate":"2026-11-23","author":{"@type":"Person","name":"Ryan Allen","url":"https://ryanallen.com/"}}</script>
 <style>
   @font-face { font-family: Jost; font-style: normal; font-weight: 300 400; font-display: swap;
     src: url('/media/fonts/jost-latin.woff2') format('woff2'); }
@@ -144,6 +144,28 @@
   .yt { display: inline-flex; align-items: center; gap: 10px; color: var(--quiet); transition: color 300ms ease; }
   .yt:hover { color: var(--ink); }
 
+  /* How it was made */
+  .steps { list-style: none; max-width: 1240px; margin: clamp(40px, 6vw, 72px) auto 0; padding: 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: clamp(12px, 1.4vw, 20px); }
+  .steps li { position: relative; padding: 26px 22px 28px; border-radius: 22px; overflow: hidden;
+    background: radial-gradient(140% 100% at 50% 120%, #151515 0%, #0a0a0a 55%, #080808 100%);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.06);
+    opacity: 0; transform: translateY(22px); transition: opacity 900ms ease, transform 1100ms var(--ease); transition-delay: calc(var(--i) * 90ms); }
+  .in .steps li { opacity: 1; transform: none; }
+  .steps li::after { content: ""; position: absolute; left: 22px; right: 22px; bottom: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(242,241,237,.45), transparent); transform: scaleX(0);
+    transition: transform 1400ms var(--ease); transition-delay: calc(400ms + var(--i) * 90ms); }
+  .in .steps li::after { transform: scaleX(1); }
+  .steps .k { font-size: 10px; color: var(--quiet); }
+  .steps h3 { margin: 14px 0 12px; font: 300 clamp(15px, 1.35vw, 19px)/1.25 var(--sans); text-transform: uppercase; letter-spacing: .24em; }
+  .steps p { margin: 0; color: #bdbcb6; font-size: 15px; line-height: 1.65; }
+  @media (max-width: 700px) {
+    .steps { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(-1 * var(--gutter));
+      padding: 0 var(--gutter) 6px; scroll-padding: 0 var(--gutter); scrollbar-width: none; }
+    .steps::-webkit-scrollbar { display: none; }
+    .steps li { flex: 0 0 80%; scroll-snap-align: start; }
+  }
+
   /* The Shorts */
   .shorts-stage { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; place-items: center stretch; }
   @media (max-width: 860px) { .shorts-stage { grid-template-columns: 1fr; place-items: center; } }
@@ -216,7 +238,7 @@
 <body>
 <header class="nav caps" id="nav">
   <a class="home" href="/">Ryan Allen</a>
-  <nav aria-label="On this page"><a href="#film">Film</a><a href="#shorts">Shorts</a><a href="#script">Script</a></nav>
+  <nav aria-label="On this page"><a href="#film">Film</a><a href="#made">Making</a><a href="#shorts">Shorts</a><a href="#script">Script</a></nav>
 </header>
 
 <div class="hero" id="top">
@@ -236,7 +258,7 @@
       <h2>The point of it all</h2>
     </div>
     <div class="reveal">
-      <p class="line">I asked Opus to make me a video telling me the point of it all in extreme detail. It drew it in points and lines of light on the GPU, with a score made from the same clock as the picture.</p>
+      <p class="line">A film about the loop, from a single point through math, physics and the life of the universe, and back to where it started. Every frame is points and lines of light, drawn on my own GPU, with music made from the same clock as the picture.</p>
       <div class="lightline"></div>
     </div>
   </div>
@@ -251,9 +273,34 @@
     </div>
   </div>
   <dl class="facts caps">
-    <div><dt>Made with</dt><dd>Claude Opus</dd></div>
+    <div><dt>Built with</dt><dd>Claude and Codex</dd></div>
     <div><dt>Drawn in</dt><dd>Points and lines of light</dd></div>
     <div><dt>Watch on</dt><dd><a class="yt" href="https://www.youtube.com/watch?v=M_cSeqG8PEk">YouTube ↗</a></dd></div>
+  </dl>
+</section>
+
+<section id="made">
+  <div class="head">
+    <div class="reveal">
+      <p class="label caps">How I made it</p>
+      <h2>Weeks, not one prompt</h2>
+    </div>
+    <div class="reveal">
+      <p class="line">The YouTube title says I asked Opus for it. That's the short version of a couple of weeks of writing, building, rendering and editing.</p>
+      <div class="lightline"></div>
+    </div>
+  </div>
+  <ol class="steps">
+    <li style="--i:0"><span class="k caps">01</span><h3>The script</h3><p>I wrote it myself before anything was drawn. It comes out of meditation practice and what science says, put into my own words. Then I had frontier models critique it and check my understanding of the science.</p></li>
+    <li style="--i:1"><span class="k caps">02</span><h3>The engine</h3><p>Claude and Codex built a rendering engine on my Windows PC. Python runs it, OpenGL shaders on the GPU draw the particles, bloom and tone mapping, Skia draws the text, and the music is synthesized in Python too.</p></li>
+    <li style="--i:2"><span class="k caps">03</span><h3>No AI imagery</h3><p>Nothing in it is Stable Diffusion or generated pictures. That was one of my goals. Every frame is points and lines of light rendered by the engine, on my own GPU.</p></li>
+    <li style="--i:3"><span class="k caps">04</span><h3>The look</h3><p>I told it how I wanted it to look and worked with it for days until I had results I liked, letting the GPU spend hours rendering different particle effects for me to choose between.</p></li>
+    <li style="--i:4"><span class="k caps">05</span><h3>The edit</h3><p>It started as a series of videos. I reworked them into one film and spent days on the transitions and effects to make it seamless. The engine did the editing I asked for, so no After Effects, and AI narrated the script.</p></li>
+  </ol>
+  <dl class="facts caps">
+    <div><dt>Time</dt><dd>A couple of weeks</dd></div>
+    <div><dt>Tokens</dt><dd>A couple million</dd></div>
+    <div><dt>Rendered on</dt><dd>One home PC</dd></div>
   </dl>
 </section>
 
