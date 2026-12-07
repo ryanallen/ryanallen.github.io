@@ -364,33 +364,33 @@
 
   /* The Shorts, in the order they come out, one a day at 9:00 in the morning, Mountain time. */
   const shorts = [
-    ['mandelbrot', 'Twelve million times deeper'],
-    ['point', 'You are the point'],
-    ['collatz', 'The 27 problem'],
-    ['pi', 'Archimedes stopped at 96 sides'],
-    ['sphere', 'Walk forever and you arrive here'],
-    ['infinity', '401 circles draw forever'],
-    ['aeon', 'How a universe ends'],
-    ['whirlpool', 'You are a whirlpool'],
-    ['hopf', 'Every circle linked with every other'],
-    ['observer', 'The universe looking back at itself'],
-    ['web', 'From the big bang to your brain'],
-    ['wave', 'A wave is a loop'],
-    ['lissajous', 'Two loops at once'],
-    ['forever', 'We are three quarters of the way to forever'],
-    ['here', 'Turn space through the fourth dimension'],
+    ['mandelbrot', 'mSxRHPDBZWo', 'Twelve million times deeper'],
+    ['point', 'B8ZtH5OBipA', 'You are the point'],
+    ['collatz', 'nmDnH4QSikY', 'The 27 problem'],
+    ['pi', 'Wt6W7s4iyKY', 'Archimedes stopped at 96 sides'],
+    ['sphere', 'Gajb8FRbcFg', 'Walk forever and you arrive here'],
+    ['infinity', 'ZBlJ8KAtW9Q', '401 circles draw forever'],
+    ['aeon', 'JkING0uJ1ZE', 'How a universe ends'],
+    ['whirlpool', 'j3fo3k2r1pY', 'You are a whirlpool'],
+    ['hopf', 't014YtY5x4w', 'Every circle linked with every other'],
+    ['observer', 'IUMB2ArrudA', 'The universe looking back at itself'],
+    ['web', 'x4VK2eExBzU', 'From the big bang to your brain'],
+    ['wave', 'tLqSycuAHJw', 'A wave is a loop'],
+    ['lissajous', 'tFsn2bqaAPU', 'Two loops at once'],
+    ['forever', 'C9qQrQh4QZg', 'We are three quarters of the way to forever'],
+    ['here', 'ceom7nLEeV8', 'Turn space through the fourth dimension'],
   ];
   const first = Date.UTC(2026, 11, 7, 16, 0);
   const day = 864e5, now = Date.now();
   const fmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric' });
   const reel = document.getElementById('reel');
   let next = null;
-  shorts.forEach(([key, title], i) => {
-    const at = first + i * day, out = at - 2 * 36e5 <= now;
+  shorts.forEach(([key, id, title], i) => {
+    const at = first + i * day, out = i === 0 || at <= now;
     if (!out && !next) next = { title, at };
     const li = document.createElement('li');
     const n = String(i + 1).padStart(2, '0');
-    li.innerHTML = `<a class="card${out ? ' out' : ''}" style="--i:${i}" href="https://www.youtube.com/playlist?list=PLDZFHvfk8Xn0">
+    li.innerHTML = `<a class="card${out ? ' out' : ''}" style="--i:${i}" href="${out ? 'https://www.youtube.com/shorts/' + id : 'https://www.youtube.com/playlist?list=PLDZFHvfk8Xn0'}">
       <img src="media/${n}-${key}.webp" alt="" loading="lazy" width="540" height="960">
       <span class="meta"><span class="n">${n}</span><span class="t"></span><span class="when">${out ? 'Out now' : fmt.format(at)}</span></span></a>`;
     li.querySelector('.t').textContent = title;
