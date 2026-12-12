@@ -1018,6 +1018,7 @@ const TIPS = {
     Hiring: `I helped build the team that made the work.`,
   },
   Fun: {
+    'As You Really Are': `Follow a mirage from a desert road to the question of who’s looking. Read the notes and sources for each scene.`,
     'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
     Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
     'Voynich Research': `I trained a model to trace the manuscript, then opened the words to people for review. The research follows the pictures, writing, scribes and proposed readings.`,
@@ -1106,6 +1107,7 @@ function tile(t, role) {
   return `<article class="tile${t.logo ? ' has-logo' : ''}${t.stat ? ' has-stat' : ''}" data-motion="${motion}" aria-describedby="${tipId}"${role === 'Fun' ? '' : ' tabindex="0"'}><div class="stage">${body}</div><h3>${t.name}</h3>${t.logo ? `<img class="tile-logo" src="media/logos/${t.logo}.svg" alt="${t.logo}" loading="lazy">` : ''}${t.stat ? `<div class="stat caps">${t.stat}</div>` : ''}<p class="tile-tip" id="${tipId}">${tip}</p></article>`;
 }
 const FUN = [
+  { name: 'As You Really Are', href: '/as-you-really-are/', img: '/as-you-really-are/media/road.webp', d: 'screen', stat: 'Notes on a film about looking for yourself and finding a loop' },
   { name: 'The Point at Infinity', href: '/the-point-at-infinity/', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
   { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
   { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
