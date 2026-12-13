@@ -75,11 +75,14 @@
   .hero { min-height: 100svh; display: grid; place-items: center; padding: 80px var(--gutter); }
   .lockup { display: grid; justify-items: center; position: relative; z-index: 1;
     transition: transform 900ms var(--ease); transform: perspective(1400px) rotateX(var(--tx, 0deg)) rotateY(var(--ty, 0deg)); }
-  /* Static contour lines behind the name. */
-  .nagare { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;
-    transform-origin: 77.7% 19.16%; animation: topo-breathe 24s ease-in-out infinite alternate; animation-play-state: paused; }
-  .hero-active .nagare { animation-play-state: running; }
-  @keyframes topo-breathe { from { transform: scale(1.015); } to { transform: scale(1.075); } }
+  /* Both views keep Camelback in the same place at the loop boundary. */
+  .nagare, .flight { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+    z-index: 0; transition: opacity 600ms ease; }
+  .nagare { transform-origin: 77.7% 19.16%; transform: scale(1.015); }
+  .flight { object-fit: cover; object-position: 77.7% 19.16%; opacity: 0; }
+  .flying .nagare { opacity: 0; }
+  /* The video carries extra contrast to protect the faint lines during compression. */
+  .flying .flight { opacity: .26; }
   /* The pointer is a studio key light: the ink is brightest where it points. */
   #logo path[fill="var(--ink)"] { fill: url(#keylight); }
   .prism-flash { position: absolute; z-index: 2; width: clamp(6px, .75vw, 10px); aspect-ratio: 1; pointer-events: none;
@@ -543,6 +546,7 @@
 <main>
 <section class="hero" id="top">
   <canvas class="nagare" aria-hidden="true"></canvas>
+  <video class="flight" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true"></video>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="keylight" gradientUnits="userSpaceOnUse" cx="280" cy="40" r="320">
     <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f2f1ed"/><stop offset="1" stop-color="#dedcd6"/></radialGradient></svg>
   <div class="lockup" id="lockup">
@@ -1260,16 +1264,17 @@ const videoOnScreen = new IntersectionObserver(entries => {
     if (!reducedMotion.matches && (!v.closest('.tile') || v.closest('.tile').classList.contains('motion-on'))) v.play().catch(() => {});
   }
 }, { threshold: .5 });
-document.querySelectorAll('video').forEach(v => { videoNear.observe(v); videoOnScreen.observe(v); });
+const workVideos = document.querySelectorAll('video[data-src]');
+workVideos.forEach(v => { videoNear.observe(v); videoOnScreen.observe(v); });
 reducedMotion.addEventListener('change', () => {
-  document.querySelectorAll('video').forEach(v => {
+  workVideos.forEach(v => {
     if (reducedMotion.matches) v.pause();
     else if (!v.hasAttribute('src')) videoNear.observe(v);
     videoOnScreen.unobserve(v); videoOnScreen.observe(v);
   });
 });
 document.addEventListener('visibilitychange', () => {
-  document.querySelectorAll('video').forEach(v => {
+  workVideos.forEach(v => {
     if (document.hidden) v.pause();
     else { videoOnScreen.unobserve(v); videoOnScreen.observe(v); }
   });
@@ -1540,7 +1545,7 @@ function swashLight() {
     hero.addEventListener('pointerleave', () => { reset(); heroRect = logoRect = null; });
     reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) reset(); });
   }
-  // Draw the contours once per size change. The canvas moves as one layer.
+  // The overhead view stays visible until the flight is playing.
   const cv = hero.querySelector('.nagare'), cx = cv.getContext('2d');
   let w = 0, h = 0;
   const size = () => { w = hero.clientWidth; h = hero.clientHeight;
@@ -1590,11 +1595,79 @@ function swashLight() {
     addEventListener('load', watchMap, { once: true });
   else watchMap();
 }
+// The camera and the terrain are rendered offline. Only one silent movie plays.
+const syncFlight = (() => {
+  const hero = document.getElementById('top'), video = hero.querySelector('.flight');
+  const portrait = matchMedia('(max-aspect-ratio: 4/5)');
+  const connection = navigator.connection;
+  const still = new URLSearchParams(location.search).has('t') || connection?.saveData ||
+    !video.canPlayType('video/mp4; codecs="avc1.64001F"');
+  let active = false, failed = false, source = '', generation = 0;
+  let small = navigator.hardwareConcurrency <= 4 || navigator.deviceMemory <= 2 ||
+    ['slow-2g', '2g', '3g'].includes(connection?.effectiveType);
+  let last = null, slow = 0;
+  const showMap = () => hero.classList.remove('flying');
+  const stop = () => { failed = true; video.pause(); showMap(); };
+  async function start() {
+    const request = ++generation, tall = portrait.matches;
+    if (!small && !source) {
+      const width = tall ? 960 : 1536, height = tall ? 1200 : 960;
+      try {
+        const info = await navigator.mediaCapabilities.decodingInfo({ type: 'file', video: {
+          contentType: 'video/mp4; codecs="avc1.640028"', width, height, bitrate: 1500000, framerate: 30
+        } });
+        if (request !== generation) return;
+        small = !info.supported || !info.smooth;
+      } catch { small = true; }
+    }
+    if (!active || failed || request !== generation) return;
+    const next = 'media/flight-' + (tall ? 'tall' : 'wide') + (small ? '-small' : '') + '.mp4';
+    if (source !== next) {
+      const time = video.currentTime;
+      source = next;
+      video.src = source;
+      if (time > 0) video.currentTime = time;
+    }
+    last = null; slow = 0;
+    try { await video.play(); }
+    catch (error) {
+      if (request === generation && error.name !== 'AbortError') stop();
+    }
+  }
+  video.addEventListener('playing', () => {
+    if (active && !failed) hero.classList.add('flying');
+  });
+  video.addEventListener('error', stop);
+  // Ignore isolated drops while the name draws or the tab returns to view.
+  video.addEventListener('timeupdate', () => {
+    if (video.paused || !video.getVideoPlaybackQuality) return;
+    const q = video.getVideoPlaybackQuality();
+    if (!last) { last = q; return; }
+    const frames = q.totalVideoFrames - last.totalVideoFrames;
+    if (frames < 60) return;
+    slow = q.droppedVideoFrames - last.droppedVideoFrames > frames * .05 ? slow + 1 : 0;
+    last = q;
+    if (slow < 2) return;
+    if (small) stop();
+    else { small = true; start(); }
+  });
+  portrait.addEventListener('change', () => { if (active && !failed) start(); });
+  return visible => {
+    active = visible && !still && !failed && !reducedMotion.matches;
+    if (active) start();
+    else {
+      generation++;
+      video.pause();
+      if (reducedMotion.matches) showMap();
+    }
+  };
+})();
 let timer = 0, stopLight = null;
 // Outside the viewport or in a hidden tab, the name's drawing and light wait.
 let heroSeen = true, onSeen = null;
 const syncHero = () => {
   const active = heroSeen && !document.hidden;
+  syncFlight(active);
   document.getElementById('top').classList.toggle('hero-active', active && !reducedMotion.matches);
   if (!active && pauseLogo) pauseLogo();
   if (!active && stopLight) { stopLight(); stopLight = null; }
