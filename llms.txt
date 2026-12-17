@@ -1,22 +1,22 @@
 # Ryan Allen
 
-> Ryan Allen is a designer who has worked with GoDaddy on domain search and AI, Blackboard on Scholar, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures, made Leaftext, and is a repeat guest on The Howard Stern Show.
+> Ryan Allen is Principal Product Designer at Scholar. Ryan has worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. Ryan is a repeat guest on The Howard Stern Show.
 
 Ryan designs products from the first idea to production code: research, UX, AI products, design systems, hardware-connected apps, and the teams that build them.
 
 ## Work
 
 - [GoDaddy](https://ryanallen.com/#godaddy): Led design on the domain buy flow and helped build AI domain search from a hackathon prototype. Ryan designs systems that orchestrate agents through research, design and development, uses them to ship production work as a designer, and teaches teams how to work this way. Work also includes GoDaddy in ChatGPT with OpenAI, a Google UX initiative and voice search.
-- [Scholar](https://ryanallen.com/#scholar): An AI study platform for college students, from Blackboard. Ryan led design and product from 0 to 1 and beyond, worked on early branding, and wrote agent rules and skills for design docs, coded prototypes and development handoff. He reviewed engineers' PRs against those designs. His work also includes research, the roadmap, hiring and code shipped to production.
-- [Leaftext](https://leaftext.com/): A free desktop app where Claude Code, Codex and Antigravity can ask each other to fix bugs, edit files and check the results.
+- [Scholar](https://ryanallen.com/#scholar): An AI study platform for college students, from Blackboard. Ryan leads product design, worked on early branding and wrote agent rules and skills for design docs, coded prototypes and development handoff. He reviewed engineers' PRs against those designs. His work also includes research, the roadmap, hiring and code shipped to production.
 - [Transamerica](https://ryanallen.com/#transamerica): Designed a system for financial advisors to send regulatory mailings, worked with outside mailing houses, helped contractor developers adopt the design system, and trained the team to use AI in their work.
 - [Charter / Spectrum](https://ryanallen.com/#charter): A zero-to-one app, with hardware and backend services, for older adults and the people who look after them.
-- [Lexus](https://ryanallen.com/#lexus): The Lexus IS iPad app, built by the studio team on a custom 3D engine and released on the App Store. Gold ADDY.
-- [Monsters Invade Oz](https://ryanallen.com/#monsters-invade-oz): A mobile game that reached the top 10 free games on the iOS App Store. Ryan built and led the team and illustrated and animated its 15,000-plus assets. GDC Best in Play.
-- [Dapper Gentlemen](https://ryanallen.com/#dapper-gentlemen): A studio Ryan co-founded and ran. Its apps reached #1 across the Apple App Store and Google Play, including the free and paid iPad charts. Its own apps were downloaded more than 30 million times in 94 countries; clients included Microsoft, BMW, Disney and Google Ventures. Acquired by HIPO.
+- [Dapper Gentlemen](https://ryanallen.com/#dapper-gentlemen): A studio Ryan co-founded and ran. Its apps reached #1 across the Apple App Store and Google Play, including the free and paid iPad charts. Its own apps were downloaded more than 30 million times in 94 countries; clients included Lexus, Microsoft, BMW, Disney and Google Ventures. Acquired by HIPO.
+  - [Monsters Invade Oz](https://ryanallen.com/#monsters-invade-oz): A mobile game that reached the top 10 free games on the iOS App Store. Ryan built and led the team and illustrated and animated its 15,000-plus assets. GDC Best in Play.
+  - [Lexus](https://ryanallen.com/#lexus): The Lexus IS iPad app, built by the studio team on a custom 3D engine and released on the App Store. Gold ADDY.
 
 ## Independent projects
 
+- [Leaftext](https://leaftext.com/): A free desktop app where Claude Code, Codex and Antigravity can ask each other to fix bugs, edit files and check the results.
 - [The Point at Infinity](https://ryanallen.com/the-point-at-infinity/): A film about the point of it all. Ryan wrote the script, and Claude and Codex built a GPU engine on his PC that draws every frame in points and lines of light, with music synthesized in Python. No generated imagery. The page has the film, fifteen Shorts cut from it and the [script](https://ryanallen.com/the-point-at-infinity/script/).
 - [Observer](https://ryanallen.com/observer/): An interactive horror piece in the browser. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and the player lives the minds of Lovecraft's witnesses.
 - [Voynich Research](https://ryanallen.com/voynich/research.html): Ryan trained a model to trace the Voynich manuscript. People are checking thousands of words, and the research examines its pictures, writing, scribes and proposed readings. [Trace the Voynich](https://ryanallen.com/voynich/) invites people to help correct the tracing.

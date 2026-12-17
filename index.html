@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ryan Allen, Designer</title>
-<meta name="description" content="I'm Ryan Allen, a designer. I've worked with GoDaddy on domain search and AI, Blackboard on Scholar, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I made Leaftext, and I'm a repeat guest on The Howard Stern Show.">
-<meta property="og:title" content="Ryan Allen, Designer">
+<title>Ryan Allen, Principal Product Designer</title>
+<meta name="description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
+<meta property="og:title" content="Ryan Allen, Principal Product Designer">
 <meta property="og:url" content="https://ryanallen.com/">
 <meta property="og:site_name" content="Ryan Allen">
-<meta property="og:description" content="I'm Ryan Allen, a designer. I've worked with GoDaddy on domain search and AI, Blackboard on Scholar, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I made Leaftext, and I'm a repeat guest on The Howard Stern Show.">
+<meta property="og:description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
 <meta property="og:image" content="https://ryanallen.com/media/og-ryanallen.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ryan Allen, Designer">
-<meta name="twitter:description" content="I'm Ryan Allen, a designer. I've worked with GoDaddy on domain search and AI, Blackboard on Scholar, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I made Leaftext, and I'm a repeat guest on The Howard Stern Show.">
+<meta name="twitter:title" content="Ryan Allen, Principal Product Designer">
+<meta name="twitter:description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
 <meta name="twitter:image" content="https://ryanallen.com/media/og-ryanallen.png">
 <meta name="twitter:creator" content="@ryanallencom">
 <link rel="icon" href="/favicon.ico">
@@ -21,7 +21,7 @@
 <meta name="robots" content="index, follow">
 <meta name="author" content="Ryan Allen">
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ryan Allen","jobTitle":"Designer","url":"https://ryanallen.com/","email":"mailto:hi@ryanallen.com","description":"I'm Ryan Allen, a designer. I've worked with GoDaddy on domain search and AI, Blackboard on Scholar, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I made Leaftext, and I'm a repeat guest on The Howard Stern Show.","sameAs":["https://www.linkedin.com/in/ryanallencom/","https://bsky.app/profile/ryanallen.com","https://medium.com/@ryanallen_com"],"knowsAbout":["Product design","UX design","AI products","Design systems","Prototyping in code","User research"],"award":["GDC Best in Play","Gold ADDY","SEMA Most Innovative New Product"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ryan Allen","jobTitle":"Principal Product Designer","worksFor":{"@type":"Organization","name":"Scholar"},"url":"https://ryanallen.com/","email":"mailto:hi@ryanallen.com","description":"I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.","sameAs":["https://www.linkedin.com/in/ryanallencom/","https://bsky.app/profile/ryanallen.com","https://medium.com/@ryanallen_com"],"knowsAbout":["Product design","UX design","AI products","Design systems","Prototyping in code","User research"],"award":["GDC Best in Play","Gold ADDY","SEMA Most Innovative New Product"]}</script>
 <link rel="preload" href="media/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>
   (() => {
@@ -108,6 +108,10 @@
     transition: opacity 900ms ease, letter-spacing 1200ms var(--ease), padding-left 1200ms var(--ease), filter 900ms ease; }
   .on .bar { transform: scaleX(1); opacity: 1; }
   .on .title { opacity: 1; letter-spacing: .55em; padding-left: .55em; filter: blur(0); transition-delay: 250ms; }
+  @media (max-width: 480px) {
+    .title { letter-spacing: .42em; padding-left: .42em; }
+    .on .title { letter-spacing: .26em; padding-left: .26em; }
+  }
   @media (max-height: 500px) {
     .hero { padding-top: 72px; padding-bottom: 24px; }
     #logo { width: min(86vw, 1200px, 135svh); }
@@ -178,17 +182,8 @@
   .tile .device.phone { margin-top: 14%; }
   .device.phone .glass { box-shadow: inset 0 0 0 5px #161617, inset 0 0 0 6px rgba(255,255,255,.08),
       2px 2px 0 #202022, 4px 4px 0 #1c1c1e, 6px 6px 0 #19191b, 8px 8px 0 #161618, 30px 50px 70px -10px rgba(0,0,0,.85); }
-  .device.window { width: 80%; aspect-ratio: 1464 / 1164; --r: 12px; }
-  .hero-stage .device.window { width: 74%; }
-  .tile .device.window { width: 64%; margin-top: 9%; }
   .hero-stage .device.float { position: absolute; width: 46%; right: 5%; bottom: 10%; --pose: rotateX(12deg) rotateY(-20deg) rotateZ(3deg) translateZ(90px);
     --lean: rotateX(6deg) rotateY(-10deg) translateZ(120px); transition-delay: 250ms; }
-  /* A role's own mark, huge and faint behind its devices. */
-  .backdrop { position: absolute; width: 78%; left: -8%; top: 4%; opacity: 0; transform: scale(.92); pointer-events: none;
-    transition: opacity 2000ms ease, transform 2400ms var(--ease); }
-  .in .backdrop { opacity: .22; transform: none; }
-  .backdrop[src*="leaftext/leaf.svg"] { width: 44%; left: 2%; top: 12%; }
-  .hero-stage .device.phone.single { right: 22%; width: 27%; bottom: 7%; aspect-ratio: 390 / 844; }
   .hero-stage .device.phone.mid { right: 36%; width: 21%; bottom: 13%; --pose: rotateX(12deg) rotateY(-20deg) rotateZ(3deg) translateZ(10px); }
   .hero-stage .device.phone.lead { right: auto; left: 30%; width: 25%; bottom: 10%; }
   .hero-stage .device.phone.trail { right: 9%; bottom: 20%; width: 21%; --pose: rotateX(12deg) rotateY(-24deg) rotateZ(5deg) translateZ(30px); }
@@ -203,6 +198,8 @@
   .tile .stage { aspect-ratio: 4 / 3; }
   .tile h3 { position: absolute; left: 22px; right: 22px; top: 20px; margin: 0; z-index: 2;
     font: 300 clamp(15px, 1.35vw, 19px)/1.25 var(--sans); text-transform: uppercase; letter-spacing: .28em; }
+  .tile[id] { scroll-margin-top: 80px; }
+  #monsters-invade-oz h3 { text-wrap: balance; }
   .tile:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
   .tile-tip { position: absolute; z-index: 4; left: 14px; right: 14px; bottom: 14px; margin: 0; padding: 11px 13px;
     border: 1px solid #29292b; border-radius: 11px; background: #111113; color: #e5e4df;
@@ -333,7 +330,10 @@
   .fun { padding: clamp(80px, 14vh, 160px) var(--gutter) clamp(20px, 6vh, 60px); }
   .fun .words-head { padding: 0 0 clamp(28px, 4vw, 48px); }
   a.tile-link { display: block; color: inherit; text-decoration: none; }
-  .fun .tile .device.screen { width: 64%; margin-top: -14%; }
+  .fun .tile .device.phone { width: 22%; aspect-ratio: 390 / 844; margin: 0 0 0 27%; --r: 14px; }
+  :is(#leaftext, #dapper-gentlemen .tile.has-stat) .tile-tip { grid-row: 2 / 3; bottom: 10px; }
+  #leaftext .stage::before { content: ""; position: absolute; width: 32%; aspect-ratio: 1; left: 16%; top: 16%;
+    background: url("media/leaftext/leaf.svg") center / contain no-repeat; opacity: .22; }
   a.tile-link .tile { cursor: pointer; transition: transform 600ms var(--ease); }
   a.tile-link:hover .tile, a.tile-link:focus-visible .tile { transform: translateY(-4px); }
   a.tile-link .go { position: absolute; right: 22px; top: 20px; z-index: 2; font-size: 11px; color: var(--quiet); transition: color 300ms ease, transform 300ms ease; }
@@ -470,7 +470,7 @@
   .hires .device { transform: translateY(10px) rotate(3deg); }
   .hires .in .device { transform: rotate(3deg); }
   .hires .hero-stage:hover .device { transform: rotate(0deg) translateY(-4px); }
-  .hires :is(.device, .art img, .mark, .backdrop, .number-wrap),
+  .hires :is(.device, .art img, .mark, .number-wrap),
   .hires .device .glass::after { transition-duration: 150ms; transition-delay: 0ms; }
   /* Work boxes are fully drawn at rest. Only the large role hero enters on scroll. */
   .tile .stage::after { transform: scaleX(1); transition: none; }
@@ -532,9 +532,9 @@
     .nojs .note { margin: 36px 0 0; }
   </style>
   <main class="nojs">
-    <p class="caps">Designer</p>
+    <p class="caps">Principal Product Designer at Scholar</p>
     <h1><span>Ryan</span><span>Allen</span></h1>
-    <p class="intro">I’ve worked with GoDaddy on domain search and AI, Blackboard on Scholar, and teams at Lexus, Transamerica, Microsoft, BMW, Disney, and Google Ventures. I made Leaftext.</p>
+    <p class="intro">I’ve worked with GoDaddy on domain search and AI, and teams at Lexus, Transamerica, Microsoft, BMW, Disney, and Google Ventures.</p>
     <div class="links caps"><a href="mailto:hi@ryanallen.com">Email</a><a href="https://www.linkedin.com/in/ryanallencom/">LinkedIn</a></div>
     <p class="note caps">Enable JavaScript to view the work here.</p>
   </main>
@@ -555,12 +555,12 @@
     <span class="prism-flash" style="left:72%;top:25%;--delay:-3s" aria-hidden="true"></span>
     <span class="prism-flash" style="left:91%;top:62%;--delay:-6s" aria-hidden="true"></span>
     <div class="bar" aria-hidden="true"></div>
-    <h1 class="title" aria-label="Ryan Allen, Designer">Designer</h1>
+    <h1 class="title" aria-label="Ryan Allen, Principal Product Designer">Principal Product Designer</h1>
   </div>
 </section>
 <div id="work"></div>
 <section class="fun" id="fun" aria-label="Independent projects">
-  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, research, and a tool</p></div>
+  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, research, and two tools</p></div>
   <div class="tiles" id="funTiles"></div>
 </section>
 <section class="words" id="words" aria-label="Recommendations">
@@ -773,7 +773,6 @@ const ANIMS = [
 // A tile shows the real interface where there are screens (img or video),
 // a drawn sketch of the feature where there aren't (ui), or a figure.
 const M = 'media/';
-const LEAFTEXT_COMMIT_COUNT = 2525;
 const LEAFTEXT_THEMES = ['mountain-sun-v3', 'mountain-moon-v3'];
 const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme}.webp`;
 // Large pictures also come as <name>-<width>.webp, so a small box loads a small file: full width first, then the copies.
@@ -781,7 +780,6 @@ const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/design-canvas.webp']: [920, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
-  [M + 'fun/cubology.webp']: [1200, 360, 720],
   [M + 'fun/voynich-research.webp']: [1200, 360, 720], 'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
@@ -798,7 +796,7 @@ const srcset = src => {
 const deviceSizes = (d, where) => d.startsWith('phone')
   ? (where === 'hero' ? '(max-width: 1000px) 28vw, 17vw' : '104px')
   : (where === 'hero' ? '(max-width: 1000px) 68vw, 42vw' : '(max-width: 700px) 60vw, 340px');
-const LEAFTEXT_SIZES = deviceSizes('phone', 'hero');
+const LEAFTEXT_SIZES = deviceSizes('phone', 'tile');
 const ROLES = [
   { name: 'GoDaddy', logo: ['0 0 24 24', '<path d="M17.8 5.528c-1.662-1.04-3.851-.792-5.8.436-1.95-1.228-4.138-1.475-5.8-.436-2.627 1.641-2.947 5.87-.713 9.444 1.647 2.635 4.221 4.18 6.513 4.15 2.292.03 4.867-1.514 6.513-4.15 2.234-3.574 1.914-7.803-.713-9.444m-11.106 8.69a8.6 8.6 0 0 1-1.03-2.361 6.8 6.8 0 0 1-.224-2.225c.1-1.32.638-2.349 1.514-2.897s2.037-.58 3.267-.09q.277.11.55.253a10 10 0 0 0-1.772 2.129c-1.357 2.172-1.77 4.584-1.297 6.512a9 9 0 0 1-1.008-1.322m11.642-2.361a8.6 8.6 0 0 1-1.03 2.36q-.453.722-1.01 1.323c.424-1.726.137-3.84-.901-5.822a.26.26 0 0 0-.375-.103l-3.235 2.021a.264.264 0 0 0-.084.365l.474.758c.077.124.24.162.364.085l2.097-1.31q.105.301.187.608c.201.767.277 1.515.223 2.225-.1 1.32-.637 2.348-1.513 2.896a2.960 2.960 0 0 1-1.5.434h-.066a2.960 2.960 0 0 1-1.5-.434c-.877-.548-1.414-1.576-1.514-2.897a6.8 6.8 0 0 1 .223-2.224 8.6 8.6 0 0 1 1.031-2.36 8.6 8.6 0 0 1 1.67-1.962c.6-.517 1.24-.913 1.902-1.176 1.23-.49 2.39-.457 3.267.091s1.413 1.577 1.513 2.897a6.7 6.7 0 0 1-.223 2.225"/>'], sub: 'Domain search & AI', line: 'I led design on the domain buy flow and helped build AI domain search from a hackathon prototype. I design systems that orchestrate agents through research, design and development, then use them to ship production work as a designer. I teach teams how to work this way.',
     facts: [['Role', 'Lead UX Designer'], ['Areas', 'Search · AI · Buy Flow · Homepage · Navigation & IA · Design System · Research']],
@@ -822,8 +820,8 @@ const ROLES = [
       { name: 'Shipped to Production', ui: 'release', d: 'screen' },
       { name: 'Developer Tooling', ui: 'devtools', d: 'screen' },
     ] },
-  { name: 'Scholar', logo: ['0 0 64 64', '<polygon points="32.98 15.75 32 6 31.02 15.75 27.7 24.62 32 26.05 36.3 24.62 32.98 15.75"/><polygon points="26.05 32 24.62 27.7 15.75 31.02 6 32 15.75 32.98 24.62 36.3 26.05 32"/><polygon points="32.98 48.25 36.3 39.38 32 37.95 27.7 39.38 31.02 48.25 32 58 32.98 48.25"/><polygon points="58 32 49.26 31.03 40.38 27.7 38.95 32 40.38 36.3 49.26 32.97 58 32"/>'], sub: 'Blackboard', line: 'An AI study platform for college students. I led design and product from 0 to 1 and beyond, worked on early branding, and wrote agent workflows that helped the team move from design to working code.',
-    facts: [['Role', 'Product Design Lead'], ['Areas', 'Research · UX · Dev · Product · Hiring']],
+  { name: 'Scholar', logo: ['0 0 64 64', '<polygon points="32.98 15.75 32 6 31.02 15.75 27.7 24.62 32 26.05 36.3 24.62 32.98 15.75"/><polygon points="26.05 32 24.62 27.7 15.75 31.02 6 32 15.75 32.98 24.62 36.3 26.05 32"/><polygon points="32.98 48.25 36.3 39.38 32 37.95 27.7 39.38 31.02 48.25 32 58 32.98 48.25"/><polygon points="58 32 49.26 31.03 40.38 27.7 38.95 32 40.38 36.3 49.26 32.97 58 32"/>'], sub: 'Blackboard', line: 'I lead product design for Scholar, an AI study platform for college students. I worked on the early branding and wrote agent workflows that helped the team move from design to working code.',
+    facts: [['Role', 'Principal Product Designer'], ['Areas', 'Research · UX · Dev · Product · Hiring']],
     heroArt: `<div class="art"><img data-src="media/scholar/logo-3d-web.webp" data-srcset="${srcset(M + 'scholar/logo-3d-web.webp')}" sizes="(max-width: 1000px) 33vw, 19vw" alt="" loading="lazy" style="width:35%;left:32.5%;top:22%"><img data-src="media/scholar/study-flashcards-web.webp" alt="" loading="lazy" style="width:21%;left:7%;top:8%"><img data-src="media/scholar/study-quiz-web.webp" alt="" loading="lazy" style="width:20%;right:7%;top:6%"><img data-src="media/scholar/study-chat-web.webp" alt="" loading="lazy" style="width:19%;left:10%;bottom:10%"><img data-src="media/scholar/study-podcast-web.webp" alt="" loading="lazy" style="width:20%;right:9%;bottom:8%"></div>`, hero: [],
     tiles: [
       { name: 'Early Branding', art: `<div class="art scholar-logo-art"><img data-src="media/scholar/logo-3d-web.webp" data-srcset="${srcset(M + 'scholar/logo-3d-web.webp')}" sizes="(max-width: 700px) 30vw, 160px" alt="" loading="lazy" style="width:42%"></div>` },
@@ -845,23 +843,6 @@ const ROLES = [
       { name: 'Design System', ui: 'kit', d: 'screen' },
       { name: 'Product Roadmap', ui: 'roadmap', d: 'screen' },
       { name: 'Hiring', ui: 'avatars', d: 'phone' },
-    ] },
-  { name: 'Leaftext', logo: ['0 0 64 64', '<path d="M59.7,60.1c-7.9-20.9-22.3-20.7-32.6-24.8-10.3-4.1-15.9-11.9-15.9-11.9,0,0,7.1,6.9,15.9,9.7,8.9,2.7,23,1.1,31.4,18.6-2.4-10.1-5.7-28.3-27-29.9C10.3,20.2,4.4,3.9,4.4,3.9c0,0-1.5,23.4,7.6,36.5,9,13.1,17,19,41.1,17.3,0,0,5.5-.4,6.7,2.5h0Z"/>'], sub: 'Desktop app',
-    line: 'I built Leaftext because GitHub cut my README off halfway down. Now Claude can ask Codex to fix a bug and run the tests when Codex replies. I can finally quit my job as the clipboard.',
-    facts: [['Role', 'Creator'], ['Areas', 'Agent Intercom · Desktop Control · Document Editing']],
-    backdrop: M + 'leaftext/leaf.svg',
-    hero: [{ themes: LEAFTEXT_THEMES, d: 'phone single' }],
-    tiles: [
-      { name: 'Agent Consoles', ui: 'console', d: 'window' },
-      { name: 'Agent Harnesses', ui: 'checks', d: 'window' },
-      { name: 'Reader', ui: 'doc', d: 'window' },
-      { name: 'Office Documents', logo: 'microsoft', ui: 'table', d: 'window' },
-      { name: 'Google Workspace Files', logo: 'google', ui: 'doc', d: 'window' },
-      { name: 'Writing', ui: 'editor', d: 'window' },
-      { name: 'Graph', ui: 'graph', d: 'window' },
-      { name: 'Relational Tables', ui: 'columns', d: 'window' },
-      { name: 'Glossary', ui: 'browser', d: 'window' },
-      { name: 'Commits', figure: LEAFTEXT_COMMIT_COUNT.toLocaleString('en-US'), stat: 'Leaftext source' },
     ] },
   { name: 'Transamerica', sub: 'Retirement', line: 'I designed a system for financial advisors to send regulatory mailings, worked with the outside mailing houses, and helped contractor developers adopt the design system. I also spent a lot of time training the team to use AI in their work.',
     facts: [['Role', 'Lead UX Designer'], ['Areas', 'Mailings · Reports · Design System · AI Training']],
@@ -890,28 +871,19 @@ const ROLES = [
       { name: 'Discovery', ui: 'notes', d: 'screen' },
       { name: 'Backend Services', ui: 'console', d: 'screen' },
     ] },
-  { name: 'Lexus', sub: 'IS iPad App', line: 'Lexus shipped us the new IS before anyone was allowed to see it, so I met it at the LA docks for a secret photoshoot and measured, filmed and photographed every detail. Our studio built the iPad app on a custom 3D engine. It was meant to train staff, and Lexus liked it enough to put it on the App Store.',
-    facts: [['Role', 'Designer, studio team'], ['Areas', 'iPad · 3D · Interior']],
-    hero: [{ img: M + 'lexus-finished-screens-web.webp', d: 'tablet' }],
-    tiles: [
-      { name: 'IS iPad App', logo: 'lexus', img: M + 'lexus-finished-pc-web.webp', d: 'tablet' },
-      { name: 'Gold ADDY', logo: 'aaf', img: M + 'lexus-gold-addy-web.webp', d: 'screen', stat: 'American Advertising Federation' },
-      { name: 'Interior', logo: 'lexus', video: M + 'lexus-interior.mp4', poster: M + 'lexus-interior-poster.webp', d: 'screen' },
-    ] },
-  { name: 'Monsters Invade Oz', sub: 'Little Box', line: 'A mobile game that reached the top 10 free games on the iOS App Store. I built and led the team, and illustrated and animated its 15,000-plus assets. That\'s a lot of monsters.',
-    facts: [['Role', 'Co-Founder · Game Designer'], ['Areas', 'Illustration · Motion · Game Design']],
-    hero: [{ img: 'images/gdc-best-in-play-web.webp', d: 'screen' }],
-    tiles: [
-      { name: 'Best in Play', logo: 'gdc', img: 'images/gdc-best-in-play-web.webp', d: 'screen', stat: 'Game Developers Conference' },
-      { name: 'Assets Drawn', figure: '15,000+', stat: 'Illustrated and animated' },
-      { name: 'Top 10 Free Games', figure: 'Top 10', stat: 'iOS App Store free games' },
-    ] },
-  { name: 'Dapper Gentlemen', sub: 'Studio', line: 'A studio I co-founded and ran. We made multiple #1 apps across the Apple App Store and Google Play, including the free and paid iPad charts. Ugly Meter reached #1 on both the free and paid App Store charts in every country where it was available. Our own apps were downloaded more than 30 million times in 94 countries, and I became a repeat guest on The Howard Stern Show. I am also a co-inventor on a granted U.S. patent for a wireless door lock. Clients hired us too, Microsoft, BMW, Disney and Google Ventures among them, and I worked on all of it, from the first sales call to launch.',
-    facts: [['Role', 'Co-Founder · Head of Product'], ['Areas', 'Product · Design · Sales · Hiring · Client Work'], ['Clients', 'Microsoft · BMW · Disney · Google Ventures']],
+  { name: 'Dapper Gentlemen', sub: 'Studio', line: 'I co-founded and ran Dapper Gentlemen. We made Monsters Invade Oz and multiple #1 apps across the Apple App Store and Google Play, including the free and paid iPad charts. Ugly Meter reached #1 on both the free and paid App Store charts in every country where it was available. Our own apps were downloaded more than 30 million times in 94 countries, and I became a repeat guest on The Howard Stern Show. I’m also a co-inventor on a granted U.S. patent for a wireless door lock. I worked with clients like Lexus, Microsoft, BMW, Disney and Google Ventures from the first sales call to launch.',
+    facts: [['Role', 'Co-Founder · Head of Product'], ['Areas', 'Product · Design · Sales · Hiring · Client Work'], ['Clients', 'Lexus · Microsoft · BMW · Disney · Google Ventures']],
     hero: [{ img: 'images/howard-stern-web.webp', d: 'screen' }, { ui: 'cards', d: 'phone' }],
     tiles: [
       { name: 'Downloads', figure: '30M+', stat: 'Downloads, in 94 countries' },
       { name: 'The Howard Stern Show', logo: 'siriusxm', img: 'images/howard-stern-web.webp', d: 'screen' },
+      { name: 'Monsters Invade Oz', id: 'monsters-invade-oz', logo: 'gdc', img: 'images/gdc-best-in-play-web.webp', d: 'screen', stat: 'Best in Play at GDC' },
+      { name: 'Assets Drawn', figure: '15,000+', stat: 'Monsters Invade Oz' },
+      { name: 'Top 10 Free Games', figure: 'Top 10', stat: 'Monsters Invade Oz on iOS' },
+      { name: 'Lexus IS', id: 'lexus', logo: 'lexus', img: M + 'lexus-finished-screens-web.webp', d: 'screen', stat: 'iPad app' },
+      { name: 'Dealer Training', logo: 'lexus', img: M + 'lexus-finished-pc-web.webp', d: 'screen', stat: 'Lexus IS' },
+      { name: 'Interior', logo: 'lexus', video: M + 'lexus-interior.mp4', poster: M + 'lexus-interior-poster.webp', d: 'screen', stat: 'Lexus IS in 3D' },
+      { name: 'Gold ADDY', logo: 'aaf', img: M + 'lexus-gold-addy-web.webp', d: 'screen', stat: 'Lexus IS iPad app' },
       { name: 'Microsoft', art: '<div class="art"><img src="media/clients/microsoft.svg" alt="" loading="lazy" style="width:22%;left:39%;top:30%"></div>', stat: 'Client work' },
       { name: 'Disney', art: '<div class="art"><img src="media/clients/disney.svg" alt="" loading="lazy" style="width:46%;left:27%;top:30%"></div>', stat: 'Client work' },
       { name: 'BMW', art: '<div class="art"><img src="media/clients/bmw.svg" alt="" loading="lazy" style="width:24%;left:38%;top:30%"></div>', stat: 'Client work' },
@@ -965,18 +937,6 @@ const TIPS = {
     'Product Roadmap': `I helped set the direction for what we built next.`,
     Hiring: `I helped build the team behind Scholar.`,
   },
-  Leaftext: {
-    'Agent Consoles': `I built an intercom so Claude, Codex and Antigravity can talk to each other.`,
-    'Agent Harnesses': `I built checks that hold agents to the work they claim to have done.`,
-    Reader: `I built the reader I wanted when GitHub cut my README short.`,
-    'Office Documents': `I brought Office files into the same reading workspace.`,
-    'Google Workspace Files': `I brought Google Workspace files into that workspace too.`,
-    Writing: `I made the file itself the place to write.`,
-    Graph: `I made relationships between files visible.`,
-    'Relational Tables': `I gave structured data a readable view.`,
-    Glossary: `I gave terms a home beside the text.`,
-    Commits: `I started with one README.`,
-  },
   Transamerica: {
     'Regulatory Mailings': `I worked out a mailing flow with the outside houses that send the work.`,
     'Sent History': `I made it easier to see what had already gone out.`,
@@ -998,19 +958,16 @@ const TIPS = {
     Discovery: `I got close to the problem before drawing the product.`,
     'Backend Services': `I worked through the services behind the screen too.`,
   },
-  Lexus: {
-    'IS iPad App': `I helped turn a secret early look at the IS into an iPad experience.`,
-    'Gold ADDY': `Our studio work earned a Gold ADDY.`,
-    Interior: `I measured, filmed and photographed the car so its details could live in 3D.`,
-  },
-  'Monsters Invade Oz': {
-    'Best in Play': `Our game was named Best in Play at GDC.`,
-    'Assets Drawn': `I illustrated and animated more than 15,000 assets for the game.`,
-    'Top 10 Free Games': `Monsters Invade Oz reached the top 10 free games on the iOS App Store.`,
-  },
   'Dapper Gentlemen': {
     Downloads: `Our own apps reached more than 30 million downloads in 94 countries.`,
     'The Howard Stern Show': `The work made me a repeat guest on The Howard Stern Show.`,
+    'Monsters Invade Oz': `I built and led the team that made Monsters Invade Oz. We won Best in Play at the Game Developers Conference.`,
+    'Assets Drawn': `I illustrated and animated more than 15,000 assets for the game. That's a lot of monsters.`,
+    'Top 10 Free Games': `Monsters Invade Oz reached the top 10 free games on the iOS App Store.`,
+    'Lexus IS': `Lexus shipped us the new IS before anyone was allowed to see it. I met it at the LA docks for a secret photo shoot.`,
+    'Dealer Training': `We built the app to train dealership staff. Lexus liked it enough to put it on the App Store.`,
+    Interior: `I measured, filmed and photographed the car so we could recreate it in our own 3D engine.`,
+    'Gold ADDY': `Our Lexus app won a Gold ADDY from the American Advertising Federation.`,
     Microsoft: `I worked with Microsoft through the studio I co-founded.`,
     Disney: `I worked with Disney through the studio I co-founded.`,
     BMW: `I worked with BMW through the studio I co-founded.`,
@@ -1022,7 +979,7 @@ const TIPS = {
     Hiring: `I helped build the team that made the work.`,
   },
   Fun: {
-    Cubology: `Turn the cube and a volcano erupts. Stop and the lava hangs in the air. Turn it back and the lava flows uphill.`,
+    Leaftext: `Claude can ask Codex to fix a bug, then run the tests when Codex replies. I can finally quit my job as the clipboard.`,
     'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
     Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
     'Voynich Research': `I trained a model to trace the manuscript, then opened the words to people for review. The research follows the pictures, writing, scribes and proposed readings.`,
@@ -1058,8 +1015,6 @@ const UI = {
   roadmap: `${Array.from({ length: 4 }, (_, i) => `<div class="row" style="gap:8px"><i style="width:16%;height:5px"></i><div class="card" style="height:16px;border-radius:6px;margin-left:${[0, 14, 30, 44][i]}%;width:${[46, 38, 40, 34][i]}%;${i === 1 ? 'background:#e9e8e2' : ''}"></div></div>`).join('')}`,
   appcycle: `<div class="apps"><div class="app"><div class="card" style="width:46%;aspect-ratio:1;border-radius:22%;justify-self:center;margin-top:14%;background:#e9e8e2"></div><i class="w" style="width:52%;height:8px;justify-self:center"></i><i style="width:70%;justify-self:center"></i><div class="card" style="height:26px;border-radius:999px;width:62%;justify-self:center;margin-top:8%;background:#e9e8e2"></div></div><div class="app"><i class="w" style="width:40%;height:8px"></i><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;background:#e9e8e2"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div><div class="card" style="aspect-ratio:1;border-radius:8px;"></div></div></div><div class="app"><div class="card" style="height:42%;background:linear-gradient(160deg,#3a3a3c,#151516)"></div><i class="w" style="width:60%;height:8px"></i><i style="width:84%"></i><i style="width:72%"></i></div><div class="app"><div class="row"><div class="dot " style="width:18px;height:18px"></div><i style="width:60%"></i></div><div class="row"><div class="dot w" style="width:18px;height:18px"></div><i style="width:48%"></i></div><div class="row"><div class="dot " style="width:18px;height:18px"></div><i style="width:66%"></i></div><div class="row"><div class="dot " style="width:18px;height:18px"></div><i style="width:40%"></i></div><div class="row"><div class="dot " style="width:18px;height:18px"></div><i style="width:54%"></i></div></div><div class="app"><div class="card" style="width:46%;aspect-ratio:1;border-radius:22%;justify-self:center;margin-top:14%;background:#e9e8e2"></div><i class="w" style="width:52%;height:8px;justify-self:center"></i><i style="width:70%;justify-self:center"></i><div class="card" style="height:26px;border-radius:999px;width:62%;justify-self:center;margin-top:8%;background:#e9e8e2"></div></div></div>`,
   aiphone: `<div class="aip"><i class="w" style="width:34%;height:7px"></i><div class="aip-prompt"><span class="aip-spark">✦</span><span class="aip-type"></span><span class="aip-caret"></span></div><div class="aip-card" style="--k:0"><span class="aip-spark">✦</span><i class="w" style="width:56%"></i><b class="aip-cart first"><span class="aip-c" style="--x:0px;--y:-48px;--r:0deg;background:#f2f1ed"></span><span class="aip-c" style="--x:20px;--y:-57px;--r:83deg;background:#9fe8e8"></span><span class="aip-c" style="--x:45px;--y:-55px;--r:166deg;background:#ffd6aa"></span><span class="aip-c" style="--x:43px;--y:-28px;--r:249deg;background:#f2f1ed"></span><span class="aip-c" style="--x:60px;--y:-10px;--r:332deg;background:#9fe8e8"></span><span class="aip-c" style="--x:40px;--y:6px;--r:55deg;background:#ffd6aa"></span><span class="aip-c" style="--x:40px;--y:30px;--r:138deg;background:#f2f1ed"></span><span class="aip-c" style="--x:15px;--y:26px;--r:221deg;background:#9fe8e8"></span><span class="aip-c" style="--x:0px;--y:42px;--r:304deg;background:#ffd6aa"></span><span class="aip-c" style="--x:-25px;--y:50px;--r:27deg;background:#f2f1ed"></span><span class="aip-c" style="--x:-34px;--y:24px;--r:110deg;background:#9fe8e8"></span><span class="aip-c" style="--x:-56px;--y:13px;--r:193deg;background:#ffd6aa"></span><span class="aip-c" style="--x:-44px;--y:-10px;--r:276deg;background:#f2f1ed"></span><span class="aip-c" style="--x:-53px;--y:-32px;--r:359deg;background:#9fe8e8"></span><span class="aip-c" style="--x:-28px;--y:-38px;--r:82deg;background:#ffd6aa"></span><span class="aip-c" style="--x:-20px;--y:-59px;--r:165deg;background:#f2f1ed"></span></b></div><div class="aip-card" style="--k:1"><span class="aip-spark">✦</span><i class="w" style="width:44%"></i><b class="aip-cart"></b></div><div class="aip-card" style="--k:2"><span class="aip-spark">✦</span><i class="w" style="width:50%"></i><b class="aip-cart"></b></div><div class="aip-card" style="--k:3"><span class="aip-spark">✦</span><i class="w" style="width:38%"></i><b class="aip-cart"></b></div></div>`,
-  graph: `<div style="position:absolute;inset:0"><svg viewBox="0 0 200 130" style="width:100%;height:100%"><line x1="100" y1="65" x2="52" y2="30" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="150" y2="28" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="168" y2="80" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="128" y2="110" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="62" y2="104" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="30" y2="70" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="120" y2="40" stroke="#2f2f32" stroke-width="1"/><line x1="100" y1="65" x2="76" y2="78" stroke="#2f2f32" stroke-width="1"/><line x1="52" y1="30" x2="92" y2="18" stroke="#2f2f32" stroke-width="1"/><line x1="52" y1="30" x2="40" y2="48" stroke="#2f2f32" stroke-width="1"/><line x1="150" y1="28" x2="176" y2="50" stroke="#2f2f32" stroke-width="1"/><line x1="168" y1="80" x2="146" y2="96" stroke="#2f2f32" stroke-width="1"/><line x1="128" y1="110" x2="80" y2="120" stroke="#2f2f32" stroke-width="1"/><line x1="62" y1="104" x2="80" y2="120" stroke="#2f2f32" stroke-width="1"/><line x1="30" y1="70" x2="40" y2="48" stroke="#2f2f32" stroke-width="1"/><line x1="150" y1="28" x2="120" y2="40" stroke="#2f2f32" stroke-width="1"/><line x1="146" y1="96" x2="168" y2="80" stroke="#2f2f32" stroke-width="1"/><circle cx="100" cy="65" r="9" fill="#e9e8e2"/><circle cx="52" cy="30" r="4" fill="#3a3a3d"/><circle cx="150" cy="28" r="4" fill="#3a3a3d"/><circle cx="168" cy="80" r="4" fill="#3a3a3d"/><circle cx="128" cy="110" r="4" fill="#3a3a3d"/><circle cx="62" cy="104" r="4" fill="#3a3a3d"/><circle cx="30" cy="70" r="4" fill="#3a3a3d"/><circle cx="92" cy="18" r="3" fill="#3a3a3d"/><circle cx="176" cy="50" r="3" fill="#3a3a3d"/><circle cx="146" cy="96" r="3" fill="#3a3a3d"/><circle cx="80" cy="120" r="3" fill="#3a3a3d"/><circle cx="40" cy="48" r="3" fill="#3a3a3d"/><circle cx="120" cy="40" r="3" fill="#3a3a3d"/><circle cx="76" cy="78" r="3" fill="#3a3a3d"/></svg></div>`,
-  columns: `<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;height:100%">${[3, 2, 3].map((n, c) => `<div style="display:grid;gap:6px;align-content:start"><i class="${c === 1 ? 'w' : ''}" style="width:60%;height:6px"></i>${Array.from({ length: n }, (_, i) => `<div class="card" style="height:30px;padding:6px;display:grid;gap:4px;align-content:start;${c === 0 && i === 0 ? 'box-shadow:inset 0 0 0 1px rgba(242,241,237,.5)' : ''}"><i style="width:70%;height:4px"></i><i style="width:45%;height:3px"></i></div>`).join('')}</div>`).join('')}</div>`,
   hack: `<div class="row" style="justify-content:center;gap:5px;margin-top:4%">${['2', '4', ':', '0', '0'].map(c => c === ':' ? '<b style="color:#55544f;font:300 18px var(--sans)">:</b>' : `<div class="card" style="width:22px;height:30px;display:grid;place-items:center;font:300 16px var(--sans);color:#e9e8e2">${c}</div>`).join('')}</div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:6%">${Array.from({ length: 8 }, (_, i) => `<div class="card" style="aspect-ratio:1;transform:rotate(${[-3, 2, -1, 3, 1, -2, 2, -3][i]}deg);${i === 2 || i === 5 ? 'background:#e9e8e2' : ''}"></div>`).join('')}</div>`,
   onboard: `<div style="height:10%"></div><div class="card" style="height:28px;border-radius:999px;width:80%;justify-self:center;box-shadow:inset 0 0 0 1px rgba(242,241,237,.45),0 0 16px rgba(242,241,237,.12)"></div><div style="position:relative;justify-self:center;width:62%;margin-top:6px"><div style="position:absolute;left:24px;top:-5px;width:10px;height:10px;background:#e9e8e2;transform:rotate(45deg)"></div><div class="card" style="background:#e9e8e2;padding:10px;display:grid;gap:6px"><i style="width:70%;background:#1a1a1c"></i><i style="width:90%;background:#3a3a3c;height:4px"></i><i style="width:60%;background:#3a3a3c;height:4px"></i></div></div><div class="row" style="justify-content:center;gap:6px;margin-top:6%">${[1, 0, 0, 0].map(w => `<div class="dot ${w ? 'w' : ''}" style="width:7px;height:7px"></div>`).join('')}</div>`,
   confetti: `<i class="w" style="width:34%;height:8px"></i><div class="card" style="padding:12px;display:grid;gap:10px"><i class="w" style="width:46%"></i><div class="row" style="justify-content:space-between"><i style="width:30%"></i><div class="added" style="width:64px;height:20px;border-radius:999px"></div></div></div>${bars(3, [80, 64, 72])}` +
@@ -1076,7 +1031,6 @@ const UI = {
   planner: `<i class="w" style="width:38%;height:8px"></i><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px">${Array.from({ length: 21 }, (_, i) => `<div class="card ${[3, 9, 10, 16].includes(i) ? 'event' : ''}" style="aspect-ratio:1;${[3, 9, 10, 16].includes(i) ? 'background:#e9e8e2' : ''}"></div>`).join('')}</div>`,
   cards: `<i class="w" style="width:44%;height:8px"></i><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${Array.from({ length: 6 }, (_, i) => `<div class="card" style="aspect-ratio:3/4;${i === 1 ? 'box-shadow:inset 0 0 0 1px rgba(242,241,237,.6)' : ''}"></div>`).join('')}</div>`,
   doc: `<i class="w" style="width:52%;height:10px"></i>${bars(9, [96, 88, 92, 60, 94, 84, 90, 72, 40])}`,
-  editor: `<i class="w" style="width:40%;height:10px"></i>${bars(5)}<div class="row"><i style="width:30%"></i><i class="w" style="width:2px;height:14px;border-radius:1px;animation:sweep 1s steps(2) infinite"></i></div>`,
   table: `<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${Array.from({ length: 24 }, (_, i) => `<div class="card" style="height:16px;border-radius:4px;${i < 4 ? 'background:#3a3a3c' : ''}"></div>`).join('')}</div>`,
   meter: `<div style="display:grid;place-items:center;margin-top:20%"><div style="width:62%;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--ink) 0 68%, #222 68% 100%);display:grid;place-items:center"><div style="width:84%;aspect-ratio:1;border-radius:50%;background:var(--glass)"></div></div></div>${bars(2)}`,
   chat: `${['60%', '48%', '70%', '40%'].map((w, i) => `<div class="card" style="height:26px;width:${w};justify-self:${i % 2 ? 'end' : 'start'};${i % 2 ? 'background:#e9e8e2' : ''}"></div>`).join('')}<div class="card" style="height:28px;margin-top:8%;border-radius:999px"></div>`,
@@ -1108,10 +1062,10 @@ function tile(t, role) {
   const motion = t.ui || (t.figure ? 'figure' : t.art ? 'art' : t.mark ? 'mark' : t.video ? 'video' : 'image');
   const tip = TIPS[role]?.[t.name] || `I worked on ${t.name}.`;
   const tipId = `tip-${role}-${t.name}`.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  return `<article class="tile${t.logo ? ' has-logo' : ''}${t.stat ? ' has-stat' : ''}" data-motion="${motion}" aria-describedby="${tipId}"${role === 'Fun' ? '' : ' tabindex="0"'}><div class="stage">${body}</div><h3>${t.name}</h3>${t.logo ? `<img class="tile-logo" src="media/logos/${t.logo}.svg" alt="${t.logo}" loading="lazy">` : ''}${t.stat ? `<div class="stat caps">${t.stat}</div>` : ''}<p class="tile-tip" id="${tipId}">${tip}</p></article>`;
+  return `<article${t.id ? ` id="${t.id}"` : ''} class="tile${t.logo ? ' has-logo' : ''}${t.stat ? ' has-stat' : ''}" data-motion="${motion}" aria-describedby="${tipId}"${role === 'Fun' ? '' : ' tabindex="0"'}><div class="stage">${body}</div><h3>${t.name}</h3>${t.logo ? `<img class="tile-logo" src="media/logos/${t.logo}.svg" alt="${t.logo}" loading="lazy">` : ''}${t.stat ? `<div class="stat caps">${t.stat}</div>` : ''}<p class="tile-tip" id="${tipId}">${tip}</p></article>`;
 }
 const FUN = [
-  { name: 'Cubology', href: '/cubology/', img: 'media/fun/cubology.webp', d: 'screen', stat: 'A 46-second film about a cube that controls time' },
+  { name: 'Leaftext', id: 'leaftext', href: 'https://leaftext.com/', themes: LEAFTEXT_THEMES, d: 'phone', stat: 'A desktop app where AI agents work together' },
   { name: 'The Point at Infinity', href: '/the-point-at-infinity/', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
   { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
   { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
@@ -1129,14 +1083,14 @@ document.getElementById('work').innerHTML = ROLES.map(r => `
         <dl class="facts caps">${r.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
         <div class="lightline"></div>
       </div>
-      <div class="stage hero-stage">${r.backdrop ? `<img class="backdrop" src="${r.backdrop}" alt="" aria-hidden="true">` : ''}${r.heroArt || ''}${r.hero.map(v => device(v, 'hero')).join('')}</div>
+      <div class="stage hero-stage">${r.heroArt || ''}${r.hero.map(v => device(v, 'hero')).join('')}</div>
     </div>
     <p class="highlights-label caps">Big wins</p>
     <div class="tiles">${r.tiles.map(t => tile(t, r.name)).join('')}</div>
   </section>`).join('');
 
 // These sections are below the opening view. Start their images before they enter it.
-const deferredImages = document.querySelectorAll('#work img[data-src]');
+const deferredImages = document.querySelectorAll('#work img[data-src], #fun img[data-src]');
 if ('IntersectionObserver' in window) {
   const imageNear = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) if (entry.isIntersecting) {
@@ -1358,12 +1312,11 @@ document.querySelectorAll('.tile, .hero-stage, .lane').forEach(el => onScreen.ob
     skeleton: ['.ui .shimmer', 'pulse'], console: ['.ui > i', 'fill'],
     release: ['.ui .row .card', 'pop'], devtools: ['.ui > .card', 'rise'],
     planner: ['.ui .event', 'select'], cards: ['.ui .card', 'flip'],
-    doc: ['.ui > i', 'type'], editor: ['.ui > i', 'type'],
+    doc: ['.ui > i', 'type'],
     table: ['.ui .card:nth-child(n+5):nth-child(-n+7)', 'select'], meter: ['.ui > div > div', 'turn'],
     chat: ['.ui > .card', 'rise'], puck: ['.ui > div > div', 'pulse'],
     notes: ['.ui .card', 'flip'], quiz: ['.ui .answer', 'select'],
     steps: ['.ui .dot', 'pop'], kit: ['.ui .card', 'pop'],
-    graph: ['.ui svg circle', 'pop'], columns: ['.ui .card', 'slide'],
     hack: ['.ui .card', 'pop'], onboard: ['.ui > div:nth-child(3)', 'rise'],
     confetti: ['.ui .added', 'pop'],
   };
