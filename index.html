@@ -774,9 +774,8 @@ const ANIMS = [
 // a drawn sketch of the feature where there aren't (ui), or a figure.
 const M = 'media/';
 const LEAFTEXT_COMMIT_COUNT = 2525;
-const LEAFTEXT_THEMES = ['ginger', 'amaranth', 'arabica', 'bloodleaf', 'camellia', 'eucalyptus',
-  'fern', 'foxglove', 'github', 'goldenrod', 'halcyon', 'ivy', 'nightshade', 'pippin', 'sage'];
-const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme === 'ginger' ? 'ginger-web' : theme}.webp`;
+const LEAFTEXT_THEMES = ['mountain-sun-v3', 'mountain-moon-v3'];
+const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme}.webp`;
 // Large pictures also come as <name>-<width>.webp, so a small box loads a small file: full width first, then the copies.
 const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
@@ -847,9 +846,9 @@ const ROLES = [
       { name: 'Product Roadmap', ui: 'roadmap', d: 'screen' },
       { name: 'Hiring', ui: 'avatars', d: 'phone' },
     ] },
-  { name: 'Leaftext', logo: ['0 0 64 64', '<path d="M59.7,60.1c-7.9-20.9-22.3-20.7-32.6-24.8-10.3-4.1-15.9-11.9-15.9-11.9,0,0,7.1,6.9,15.9,9.7,8.9,2.7,23,1.1,31.4,18.6-2.4-10.1-5.7-28.3-27-29.9C10.3,20.2,4.4,3.9,4.4,3.9c0,0-1.5,23.4,7.6,36.5,9,13.1,17,19,41.1,17.3,0,0,5.5-.4,6.7,2.5h0Z"/>'], sub: 'Open source',
-    line: 'I started Leaftext because GitHub cut my README off halfway down. Now it\'s a free desktop app for reading and writing your own files, Office and Google Workspace files included, with your AI agents working inside it and agent harnesses holding them to your checks.',
-    facts: [['Role', 'Creator'], ['Areas', 'Reading · Writing · Office & Google Files · Agent Consoles · Agent Harnesses']],
+  { name: 'Leaftext', logo: ['0 0 64 64', '<path d="M59.7,60.1c-7.9-20.9-22.3-20.7-32.6-24.8-10.3-4.1-15.9-11.9-15.9-11.9,0,0,7.1,6.9,15.9,9.7,8.9,2.7,23,1.1,31.4,18.6-2.4-10.1-5.7-28.3-27-29.9C10.3,20.2,4.4,3.9,4.4,3.9c0,0-1.5,23.4,7.6,36.5,9,13.1,17,19,41.1,17.3,0,0,5.5-.4,6.7,2.5h0Z"/>'], sub: 'Desktop app',
+    line: 'I built Leaftext because GitHub cut my README off halfway down. Now Claude can ask Codex to fix a bug and run the tests when Codex replies. I can finally quit my job as the clipboard.',
+    facts: [['Role', 'Creator'], ['Areas', 'Agent Intercom · Desktop Control · Document Editing']],
     backdrop: M + 'leaftext/leaf.svg',
     hero: [{ themes: LEAFTEXT_THEMES, d: 'phone single' }],
     tiles: [
@@ -967,7 +966,7 @@ const TIPS = {
     Hiring: `I helped build the team behind Scholar.`,
   },
   Leaftext: {
-    'Agent Consoles': `I put agents beside the document, where the work happens.`,
+    'Agent Consoles': `I built an intercom so Claude, Codex and Antigravity can talk to each other.`,
     'Agent Harnesses': `I built checks that hold agents to the work they claim to have done.`,
     Reader: `I built the reader I wanted when GitHub cut my README short.`,
     'Office Documents': `I brought Office files into the same reading workspace.`,
@@ -976,7 +975,7 @@ const TIPS = {
     Graph: `I made relationships between files visible.`,
     'Relational Tables': `I gave structured data a readable view.`,
     Glossary: `I gave terms a home beside the text.`,
-    Commits: `I keep building Leaftext in public.`,
+    Commits: `I started with one README.`,
   },
   Transamerica: {
     'Regulatory Mailings': `I worked out a mailing flow with the outside houses that send the work.`,
@@ -1093,7 +1092,7 @@ const UI = {
 const work = document.getElementById('work');
 function device(v, where = 'tile') {
   const set = v.img && srcset(v.img);
-  const media = v.themes ? `<div class="theme-cycle" data-themes="${v.themes.join(',')}"><img class="visible" data-src="${leaftextThemeImage(v.themes[0])}" data-srcset="${srcset(leaftextThemeImage(v.themes[0]))}" sizes="${LEAFTEXT_SIZES}" alt="" loading="lazy" decoding="async"><img alt="" sizes="${LEAFTEXT_SIZES}" decoding="async"></div>`
+  const media = v.themes ? `<div class="theme-cycle" role="img" aria-label="Leaftext’s intercom demo switches from a request to fix duplicate pins at sunset to the passing tests at night" data-themes="${v.themes.join(',')}"><img class="visible" data-src="${leaftextThemeImage(v.themes[0])}" data-srcset="${srcset(leaftextThemeImage(v.themes[0]))}" sizes="${LEAFTEXT_SIZES}" alt="" loading="lazy" decoding="async"><img alt="" sizes="${LEAFTEXT_SIZES}" decoding="async"></div>`
     : v.img ? `<img src="${v.img}"${set ? ` srcset="${set}" sizes="${deviceSizes(v.d, where)}"` : ''} alt="" loading="lazy" decoding="async">`
     : v.video ? `<video data-src="${v.video}" data-poster="${v.poster || ''}" muted loop playsinline preload="none"></video>`
     : `<div class="ui ui-${v.ui}" aria-hidden="true">${UI[v.ui] || ''}</div>`;
@@ -1284,7 +1283,7 @@ const onScreen = new IntersectionObserver(entries => { for (const e of entries) 
   { rootMargin: '200px 0px' });
 document.querySelectorAll('.tile, .hero-stage, .lane').forEach(el => onScreen.observe(el));
 
-// Leaftext's phone shows its front page in each theme with only two decoded frames.
+// The Leaftext phone alternates between the request at sunset and the test result at night.
 {
   const cycle = document.querySelector('.theme-cycle');
   const themes = cycle.dataset.themes.split(',');
