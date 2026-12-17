@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ryan Allen, Principal Product Designer</title>
-<meta name="description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
-<meta property="og:title" content="Ryan Allen, Principal Product Designer">
+<title>Ryan Allen, Product Builder</title>
+<meta name="description" content="I'm Ryan Allen, a product builder and Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
+<meta property="og:title" content="Ryan Allen, Product Builder">
 <meta property="og:url" content="https://ryanallen.com/">
 <meta property="og:site_name" content="Ryan Allen">
-<meta property="og:description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
+<meta property="og:description" content="I'm Ryan Allen, a product builder and Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
 <meta property="og:image" content="https://ryanallen.com/media/og-ryanallen.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ryan Allen, Principal Product Designer">
-<meta name="twitter:description" content="I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
+<meta name="twitter:title" content="Ryan Allen, Product Builder">
+<meta name="twitter:description" content="I'm Ryan Allen, a product builder and Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.">
 <meta name="twitter:image" content="https://ryanallen.com/media/og-ryanallen.png">
 <meta name="twitter:creator" content="@ryanallencom">
 <link rel="icon" href="/favicon.ico">
@@ -21,7 +21,7 @@
 <meta name="robots" content="index, follow">
 <meta name="author" content="Ryan Allen">
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ryan Allen","jobTitle":"Principal Product Designer","worksFor":{"@type":"Organization","name":"Scholar"},"url":"https://ryanallen.com/","email":"mailto:hi@ryanallen.com","description":"I'm Ryan Allen, Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.","sameAs":["https://www.linkedin.com/in/ryanallencom/","https://bsky.app/profile/ryanallen.com","https://medium.com/@ryanallen_com"],"knowsAbout":["Product design","UX design","AI products","Design systems","Prototyping in code","User research"],"award":["GDC Best in Play","Gold ADDY","SEMA Most Innovative New Product"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ryan Allen","jobTitle":"Principal Product Designer","worksFor":{"@type":"Organization","name":"Scholar"},"url":"https://ryanallen.com/","email":"mailto:hi@ryanallen.com","description":"I'm Ryan Allen, a product builder and Principal Product Designer at Scholar. I've worked with GoDaddy on domain search and AI, Lexus, Spectrum, Transamerica, Microsoft, BMW, Disney and Google Ventures. I'm a repeat guest on The Howard Stern Show.","sameAs":["https://www.linkedin.com/in/ryanallencom/","https://bsky.app/profile/ryanallen.com","https://medium.com/@ryanallen_com"],"knowsAbout":["Product design","UX design","AI products","Design systems","Prototyping in code","User research"],"award":["GDC Best in Play","Gold ADDY","SEMA Most Innovative New Product"]}</script>
 <link rel="preload" href="media/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>
   (() => {
@@ -463,20 +463,21 @@
     .role-head { grid-template-columns: 1fr; }
     .hero-stage { order: -1; }
   }
-  /* Keep entrance motion on large framebuffers while avoiding costly moving filters,
-     shadows and perspective surfaces. Text and the Kind words lane retain their timing. */
-  .hires .art img, .hires .mark { filter: none; }
-  .hires .device .glass { box-shadow: none; }
-  .hires .device { transform: translateY(10px) rotate(3deg); }
-  .hires .in .device { transform: rotate(3deg); }
-  .hires .hero-stage:hover .device { transform: rotate(0deg) translateY(-4px); }
-  .hires :is(.device, .art img, .mark, .number-wrap),
-  .hires .device .glass::after { transition-duration: 150ms; transition-delay: 0ms; }
+  /* Use the same flat card layout for large displays and slow scrolling. */
+  :is(.hires, .lite) .stage { perspective: none; }
+  :is(.hires, .lite) .device { transform-style: flat; }
+  :is(.hires, .lite) .art img, :is(.hires, .lite) .mark { filter: none; }
+  :is(.hires, .lite) .device .glass { box-shadow: none; }
+  :is(.hires, .lite) .device { transform: translateY(10px) rotate(3deg); }
+  :is(.hires, .lite) .in .device { transform: rotate(3deg); }
+  :is(.hires, .lite) .hero-stage:hover .device { transform: rotate(0deg) translateY(-4px); }
+  :is(.hires, .lite) :is(.device, .art img, .mark, .number-wrap),
+  :is(.hires, .lite) .device .glass::after { transition-duration: 150ms; transition-delay: 0ms; }
   /* Work boxes are fully drawn at rest. Only the large role hero enters on scroll. */
   .tile .stage::after { transform: scaleX(1); transition: none; }
   .tile .device { opacity: 1; transform: var(--pose, rotateX(14deg) rotateY(-24deg) rotateZ(3deg));
     transition: transform 650ms var(--ease); }
-  .hires .tile .device { transform: rotate(3deg); }
+  :is(.hires, .lite) .tile .device { transform: rotate(3deg); }
   .tile .device .glass::after { background-position: -60% 0; transition: none; }
   .tile .mark { opacity: 1; transform: none; animation: none; transition: transform 650ms var(--ease); }
   .tile .art img { opacity: 1; transform: none; transition: transform 650ms var(--ease); transition-delay: 0ms; }
@@ -488,16 +489,12 @@
   html:not(.tab-hidden) .tile.motion-on:not(.off) *::after { animation-play-state: running !important; }
   .tile .device .glass > :is(img, video) { transition: transform 650ms var(--ease); }
   .tile.motion-on .device { transform: var(--lean, rotateX(7deg) rotateY(-12deg) rotateZ(1deg) translateZ(30px)); }
-  .hires .tile.motion-on .device { transform: rotate(0deg) translateY(-4px); }
+  :is(.hires, .lite) .tile.motion-on .device { transform: rotate(0deg) translateY(-4px); }
   .tile.motion-on .device .glass > :is(img, video) { transform: scale(1.035); }
   .tile.motion-on .art img { transform: translateY(-7px) scale(1.035) rotate(2deg); }
   .tile.motion-on .number-wrap { transform: translateY(-5px) scale(1.04); }
   .tile h3 { transition: transform 450ms var(--ease), color 450ms ease; }
   .tile.motion-on h3 { transform: translateY(-3px); color: #fff; }
-  /* Flat lighting keeps the moving work legible when software rendering is slow. */
-  .lite .device .glass { box-shadow: inset 0 0 0 1px rgba(255,255,255,.07), 4px 4px 0 #1c1c1e, 8px 8px 0 #161618; }
-  .lite .device.phone .glass { box-shadow: inset 0 0 0 5px #161617, inset 0 0 0 6px rgba(255,255,255,.08), 4px 4px 0 #1c1c1e, 8px 8px 0 #161618; }
-  .lite .art img, .lite .mark { filter: none; }
   .lite .aip-prompt, .lite .aip-card { box-shadow: none; }
   .lite .aip-spark { text-shadow: none; }
   .lite .aip-cart.first { animation-name: aip-add-flat; }
@@ -532,9 +529,9 @@
     .nojs .note { margin: 36px 0 0; }
   </style>
   <main class="nojs">
-    <p class="caps">Principal Product Designer at Scholar</p>
+    <p class="caps">Product Builder</p>
     <h1><span>Ryan</span><span>Allen</span></h1>
-    <p class="intro">I’ve worked with GoDaddy on domain search and AI, and teams at Lexus, Transamerica, Microsoft, BMW, Disney, and Google Ventures.</p>
+    <p class="intro">I’m Principal Product Designer at Scholar. I’ve worked with GoDaddy on domain search and AI, and teams at Lexus, Transamerica, Microsoft, BMW, Disney, and Google Ventures.</p>
     <div class="links caps"><a href="mailto:hi@ryanallen.com">Email</a><a href="https://www.linkedin.com/in/ryanallencom/">LinkedIn</a></div>
     <p class="note caps">Enable JavaScript to view the work here.</p>
   </main>
@@ -555,7 +552,7 @@
     <span class="prism-flash" style="left:72%;top:25%;--delay:-3s" aria-hidden="true"></span>
     <span class="prism-flash" style="left:91%;top:62%;--delay:-6s" aria-hidden="true"></span>
     <div class="bar" aria-hidden="true"></div>
-    <h1 class="title" aria-label="Ryan Allen, Principal Product Designer">Principal Product Designer</h1>
+    <h1 class="title" aria-label="Ryan Allen, Product Builder">Product Builder</h1>
   </div>
 </section>
 <div id="work"></div>
@@ -1145,35 +1142,45 @@ document.addEventListener('visibilitychange', syncTab);
 syncTab();
 
 // ---- Frame guard -------------------------------------------------------
-// Two slow seconds use flat lighting; eight smooth seconds restore the depth.
-// Hidden time is excluded from the measurement, and motion keeps running.
+// Measure only during scrolling. A run of slow frames switches to flat cards.
+// Count recovery during motion so reading a section doesn't undo the switch.
 {
   const html = document.documentElement;
-  let t0 = 0, frames = 0, bad = 0, good = 0;
-  const reset = () => { t0 = 0; frames = 0; bad = 0; good = 0; };
-  document.addEventListener('visibilitychange', reset);
-  const step = now => {
-    if (document.hidden) {
-      reset();
-      requestAnimationFrame(step);
-      return;
-    }
-    if (!t0) t0 = now;
-    frames++;
-    if (now - t0 >= 1000) {
-      const slow = frames * 1000 / (now - t0) < 55;
-      bad = slow ? bad + 1 : 0;
-      good = slow ? 0 : good + 1;
-      if (bad >= 2) {
-        html.classList.add('lite'); bad = 0; good = 0;
-      } else if (html.classList.contains('lite') && good >= 8) {
-        html.classList.remove('lite'); good = 0;
+  let frame = 0, until = 0, last = 0, start = 0, slow = 0, smooth = 0;
+  function measure(now) {
+    frame = 0;
+    if (document.hidden || now > until) return;
+    if (now - last > 25) {
+      slow++;
+      smooth = 0;
+    } else if (html.classList.contains('lite')) {
+      smooth += now - last;
+      if (smooth >= 8000) {
+        html.classList.remove('lite');
+        smooth = 0;
       }
-      t0 = now; frames = 0;
     }
-    requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
+    if (slow >= 3) html.classList.add('lite');
+    if (now - start >= 250 || slow >= 3) {
+      start = now;
+      slow = 0;
+    }
+    last = now;
+    frame = requestAnimationFrame(measure);
+  }
+  function sample() {
+    const now = performance.now();
+    until = now + 250;
+    if (frame || document.hidden) return;
+    start = last = now;
+    slow = 0;
+    frame = requestAnimationFrame(measure);
+  }
+  addEventListener('scroll', sample, { passive: true, capture: true });
+  document.addEventListener('visibilitychange', () => {
+    cancelAnimationFrame(frame);
+    frame = 0;
+  });
 }
 
 // ---- Arrival -----------------------------------------------------------
