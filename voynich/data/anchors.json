@@ -13929,11 +13929,11 @@
 "kind": "note",
 "hand": "later",
 "text": "+ anchicon oladabad + mlcer(?) + te + ccc cerc + portad(?) + ...",
-"reading_here": "read on the processed multispectral view",
-"translation": "none given: words of a charm or recipe between crosses, unread as a sentence",
-"language": "pseudo-Latin",
+"reading_here": "Compare “anchiton oladabas multos te carcere portas” with “Anthionadabas multas de carcere portas” in Heidelberg Cpg 229, f. 79v.",
+"translation": "Likely a charm against capture and imprisonment. The Heidelberg copy says to carry the name in a ring.",
+"language": "Latin charm with a magical name",
 "uncertainty": "medium",
-"credit": "this study; voynich.nu finding #68; \"michiton oladabas\" read by Zandbergen as a German hand (#1547)"
+"credit": "This study (multispectral scan), Zandbergen (German hand, voynich.nu #68 and #1547), Gregor Damschen (Latin ending), oladabas (Heidelberg parallel)"
 },
 {
 "page": "f116v",

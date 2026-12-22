@@ -17,6 +17,15 @@
   #rs .help{margin-top:28px;padding:12px 14px;border:1px dashed #41454e;border-radius:10px;color:var(--muted);font-size:14px}
   #rs .help a{color:var(--accent)}
   #rs a.card em.ok{display:block;margin-top:6px;font-style:normal;font-size:12px;color:#8fd6a7}
+  #f116v{margin-top:26px;padding-top:4px;border-top:1px solid var(--line);line-height:1.55;scroll-margin-top:12px}
+  #f116v h2{font-size:21px;margin-top:16px}
+  #f116v h3{font-size:16px;margin:20px 0 6px}
+  #f116v p,#f116v li{max-width:77ch;margin:8px 0}
+  #f116v figure{margin:18px 0 0}
+  #f116v img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}
+  #f116v figcaption,#f116v details{color:var(--muted);font-size:13px;margin-top:8px}
+  #f116v summary{cursor:pointer;color:var(--accent);padding:6px 0;font-weight:600}
+  #f116v ul{padding-left:20px}
 </style>
 </head>
 <body>
@@ -39,6 +48,7 @@
   <div class="cards">
     <a class="card" href="search.html"><strong>Search</strong>Find a word or letter sequence and see where it appears on the manuscript page.</a>
     <a class="card" href="anchors.html"><strong>Labels</strong>Look at words beside pictures. So far, repeated words do not show that any label names its picture. <em class="ok">Holds with misread letters.</em></a>
+    <a class="card" href="#f116v"><strong>A charm against capture</strong>Compare a line on the last page with three other copies of the charm and see where the wording differs.</a>
     <a class="card" href="hands.html"><strong>Scribes</strong>The ink supports two groups of scribes. See how the page groups compare with earlier counts of two, five, or more.</a>
     <a class="card" href="reader.html"><strong>Text reader</strong>See a program turn page photographs into letters. Twenty unseen pages show what it gets right and wrong.</a>
     <a class="card" href="glyph-map.html"><strong>Glyph map</strong>Download every traced word and letter, tied to the pixels of Yale's photographs. All at once or page by page. Most of it is machine work, marked so you can filter.</a>
@@ -53,6 +63,31 @@
     <a class="card" href="meaning.html"><strong>Made up or meaningful?</strong>Is the text made up? Tested against real languages, generated text, and text people made up by hand. Still open: it has topic words like a real language, but a generator can make them too.</a>
     <a class="card" href="misreads.html"><strong>Misread letters</strong>The transcription misreads about 1 letter in 36. Every finding here was rerun with misreads put in, and every one still holds.</a>
   </div>
+
+  <article id="f116v" aria-labelledby="charm-title">
+    <h2 id="charm-title">A charm against capture on the last page</h2>
+    <p>On <a href="https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg">f. 116v</a>, the first line between crosses looks like a charm against capture and imprisonment. A copy in Heidelberg tells you how to use it. Say the name <i>Anthionadabas</i> and carry it in a ring.</p>
+    <p>What looks like two words on the Voynich page, <i>anchiton oladabas</i>, may be one name. The proposed reading ends in <i>carcere portas</i>, just as the Heidelberg verse does. Several letters are hard to make out.</p>
+    <figure>
+      <a href="data/f116v-charm.png"><img src="data/f116v-charm.png" width="2872" height="2070" loading="lazy" alt="Four readings of the charm. Heidelberg, Munich and Berlin continue with a verse about the person carrying the name. The Voynich line below reads in part marix, morix, vix."></a>
+      <figcaption><a href="data/f116v-charm.png">Open the full-size comparison</a>. The arrows point to the lines under discussion. Berlin is a printed transcription. The other three are photographs.</figcaption>
+    </figure>
+    <h3>Where the words stop matching</h3>
+    <p>Heidelberg, Munich and Berlin all continue with versions of the same verse. In Heidelberg it says whoever carries the name proves invincible. The Voynich page goes on with what looks like <i>marix + morix + vix</i>. I haven’t found that sequence in the other copies.</p>
+    <p><a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=351,352">Munich</a> and <a href="https://archive.org/download/diehandschriften1302preu/page/n374_w1400.jpg">Berlin</a> share another verse, <i>Est mala mors capta</i>, a charm against a bad death. It comes before the prison charm in Munich and after it in Berlin. Even when two books give both charms, the order can change.</p>
+    <p>The matched line is in the Latin alphabet. Two words in the Voynich script appear two lines below it. The parallel gives us no translation for either word.</p>
+    <details>
+      <summary>Sources and other possible matches</summary>
+      <p><a href="https://voynich.net/Arch/2005/09/msg00026.html">Gregor Damschen</a> recognized the Latin ending. Anton suggested looking for the words together. <a href="https://www.voynich.ninja/thread-6437.html">oladabas</a> reported the parallels and credited AI assistance in finding and transcribing them.</p>
+      <ul>
+        <li><a href="https://collections.library.yale.edu/catalog/2002046">Cipher manuscript (Voynich manuscript)</a>, Beinecke MS 408, f. 116v. General Collection, Beinecke Rare Book and Manuscript Library, Yale University.</li>
+        <li>Heidelberg University Library, Cod. Pal. germ. 229, f. 79v. <a href="https://www.reddit.com/r/voynich/comments/1yqz4vv/the_first_michitonese_line_on_f116v_seems_to_be_a/">Detail from Tornirisker</a> and <a href="https://www.voynich.ninja/printthread.php?page=2&amp;tid=6437">MarcoP’s reading</a>. <a href="https://www.ub.uni-heidelberg.de/digi-pdf-katalogisate/sammlung2/werk/pdf/cpg196.pdf">Cod. Pal. germ. 196</a> is a copy of 229. I haven’t checked the verse in 196.</li>
+        <li>Bayerische Staatsbibliothek, Munich, Cgm 399. The <a href="https://www.digitale-sammlungen.de/view/bsb00106377?page=167">catalog</a> places the insert after f. 99. See <a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=351">the first side</a> and <a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=352">the reverse</a>.</li>
+        <li>Staatsbibliothek zu Berlin, <a href="https://www.handschriftencensus.de/6886">Ms. theol. lat. fol. 311</a>, f. 124v, column 2. <a href="https://archive.org/download/diehandschriften1302preu/page/n374_w1400.jpg">Valentin Rose’s catalog</a>, no. 829, p. 913. Ink showing through the paper made part of the line hard to read.</li>
+      </ul>
+      <p>Two looser parallels reported by oladabas are <i>Archia nadabas</i> in <a href="https://www.handschriftencensus.de/15981">Kassel, 4° Ms. med. 10</a>, and a name that protects the bearer from prison in Munich, Clm 51. An <a href="https://www.esotericarchives.com/raziel/raziel.htm#f158r">English version of the Book of Raziel</a> gives a similar promise under <i>Bachianodobalizlior</i>. These leads don’t establish another copy of the verse.</p>
+    </details>
+  </article>
 
   <div class="help">The letter counts come from tracings of the manuscript. <a href="./">Trace a few letters</a> and <a href="./?credit">leave your name</a> to be credited when the traced letters, text reader, and font are released.</div>
 </main>
