@@ -36,6 +36,36 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const SAY = {
+    "f11v 67r": [
+        "Both have leaves painted like a checkerboard.",
+        "The <i>Erbario</i> plant has five stalks with one heart-shaped leaf on each. The Voynich plant has one big round head covered in green and brown scales."
+    ],
+    "f43v 32r": [
+        "Both have a root coiled up like a snake or a rope.",
+        "The <i>Erbario</i> root is red and tied in a loop, and the plant has heart-shaped leaves and blue flowers. The Voynich root is a brown S under a separate plant, and nothing else about the two matches."
+    ],
+    "f52r 15r": [
+        "Both have a red root drawn as a neat shape, under a bunch of leaves that point up.",
+        "The <i>Erbario</i> root has four parts with six curly tails. The Voynich root is a ring on a bar. Only the <i>Erbario</i> plant has flowers on long stalks."
+    ],
+    "f52r 34r": [
+        "Both have a red root drawn as a neat, even shape, under a bunch of pointed leaves.",
+        "The <i>Erbario</i> root has four round parts with a blue middle and a yellow edge. The Voynich root is a red ring tied to a bar. The leaves have different shapes and colors."
+    ],
+    "f54v 47r": [
+        "Both have a root that looks like a chain.",
+        "The <i>Erbario</i> has flat red chains that cross like a pair of tongs. The Voynich has one brown chain of round knobs. The leaves and flowers don’t match."
+    ],
+    "f65r 95r": [
+        "Both have swollen lumps along thin roots that spread out from one spot.",
+        "The <i>Erbario</i> plant has thin leaves like a fern and no flower. The Voynich plant has wide leaves and a starry flower head, and its lumps are joined end to end."
+    ],
+    "f93v 6v": [
+        "Both have a bunch of big swollen roots.",
+        "The <i>Erbario</i> plant looks real, with long flat leaves and a spike of flowers. The Voynich plant has rings of spiky leaves up a tall stem, and red berries."
+    ]
+  };
   try {
     const [data, pages] = await Promise.all([fetch('data/erbario.json').then(r => r.json()), fetch('data/pages.json').then(r => r.json())]);
     const byPage = Object.fromEntries(pages.map(p => [p.page, p]));
@@ -45,13 +75,13 @@
       const vimg = p ? `${p.images[0].iiif}/full/480,/0/default.jpg` : '';
       const card = document.createElement('div');
       card.className = 'card';
-      card.innerHTML = `<h2>Voynich ${esc(x.voynich)} and <i>Erbario</i> fol. ${esc(x.folio)} <small>${esc(x.name)}</small><span class="verdict ${esc(x.verdict)}">${esc(x.verdict)}</span></h2>
+      card.innerHTML = `<h2>Voynich ${esc(x.voynich)} and <i>Erbario</i> fol. ${esc(x.folio)} <small>${esc(x.name)}</small><span class="verdict ${esc(x.verdict)}">${esc(x.verdict === 'partial' ? 'partly alike' : x.verdict)}</span></h2>
         <div class="pics">
           <figure><img loading="lazy" src="${esc(x.img)}" alt="Erbario fol. ${esc(x.folio)}"><figcaption><i>Erbario</i> fol. ${esc(x.folio)}, <a href="${esc(x.source)}">the whole page</a>. Penn Libraries, public domain</figcaption></figure>
           <figure><img loading="lazy" src="${esc(vimg)}" alt="Voynich ${esc(x.voynich)}"><figcaption>Voynich ${esc(x.voynich)}, Beinecke MS 408 (Yale)</figcaption></figure>
         </div>
-        <p><b>What’s alike:</b> ${esc(x.agrees)}.</p>
-        <p class="why"><b>What’s different:</b> ${esc(x.disagrees)}.</p>
+        <p><b>What’s alike:</b> ${(SAY[x.voynich + ' ' + x.folio] || [])[0] || esc(x.agrees) + '.'}</p>
+        <p class="why"><b>What’s different:</b> ${(SAY[x.voynich + ' ' + x.folio] || [])[1] || esc(x.disagrees) + '.'}</p>
         ${x.note ? `<p><b>What the <i>Erbario</i> says:</b> ${esc(x.note)}</p>` : ''}`;
       $('cards').append(card);
     }

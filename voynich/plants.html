@@ -67,11 +67,40 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   const NAMES = {secure: 'Secure', likely: 'Likely', possible: 'Possible', unknown: 'Unknown'};
   function source(where) {
     const match = /^Voynich Ninja, thread (\d+), post (\d+)$/.exec(where);
-    if (!match) return esc(where.replace(/^#\d+, /, ''));
+    if (!match) return esc(where.replace(/#\d+, /g, '')).replace(/(?:Julian Bunn, GA Sherman Voynich spreadsheet, )?((?:julianbunn\.org|voynich\.nu)[^\s;,)]*)/g, (m, u) => `<a href="https://${u}">${m.startsWith('Julian') ? 'Julian Bunn’s list' : 'voynich.nu'}</a>`);
     const page = Math.ceil(Number(match[2]) / 10);
     const path = 'thread-' + match[1] + (page > 1 ? '-page-' + page : '') + '.html';
     return `<a href="https://www.voynich.ninja/${path}">Voynich Ninja, post ${match[2]}</a>`;
   }
+  const WHY = {
+    "f2v.a": "It has one big round leaf that floats, with a notch where the stem joins, and one flower shaped like a cup. Four other old plant books draw a water-lily the same way. Six people have named it, including René Zandbergen.",
+    "f17v.a": "It has a long hairy root, pointed oval leaves and long strings of small red berries. The Erbario, an Italian plant book from the 1400s, has black bryony with the same red berries. Three people have named it or a close relative.",
+    "f96v.a": "It has a rough, swollen root, leaves like arrowheads and hanging bunches of small red berries. It looks like the plants on 17v and 99r. Edith Sherwood says it’s black bryony.",
+    "f6v.a": "The leaves are shaped like stars and there are round, spiny balls at the ends of the branches, like a castor oil plant. Three other old plant books draw it that way. Other people have said thorn apple, globe thistle or sea holly.",
+    "f2r.a": "It has thin, deeply cut leaves and three fluffy flower heads that sit on scales, like a cornflower. Dana Scott and Edith Sherwood picked two different plants, but both are in the cornflower family.",
+    "f15v.a": "Four wide leaves make a cross, and one has a dark round spot where herb Paris has its one berry. The Erbario draws herb Paris with the same cross. Theodore Petersen and Edith Sherwood agree. Someone else said garlic.",
+    "f94r.a": "It has rows of small round leaves on curved stems and a spray of dark round buds on top, like moonwort. The Erbario draws moonwort with the same rows of leaves. Four people have named it.",
+    "f9v.a": "The flowers look like pansies. They’re big and blue with five petals, and one is pale yellow. Several people have named it, including Theodore Petersen, Ethel Voynich and Jorge Stolfi. I haven’t compared it with a pansy in another old book yet.",
+    "f13r.a": "It has very big round leaves and a pointed bud. Two people have said banana. But it’s a tropical plant, so it would be odd in a book from Europe.",
+    "f33r.a": "The round flower heads have a swollen, ribbed base, like a campion. Two people have named it.",
+    "f10r.a": "It has one blue flower a bit like a thistle. Two people have said chicory. The red roots and the toothed leaves in pairs don’t fit.",
+    "f1v.a": "The oval leaves and the one dark round berry on top fit deadly nightshade, and three people agree. But no real plant has a woven root or leaves that change color back and forth.",
+    "f65r.a": "The roots are swollen lumps joined by threads. The Erbario draws dropwort roots like that. The wide leaves and the starry flowers don’t fit.",
+    "f16r.a": "Each leaf has five to seven thin, pointed parts, like hemp, and there are thick bunches of small buds. Edith Sherwood says hemp. Someone else says lavender.",
+    "f51r.a": "It has hairy leaves with ragged edges and flowers with five petals. Three people say henbane and two say sea rocket.",
+    "f7v.a": "It has hairy oval leaves with dark spots, like lungwort. Dana Scott says lungwort. Edith Sherwood says bog myrtle.",
+    "f30v.a": "It has toothed leaves in rows and sprays of small round seed heads. One person has said meadowsweet.",
+    "f3v.a": "It has dark blue flowers shaped like hoods, over leaves shaped like stars. That fits monkshood. The root, which is in sections and lies sideways, doesn’t.",
+    "f21r.a": "Lots of thin stems spread out from one point, with small oval leaves packed close together. That fits rupturewort, but knotgrass grows like that too.",
+    "f56r.a": "It has tufts of spiky leaves with dark blots on them, a bit like sundew. Two people have named it.",
+    "f93r.a": "It has a huge round head covered in dots, over leaves in pairs. Hugh O’Neill said sunflower. Sunflowers came from the Americas, so the book would have to be from after 1492, and most people don’t agree. Edith Sherwood says artichoke.",
+    "f25v.a": "There’s a small dragon beside the root. Tarragon used to be called dragonwort, so it might be a joke about the name. Two people have said so. The thin leaves fit tarragon a little.",
+    "f14r.a": "It has long leaves like swords and one flower above a bud. One person says viper’s grass and another says bistort."
+  };
+  const why = p => WHY[p.id] || (p.pharma || /^a row of several/.test(p.reason) ? 'This is a row of loose roots and leaves. You can see each one on the <a href="anchors.html">labels page</a>.'
+    : /^\d+ proposals? in/.test(p.reason) ? 'I don’t think any of these names fits. Either the drawing doesn’t match the plant, or I couldn’t find it drawn this way in another old book.'
+    : /^no published proposal/.test(p.reason) ? 'I looked in other plant books from the time and didn’t find one like it.'
+    : esc(p.reason));
   let data;
   try { data = await (await fetch('data/plants.json?proposals=239')).json(); } catch (e) { $('out').textContent = 'The plants did not load: ' + e.message; return; }
   function draw() {
@@ -88,7 +117,7 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
         const props = p.proposals.map(q => `<li>${esc(q.plant)} (${esc(q.by)}; ${source(q.where)})</li>`).join('');
         c.innerHTML = `<img loading="lazy" alt="${esc(p.id)}" src="${esc(p.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg" srcset="${esc(p.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg 1x, ${esc(p.iiif)}/${x},${y},${w},${hh}/!440,440/0/default.jpg 2x">
           <b>${esc(p.plant || p.id)}</b><span class="v ${esc(p.verdict)}">${esc(p.verdict)}</span><br>${esc(p.page)}${p.pharma ? ', a row of plant parts' : ''}
-          <details><summary>${p.verdict === 'unknown' ? 'Which names have people suggested?' : 'Why this name?'}</summary><p>${esc(p.reason.replace(/ ?\(#\d+[^)]*\)/g, ''))}</p>${p.women && p.women !== 'none found' ? `<p>Use for women's health: ${esc(p.women)}. ${esc(p.women_source)}</p>` : ''}${props ? `<ul>${props}</ul>` : '<p>I haven’t found anyone who’s suggested a name.</p>'}</details>`;
+          <details><summary>${p.verdict === 'unknown' ? 'Which names have people suggested?' : 'Why this name?'}</summary><p>${why(p)}</p>${p.women && p.women !== 'none found' ? `<p>What people used it for in women’s health: ${esc(p.women)}. ${esc(p.women_source)}</p>` : ''}${props ? `<ul>${props}</ul>` : '<p>I haven’t found anyone who’s suggested a name.</p>'}</details>`;
         g.append(c);
       }
     }
