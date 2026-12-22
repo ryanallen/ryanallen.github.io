@@ -31,21 +31,46 @@
   .card{overflow-wrap:anywhere}
   #parallels{max-width:900px;margin:4px 12px 10px;color:var(--muted);line-height:1.5}
   #parallels b{color:var(--text)}
+  #filters[hidden],#filters label[hidden],#rosmap[hidden]{display:none}
+  #back{margin:0 12px 10px;align-self:flex-start}
+  #guide{max-width:860px;margin:4px 12px 10px;color:var(--muted)}
+  #guide p{line-height:1.55}
+  #jump{display:flex;flex-wrap:wrap;gap:8px}
+  #jump:empty{display:none}
+  .kind{scroll-margin-top:18px}
 </style>
 </head>
 <body>
 <header>
   <h1><a href="drawings.html">Voynich drawings</a></h1>
-  <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html">Drawings</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
+  <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
-<div id="intro"><b>What do the Voynich drawings show?</b> Browse the people, animals, zodiac signs, stars, buildings, jars, and pools. Secure means the drawing is clear; Likely means one name fits best; Possible means some features fit, or two names fit equally well. Unknown means no name fits. Open a card for the evidence, published suggestions, and nearby words.</div>
-<div id="parallels"><b>Look at the two bulls.</b> They’re different shades of red, but each lifts a front leg and puts its nose in a basket. Finding another zodiac with a bull is easy. Finding one where it’s eating from a basket is harder. <a href="https://www.voynich.ninja/thread-2210.html">Koen G and other Voynich Ninja researchers</a> compare details like these across manuscripts. Click a picture to see the ink at Yale.</div>
-<div id="filters">
-  <label><input type="checkbox" id="many"> repeated items (jars, women, stars, pools)</label>
-  <label><input type="checkbox" id="unknown" checked> unknown</label>
+<a id="back" href="research.html#index">← Research index</a>
+<div id="intro">Open a picture to see the full detail at Yale. Under each picture you’ll find the evidence for its name and the words written nearby.</div>
+<div id="parallels" hidden><b>Look at the two bulls.</b> They’re different shades of red, but each lifts a front leg and puts its nose in a basket. Finding another zodiac with a bull is easy. Finding one where it’s eating from a basket is harder. <a href="https://www.voynich.ninja/thread-2210.html">Koen G and other Voynich Ninja researchers</a> compare details like these across manuscripts. Click a picture to see the ink at Yale.</div>
+<details id="guide"><summary>How sure are the names?</summary>
+  <p><b>Secure</b> means the subject is clear. <b>Likely</b> means one name fits best. <b>Possible</b> means only some features fit, or two names fit equally well. <b>Unknown</b> means no name fits.</p>
+</details>
+<div id="filters" hidden>
+  <label><input type="checkbox" id="many" checked> Show repeated subjects</label>
+  <label><input type="checkbox" id="unknown" checked> Show unknowns</label>
 </div>
 <div id="jump"></div>
 <div id="out">Loading…</div>
+<script type="application/json" id="sections">
+[
+  {"slug":"zodiac-signs","kind":"zodiac sign","name":"Zodiac signs","finding":"Twelve pictures show ten signs. Aries and Taurus each appear twice."},
+  {"slug":"creatures","kind":"creature","name":"Creatures","finding":"Look for the little dragon on f25v and the roots that look like four-legged animals on f34v and f90v1."},
+  {"slug":"buildings","kind":"building","name":"Buildings","finding":"Look closely at the forked battlements of the castle on the Rosettes foldout. Which of the other shapes could be towers?"},
+  {"slug":"rosettes","kind":"place","name":"The Rosettes","finding":"Nine circles connect across a foldout. Compare the drawings with medieval maps and see why some readers think they show parts of the body."},
+  {"slug":"suns-moons-and-stars","kind":"star","name":"Suns, moons and stars","finding":"Some stars have words beside them. Others mark the start of a paragraph. Compare the two uses on f68r1 and f58r."},
+  {"slug":"wheels-and-diagrams","kind":"diagram","name":"Wheels and diagrams","finding":"The wheel on f67r1 has twelve sections around a sun. Compare the stars and writing inside each section."},
+  {"slug":"figures","kind":"figure","name":"Figures","finding":"Compare the people holding stars around the zodiac with the figures in the pools. Look for faces in the roots on f17r and f46v."},
+  {"slug":"clothing","kind":"clothing","name":"Clothing","finding":"Compare the clothes worn by Gemini, Virgo and Sagittarius. Look at the sleeves, hats and hemlines.","examples":{"f72r2.a":"One figure wears a short green tunic. The blue stripes on the other figure’s robe reach the ground.","f72v2.a":"Virgo wears a blue hat. The folds of the long dress spread out behind the figure.","f73v.a":"The archer wears a blue coat with a flared hem. Both legs show below it."}},
+  {"slug":"jars-and-objects","kind":"object","name":"Jars and objects","finding":"Compare the feet, lids and painted bands on 46 jars. On f89r1, where does one jar end and the next begin?"},
+  {"slug":"pools-and-pipes","kind":"water","name":"Pools and pipes","finding":"Follow the water through 19 pages of pools, tubs and pipes. On f75v a pipe feeds a long green pool."}
+]
+</script>
 <script>
 (async () => {
   'use strict';
@@ -53,7 +78,18 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const NAMES = {secure: 'Secure', likely: 'Likely', possible: 'Possible', unknown: 'Unknown'};
   const MANY = new Set(['a pharmacy jar', 'naked women', 'women each holding a star', 'stars marking paragraph starts', 'pools, tubs and pipes', 'stars, each labeled', 'stars']);
-  const KINDS = {'zodiac sign': 'Zodiac signs', creature: 'Creatures', building: 'Buildings', place: 'The Rosettes', star: 'Suns, moons and stars', diagram: 'Wheels and diagrams', figure: 'Figures', object: 'Jars and objects', water: 'Pools and pipes'};
+  const sections = JSON.parse($('sections').textContent);
+  const slug = new URLSearchParams(location.search).get('section');
+  const selected = sections.find(s => s.slug === slug);
+  const url = s => 'drawings.html?section=' + s.slug;
+  if (selected) {
+    const heading = document.querySelector('header h1 a');
+    heading.textContent = selected.name;
+    heading.href = url(selected);
+    document.title = selected.name + ' · Voynich research';
+    $('intro').textContent = selected.finding;
+  }
+  $('parallels').hidden = !!selected && selected.kind !== 'zodiac sign';
   const parallels = {
     'f70v2.a': [3355, "Follow the line from one fish to the other. Compare the pair of crayfish on f72r3."],
     'f70v1.a': [4277, "The horns and beard look goatlike. The month and the next two signs help place it in the zodiac."],
@@ -82,16 +118,23 @@
   };
   let data;
   try { data = await (await fetch('data/drawings.json')).json(); } catch (e) { $('out').textContent = 'The drawings did not load: ' + e.message; return; }
+  const matches = (s, d) => d.kind === s.kind || Object.hasOwn(s.examples || {}, d.id);
+  const items = selected ? data.drawings.filter(d => matches(selected, d)) : data.drawings;
+  const repeats = items.filter(d => MANY.has(d.named)).length;
+  $('many').parentElement.hidden = !repeats || repeats === items.length;
+  if ($('many').parentElement.hidden) $('many').checked = true;
+  $('unknown').parentElement.hidden = !items.some(d => d.verdict === 'unknown');
+  $('filters').hidden = !$('filters').querySelector('label:not([hidden])');
+  if (!selected) $('jump').innerHTML = sections.map(s => `<a href="${url(s)}">${esc(s.name)}</a>`).join('');
   function draw() {
     const out = $('out'); out.replaceChildren();
-    const jump = [];
-    for (const k of data.kinds) {
-      const all = data.drawings.filter(d => d.kind === k && ($('many').checked || !MANY.has(d.named)) && ($('unknown').checked || d.verdict !== 'unknown'));
+    for (const section of selected ? [selected] : sections.filter(s => data.kinds.includes(s.kind))) {
+      const k = section.kind;
+      const all = items.filter(d => matches(section, d) && ($('many').checked || !MANY.has(d.named)) && ($('unknown').checked || d.verdict !== 'unknown'));
       if (!all.length) continue;
       const h = document.createElement('h2'); h.className = 'kind'; h.id = 'k-' + k.replace(/\W/g, '');
-      h.textContent = `${KINDS[k] || k} (${all.length})`; out.append(h);
+      h.textContent = selected ? `${all.length} ${all.length === 1 ? 'drawing' : 'drawings'}` : `${section.name} (${all.length})`; out.append(h);
       if (k === 'object' && $('many').checked) h.insertAdjacentHTML('afterend', '<p style="margin:4px 12px 10px"><a href="https://www.voynich.ninja/thread-3126.html">Koen G traced the pen lines separately from the paint</a> to see how the vessels are built. Look for the feet on f89r1.</p>');
-      jump.push(`<a href="#${h.id}">${esc(KINDS[k] || k)}</a>`);
       for (const v of ['secure', 'likely', 'possible', 'unknown']) {
         const rows = all.filter(d => d.verdict === v);
         if (!rows.length) continue;
@@ -102,26 +145,29 @@
           const c = document.createElement('div'); c.className = 'card';
           const props = d.proposals.map(q => `<li>${esc(q.named)} (${esc(q.by)}; ${esc(q.where)})</li>`).join('');
           const words = d.words.length ? `<p class="w">${d.words.slice(0, 12).map(esc).join('<br>')}${d.words.length > 12 ? `<br>and ${d.words.length - 12} more` : ''}</p>` : '';
-          const note = parallels[d.id];
+          const note = section.examples ? null : parallels[d.id];
+          const detail = section.examples?.[d.id];
           const comparison = note ? `<p class="comparison">${esc(note[1])} <a href="https://www.voynich.ninja/thread-${note[0]}.html">Voynich Ninja</a></p>` : '';
           c.id = 'drawing-' + d.id;
           c.innerHTML = `<a class="scan" href="${esc(d.iiif)}/${x},${y},${w},${hh}/full/0/default.jpg"><img loading="lazy" alt="${esc(d.named)}, ${esc(d.page)}" src="${esc(d.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg" srcset="${esc(d.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg 1x, ${esc(d.iiif)}/${x},${y},${w},${hh}/!440,440/0/default.jpg 2x"></a>
             <b>${esc(d.named || d.id)}</b><span class="v ${esc(d.verdict)}">${esc(d.verdict)}</span><br>${esc(d.page)}${d.count > 1 ? `, ${d.count} drawn` : ''}
-            ${comparison}<details><summary>Evidence, proposals, and nearby words</summary><p><b>What is drawn:</b> ${esc(d.features)}</p><p><b>Why this name:</b> ${esc(d.reason)}</p>${props ? `<ul>${props}</ul>` : '<p>No other proposal listed here.</p>'}${words ? '<p>Words on or beside it (EVA letters and page position):</p>' + words : ''}</details>`;
+            ${detail ? `<p class="comparison">${esc(detail)}</p>` : comparison}<details><summary>Evidence, proposals, and nearby words</summary><p><b>What is drawn:</b> ${esc(d.features)}</p><p><b>Why this name:</b> ${esc(d.reason)}</p>${props ? `<ul>${props}</ul>` : '<p>No other proposal listed here.</p>'}${words ? '<p>Words on or beside it (EVA letters and page position):</p>' + words : ''}</details>`;
           g.append(c);
         }
       }
     }
-    $('jump').innerHTML = jump.join('');
     if (!out.children.length) out.textContent = 'Nothing to show with these boxes.';
   }
   $('many').onchange = $('unknown').onchange = draw;
   draw();
+  if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
 })();
 </script>
 <section id="rosmap" class="rosmap"><h2>Is the Rosettes foldout a map?</h2><div id="rosmap-body">Loading…</div></section>
 <script>
-fetch('data/rosettes-map.json').then(r => r.json()).then(d => {
+const section = new URLSearchParams(location.search).get('section');
+document.getElementById('rosmap').hidden = !!section && section !== 'rosettes';
+if (!document.getElementById('rosmap').hidden) fetch('data/rosettes-map.json').then(r => r.json()).then(d => {
   const e = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = d.labels;
   document.getElementById('rosmap-body').innerHTML = `<p><b>None of the maps we compared has its shape.</b> The foldout uses a map's signs: towns drawn as towers turned outward from a circle's rim, a walled center, water, a T-O map in one corner and suns in two. None has the same nine circles in a grid joined by causeways. We wrote down its features first, then scored ${d.ranking.length} maps and kinds of map on them. The best share about half.</p>
