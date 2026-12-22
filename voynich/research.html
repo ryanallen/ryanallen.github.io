@@ -7,60 +7,193 @@
 <meta name="description" content="Explore the Voynich manuscript through its pictures, letters, scribes, language comparisons, and tests of proposed solutions.">
 <link rel="stylesheet" href="style.css">
 <style>
-  #rs{max-width:960px;margin:0 auto;padding:8px 16px 40px}
-  #rs .lead{color:var(--muted);font-size:15px;margin:10px 0 4px;max-width:760px}#rs .lead b{color:var(--text)}
-  #rs h2{font-size:17px;margin:26px 0 8px;color:var(--text)}
-  #rs .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
-  #rs a.card{display:block;padding:12px 14px;border:1px solid #41454e;border-radius:10px;background:var(--panel);color:var(--muted);text-decoration:none;font-size:13px;line-height:1.45}
-  #rs a.card:hover{border-color:var(--accent);background:#2a2f38}
-  #rs a.card strong{display:block;font-size:15px;color:var(--text);margin-bottom:4px}
-  #rs .help{margin-top:28px;padding:12px 14px;border:1px dashed #41454e;border-radius:10px;color:var(--muted);font-size:14px}
-  #rs .help a{color:var(--accent)}
-  #rs a.card em.ok{display:block;margin-top:6px;font-style:normal;font-size:12px;color:#8fd6a7}
+body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;line-height:1.55}
+.research header{border-bottom-color:var(--text);padding:0;min-height:82px}
+.research header nav{gap:38px}
+.research header .search{display:flex;align-items:center;gap:7px}
+#rs .feature{display:grid;grid-template-columns:44% 53%;gap:3%;padding:46px 0 37px;align-items:center}
+#rs h1{font:normal clamp(64px,6.65vw,101px)/.96 var(--book);letter-spacing:-.028em;margin:26px 0 22px}
+#rs h1 em{font:italic .91em Georgia,serif;color:var(--accent);letter-spacing:-.045em}
+#rs .copy{padding:0 16px 30px 0}
+#rs .copy p{font:clamp(18px,1.55vw,22px)/1.48 Georgia,serif;max-width:414px;color:#3b4237;margin:0;min-height:4.45em}
+#rs .tag,#rs .num{font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:1.9px;color:var(--accent)}
+#rs .tag{display:flex;align-items:center;gap:12px;text-decoration:none}
+#rs .tag:before{content:"";width:33px;height:1px;background:var(--accent)}
+#rs .cta{margin-top:32px;background:var(--accent);color:white;padding:15px 22px;gap:32px;border-radius:3px;font-size:14px;display:inline-flex;align-items:center;font-weight:600;text-decoration:none}
+#rs .cta:hover{background:#762b1c}
+#rs .cta span{font-size:21px;line-height:1}
+#rs figure{min-width:0;margin:0}
+#rs figure img{display:block;width:100%;height:clamp(335px,35vw,495px);object-fit:cover;background:#dfc9ac}
+#rs figcaption{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:8px}
+#rs figcaption div:first-child{font:italic 17px Georgia,serif}
+#rs figcaption small{font:12px var(--sans);color:#616356;letter-spacing:.3px;margin-right:16px}
+#rs .controls{display:flex;align-items:center;gap:8px}
+#rs .controls[hidden]{display:none}#rs .controls button{font:21px/1 "Segoe UI Symbol",sans-serif;border:1px solid #adae9e;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;background:none;padding:0}
+#rs .controls button:hover{background:var(--accent);color:var(--bg)}
+#rs .controls span{font-size:13px;margin-right:10px;font-variant-numeric:tabular-nums}
+#index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6%;padding:28px 0 20px;border-top:1px solid var(--text)}
+#rs h2{font:normal 34px/1.15 var(--book);letter-spacing:-.03em;margin:0 0 20px}
+#rs .num{float:left;margin:7px 16px 0 0}
+#rs .card{display:block;color:var(--text);border-top:1px solid var(--line);padding:12px 0;font-size:15px;text-decoration:none}
+#rs .card strong{display:flex;justify-content:space-between;gap:10px;font-weight:400}
+#rs .card strong:after{content:"↗";color:var(--accent)}
+#rs .card:hover strong{text-decoration:underline;text-underline-offset:4px}
+#rs .finding{display:none;color:var(--muted);font-size:14px;margin:7px 12px 0 0}
+#rs .ok{display:block;font-style:normal;margin-top:5px;color:#3a633c}
+#rs:has(#summaries:checked) .finding{display:block}
+#rs .show{font-size:14px;cursor:pointer}
+#english{margin:36px 0 24px;padding:35px 0 10px;border-top:1px solid var(--text);scroll-margin:12px}
+#english p{max-width:70ch;color:var(--muted)}
+#english select{max-width:100%;margin-left:8px;padding:8px}
+#english .scroll{overflow:auto;margin-top:12px}
+#english table{border-collapse:collapse;text-align:left;width:100%;font-size:14px}
+#english td,#english th{padding:12px 12px 12px 0;vertical-align:top;border-top:1px solid var(--line)}
+#english th{color:var(--accent);font-weight:600}
+#english td:nth-child(2),#english td:nth-child(3){width:18%}
+#english td:last-child{width:50%;color:var(--muted)}
+#english td small{display:block;font-size:12px;color:var(--muted)}
+#rs .help{border-top:1px solid var(--line);color:var(--muted);padding:20px 0 54px;font-size:14px}
+@media(max-width:900px){.research header nav{gap:16px}#rs figcaption small{display:block;margin:0 0 4px}#rs .controls span{display:none}#rs h2{font-size:29px}}
+@media(max-width:740px){
+ .research header{min-height:65px;gap:8px;justify-content:space-between}
+ .research header nav{margin:0;width:auto;display:block}
+ .research header nav .trace,.research header nav .search{display:none}
+ #rs .feature{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding:29px 0 22px}
+ #rs .copy{padding:0}#rs h1{font-size:clamp(52px,14vw,77px);margin:17px 0 15px}
+ #rs .copy p{font-size:17px;line-height:1.45;min-height:0}
+ #rs .cta{margin-top:19px;padding:12px 15px;font-size:13px;gap:25px}
+ #rs figure img{height:auto;aspect-ratio:1.44}
+ #rs figcaption div:first-child{font-size:15px}
+ #rs .tag{font-size:11px;letter-spacing:1px}
+ #index{grid-template-columns:1fr;gap:30px;padding-top:18px}
+ #rs h2{margin:5px 0 12px}#rs .card{padding:10px 0}
+ #english table,#english tbody{display:block}#english thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
+ #english tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;border-top:1px solid var(--line);padding:15px 0}
+ #english td:nth-child(n){border:0;width:auto;padding:0;overflow-wrap:anywhere}
+ #english td:first-child,#english td:last-child{grid-column:1/-1}
+ #english td small{display:inline;margin-left:8px}
+ #english td:nth-child(2):before,#english td:nth-child(3):before{display:block;font-size:12px;color:var(--accent);font-weight:600}
+ #english td:nth-child(2):before{content:"Reading"}#english td:nth-child(3):before{content:"English"}
+}
+@media(max-width:365px){#rs .tag:before{display:none}}
 </style>
 <script>
-  // old links to the notes that used to sit on this page
+  // Preserve direct links to the individual notes.
   if (["latin-notes", "in-latin", "f116v", "charm-title", "quires", "owner", "in-german", "colors", "goat", "f66r", "in-french", "months", "in-hebrew", "letters", "in-unknown", "f17r", "marix", "loose", "hands"].includes(location.hash.slice(1))) location.replace('known-languages.html' + (location.hash === '#latin-notes' ? '' : location.hash));
 </script>
 </head>
-<body>
+<body class="research">
 <header>
-  <h1><a href="research.html">Voynich research</a></h1>
-  <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html">Drawings</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
+  <a href="research.html" class="brand">Voynich research</a>
+  <nav><a href="#index">Research index</a><a class="trace" href="./">Trace the manuscript ↗</a><a class="search" href="search.html"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>Search</a></nav>
 </header>
 <main id="rs">
-  <p class="lead">No one can read the <b>Voynich manuscript</b> yet. This illustrated book, made in the early 1400s and kept at Yale, is full of plants, stars, people, and unknown writing. Here are the pictures, the text, and the tests of proposed solutions. Each page shows what the evidence supports and where it stops. Some pages are saved for a final test.</p>
-
-  <h2>The pictures</h2>
-  <div class="cards">
-    <a class="card" href="plants.html"><strong>Plants</strong>See each plant in the book, how confidently it can be named, and who has proposed a name.</a>
-    <a class="card" href="herbals.html"><strong>Plant comparisons</strong>Compare seven Voynich plants with a 1400s Italian herbal. See what looks alike and what does not.</a>
-    <a class="card" href="drawings.html"><strong>Drawings</strong>See the people, animals, stars, buildings, and objects. Each picture has a proposed name and a confidence level.</a>
-    <a class="card" href="calendar.html"><strong>Zodiac and bathing pages</strong>Count the figures around each zodiac sign and look at the bathing pools. The pages may follow degrees of the zodiac, not days of the month.</a>
+  <article class="feature">
+    <div class="copy">
+      <a class="tag" href="https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript">Beinecke MS 408 &nbsp; / &nbsp; Yale Library</a>
+      <h1>What can<br>we <em>read?</em></h1>
+      <p id="note">Look between the two fish. Someone wrote <i>mars</i>, the French word for March. The writing around them is still a mystery.</p>
+      <a href="#english" class="cta">Compare the month names <span aria-hidden="true">→</span></a>
+    </div>
+    <figure aria-label="Zodiac month names">
+      <a id="scan" href="https://collections.library.yale.edu/iiif/2/1006200/1500,1366,1020,816/!1400,1200/0/default.jpg"><img id="photo" fetchpriority="high" src="https://collections.library.yale.edu/iiif/2/1006200/1500,1366,1020,816/!1400,1200/0/default.jpg" alt="The handwritten month mars between the fish on f70v2"></a>
+      <figcaption>
+        <div aria-live="polite" aria-atomic="true"><small id="page">Folio f70v2</small><span id="caption">Pisces · mars / March</span></div>
+        <div class="controls" hidden><span id="position">01 / 12</span>
+          <button type="button" id="prev" aria-label="Previous zodiac drawing">←</button>
+          <button type="button" id="next" aria-label="Next zodiac drawing">→</button>
+        </div>
+      </figcaption>
+    </figure>
+  </article>
+  <div id="index">
+    <div class="cards">
+      <span class="num">01</span><h2>The pictures</h2>
+      <a class="card" href="plants.html"><strong>Plants</strong><span class="finding">Compare 239 proposals for the plants. Look at the roots on f39r and f95r2. Did one artist copy the other drawing?</span></a>
+      <a class="card" href="herbals.html"><strong>Plant comparisons</strong><span class="finding">Compare seven Voynich plants with a 1400s Italian herbal. See what looks alike and what does not.</span></a>
+      <a class="card" href="drawings.html"><strong>Drawings</strong><span class="finding">See the people, animals, stars, buildings, and objects. Each picture has a proposed name and a confidence level.</span></a>
+      <a class="card" href="calendar.html"><strong>Zodiac and bathing pages</strong><span class="finding">Count the figures around each zodiac sign and look at the bathing pools. The pages may follow degrees of the zodiac, not days of the month.</span></a>
+    </div>
+    <div class="cards">
+      <span class="num">02</span><h2>The words</h2>
+      <a class="card" href="search.html"><strong>Search</strong><span class="finding">Find a word or letter sequence and see where it appears on the manuscript page.</span></a>
+      <a class="card" href="anchors.html"><strong>Labels</strong><span class="finding">Four of 106 pharmacy labels turn up in the text on their own page. Moving the text to other pages gives about as many matches.<em class="ok">The test for matching plant drawings holds with misread letters.</em></span></a>
+      <a class="card" href="known-languages.html"><strong>Notes in known languages</strong><span class="finding">See the Latin, German and French notes, and the ones no one has settled, beside other manuscripts.</span></a>
+      <a class="card" href="hands.html"><strong>Scribes</strong><span class="finding">The ink supports two groups of scribes. See how the page groups compare with earlier counts of two, five, or more.</span></a>
+      <a class="card" href="reader.html"><strong>Text reader</strong><span class="finding">See a program turn page photographs into letters. Twenty unseen pages show what it gets right and wrong.</span></a>
+      <a class="card" href="glyph-map.html"><strong>Glyph map</strong><span class="finding">Download every traced word and letter, tied to the pixels of Yale's photographs. All at once or page by page. Most of it is machine work, marked so you can filter.</span></a>
+      <a class="card" href="grid.html"><strong>Letter patterns</strong><span class="finding">When a drawing splits a line, four tall letters almost never come first on the other side. See both exceptions in 614 gaps.<em class="ok">The letter predictability test holds with misread letters.</em></span></a>
+      <a class="card" href="strokes.html"><strong>Pen strokes</strong><span class="finding">Are the letters mostly c-curves and i-strokes? The letters lean three to one toward c-curves, unlike Latin or Italian. The ink itself looks like other hands of its time.</span></a>
+    </div>
+    <div class="cards">
+      <span class="num">03</span><h2>Readings tested</h2>
+      <a class="card" href="fingerprints.html"><strong>Language comparisons</strong><span class="finding">Compare the text with eight languages, a cipher, and generated text. No tested language comes close. <em class="ok">Holds with misread letters.</em></span></a>
+      <a class="card" href="candidates.html"><strong>Proposed solutions</strong><span class="finding">See what each proposed solution predicts, how it was tested, and where it fails or remains untested. <em class="ok">Holds with misread letters.</em></span></a>
+      <a class="card" href="meaning.html"><strong>Made up or meaningful?</strong><span class="finding">Words cluster by subject and by scribe. On 17 herbal sheets, the two halves share only slightly more words than other leaves by the same scribe in the same bundle.</span></a>
+      <a class="card" href="misreads.html"><strong>Misread letters</strong><span class="finding">The transcription misreads about 1 letter in 36. See which findings we tested with those errors put back in.</span></a>
+    </div>
   </div>
-
-  <h2>The words</h2>
-  <div class="cards">
-    <a class="card" href="search.html"><strong>Search</strong>Find a word or letter sequence and see where it appears on the manuscript page.</a>
-    <a class="card" href="anchors.html"><strong>Labels</strong>Do the words beside pictures turn up in the text nearby? Four plant labels do. Moving the text to other pages gives about as many matches.<em class="ok">The test for matching plant drawings holds with misread letters.</em></a>
-    <a class="card" href="known-languages.html"><strong>Notes in known languages</strong>See the Latin, German and French notes, and the ones no one has settled, beside other manuscripts.</a>
-    <a class="card" href="hands.html"><strong>Scribes</strong>The ink supports two groups of scribes. See how the page groups compare with earlier counts of two, five, or more.</a>
-    <a class="card" href="reader.html"><strong>Text reader</strong>See a program turn page photographs into letters. Twenty unseen pages show what it gets right and wrong.</a>
-    <a class="card" href="glyph-map.html"><strong>Glyph map</strong>Download every traced word and letter, tied to the pixels of Yale's photographs. All at once or page by page. Most of it is machine work, marked so you can filter.</a>
-    <a class="card" href="grid.html"><strong>Letter patterns</strong>When a drawing splits a line, four tall letters almost never come first on the other side. See both exceptions in 614 gaps.<em class="ok">The letter predictability test holds with misread letters.</em></a>
-    <a class="card" href="strokes.html"><strong>Pen strokes</strong>Are the letters mostly c-curves and i-strokes? The letters lean three to one toward c-curves, unlike Latin or Italian. The ink itself looks like other hands of its time.</a>
-  </div>
-
-  <h2>Readings tested</h2>
-  <div class="cards">
-    <a class="card" href="fingerprints.html"><strong>Language comparisons</strong>Compare the text with eight languages, a cipher, and generated text. No tested language comes close. <em class="ok">Holds with misread letters.</em></a>
-    <a class="card" href="candidates.html"><strong>Proposed solutions</strong>See what each proposed solution predicts, how it was tested, and where it fails or remains untested. <em class="ok">Holds with misread letters.</em></a>
-    <a class="card" href="meaning.html"><strong>Made up or meaningful?</strong>Is the text made up? Tested against real languages, generated text, and text people made up by hand. Still open: it has topic words like a real language, but a generator can make them too.</a>
-    <a class="card" href="misreads.html"><strong>Misread letters</strong>The transcription misreads about 1 letter in 36. See which findings we tested with those errors put back in.</a>
-  </div>
-
-
-  <div class="help">The letter counts come from tracings of the manuscript. <a href="./">Trace a few letters</a> and <a href="./?credit">leave your name</a> to be credited when the traced letters, text reader, and font are released.</div>
+  <label class="show"><input type="checkbox" id="summaries"> Show findings under each link</label>
+  <article id="english">
+    <h2>English readings</h2>
+    <p>The main text of the Voynich manuscript still has no verified translation. A later writer put ten month names on twelve drawings. April and May each appear twice. The letters in parentheses are suggested expansions of abbreviations.</p>
+    <p>Compare <a href="known-languages.html#months">the names on a French astrolabe</a> with <a href="https://www.voynich.nu/writing.html">René Zandbergen’s readings</a>. The month names tell us something about the person who wrote the notes. The language of the book remains unknown.</p>
+    <p><a download href="data/english.tsv">Download all 43 entries with links to Yale’s scans (TSV)</a>. The list covers 39 pages. A blank in the English column means I can’t give a translation.</p>
+    <div id="ledger" hidden>
+      <label>Show <select id="scope"><option value="Month">Month names</option><option value="other">Other notes and marks</option><option value="all">All 43 entries</option></select></label>
+      <div class="scroll"><table><thead><tr><th>Page</th><th>Reading</th><th>English</th><th>Evidence</th></tr></thead><tbody id="entries"></tbody></table></div>
+    </div>
+  </article>
+  <footer class="help">The letter counts come from tracings of the manuscript. <a href="./">Trace a few letters</a> and <a href="./?credit">leave your name</a> to get credit for your work.</footer>
 </main>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const response = await fetch('data/english.tsv');
+  if (!response.ok) throw Error('English readings unavailable');
+  const [keys, ...lines] = (await response.text()).trimEnd().split(/\r?\n/).map(line => line.split('\t'));
+  const rows = lines.map(values => Object.fromEntries(keys.map((key,i) => [key,values[i]])));
+  const months = rows.filter(row => row.status === 'Month');
+  const opening = $('note').innerHTML;
+  let index = 0;
+  function change(step) {
+    index = (index + step + months.length) % months.length;
+    const item = months[index];
+    $('scan').href = $('photo').src = item.yale_image;
+    $('photo').alt = item.reading + ' on ' + item.page + ', ' + item.location;
+    $('page').textContent = 'Folio ' + item.page;
+    $('caption').textContent = item.location + ' · ' + item.reading + ' / ' + item.english;
+    $('position').textContent = String(index+1).padStart(2,'0') + ' / ' + months.length;
+    if (index === 0) $('note').innerHTML = opening;
+    else $('note').textContent = item.evidence;
+  }
+  $('prev').onclick = () => change(-1);
+  $('next').onclick = () => change(1);
+  document.querySelector('.controls').hidden = false;
+  function link(url, text) {
+    const a = document.createElement('a');
+    a.href = url;
+    a.textContent = text;
+    return a;
+  }
+  function list() {
+    const which = $('scope').value;
+    $('entries').replaceChildren();
+    for (const r of rows) {
+      if (which !== 'all' && (which === 'Month') !== (r.status === 'Month')) continue;
+      const tr = $('entries').insertRow();
+      const page = tr.insertCell(), place = document.createElement('small');
+      place.textContent = r.location;
+      page.append(link(r.yale_image, r.page),place);
+      tr.insertCell().textContent = r.reading || '—';
+      tr.insertCell().textContent = r.english || '—';
+      tr.insertCell().append(r.evidence + ' ',link(r.source, 'Source'));
+    }
+  }
+  $('scope').onchange = list;
+  list();
+  $('ledger').hidden = false;
+})().catch(() => { document.querySelector('.cta').href = 'known-languages.html#months'; });
+</script>
 </body>
 </html>

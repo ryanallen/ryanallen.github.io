@@ -17,7 +17,7 @@
   .how b{color:var(--text)}
   .how .ends{display:flex;justify-content:space-between;font-size:13px;margin-top:6px;color:var(--text)}
   .chart{margin:6px 0}
-  .row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #ffffff0d}
+  .row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #dedacb}
   .row .name{font-size:14px;color:var(--text);line-height:1.3}
   .row .name small{display:block;font-size:12px;color:var(--muted)}
   .track{position:relative;height:18px}
@@ -30,14 +30,14 @@
   .scale{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) 44px;gap:10px;font-size:12px;color:var(--muted);margin-top:2px}
   .scale .ticks{position:relative;height:30px}
   .scale .ticks span{position:absolute;top:0;transform:translateX(-50%)}
-  .scale .ticks .band{top:16px;bottom:auto;height:12px;border:none;background:none;color:#6fc488;white-space:nowrap;transform:none}
+  .scale .ticks .band{top:16px;bottom:auto;height:12px;border:none;background:none;color:#276335;white-space:nowrap;transform:none}
   .toggle{margin:8px 0;font-size:14px;color:var(--text)}
   .toggle input{margin-right:6px}
   .gmeta{font-size:14px;color:var(--muted);line-height:1.5;margin:4px 0 8px}
   .gmeta b{color:var(--text)}.gmeta summary{cursor:pointer;color:var(--accent)}
   .pages{display:flex;flex-wrap:wrap;gap:6px}
   .pg{width:96px;font-size:11px;color:var(--muted);text-align:center}
-  .pg img{width:96px;height:128px;object-fit:contain;background:#2a2620;border-radius:4px;display:block}
+  .pg img{width:96px;height:128px;object-fit:contain;background:#e7decc;border-radius:4px;display:block}
   @media (max-width:560px){
     .row,.scale{grid-template-columns:minmax(0,1fr) 40px}
     .row .name,.scale .blank{grid-column:1 / -1}
@@ -57,7 +57,7 @@
 <div id="finding"></div>
 
 <div class="how">
-  <b>How to read the charts.</b> Each dot is one text. Its distance from the left edge is how different its habits are from the Voynich's. The <b style="color:#6fc488">green band</b> is where the Voynich lands against its own pages. A language would need a dot in the green band before it's worth trying to read the Voynich in it, and even then it would only be a lead. No language gets there.
+  <b>How to read the charts.</b> Each dot is one text. Its distance from the left edge is how different its habits are from the Voynich's. The <b style="color:#276335">green band</b> is where the Voynich lands against its own pages. A language would need a dot in the green band before it's worth trying to read the Voynich in it, and even then it would only be a lead. No language gets there.
   <div class="ends"><span>← same habits as the Voynich</span><span>different habits →</span></div>
 </div>
 

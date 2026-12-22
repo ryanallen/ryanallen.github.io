@@ -8,36 +8,36 @@
 <link rel="stylesheet" href="style.css">
 <style>
   #an-intro{padding:8px 12px;color:var(--muted);font-size:14px;max-width:900px}#an-intro b{color:var(--text)}
-  #an-found{margin:6px 12px;padding:8px 12px;border:1px solid #41454e;border-radius:8px;max-width:900px;font-size:13px;color:var(--muted)}
+  #an-found{margin:6px 12px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;max-width:900px;font-size:13px;color:var(--muted)}
   #an-found li{margin:3px 0}#an-found b{color:var(--text)}
-  #an-jump{padding:4px 12px;font-size:13px;color:var(--muted)}#an-jump a{color:var(--accent);margin-right:10px;white-space:nowrap}
+  #an-jump{padding:4px 12px;font-size:13px;color:var(--muted)}#an-jump a{color:var(--accent);margin-right:10px;display:inline-block;max-width:100%;overflow-wrap:anywhere}
   #an-filters{display:flex;flex-wrap:wrap;gap:8px 14px;padding:4px 12px;font-size:13px;color:var(--muted)}
   #an-filters label{display:inline-flex;gap:4px;align-items:center}
   h2.an-kind{font-size:18px;margin:22px 12px 4px;color:var(--text)}
   p.an-note{margin:0 12px 8px;font-size:13px;color:var(--muted);max-width:900px}
   .an-grid{display:flex;flex-wrap:wrap;gap:10px;padding:0 12px}
-  .an-card{width:230px;background:#ffffff08;border:1px solid #41454e;border-radius:8px;padding:6px;font-size:12px;color:var(--muted)}
-  .an-card>img{width:100%;height:200px;object-fit:contain;background:#2a2620;border-radius:4px;display:block}
+  .an-card{width:230px;background:#fcfaf4;border:1px solid var(--line);border-radius:8px;padding:6px;font-size:12px;color:var(--muted)}
+  .an-card>img{width:100%;height:200px;object-fit:contain;background:#e7decc;border-radius:4px;display:block}
   .an-card b{color:var(--text);font-size:13px}
   .an-labs{margin:4px 0 0;padding:0;list-style:none}
   .an-labs li{display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center;margin:3px 0;min-width:0}
-  .an-labs img{height:28px;max-width:110px;object-fit:contain;background:#2a2620;border-radius:3px}
+  .an-labs img{height:28px;max-width:110px;object-fit:contain;background:#e7decc;border-radius:3px}
   .an-w{font-family:ui-monospace,monospace;font-size:12px;color:var(--accent);overflow-wrap:anywhere;min-width:0}
   .an-v{display:inline-block;border-radius:9px;padding:0 7px;font-size:11px;color:#fff;margin-left:4px;background:#555}
   .an-v.secure{background:#2e7d32}.an-v.likely{background:#4f7d2e}.an-v.possible{background:#8a6d1f}
-  .an-fin{font-size:10px;color:#c9a26b;margin-left:4px}
-  .an-tbl{margin:0 12px 10px;border-collapse:collapse;font-size:12px;color:var(--muted);display:block;overflow-x:auto;max-width:calc(100vw - 24px)}
-  .an-tbl th,.an-tbl td{border-bottom:1px solid #41454e;padding:3px 8px;text-align:left;vertical-align:top}
+  .an-fin{font-size:10px;color:#7b4b1b;margin-left:4px}
+  .an-tbl{margin:0 12px 10px;border-collapse:collapse;font-size:12px;color:var(--muted);display:block;overflow-x:auto;max-width:calc(100% - 24px)}
+  .an-tbl th,.an-tbl td{border-bottom:1px solid var(--line);padding:3px 8px;text-align:left;vertical-align:top}
   .an-tbl th{color:var(--text);font-weight:normal}
   details.an-more{margin:0 12px 10px;font-size:13px;color:var(--muted)}details.an-more summary{cursor:pointer;color:var(--accent)}
   @media (max-width:480px){.an-card{width:calc(50% - 5px);box-sizing:border-box}.an-card>img{height:140px}}
   .an-colour{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:8px 0 16px}
-  .an-colour figure{margin:0;padding:8px;border:1px solid #41454e;border-radius:8px;background:var(--panel)}
-  .an-colour img{display:block;width:100%;height:auto;border-radius:4px;background:#2a2620}
+  .an-colour figure{margin:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+  .an-colour img{display:block;width:100%;height:auto;border-radius:4px;background:#e7decc}
   .an-colour figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.45}.an-colour figcaption b{color:var(--text)}
   .an-colour i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
   .an-note{font-size:14px;color:var(--muted);max-width:900px;line-height:1.5}.an-note b{color:var(--text)}
-  .an-run{margin:8px 0 14px}.an-seq{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;vertical-align:middle}.an-seq img{height:32px;background:#2a2620;border-radius:3px}.an-seq code{font-size:13px;color:var(--text)}
+  .an-run{margin:8px 0 14px}.an-seq{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;vertical-align:middle}.an-seq img{height:32px;background:#e7decc;border-radius:3px}.an-seq code{font-size:13px;color:var(--text)}
 </style>
 </head>
 <body>
@@ -45,7 +45,7 @@
   <h1><a href="anchors.html">Voynich labels</a></h1>
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html">Drawings</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
-<div id="an-intro"><b>Do the words beside the pictures name what they show?</b> So far, repeated words give us no reliable match. Look through the single words written beside stars, zodiac women, jars, roots, and leaves. Each appears with its picture from Yale and a letter-by-letter reading in EVA, the common transcription alphabet. Click a word to find it elsewhere. The tests and Latin-letter notes follow the pictures. Pages marked <span class="an-fin">final</span> are saved for a final test and were left out of these counts.</div>
+<div id="an-intro"><b>Do the words beside the pictures name what they show?</b> So far, repeated words give us no reliable match. Look through the single words written beside stars, zodiac women, jars, roots, and leaves. Each appears with its picture from Yale and a letter-by-letter reading in EVA, the common transcription alphabet. Click a word to find it elsewhere. The badge on each picture tells you how sure we are of what it shows. We’ve saved the pages marked <span class="an-fin">final</span> for a final test. They count in the inventory only.</div>
 <div id="an-found"></div>
 <div id="nearby" style="margin:4px 12px 10px;max-width:900px;line-height:1.5;scroll-margin-top:12px">
   <h2 style="font-size:18px;margin:4px 0">Does the text mention the labels nearby?</h2>
@@ -73,9 +73,10 @@
   let d;
   try { d = await (await fetch('data/anchors.json')).json(); } catch (e) { $('an-out').textContent = 'The labels did not load: ' + e.message; return; }
   const s = d.summary;
-  $('an-found').innerHTML = `<b>What the working pages show</b><ul>
-    <li><b>${s.matched} of ${s.labels}</b> labels can be connected to a picture; ${s.placed} can be placed on a page.</li>
-    <li><b>Repeats do not yet show that a label names its picture.</b> The picture and word matches are no better than shuffled names.</li>
+  const secureLabels = d.things.filter(t => t.verdict === 'secure').reduce((n, t) => n + t.labels.length, 0);
+  $('an-found').innerHTML = `<b>What we can identify</b><ul>
+    <li>We can place ${s.placed} of the ${s.labels.toLocaleString('en-US')} labels on a page and connect ${s.matched} to a picture. <b>${secureLabels} labels</b> sit beside pictures marked “secure.” We can recognize a jar without knowing what the word beside it means.</li>
+    <li>On the working pages, the words beside similar pictures match about as often when we shuffle the names.</li>
     <li>Some words cluster on pages about the same subject, even within one scribe's writing. See the pool and star words below.</li></ul>
     <details><summary>Counts behind these findings</summary><p>${esc(s.pairs[1] || '')}</p><p>${esc(s.pairs[2] || '')}</p><p>${esc(s.matches)}</p></details>`;
   function draw() {
@@ -96,7 +97,7 @@
         const labs = t.labels.map(l => `<li>${$('an-crops').checked && l.region && !many ? `<img loading="lazy" alt="label ${esc(l.locus)}" src="${pic(t.iiif, l.region, '!220,60')}">` : ''}${word(l.eva)} <span>${esc(l.locus)}</span></li>`).join('');
         const c = document.createElement('div'); c.className = 'an-card';
         c.innerHTML = `<img loading="lazy" alt="${esc(t.named || t.id)}, ${esc(t.page)}" src="${pic(t.iiif, t.region, '!400,400')}">
-          <b>${esc(t.named || t.id)}</b>${t.verdict ? `<span class="an-v ${esc(t.verdict)}">${esc(t.verdict)}</span>` : ''}${t.set === 'final' ? '<span class="an-fin">final</span>' : ''}<br>${esc(t.page)} · ${t.labels.length} label${t.labels.length > 1 ? 's' : ''}
+          <b>${esc(t.named || t.id)}</b>${t.verdict ? `<span class="an-v ${esc(t.verdict)}">picture · ${esc(t.verdict)}</span>` : ''}${t.set === 'final' ? '<span class="an-fin">final</span>' : ''}<br>${esc(t.page)} · ${t.labels.length} label${t.labels.length > 1 ? 's' : ''}
           ${many ? `<details><summary>the labels</summary><ul class="an-labs">${labs}</ul></details>` : `<ul class="an-labs">${labs}</ul>`}`;
         g.append(c);
       }
@@ -116,9 +117,9 @@
     for (const [k, ts] of Object.entries(bySec)) {
       out.insertAdjacentHTML('beforeend', `<details class="an-more" open><summary>${esc(SN[k] || k)} (${ts.length})</summary>${tbl(['word', 'times', 'pages', 'its sections', 'scribe groups', 'within scribe group', 'also a label'], ts.map(t => [word(t.word), t.count, t.pages, esc(t.sections), esc(t.hands), esc(t.within), t.label ? 'yes' : '']))}</details>`);
     }
-    sec('an-latin', `Notes in the Latin alphabet (${d.latin.length})`, 'Everything written in Roman letters: the month names at the zodiac centres, the owner\'s name on f1r, the notes on f17r and f116v, the colour notes under the paint. Each with whose reading it is.');
-    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'text', 'read here', 'meaning', 'language', 'read by'], d.latin.map(n => [esc(n.page), esc(n.where), esc(n.text), esc(n.reading_here), esc(n.translation), esc(n.language), esc(n.credit)])));
-    sec('an-colour', 'The colour notes, read here', 'Seven small notes on the herbal pages, read on Yale\'s images at full size, each beside the paint over or nearest it. Three are colour words that match their paint: g under green on f1v, r beside a red root on f20r, p beside a blue flower on f32r. rot on f4r is clear but stands on a bare stem. The note on f2r is the only one in Voynich script, and it is too faint under the green paint to read letter by letter. The notes on f9v and f99v are on pages saved for the final test.');
+    sec('an-latin', `Notes and marks (${d.latin.length})`, 'This table includes disputed readings. The <a href="data/english.tsv" download>full list of 43 notes and marks (TSV)</a> also includes six pencil letters and three unread marks. See the <a href="known-languages.html">comparisons with other books</a>.');
+    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'reported reading', 'read here', 'possible meaning', 'proposed language', 'read by'], d.latin.map(n => [esc(n.page), esc(n.where), esc(n.text), esc(n.reading_here), esc(n.page === 'f7r' ? 'Possibly red. The paint obscures the letters.' : n.translation), esc(n.language), esc(n.credit)])));
+    sec('an-colour', 'Notes for the painter', 'On f4r the German word <i>rot</i> means “red.” The stem is bare. On f7r the root is reddish brown, but the paint hides the proposed word. A single letter can fit a color by chance. The notes on f9v and f99v are on test pages.');
     out.insertAdjacentHTML('beforeend', '<div id="an-colour-cards" class="an-colour"></div>');
     fetch('data/colour-notes.json').then(r => r.json()).then(c => {
       const el = document.getElementById('an-colour-cards');
