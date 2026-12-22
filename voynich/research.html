@@ -17,15 +17,16 @@
   #rs .help{margin-top:28px;padding:12px 14px;border:1px dashed #41454e;border-radius:10px;color:var(--muted);font-size:14px}
   #rs .help a{color:var(--accent)}
   #rs a.card em.ok{display:block;margin-top:6px;font-style:normal;font-size:12px;color:#8fd6a7}
-  #f116v{margin-top:26px;padding-top:4px;border-top:1px solid var(--line);line-height:1.55;scroll-margin-top:12px}
-  #f116v h2{font-size:21px;margin-top:16px}
-  #f116v h3{font-size:16px;margin:20px 0 6px}
-  #f116v p,#f116v li{max-width:77ch;margin:8px 0}
-  #f116v figure{margin:18px 0 0}
-  #f116v img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}
-  #f116v figcaption,#f116v details{color:var(--muted);font-size:13px;margin-top:8px}
-  #f116v summary{cursor:pointer;color:var(--accent);padding:6px 0;font-weight:600}
-  #f116v ul{padding-left:20px}
+  #latin-notes{margin-top:26px;padding-top:4px;border-top:1px solid var(--line);line-height:1.55;scroll-margin-top:12px}
+  #latin-notes h2{font-size:21px;margin-top:16px}
+  #latin-notes #notes-title{font-size:24px;margin-bottom:6px}#latin-notes .note-links a{display:inline-block;padding:3px 0}#latin-notes h2{scroll-margin-top:12px}
+  #latin-notes h3{font-size:16px;margin:20px 0 6px}
+  #latin-notes p,#latin-notes li{max-width:77ch;margin:8px 0}
+  #latin-notes figure{margin:18px 0 0}
+  #latin-notes img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}
+  #latin-notes figcaption,#latin-notes details{color:var(--muted);font-size:13px;margin-top:8px}
+  #latin-notes summary{cursor:pointer;color:var(--accent);padding:6px 0;font-weight:600}
+  #latin-notes ul{padding-left:20px}
 </style>
 </head>
 <body>
@@ -48,7 +49,7 @@
   <div class="cards">
     <a class="card" href="search.html"><strong>Search</strong>Find a word or letter sequence and see where it appears on the manuscript page.</a>
     <a class="card" href="anchors.html"><strong>Labels</strong>Do the words beside pictures turn up in the text nearby? Four plant labels do. Moving the text to other pages gives about as many matches.<em class="ok">The test for matching plant drawings holds with misread letters.</em></a>
-    <a class="card" href="#f116v"><strong>Notes in the Latin alphabet</strong>Compare every note with other old books: a charm against capture, goat’s liver, month names, colors and page numbers.</a>
+    <a class="card" href="#latin-notes"><strong>Notes in the Latin alphabet</strong>Compare the charm, recipes, month names, colors and quire numbers with other manuscripts.</a>
     <a class="card" href="hands.html"><strong>Scribes</strong>The ink supports two groups of scribes. See how the page groups compare with earlier counts of two, five, or more.</a>
     <a class="card" href="reader.html"><strong>Text reader</strong>See a program turn page photographs into letters. Twenty unseen pages show what it gets right and wrong.</a>
     <a class="card" href="glyph-map.html"><strong>Glyph map</strong>Download every traced word and letter, tied to the pixels of Yale's photographs. All at once or page by page. Most of it is machine work, marked so you can filter.</a>
@@ -64,8 +65,10 @@
     <a class="card" href="misreads.html"><strong>Misread letters</strong>The transcription misreads about 1 letter in 36. See which findings we tested with those errors put back in.</a>
   </div>
 
-  <article id="f116v" aria-labelledby="charm-title">
-    <h2 id="charm-title">A charm against capture on the last page</h2>
+  <article id="latin-notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Notes in the Latin alphabet</h2>
+    <div class="note-links"><a href="#f116v">The charm</a> · <a href="#f66r">The tub</a> · <a href="#goat">Goat’s liver</a> · <a href="#months">Month names</a> · <a href="#quires">Quire numbers</a> · <a href="#hands">Handwriting</a> · <a href="#colors">Colors</a> · <a href="#owner">The first page</a> · <a href="#loose">Unmatched notes</a></div>
+    <h2 id="f116v"><span id="charm-title">A charm against capture on the last page</span></h2>
     <p>On <a href="https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg">f. 116v</a>, the first line between crosses looks like a charm against capture and imprisonment. A copy in Heidelberg tells you how to use it. Say the name <i>Anthionadabas</i> and carry it in a ring.</p>
     <p>What looks like two words on the Voynich page, <i>anchiton oladabas</i>, may be one name. The proposed reading ends in <i>carcere portas</i>, just as the Heidelberg verse does. Several letters are hard to make out.</p>
     <figure>
