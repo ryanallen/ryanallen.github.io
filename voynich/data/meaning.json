@@ -86,18 +86,6 @@
    "zipf": 12.0155
   },
   {
-   "text": "cipher-naibbe-pliny",
-   "kind": "language",
-   "p_madeup": 0.494,
-   "compression": 0.407,
-   "repeated_words": 0.0014,
-   "repeated_chars": 0.0683,
-   "wordbias_mean": 1.9029,
-   "charbias_mean": 0.4435,
-   "wordlen_autocorr": -0.0321,
-   "zipf": 8.7655
-  },
-  {
    "text": "italian-ricette",
    "kind": "language",
    "p_madeup": 0.202,
@@ -797,13 +785,6 @@
    "serial": -0.0112
   },
   {
-   "text": "cipher-naibbe-pliny",
-   "kind": "language",
-   "wordlen_autocorr": -0.0331,
-   "repeated_pairs": 0.1713,
-   "serial": -0.043
-  },
-  {
    "text": "italian-ricette",
    "kind": "language",
    "wordlen_autocorr": -0.2906,
@@ -1224,12 +1205,6 @@
    "kind": "language",
    "per_1000": 2.2227,
    "bits": 0.0872
-  },
-  {
-   "text": "cipher-naibbe-pliny",
-   "kind": "language",
-   "per_1000": 0.6328,
-   "bits": -0.0043
   },
   {
    "text": "italian-ricette",
