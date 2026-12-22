@@ -344,6 +344,12 @@
   .fun .tile .stage { grid-row: 2; aspect-ratio: 16 / 9; }
   .fun .tile .stat { position: static; grid-row: 3; padding: 0 22px 20px; align-self: end; }
   .fun .tile .device.screen { width: 76%; margin-top: 0; }
+  .fun .tile .device.forma { width: 84%; aspect-ratio: 1200 / 652; }
+  .device.forma video { transform: none !important; }
+  .tile:has(.forma) .stage::after { display: none; }
+  .tile:has(.forma) .tile-tip { bottom: 10px; }
+  .tile:has(.forma):is(.motion-on, :focus-visible) .stat,
+  .tile-link:focus-visible .tile:has(.forma) .stat { opacity: 0; }
   .aip { position: absolute; inset: 0; display: grid; gap: 10px; align-content: start; padding: 18% 9% 0; }
   .aip-prompt { position: relative; display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 999px; background: #1a1a1c;
     box-shadow: inset 0 0 0 1px rgba(159,232,232,.35), 0 0 18px rgba(159,232,232,.12); }
@@ -776,7 +782,7 @@ const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme}.webp`;
 const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
-  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/design-canvas.webp']: [920, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
+  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
   [M + 'fun/voynich-research.webp']: [1200, 360, 720], 'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
@@ -1066,7 +1072,7 @@ const FUN = [
   { name: 'The Point at Infinity', href: '/the-point-at-infinity/', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
   { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
   { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
-  { name: 'Design Canvas', href: '/design-canvas/', img: 'media/fun/design-canvas.webp', d: 'screen', stat: 'HTML prototypes on one board, to edit and comment on' },
+  { name: 'Design Canvas', href: '/design-canvas/', video: 'media/fun/forma.mp4', poster: 'media/fun/forma.png', d: 'screen forma', stat: 'HTML prototypes on one board, to edit and comment on' },
 ];
 document.getElementById('funTiles').innerHTML = FUN.map(f => `<a class="tile-link" href="${f.href}"${f.href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${tile(f, 'Fun').replace('</h3>', '</h3><span class="go" aria-hidden="true">↗</span>')}</a>`).join('');
 document.getElementById('work').innerHTML = ROLES.map(r => `
