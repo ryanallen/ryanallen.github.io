@@ -24,6 +24,9 @@
   .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#ffffff08;border:1px solid #41454e;border-radius:8px;padding:6px;font-size:12px;color:var(--muted)}
   .pair .pp img{width:100%;height:auto;display:block;background:#2a2620;border-radius:4px}.pair .pp span{display:block;margin-top:2px}
   .pair .pw{grid-column:1/3}.pair .pw b{color:var(--text)}
+  #copies{max-width:810px;line-height:1.5}
+  #copies .pair{margin:0 12px 10px}
+  #copies .pp img{aspect-ratio:1;object-fit:contain}
 </style>
 </head>
 <body>
@@ -37,13 +40,22 @@
   <label><input type="checkbox" id="unknown"> unknown</label>
 </div>
 <div id="out">Loading…</div>
-<h2 class="group" id="pairs-head">The same plant drawn twice</h2>
+<div id="copies">
+  <h2 class="group">Was one drawing copied from another?</h2>
+  <p class="pairs-note">Look at the root. In both drawings it’s a broad oval with rootlets hanging from the rim and separate shoots growing out of the top. Even the angle we see it from is much the same. <a href="https://www.voynich.ninja/thread-4067-page-20.html">Jorge Stolfi</a> suggests looking for that kind of agreement before calling two pictures copies. The flowers differ, so we still can’t give the plant a name from this pair.</p>
+  <div class="pair">
+    <div class="pp"><a href="https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg"><img loading="lazy" width="360" height="360" src="https://collections.library.yale.edu/iiif/2/1006150/100,855,2300,2800/!360,360/0/default.jpg" alt="Separate shoots on an oval root with a single blue flower at the right"></a><span>f39r</span></div>
+    <div class="pp"><a href="https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg"><img loading="lazy" width="360" height="360" src="https://collections.library.yale.edu/iiif/2/1006241/5340,1250,2150,2400/!360,360/0/default.jpg" alt="Shoots growing from a similar root with several green heads"></a><span>f95r2</span></div>
+  </div>
+  <p class="pairs-note">In the forum’s <a href="https://docs.google.com/spreadsheets/d/1f6Qt9TJu57QOpdy-xNPpC_uRy3btz6MYXkjV0Ti9aHo/edit#gid=0">plant ratings</a>, six readers each gave at least 2 out of 3 to 17 pairs linking herbal and pharmacy pages. The list below covers 16 of those page pairs. That leaves <a href="https://collections.library.yale.edu/iiif/2/1006251/0,0,2850,1600/!1450,900/0/default.jpg">the top row on f101v</a> and f39r. The ratings make this pair worth a look. They don’t establish which label belongs to the plant, so we left it out of the word counts.</p>
+</div>
+<h2 class="group" id="pairs-head">Do the same words turn up beside similar plants?</h2>
 <div id="pairs-intro" class="pairs-note"></div>
 <div id="pairs" class="pairs"></div>
 <script>
 fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   const s = d.summary, e = x => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  document.getElementById('pairs-intro').innerHTML = `Petersen and Knowles matched small plants on the pharmacy pages to whole plants on the herbal pages. If the writing names its plants, a label beside the small plant should turn up on the matching herbal page. <b>It doesn't, beyond chance.</b> Of ${s.labels} labels on the ${s.pairs} pairs we can test, ${s.exact} turn up on their herbal page, where ${s.exact_chance} would by chance (with the herbal pages shuffled ${'2,000'} times). Allowing one letter off: ${s.within1}, against ${s.within1_chance} by chance. ${s.untested_final} more pairs need a page saved for the final test and are listed but not tested. We also cut out the small plants on the development pharmacy pages and compared each with every herbal plant by its colours and outline: that found no new pairs, and it does not find the published ones either (their herbal plant ranks about 14th of 129, as a random page would).`;
+  document.getElementById('pairs-intro').innerHTML = `Petersen and Knowles matched small plants on the pharmacy pages to whole plants on the herbal pages. If the writing names its plants, a label beside the small plant should turn up on the matching herbal page. <b>It doesn't, beyond chance.</b> Of ${s.labels} labels on the ${s.pairs} pairs we can test, ${s.exact} turn up on their herbal page, where ${s.exact_chance} would by chance (with the herbal pages shuffled ${'2,000'} times). Allowing one letter off: ${s.within1}, against ${s.within1_chance} by chance. ${s.untested_final} more pairs need a page saved for the final test and are listed but not tested. We also cut out the small plants on the working pharmacy pages and compared each with every herbal plant by its colors and outline: that found no new pairs, and it does not find the published ones either (their herbal plant ranks about 14th of 129, as a random page would).`;
   document.getElementById('pairs').innerHTML = d.pairs.map(p => `<div class="pair"><div class="pp"><a href="search.html#q=&p=${e(p.pharma_page)}"><img loading="lazy" src="data/search/thumbs/${e(p.pharma_page)}.webp" alt="${e(p.pharma_page)}"></a><span>${e(p.pharma_page)} · fragment ${e(p.fragment)}</span></div><div class="pp"><img loading="lazy" src="data/search/thumbs/${e(p.herbal_page)}.webp" alt="${e(p.herbal_page)}"><span>${e(p.herbal_page)}${p.plant ? ' · ' + e(p.plant) : ''}</span></div><div class="pw">${e(p.strength)}${p.set === 'final' ? ' · <i>final page: not tested</i>' : ''}${p.labels.length ? '<br>' + p.labels.slice(0, 8).map(l => `<b>${e(l.word)}</b>${l.exact > 0 ? ' ✓' : l.nearest ? ' ~' + e(l.nearest) : ''}`).join(', ') + (p.labels.length > 8 ? ` and ${p.labels.length - 8} more` : '') : ''}</div></div>`).join('');
 });
 </script>
@@ -76,6 +88,7 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   }
   $('pharma').onchange = $('unknown').onchange = draw;
   draw();
+  if (location.hash === "#copies") $("copies").scrollIntoView();
 })();
 </script>
 </body>
