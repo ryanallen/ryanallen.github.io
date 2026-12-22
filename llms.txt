@@ -19,7 +19,7 @@ Ryan designs products from the first idea to production code: research, UX, AI p
 - [Leaftext](https://leaftext.com/): A free desktop app where Claude Code, Codex and Antigravity can ask each other to fix bugs, edit files and check the results.
 - [The Point at Infinity](https://ryanallen.com/the-point-at-infinity/): A film about the point of it all. Ryan wrote the script, and Claude and Codex built a GPU engine on his PC that draws every frame in points and lines of light, with music synthesized in Python. No generated imagery. The page has the film, fifteen Shorts cut from it and the [script](https://ryanallen.com/the-point-at-infinity/script/).
 - [Observer](https://ryanallen.com/observer/): An interactive horror piece in the browser. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and the player lives the minds of Lovecraft's witnesses.
-- [Voynich Research](https://ryanallen.com/voynich/research.html): Ryan trained a model to trace the Voynich manuscript. People are checking thousands of words, and the research examines its pictures, writing, scribes and proposed readings. [Trace the Voynich](https://ryanallen.com/voynich/) invites people to help correct the tracing.
+- [Decoding the Voynich](https://ryanallen.com/voynich/book/) follows Ryan’s efforts to read a manuscript from the 1400s. [Explore the research](https://ryanallen.com/voynich/research.html) on the drawings, handwriting and proposed readings, or [trace a letter](https://ryanallen.com/voynich/) on a scan from Yale.
 - [Design Canvas](https://ryanallen.com/design-canvas/): A board that lays HTML prototypes side by side, to view, play, edit and comment on them as HTML and CSS, with every edit written back into the prototype.
 
 ## Honors

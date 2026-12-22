@@ -344,6 +344,15 @@
   .fun .tile .stage { grid-row: 2; aspect-ratio: 16 / 9; }
   .fun .tile .stat { position: static; grid-row: 3; padding: 0 22px 20px; align-self: end; }
   .fun .tile .device.screen { width: 76%; margin-top: 0; }
+  #voynich h3 { font-size: clamp(15px, 1.1vw, 16px); letter-spacing: .205em; text-wrap: balance; }
+  #voynich .stat { font-size: 12px; line-height: 1.62; letter-spacing: .22em; padding-top: 9px; }
+  #voynich .stage::after { display: none; }
+  #voynich .stage img { position: absolute; height: 79%; width: auto; border-radius: 4px; box-shadow: 0 6px 12px #0009; object-fit: cover; }
+  #voynich .stage img:first-child { transform: translate(-61%, 4%) rotate(-12deg); }
+  #voynich .stage img:nth-child(2) { transform: translate(61%, 4%) rotate(12deg); }
+  #voynich .stage img:last-child { height: 90%; width: 39%; object-position: 4% center; transform: rotate(-2deg); }
+  #voynich .tile-tip { bottom: 10px; }
+  #voynich.motion-on .stat, .tile-link:focus-visible #voynich .stat { opacity: 0; }
   .fun .tile .device.forma { width: 84%; aspect-ratio: 1200 / 652; }
   .device.forma video { transform: none !important; }
   .tile:has(.forma) .stage::after { display: none; }
@@ -783,7 +792,7 @@ const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
-  [M + 'fun/voynich-research.webp']: [1200, 360, 720], 'images/gdc-best-in-play-web.webp': [1600, 400, 800],
+  'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
   [M + 'scholar/logo-3d-web.webp']: [1254, 360, 720],
@@ -985,7 +994,7 @@ const TIPS = {
     Leaftext: `Claude can ask Codex to fix a bug, then run the tests when Codex replies. I can finally quit my job as the clipboard.`,
     'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
     Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
-    'Voynich Research': `I trained a model to trace the manuscript, then opened the words to people for review. The research follows the pictures, writing, scribes and proposed readings.`,
+    'Decoding the Voynich': `I’m trying to read a book from the 1400s. I study its drawings and handwriting, compare languages and test proposed translations.`,
     'Design Canvas': `I built a board that lays HTML prototypes side by side, to edit and comment on them as HTML and CSS.`,
   },
 };
@@ -1071,7 +1080,9 @@ const FUN = [
   { name: 'Leaftext', id: 'leaftext', href: 'https://leaftext.com/', themes: LEAFTEXT_THEMES, d: 'phone', stat: 'A desktop app where AI agents work together' },
   { name: 'The Point at Infinity', href: '/the-point-at-infinity/', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
   { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
-  { name: 'Voynich Research', href: '/voynich/research.html', img: 'media/fun/voynich-research.webp', d: 'screen', stat: 'I trained a model to trace it. People are checking thousands of words.' },
+  { id: 'voynich', name: 'Decoding the Voynich', href: '/voynich/book/',
+    art: ['f32r', 'f83v', 'f67r'].map(page => `<img loading="lazy" decoding="async" src="/voynich/book/${page}-336.webp" alt="">`).join(''),
+    stat: 'I’ve studied the pen strokes and compared the text with eight languages. I still can’t read it.' },
   { name: 'Design Canvas', href: '/design-canvas/', video: 'media/fun/forma.mp4', poster: 'media/fun/forma.png', d: 'screen forma', stat: 'HTML prototypes on one board, to edit and comment on' },
 ];
 document.getElementById('funTiles').innerHTML = FUN.map(f => `<a class="tile-link" href="${f.href}"${f.href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${tile(f, 'Fun').replace('</h3>', '</h3><span class="go" aria-hidden="true">↗</span>')}</a>`).join('');
