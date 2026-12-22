@@ -74,6 +74,11 @@
      "plant": "Yams (Dioscorea)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "sheep sorrel (Rumex acetosella)",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006107",
@@ -225,6 +230,11 @@
      "plant": "Herb Paris (Paris quadrifolia)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "Spigelia",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006103",
@@ -648,7 +658,7 @@
    "page": "f21r",
    "plant": "rupturewort (Herniaria)",
    "verdict": "possible",
-   "reason": "many slender stems crowded with tiny oval leaves; one proposer",
+   "reason": "Many slender stems spread from one point. The crowded oval leaves fit rupturewort, but knotgrass has a similar habit.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -662,6 +672,11 @@
      "plant": "Pimpernel (Anagallis arvensis)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "knotgrass (Polygonum aviculare)",
+     "by": "Koen G",
+     "where": "Voynich Ninja, thread 3635, post 1"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006114",
@@ -754,6 +769,11 @@
      "plant": "Woad (Isatis tinctoria)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "plantain (Plantago)",
+     "by": "Petersen, Ethel Voynich and the Finnish biologist, compared by Marco Ponzi",
+     "where": "Voynich Ninja, thread 2608, post 73"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006123",
@@ -1341,7 +1361,7 @@
    "page": "f18r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "One large blue and red head and a row of small buds fit more than one plant. The drawing leaves the choice between calendula and an aster open.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -1350,6 +1370,11 @@
      "plant": "Aster (Aster alpinus)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "Calendula",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006108",
@@ -1365,7 +1390,7 @@
    "page": "f18v",
    "plant": "",
    "verdict": "unknown",
-   "reason": "2 proposals in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The lobed leaves suggest mallow. The single spiky head with red dots is harder to explain.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -1379,6 +1404,11 @@
      "plant": "Fluted pumpkin (Telfairia)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "mallow (Malva)",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 10"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006109",
@@ -1567,7 +1597,7 @@
    "page": "f23r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The small blue flowers suggest speedwell. The leaves are cut into long narrow fingers, a feature a match would also have to explain.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -1576,6 +1606,11 @@
      "plant": "Pasque flower (Pulsatilla vulgaris)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "speedwell (Veronica)",
+     "by": "Petersen, Ethel Voynich and the Finnish biologist, compared by Marco Ponzi",
+     "where": "Voynich Ninja, thread 2608, post 73"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006118",
@@ -1673,7 +1708,7 @@
    "page": "f25r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "3 proposals in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "Five pairs of toothed leaves grow opposite each other. The little red buds sit where the leaves meet the stem. Neither feature settles the name.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -1692,6 +1727,16 @@
      "plant": "Wild Thyme",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "cherry",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
+    },
+    {
+     "plant": "sage (Salvia)",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006122",
@@ -1707,7 +1752,7 @@
    "page": "f26r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "2 proposals in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "Look for both the round scalloped leaves and the two curved sprays of dark blue buds. The proposed names leave the match uncertain.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -1721,6 +1766,11 @@
      "plant": "Self heal (Prunella vulgaris)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "Sedum telephium",
+     "by": "JKP, listed by Koen G",
+     "where": "Voynich Ninja, thread 3617, post 1"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006124",
@@ -2029,7 +2079,7 @@
    "page": "f32r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The spikes of blue and white flowers suggest self-heal. Speedwell is another possibility.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -2038,6 +2088,11 @@
      "plant": "Speedwell (Veronica triphyllos)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "self-heal (Prunella)",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006136",
@@ -2198,7 +2253,7 @@
    "page": "f35v",
    "plant": "",
    "verdict": "unknown",
-   "reason": "3 proposals in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The lobed leaves at the top look like oak leaves. The berries may belong to a second plant winding around the first.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -2217,6 +2272,11 @@
      "plant": "Blackcurrant (Ribes nigrum)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "oak, with a separate climber",
+     "by": "Marco Ponzi",
+     "where": "Voynich Ninja, thread 2608, post 3"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006143",
@@ -2670,11 +2730,17 @@
    "page": "f43v",
    "plant": "",
    "verdict": "unknown",
-   "reason": "no published proposal, and no plant in the period herbals read has these features together",
+   "reason": "On the right, the curled leaves and spiky heads suggest teasel. The bundle of fine roots may be part of the clue. JKP compares it to raw wool.",
    "women": "",
    "women_source": "",
    "pharma": false,
-   "proposals": [],
+   "proposals": [
+    {
+     "plant": "teasel",
+     "by": "Linda",
+     "where": "Voynich Ninja, thread 2608, post 14"
+    }
+   ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006159",
    "region": [
     1131,
@@ -2958,7 +3024,7 @@
    "page": "f49r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "Thin curling strands suggest dodder. It’s unclear whether the large round leaves belong to a separate plant.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -2967,6 +3033,11 @@
      "plant": "Blue Nile Lotus (Nymphaea caerulea)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "dodder (Cuscuta)",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 8"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006170",
@@ -3405,7 +3476,7 @@
    "page": "f5r",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The leaf curls around the stem. I can’t tell whether the artist meant to draw several leaves meeting at one point, as on f15v.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -3414,6 +3485,11 @@
      "plant": "Wolfs Bane (Arnica montana)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "herb Paris (Paris quadrifolia)",
+     "by": "Petersen, Ethel Voynich and the Finnish biologist, compared by Marco Ponzi",
+     "where": "Voynich Ninja, thread 2608, post 73"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006084",
@@ -3463,7 +3539,7 @@
    "page": "f65v",
    "plant": "",
    "verdict": "unknown",
-   "reason": "1 proposal in plants-proposed.tsv, none borne out by both the features read and a period drawing; no one plant fits the features better than the rest",
+   "reason": "The drawing shows a dark blue flower and many round heads. JKP questions the chamomile reading because the drawing lacks its feathery leaves.",
    "women": "",
    "women_source": "",
    "pharma": false,
@@ -3472,6 +3548,16 @@
      "plant": "Cornflower (Centaurea cyanus)",
      "by": "Edith Sherwood",
      "where": "Julian Bunn, GA Sherman Voynich spreadsheet, julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm"
+    },
+    {
+     "plant": "chamomile",
+     "by": "Petersen, Ethel Voynich and the Finnish biologist, compared by Marco Ponzi",
+     "where": "Voynich Ninja, thread 2608, post 73"
+    },
+    {
+     "plant": "Tragopogon",
+     "by": "JKP",
+     "where": "Voynich Ninja, thread 2608, post 10"
     }
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006191",

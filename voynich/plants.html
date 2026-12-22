@@ -34,7 +34,7 @@
   <h1><a href="plants.html">Voynich plants</a></h1>
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html">Drawings</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
-<div id="intro"><b>Only some Voynich plants can be named with confidence.</b> Each card shows the drawing, its proposed name, the reasons for it, and who proposed it. Secure means its features agree with a plant in a 1400s herbal. Likely means one plant fits better than others; Possible means only one or two features fit. Unknown means no name fits well enough. The pharmacy section shows separate plant parts, such as roots and leaves.</div>
+<div id="intro"><b>Only some Voynich plants can be named with confidence.</b> Each card shows the drawing, its proposed name, the reasons for it, and who proposed it. Secure means its features agree with a plant in a 1400s herbal. Likely means one plant fits better than others. Possible means only one or two features fit. Unknown means no name fits well enough. The pharmacy section shows separate plant parts, such as roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
 <div id="filters">
   <label><input type="checkbox" id="pharma" checked> pharmacy pages</label>
   <label><input type="checkbox" id="unknown"> unknown</label>
@@ -65,8 +65,15 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const NAMES = {secure: 'Secure', likely: 'Likely', possible: 'Possible', unknown: 'Unknown'};
+  function source(where) {
+    const match = /^Voynich Ninja, thread (\d+), post (\d+)$/.exec(where);
+    if (!match) return esc(where);
+    const page = Math.ceil(Number(match[2]) / 10);
+    const path = 'thread-' + match[1] + (page > 1 ? '-page-' + page : '') + '.html';
+    return `<a href="https://www.voynich.ninja/${path}">Voynich Ninja, post ${match[2]}</a>`;
+  }
   let data;
-  try { data = await (await fetch('data/plants.json')).json(); } catch (e) { $('out').textContent = 'The plants did not load: ' + e.message; return; }
+  try { data = await (await fetch('data/plants.json?proposals=239')).json(); } catch (e) { $('out').textContent = 'The plants did not load: ' + e.message; return; }
   function draw() {
     const out = $('out'); out.replaceChildren();
     for (const v of ['secure', 'likely', 'possible', 'unknown']) {
@@ -78,10 +85,10 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
       for (const p of rows) {
         const [x, y, w, hh] = p.region;
         const c = document.createElement('div'); c.className = 'card';
-        const props = p.proposals.map(q => `<li>${esc(q.plant)} (${esc(q.by)}; ${esc(q.where)})</li>`).join('');
+        const props = p.proposals.map(q => `<li>${esc(q.plant)} (${esc(q.by)}; ${source(q.where)})</li>`).join('');
         c.innerHTML = `<img loading="lazy" alt="${esc(p.id)}" src="${esc(p.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg" srcset="${esc(p.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg 1x, ${esc(p.iiif)}/${x},${y},${w},${hh}/!440,440/0/default.jpg 2x">
           <b>${esc(p.plant || p.id)}</b><span class="v ${esc(p.verdict)}">${esc(p.verdict)}</span><br>${esc(p.page)}${p.pharma ? ', a row of plant parts' : ''}
-          <details><summary>Why this name?</summary><p>${esc(p.reason)}</p>${p.women ? `<p>Use for women's health: ${esc(p.women)}. ${esc(p.women_source)}</p>` : ''}${props ? `<ul>${props}</ul>` : '<p>No published proposal.</p>'}</details>`;
+          <details><summary>${p.verdict === 'unknown' ? 'Which names have people suggested?' : 'Why this name?'}</summary><p>${esc(p.reason)}</p>${p.women ? `<p>Use for women's health: ${esc(p.women)}. ${esc(p.women_source)}</p>` : ''}${props ? `<ul>${props}</ul>` : '<p>No published proposal.</p>'}</details>`;
         g.append(c);
       }
     }
