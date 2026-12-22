@@ -7,10 +7,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006200",
 "region": [
-1632,
-1536,
-639,
-510
+1540,
+1430,
+850,
+700
 ],
 "whole": [
 0,
@@ -434,10 +434,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006201",
 "region": [
-1369,
-1443,
-565,
-439
+1330,
+1400,
+665,
+555
 ],
 "whole": [
 0,
@@ -665,10 +665,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006202",
 "region": [
-991,
-1467,
-765,
-627
+930,
+1420,
+860,
+735
 ],
 "whole": [
 0,
@@ -896,10 +896,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-1101,
-1229,
-614,
-461
+1080,
+1190,
+635,
+540
 ],
 "whole": [
 0,
@@ -1127,10 +1127,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-2988,
-1270,
-376,
-352
+2955,
+1150,
+460,
+510
 ],
 "whole": [
 2330,
@@ -1358,10 +1358,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-4923,
-1199,
-376,
-447
+4880,
+1175,
+455,
+505
 ],
 "whole": [
 4430,
@@ -1794,10 +1794,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-6847,
-1294,
-352,
-328
+6810,
+1240,
+440,
+440
 ],
 "whole": [
 6010,
@@ -2235,10 +2235,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
 "region": [
-1902,
-1507,
-650,
-501
+1800,
+1460,
+810,
+660
 ],
 "whole": [
 0,
@@ -2676,10 +2676,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
 "region": [
-4411,
-1439,
-463,
-519
+4330,
+1420,
+610,
+670
 ],
 "whole": [
 3490,
@@ -3117,10 +3117,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006205",
 "region": [
-1448,
-1438,
-453,
-450
+1410,
+1380,
+545,
+560
 ],
 "whole": [
 0,
@@ -3558,10 +3558,10 @@
 "set": "final",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006206",
 "region": [
-1000,
-1514,
-456,
-456
+1020,
+1480,
+565,
+545
 ],
 "whole": [
 0,
@@ -3999,10 +3999,10 @@
 "set": "final",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006207",
 "region": [
-1398,
-1442,
-452,
-536
+1295,
+1390,
+595,
+590
 ],
 "whole": [
 0,
@@ -4754,10 +4754,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A098r.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006200",
 "region": [
-1632,
-1536,
-639,
-510
+1540,
+1430,
+850,
+700
 ]
 },
 {
@@ -4769,10 +4769,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A092v.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006201",
 "region": [
-1369,
-1443,
-565,
-439
+1330,
+1400,
+665,
+555
 ]
 },
 {
@@ -4784,10 +4784,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A093r.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-1101,
-1229,
-614,
-461
+1080,
+1190,
+635,
+540
 ]
 },
 {
@@ -4799,10 +4799,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A093v.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-4923,
-1199,
-376,
-447
+4880,
+1175,
+455,
+505
 ]
 },
 {
@@ -4814,10 +4814,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A094r.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
 "region": [
-6847,
-1294,
-352,
-328
+6810,
+1240,
+440,
+440
 ]
 },
 {
@@ -4829,10 +4829,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A094v.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
 "region": [
-1902,
-1507,
-650,
-501
+1800,
+1460,
+810,
+660
 ]
 },
 {
@@ -4844,10 +4844,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A095r.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
 "region": [
-4411,
-1439,
-463,
-519
+4330,
+1420,
+610,
+670
 ]
 },
 {
@@ -4859,10 +4859,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A095v.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006205",
 "region": [
-1448,
-1438,
-453,
-450
+1410,
+1380,
+545,
+560
 ]
 },
 {
@@ -4874,10 +4874,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A096r.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006206",
 "region": [
-1000,
-1514,
-456,
-456
+1020,
+1480,
+565,
+545
 ]
 },
 {
@@ -4889,10 +4889,10 @@
 "cpg": "https://digi.ub.uni-heidelberg.de/iiif/2/cpg832%3A096v.jpg/pct:14,7,40,30/!300,300/0/default.jpg",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006207",
 "region": [
-1398,
-1442,
-452,
-536
+1295,
+1390,
+595,
+590
 ]
 }
 ]

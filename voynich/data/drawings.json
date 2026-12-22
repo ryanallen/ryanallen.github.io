@@ -18,7 +18,7 @@
    "count": 1,
    "named": "Pisces",
    "verdict": "secure",
-   "features": "two fish lying head to tail in the center circle, one above the other, tied by a line, with a word between them",
+   "features": "two fish facing opposite ways, a curved line between their mouths and a month name between their bodies",
    "reason": "two fish tied by a line; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -36,10 +36,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006200",
    "region": [
-    1632,
-    1536,
-    639,
-    510
+    1540,
+    1430,
+    850,
+    700
    ]
   },
   {
@@ -49,7 +49,7 @@
    "count": 1,
    "named": "Aries",
    "verdict": "secure",
-   "features": "a horned goat or ram with a dark green head standing on a ground line in the center circle",
+   "features": "a dark, horned animal with a raised foreleg and its mouth at a cluster of leaves",
    "reason": "a horned ram or goat eating from a bush, the dark half of the sign; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -64,10 +64,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006201",
    "region": [
-    1369,
-    1443,
-    565,
-    439
+    1330,
+    1400,
+    665,
+    555
    ]
   },
   {
@@ -77,7 +77,7 @@
    "count": 1,
    "named": "Aries",
    "verdict": "secure",
-   "features": "a ram, lighter, standing in the center circle",
+   "features": "a pale horned animal with one foreleg up and its mouth at a leafy branch",
    "reason": "the lighter half of the sign; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -101,10 +101,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006202",
    "region": [
-    991,
-    1467,
-    765,
-    627
+    930,
+    1420,
+    860,
+    735
    ]
   },
   {
@@ -114,7 +114,7 @@
    "count": 1,
    "named": "Taurus",
    "verdict": "secure",
-   "features": "a bull, pale red, lying or striding in the center circle",
+   "features": "a pale red bull facing left, with a raised foreleg and its muzzle next to a basket of green leaves",
    "reason": "a bull, the lighter half of the sign; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -144,10 +144,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
    "region": [
-    1101,
-    1229,
-    614,
-    461
+    1080,
+    1190,
+    635,
+    540
    ]
   },
   {
@@ -157,7 +157,7 @@
    "count": 1,
    "named": "Taurus",
    "verdict": "secure",
-   "features": "a red bull with a green collar or head striding in the center circle",
+   "features": "a dark red bull with long curved horns, one foreleg raised and its muzzle at a basket of greenery",
    "reason": "a red bull, the darker half of the sign; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -182,10 +182,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
    "region": [
-    2988,
-    1270,
-    376,
-    352
+    2955,
+    1150,
+    460,
+    510
    ]
   },
   {
@@ -195,8 +195,8 @@
    "count": 1,
    "named": "Gemini",
    "verdict": "secure",
-   "features": "a man and a woman in long green and blue clothes holding hands in the center",
-   "reason": "drawn as a man and a woman holding hands, the fourteenth-century form; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
+   "features": "two clothed figures facing one another, arms crossing between them, one in green and the other in blue",
+   "reason": "the paired figures stand between Taurus and Cancer in the zodiac",
    "proposals": [
     {
      "named": "Gemini as a man and a woman, the fourteenth-century form",
@@ -222,10 +222,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
    "region": [
-    4923,
-    1199,
-    376,
-    447
+    4880,
+    1175,
+    455,
+    505
    ]
   },
   {
@@ -235,8 +235,8 @@
    "count": 1,
    "named": "Cancer",
    "verdict": "secure",
-   "features": "a red crab, or crayfish, in the center circle, with a small green creature above it",
-   "reason": "drawn as two crayfish or lobsters, a doubling Barbara traces to a Persian Scorpio; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
+   "features": "two crayfish facing opposite ways, one pale green with red claws and the other red, with a line between them",
+   "reason": "the two clawed animals and the sign’s place between Gemini and Leo identify Cancer",
    "proposals": [
     {
      "named": "Cancer as two lobsters or crayfish, from a doubled Persian Scorpio",
@@ -256,10 +256,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006203",
    "region": [
-    6847,
-    1294,
-    352,
-    328
+    6810,
+    1240,
+    440,
+    440
    ]
   },
   {
@@ -269,8 +269,8 @@
    "count": 1,
    "named": "Leo",
    "verdict": "secure",
-   "features": "a faint lion in the center circle, barely colored",
-   "reason": "a faint lion; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
+   "features": "a long-tailed animal with blue spots and one raised front paw, facing a small tree",
+   "reason": "the long tail, paws and place between Cancer and Virgo identify Leo",
    "proposals": [
     {
      "named": "Leo as a heraldic leopard",
@@ -293,10 +293,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
    "region": [
-    1902,
-    1507,
-    650,
-    501
+    1800,
+    1460,
+    810,
+    660
    ]
   },
   {
@@ -306,8 +306,8 @@
    "count": 1,
    "named": "Virgo",
    "verdict": "secure",
-   "features": "a woman in a long blue dress holding a flower in the center circle",
-   "reason": "a woman holding a flower, her dress dated by Roger Wieck to 1420 to 1430; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
+   "features": "a figure in a blue hat and a long dress holding a star-shaped object on a thin line",
+   "reason": "the month name and its place between Leo and Libra identify Virgo. Roger Wieck dates the dress to 1420–1430. The object could be a flower or a star like the ones the figures around the circle hold",
    "proposals": [
     {
      "named": "Virgo, her dress of 1420 to 1430",
@@ -328,10 +328,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
    "region": [
-    4411,
-    1439,
-    463,
-    519
+    4330,
+    1420,
+    610,
+    670
    ]
   },
   {
@@ -341,7 +341,7 @@
    "count": 1,
    "named": "Libra",
    "verdict": "secure",
-   "features": "a pair of scales hanging from a stand in the center circle",
+   "features": "two deep pans hanging from a horizontal beam with a pivot in the middle",
    "reason": "a pair of scales, the Latin form; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -365,10 +365,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006205",
    "region": [
-    1448,
-    1438,
-    453,
-    450
+    1410,
+    1380,
+    545,
+    560
    ]
   },
   {
@@ -378,7 +378,7 @@
    "count": 1,
    "named": "Scorpio",
    "verdict": "secure",
-   "features": "a green-gray four-legged creature with a curled tail under a star in the center circle, standing for the scorpion",
+   "features": "a green four-legged animal with a curled tail and a line running from its mouth to a star",
    "reason": "drawn as a lizard or salamander, not a scorpion, as in the Compost et Kalendrier des Bergers (Paris 1499); the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -405,10 +405,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006206",
    "region": [
-    1000,
-    1514,
-    456,
-    456
+    1020,
+    1480,
+    565,
+    545
    ]
   },
   {
@@ -418,7 +418,7 @@
    "count": 1,
    "named": "Sagittarius",
    "verdict": "secure",
-   "features": "a man in a blue coat holding a crossbow in the center circle",
+   "features": "a clothed archer on two feet in a blue coat, pointing a crossbow down and to the left",
    "reason": "a crossbowman on two legs, as in German manuscripts of 1400 to 1500; the month name written on the page and the sign's place in the cycle (Pisces, Aries twice, Taurus twice, then in order to Sagittarius) settle it",
    "proposals": [
     {
@@ -443,10 +443,10 @@
    ],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006207",
    "region": [
-    1398,
-    1442,
-    452,
-    536
+    1295,
+    1390,
+    595,
+    590
    ]
   },
   {
@@ -777,7 +777,7 @@
    "count": 2,
    "named": "two birds",
    "verdict": "possible",
-   "features": "two small birds, one sitting as if on a nest, one flying, drawn faintly in ink between the streams",
+   "features": "two faint outlines above a spray of dots, one near a ridge and one with long strokes like wings",
    "reason": "two faint ink shapes, one sitting, one flying, as voynich.nu reads them; at the scan's scale they are a few lines",
    "proposals": [
     {
@@ -789,10 +789,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006230",
    "region": [
-    3244,
-    1702,
-    644,
-    460
+    2780,
+    1520,
+    1350,
+    920
    ]
   },
   {
@@ -814,10 +814,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006219",
    "region": [
-    557,
-    1064,
-    346,
-    272
+    525,
+    1000,
+    475,
+    390
    ]
   },
   {
@@ -827,8 +827,8 @@
    "count": 1,
    "named": "a castle with swallowtail merlons",
    "verdict": "likely",
-   "features": "a castle with towers and battlements on the left edge of the top-right circle, the swallowtail merlons argued over for dating",
-   "reason": "towers and walls with swallowtail (Ghibelline) battlements, a north Italian form, as voynich.nu and the list read it; which castle, if any, is open (Lake Garda, a fantasy, a town sign)",
+   "features": "a tower and two rows of forked battlements on the left edge of the upper right circle",
+   "reason": "the walls and pointed tower look like a castle. The forked tops of the walls appear in Italian manuscripts and in copies of German world chronicles. They don't identify a particular building",
    "proposals": [
     {
      "named": "a north Italian castle with swallowtail (Ghibelline) merlons",
@@ -892,10 +892,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006231",
    "region": [
-    6691,
-    499,
-    68,
-    87
+    6550,
+    370,
+    345,
+    305
    ]
   },
   {
@@ -3354,10 +3354,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
    "region": [
-    2945,
-    353,
-    227,
-    969
+    2880,
+    195,
+    255,
+    825
    ]
   },
   {
@@ -3373,10 +3373,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
    "region": [
-    2945,
-    1423,
-    340,
-    491
+    2895,
+    1090,
+    300,
+    840
    ]
   },
   {
@@ -3392,10 +3392,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
    "region": [
-    2945,
-    1964,
-    277,
-    604
+    2880,
+    1900,
+    365,
+    790
    ]
   },
   {
@@ -3411,10 +3411,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
    "region": [
-    2945,
-    2619,
-    340,
-    969
+    2880,
+    2530,
+    365,
+    800
    ]
   },
   {
@@ -3772,10 +3772,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006248",
    "region": [
-    150,
-    1628,
-    250,
-    601
+    275,
+    1600,
+    300,
+    680
    ]
   },
   {
@@ -3905,10 +3905,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006250",
    "region": [
-    287,
-    1403,
-    254,
-    892
+    285,
+    1370,
+    350,
+    985
    ]
   },
   {
@@ -4076,10 +4076,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006253",
    "region": [
-    296,
-    246,
-    283,
-    1060
+    345,
+    240,
+    385,
+    1240
    ]
   },
   {
@@ -4095,10 +4095,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006253",
    "region": [
-    296,
-    1738,
-    283,
-    826
+    420,
+    1670,
+    385,
+    960
    ]
   },
   {
@@ -4133,10 +4133,10 @@
    "words": [],
    "iiif": "https://collections.library.yale.edu/iiif/2/1006224",
    "region": [
-    1009,
-    2604,
-    452,
-    397
+    805,
+    2240,
+    700,
+    840
    ]
   },
   {

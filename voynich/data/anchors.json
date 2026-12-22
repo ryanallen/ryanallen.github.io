@@ -55,10 +55,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006202",
 "region": [
-991,
-1467,
-765,
-627
+930,
+1420,
+860,
+735
 ],
 "labels": [
 {
@@ -83,10 +83,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006204",
 "region": [
-1902,
-1507,
-650,
-501
+1800,
+1460,
+810,
+660
 ],
 "labels": [
 {
@@ -111,10 +111,10 @@
 "set": "final",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006207",
 "region": [
-1398,
-1442,
-452,
-536
+1295,
+1390,
+595,
+590
 ],
 "labels": [
 {
@@ -5977,10 +5977,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006224",
 "region": [
-1009,
-2604,
-452,
-397
+805,
+2240,
+700,
+840
 ],
 "labels": [
 {
@@ -6016,10 +6016,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
 "region": [
-2945,
-353,
-227,
-969
+2880,
+195,
+255,
+825
 ],
 "labels": [
 {
@@ -6044,10 +6044,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
 "region": [
-2945,
-1423,
-340,
-491
+2895,
+1090,
+300,
+840
 ],
 "labels": [
 {
@@ -6083,10 +6083,10 @@
 "set": "development",
 "iiif": "https://collections.library.yale.edu/iiif/2/1006233",
 "region": [
-2945,
-2619,
-340,
-969
+2880,
+2530,
+365,
+800
 ],
 "labels": [
 {
