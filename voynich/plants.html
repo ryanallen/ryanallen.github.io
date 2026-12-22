@@ -27,12 +27,12 @@
   #copies{max-width:810px;line-height:1.5}
   #copies .pair{margin:0 12px 10px}
   #copies .pp img{aspect-ratio:1;object-fit:contain}
-  :is(#greens,#position){max-width:780px;margin:20px 12px;line-height:1.55;scroll-margin-top:12px}
-  :is(#greens,#position) h2{margin:0;font-size:20px}
-  :is(#greens,#position) p{margin:10px 0}
-  :is(#greens,#position) img{display:block;width:100%;height:auto;border-radius:4px}
-  :is(#greens,#position) .source,:is(#greens,#position) details{font-size:14px;color:var(--muted)}
-  :is(#greens,#position) summary{cursor:pointer;color:var(--accent)}
+  :is(#greens,#position,#lines){max-width:780px;margin:20px 12px;line-height:1.55;scroll-margin-top:12px}
+  :is(#greens,#position,#lines) h2{margin:0;font-size:20px}
+  :is(#greens,#position,#lines) p{margin:10px 0}
+  :is(#greens,#position,#lines) img{display:block;width:100%;height:auto;border-radius:4px}
+  :is(#greens,#position,#lines) .source,:is(#greens,#position,#lines) details{font-size:14px;color:var(--muted)}
+  :is(#greens,#position,#lines) summary{cursor:pointer;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -40,12 +40,29 @@
   <h1><a href="plants.html">Voynich plants</a></h1>
   <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
 </header>
-<div id="intro"><a href="#position">Compare the front and back of a plant page</a><br><a href="#greens">Compare the greens on folded sheets</a><br><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
+<div id="intro"><a href="#lines">Count the lines on a folded sheet</a><br><a href="#position">Compare the front and back of a plant page</a><br><a href="#greens">Compare the greens on folded sheets</a><br><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
 <div id="filters">
   <label><input type="checkbox" id="pharma" checked> show the pages with jars</label>
   <label><input type="checkbox" id="unknown"> show the unknown ones</label>
 </div>
 <div id="out">Loading…</div>
+<section id="lines">
+  <h2 class="group">The line counts match across the fold</h2>
+  <p>Each row shows one folded sheet. Both halves of the top sheet have a lot of writing. Both halves of the bottom one have less. How often does the writing on one half give you a clue about the other?</p>
+  <a href="data/plant-lines.png"><img src="data/plant-lines.png" width="1200" height="1180" alt="The first sheet has 35 lines on one half and 36 on the other. The next sheet has 24 and 23." loading="lazy"></a>
+  <p class="source"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 17r–v, 24r–v, 18r–v and 23r–v. <a href="data/plant-lines.tsv" download>Download the counts for all 88 pages</a>.</p>
+  <p><b>Try swapping the two right halves.</b> In the book, 35 goes with 36 and 24 goes with 23. Each pair is off by one line. Swap them and 35 goes with 23 and 24 with 36. Now each pair is off by 12.</p>
+  <p>I did that with 22 sheets in the first seven bundles. I kept the fronts and backs together and tried every way to pair the first halves with the second halves in the same bundle. I added up how many lines each pair was off by, whichever half had more.</p>
+  <p><b>The book was off by 123 lines in all.</b> The average was about 177. Of 1,492,992 arrangements, 2,304 tied at 123, including the book. None did better.</p>
+  <p>Some pairs are a terrible match. One half has 13 lines and its partner has 30. In that bundle every second half has at least as many lines as every first half, so swapping partners can’t change the total. That happened in three of the seven bundles.</p>
+  <p>Could this just be different writers fitting more or less on a page? I tried swapping only halves by the <a href="hands.html">same scribe</a>. That left 16 sheets with a choice of partners. The book still tied for the closest match, one of 96 out of 6,912 arrangements. Only three bundles made a difference in that test.</p>
+  <p><a href="https://herculeaf.wordpress.com/2018/02/20/voynich-page-layout/">Koen G</a> counted lines on plant pages. <a href="https://www.voynich.nu/q03/index.html">René Zandbergen</a> lists the pages that belong together. I compared the totals across the fold. A similar number of lines doesn’t mean the two halves <a href="meaning.html#sheets">share more words</a>.</p>
+  <details>
+    <summary>Which lines count?</summary>
+    <p>I used complete sheets with large plants on all four pages and left out the test pages. I counted lines in paragraphs, including short lines at the end. Where the writing continues on the same line after a gap, I counted it once. I left out labels and notes in the margins.</p>
+    <p>The <a href="https://www.voynich.nu/data/ZL3b-n.txt">Zandbergen and Landini transcription</a> and <a href="https://www.voynich.nu/data/IT2a-n.txt">Takeshi Takahashi’s transcription</a> give the same counts in René Zandbergen’s files. They use the same system for marking lines. The counts don’t tell us whether anyone planned the layout.</p>
+  </details>
+</section>
 <section id="position">
   <h2 class="group">The green often sits farther right on the back</h2>
   <p>Each row shows the two sides of one piece of parchment. Start at the blue flower. The green paint is centered on the front. On the back it’s almost four fifths of the way across, right up by the binding. The next pair goes the other way.</p>
@@ -164,7 +181,7 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   }
   $('pharma').onchange = $('unknown').onchange = draw;
   draw();
-  if (["#copies", "#greens", "#position"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+  if (["#copies", "#greens", "#position", "#lines"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
 })();
 </script>
 </body>
