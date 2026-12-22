@@ -25,6 +25,15 @@
   @media (max-width:480px){.sign{width:calc(50% - 5px);box-sizing:border-box}table{font-size:12px}}
   .near{min-width:0;width:100%;box-sizing:border-box;max-width:1000px;margin:24px auto;padding:0 16px;color:var(--muted);font-size:14px;line-height:1.5}.near h2{font-size:17px;color:var(--text)}.near b{color:var(--text)}
   .near-t{border-collapse:collapse;font-size:13px;display:block;overflow-x:auto;max-width:100%}.near-t td,.near-t th{padding:4px 8px;border-bottom:1px solid #353a43;text-align:left}.near-t th{color:var(--text)}.near-t code{color:var(--text)}
+  #drawings{display:flex;flex:none;align-items:start;flex-wrap:wrap;gap:16px;margin:12px 12px 24px;max-width:980px;line-height:1.5;scroll-margin-top:12px}
+  #drawings>div{flex:1 1 340px;min-width:0}
+  #drawings h2{font-size:18px;margin:0 0 6px}
+  #drawings p{margin:0 0 10px}
+  #drawings figure{flex:1 1 350px;min-width:0;margin:0}
+  #drawings img{display:block;border-radius:6px;width:100%;height:auto}
+  #drawings figcaption{margin-top:6px;color:var(--muted);font-size:13px}
+  #drawings summary{cursor:pointer;text-decoration:underline}
+  #drawings details p{margin:8px 0;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -34,6 +43,27 @@
 </header>
 <div id="intro"><b>Some Voynich letters behave alike.</b> These columns group letters by where they appear in words and which letters appear beside them. The colored bar under each letter shows how often it begins a word, sits inside one, ends one, or stands alone. We have not assigned sounds. The counts use 187 working pages of the published Zandbergen-Landini transcription, written in the common EVA alphabet. The pictures show the actual marks traced from the manuscript.</div>
 <div id="finding"></div>
+<article id="drawings">
+  <div>
+    <h2>What happens when a plant gets in the way?</h2>
+    <p>Four tall letters, called gallows, almost never come first when the writing picks up on the other side of a drawing. I counted <b>two exceptions in 614 gaps</b>. Both are on the first line of a paragraph.</p>
+    <p>Look at the second line on f40r. The first word past the stem starts with <b>yk</b>. The very next word starts with <b>k</b>. The scribe only had to wait one letter to write that first <b>k</b>.</p>
+    <p>On 266 lines in the middle of paragraphs, <b>k, t, p</b> or <b>f</b> came first 27 times at the left margin and never just past the drawing. A <b>y</b> followed by a gallows came up there 34 times. The other words inside those lines suggest I’d find about 7.</p>
+    <details>
+      <summary>How I counted the gaps</summary>
+      <p>I used the 187 working pages. Zandbergen and Landini mark 614 breaks with &lt;-&gt; in running text. I counted the first EVA letter to the right. A tall letter joined to a horizontal stroke, as in <b>ckh</b>, starts with <b>c</b> in EVA. I counted those 12 cases separately.</p>
+      <p>Of the 471 gaps outside the first and last lines of paragraphs, I kept lines with one gap and at least two words on each side. For each of those 266 lines, I took the share of other words starting each way, leaving out the first and last words. Adding those shares gives about 21 starts with a gallows and 7 with <b>y</b> followed by a gallows.</p>
+      <p>I also looked for words of the same length after the same letter on other middle lines of the same page. I could match 299 of the 471 gaps that way. The comparison gives about 27 starts with a gallows. I found none.</p>
+      <p>Takahashi's transcription marks 655 gaps and gives the same two exceptions, <a href="https://collections.library.yale.edu/iiif/2/1006129/1530,850,830,340/full/0/default.jpg">f28v, line 7</a> and <a href="https://collections.library.yale.edu/iiif/2/1006152/305,1190,1940,230/full/0/default.jpg">f40r, line 8</a>. These are two readings of the same ink. They can't tell us whether the scribe put in a <b>y</b> or chose a word that already started with one.</p>
+      <p><a href="data/drawing-gaps.tsv" download>Download both counts, gap by gap (TSV)</a>. ZL is Zandbergen and Landini, IT is Takahashi. A 1 means yes. I joined words where the space was uncertain and left out lines marked as poorly aligned.</p>
+      <p>On Voynich Ninja, <a href="https://www.voynich.ninja/thread-2945.html">Marco Ponzi and Emma May Smith</a> looked at which letters follow a drawing. <a href="https://www.voynich.ninja/thread-5309.html">zachary.kaelan</a> compared the middle lines of paragraphs. <a href="https://www.voynich.ninja/thread-6265.html">quimqu</a> asked how much the previous letter matters.</p>
+    </details>
+  </div>
+  <figure>
+    <a href="https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg"><img width="860" height="695" src="https://collections.library.yale.edu/iiif/2/1006152/700,755,860,695/860,/0/default.jpg" alt="Lines of writing split by the green stem on f40r. On the second line a small curved letter comes before the tall k."></a>
+    <figcaption>On the right, line 2 starts <b>ykchey kaiin</b>. Six lines down, <b>kcheo</b> starts right up against the stem. Yale, Beinecke MS 408, f40r.</figcaption>
+  </figure>
+</article>
 <div class="key"><i class="bi"></i>opens a word<i class="bm"></i>inside<i class="bf"></i>ends a word<i class="ba"></i>a word alone</div>
 <div id="out">Loading…</div>
 <script>
