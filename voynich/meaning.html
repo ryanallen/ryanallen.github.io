@@ -42,6 +42,13 @@
   <p>I looked at two things. Do long words tend to sit near other long words? And how many pairs of neighboring words show up more than once?</p>
   <div class="chart" id="c-autocorr"></div>
   <div class="chart" id="c-pairs"></div>
+  <section id="long-words">
+    <h3>Do long words bunch up just because they look alike?</h3>
+    <p>In most languages, long words and short words take turns, like “the river and the mountain.” In the Voynich, long ones come in bunches. Gaskell and Bowern <a href="https://ceur-ws.org/Vol-3313/paper4.pdf">pointed that out in 2022</a>. MarcoP <a href="https://www.voynich.ninja/thread-3962.html">suggested in 2023</a> that it’s part of something bigger: words near each other look alike, so of course their lengths match too.</p>
+    <p>So I took out every pair of neighbors that were the same word or one letter apart, and measured again. Most of the pattern was still there. The Voynich gets 0.137. I tried 117 real texts, and the highest got 0.079. None of the codes or computer fakes got past 0.044. Some people making up nonsense did get as high as the Voynich, but they only wrote about a page each.</p>
+    <p>I don’t know what causes it. It isn’t unclear spaces, because lines without any do it too. It isn’t where the words fall in the line, either. And it isn’t just a few favorite words, because it’s still there without the 100 most common ones.</p>
+    <details><summary>The exact numbers</summary><p>Each score is how closely the lengths of neighboring words match, minus what I get with the words shuffled. I used up to about 12,000 words from each text, to keep it fair. With all 25,662 words I have for the Voynich, it gets 0.10, which is still higher than any of the real texts. It’s strongest between words right next to each other. Two to six words apart, it’s 0.03 to 0.05. Leaving out words two letters apart as well, the Voynich gets 0.122 and the highest real text gets 0.088. The real texts are 105 Bible texts and 12 old books.</p></details>
+  </section>
 
   <h2>3. Do some words stick to one topic?</h2>
   <p>In a cookbook, “oven” shows up in the baking chapter and almost nowhere else. This test, from Marcelo Montemurro and Damián Zanette, checks whether words bunch up on certain pages like that. The nonsense people wrote for the study is too short for this one, so it isn’t in the chart.</p>
@@ -79,7 +86,7 @@
       <li><b>A code can do this too.</b> I ran the same test on real Latin written in <a href="https://doi.org/10.1080/01611194.2025.2566408">a code made to look like the Voynich</a>. It got 19%, and you can still turn it back into Latin. That doesn’t explain everything, though. The code gets 19% even with its words mixed up, so its look-alikes don’t bunch together like the Voynich’s.</li>
       <li><b>People making up nonsense didn’t do this as much.</b> In the samples from the 2022 study, the typical person got 3% and the highest got 15%. Those samples are only about a page long, though. Someone filling a whole book might get tired and copy more.</li>
       <li><b>I can’t see the writers getting lazier.</b> If you’re just filling space, you might repeat yourself more by the bottom of the page. I compared the top and bottom halves of 133 pages and found no clear difference.</li>
-      <li><b>Long words sit near other long words.</b> Timm and Schinner’s program doesn’t do that, and neither does lorem ipsum. An old Latin plant book in verse does. But so do some people making up nonsense, so this only counts against those two ways of making filler.</li>
+      <li><b>Long words sit near other long words.</b> Timm and Schinner’s program doesn’t do that, and neither does lorem ipsum. But some people making up nonsense do, so this only counts against those two ways of making filler. <a href="#long-words">See the test</a>.</li>
       <li><b>Some words stick to certain pages,</b> the way they do when a real book changes subject. But Timm and Schinner’s program does that as well, so this one doesn’t settle it.</li>
       <li><b>It’s a lot of work for nothing.</b> The book has more than 200 pages of parchment, and <a href="hands.html">several people may have written it</a>.</li>
     </ul>
