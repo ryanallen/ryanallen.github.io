@@ -10,6 +10,7 @@
   #mt{max-width:980px;margin:0 auto;padding:8px 16px 40px}
   #mt .lead{color:var(--muted);font-size:15px;margin:10px 0 4px;max-width:780px}#mt .lead b{color:var(--text)}
   #mt h2{font-size:17px;margin:28px 0 6px;color:var(--text)}
+  #mt h3{font:600 15px/1.4 var(--sans);letter-spacing:0;margin:18px 0 4px;color:var(--text)}#mt ul{margin:6px 0;padding-left:20px;max-width:760px}#mt li{color:var(--muted);font-size:14px;line-height:1.5;margin:6px 0}#mt li b{color:var(--text)}
   #mt p{color:var(--muted);font-size:14px;line-height:1.5;max-width:780px}
   #mt .answer{margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font-size:15px;max-width:780px}
   #mt .chart{margin:6px 0 4px;overflow-x:auto}
@@ -61,6 +62,33 @@
   <p>If a word means “star,” it should show up on pages with stars. So for each word, I checked whether its pages have the same things drawn on them. Then I mixed up which drawings went with which pages, 200 times, to see what luck would give. The real book does no better than the mixed-up one.</p>
   <div id="t-pictures"></div>
 
+  <section id="filler">
+    <h2>Could it be filler, like lorem ipsum?</h2>
+    <p>Designers use “lorem ipsum” to fill a page before the real words are ready. It’s chopped-up Latin from Cicero, and nobody is meant to read it. Maybe the Voynich is like that: writing that only had to look like writing. Torsten Timm, who studies the text, <a href="https://languagelog.ldc.upenn.edu/nll/?p=65930">made the same comparison</a> in 2024. Here’s the best case I can make for it, and then the best case against it.</p>
+    <h3>Why it could be filler</h3>
+    <ul>
+      <li><b>The writers seem to copy themselves.</b> Lots of words sit close to a word that’s only one letter different. That happens with 28% of the longer words. In the 12 real books I checked, it’s 1% to 7%. <a href="https://arxiv.org/abs/1407.6639">Timm</a> thinks the writers looked at words they’d just written, changed them a little and wrote them again. He and Andreas Schinner built <a href="https://doi.org/10.1080/01611194.2019.1596999">a program that does this</a>, and it gets 40%.</li>
+      <li><b>The words don’t go with the pictures.</b> Pages with the same things drawn on them don’t share words any more than luck would give.</li>
+      <li><b>Nobody can read it.</b> People have tried for more than 100 years. If there’s nothing to read, that makes sense.</li>
+    </ul>
+    <div class="chart" id="c-copies"></div>
+    <h3>Why it might not be</h3>
+    <ul>
+      <li><b>A code can do this too.</b> I ran the same test on real Latin written in <a href="https://doi.org/10.1080/01611194.2025.2566408">a code made to look like the Voynich</a>. It got 19%, and you can still turn it back into Latin. That doesn’t explain everything, though. The code’s look-alike words are spread evenly, and the Voynich’s bunch together.</li>
+      <li><b>People making up nonsense don’t copy themselves this much.</b> In the samples from the 2022 study, the typical person got 3% and the highest got 15%. Those samples are only about a page long, though. Someone filling a whole book might get tired and copy more.</li>
+      <li><b>The writers don’t get lazier.</b> If you’re just filling space, you might copy more by the bottom of the page. I compared the top and bottom halves of 133 pages and found no difference.</li>
+      <li><b>Some words stick to certain pages,</b> the way they do when a real book changes subject. But Timm and Schinner’s program does that as well, so this one doesn’t settle it.</li>
+      <li><b>It’s a lot of work for nothing.</b> The book has more than 200 pages of parchment, and <a href="hands.html">several people may have written it</a>.</li>
+    </ul>
+    <h3>What I think</h3>
+    <p>Filler is a real possibility. The copying is the strongest clue, and no real book I checked comes close. But a code gets partway there, so I can’t say the Voynich means nothing. If someone turned a few pages into sentences that made sense, using rules that also worked on the rest of the book, that would prove filler wrong.</p>
+    <details><summary>Who said it first, and the exact numbers</summary>
+      <p>In 1978, Mary D’Imperio <a href="https://archive.org/details/DTIC_ADA070618">wrote about a short secret message hidden in a lot of filler</a>. She thought a writer who had to invent that much of it would repeat nearby words with small changes. In 2004, <a href="https://doi.org/10.1080/0161-110491892755">Gordon Rugg</a> showed how someone could make text like this with a table of word parts and a card with holes in it.</p>
+      <p>I took words of four letters or more, up to the first 20,000 in each text. For each one, I checked whether any of the 15 before it was one letter different. The same word again didn’t count. The Voynich got 28.1%. With all its words mixed up, it got 17.9%, so part of this comes from how alike its words are in general. The coded Latin got 18.8%, and 19% mixed up. Real lorem ipsum got 7.3%. The way people type Voynich letters also changes what counts as one letter, so the exact figure could move.</p>
+      <p>For the top and bottom of the page, I left out the first line and used pages with at least 60 words after it. This time I counted every word, and the same word again did count. It was 29.2% in the top half and 28.6% in the bottom half. Luck alone would give a gap that big about 47% of the time. The <a href="https://github.com/danielgaskell/voynich">hand-written nonsense</a> is from Daniel Gaskell and Claire Bowern. I used the 34 samples with at least 100 longer words.</p>
+    </details>
+  </section>
+
   <h2>What this can’t tell you</h2>
   <p>No test can prove a book means nothing. A code can also make real writing look like nonsense. And the people in the study were mostly Yale students, who wrote a page or so each. Someone in the 1400s who filled a whole book might have done it differently.</p>
 </main>
@@ -99,6 +127,7 @@ fetch('data/meaning.json').then(r => r.json()).then(d => {
     strip('c-repeats', d.measures, 'repeated_words', 'How often a word is written twice in a row', v => (100 * v).toFixed(1) + '%');
     strip('c-autocorr', d.long, 'wordlen_autocorr', 'Do long words sit near long words? (further right = more)', v => v.toFixed(3));
     strip('c-pairs', d.long, 'repeated_pairs', 'How often two words show up together again', v => (100 * v).toFixed(1) + '%');
+    strip('c-copies', d.copies, 'near_copies', 'How often a longer word sits near one that is a letter different', v => (100 * v).toFixed(0) + '%');
     strip('c-topics', d.topics, 'bits', 'How much words stick to certain pages (further right = more)', v => v.toFixed(3));
   }
   drawCharts();
