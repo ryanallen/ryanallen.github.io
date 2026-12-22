@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voynich text reader</title>
-<meta name="description" content="A program reads twenty unseen Voynich pages into letters. Compare each scan with the transcription and see where it gets letters wrong.">
+<meta name="description" content="Can a computer read the letters off a photo of the Voynich? See what it gets right and wrong on twenty pages.">
 <link rel="stylesheet" href="style.css?v=56c39c4fa8">
 <style>
   #rd{max-width:960px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);font-size:14px}
@@ -27,15 +27,16 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
 <main id="rd">
-  <p>This program turns a page photograph into a letter-by-letter transcription. It learned from traced lines and was tested on <b>twenty pages it had never seen</b>, spanning Davis's five proposed scribe labels. It finds and cuts out each line itself. Below, compare the scan, the program's text, and the traced letters. <span class="bad">Red</span> marks a wrong letter; <span class="bad">&middot;</span> marks one left out. The letters use EVA, a common way to write the Voynich script in a regular alphabet.</p>
+  <p><b>Can a computer read the letters off a photo?</b> Mostly. This program turns a photo of a page into typed letters. It doesn’t know what they mean. I tested it on twenty pages it had never seen. Pick a page below to see the photo, what the program typed and what’s really there. <span class="bad">Red</span> is a wrong letter, and <span class="bad">&middot;</span> is one it missed.</p>
   <div class="box" id="rd-sum">Loading…</div>
-  <h2>By Davis's scribe labels</h2>
+  <h2>Does it matter who wrote the page?</h2>
+  <p>Lisa Fagin Davis thinks five people wrote the Voynich. This is how well the program does on each one’s pages.</p>
   <div class="wrap" id="rd-hands"></div>
   <h2>A page, line by line</h2>
   <p><select id="rd-page" aria-label="Page"></select> <span id="rd-pcer"></span></p>
   <div id="rd-lines"></div>
-  <h2>Other photographs of the same pages</h2>
-  <p>A 2014 imaging project photographed five of these pages again. The program reads those color photographs about as well as Yale's. Images processed to reveal faint ink give it more trouble.</p>
+  <h2>Does it work on other photos?</h2>
+  <p>Five of these pages were photographed again in 2014. The program does about as well on those color photos. It does worse on the ones that were changed to bring out faded ink.</p>
   <div class="wrap" id="rd-scans"></div>
 </main>
 <script>
@@ -47,19 +48,19 @@
   let d;
   try { d = await (await fetch('data/reader.json')).json(); } catch (e) { $('rd-sum').textContent = 'The reader did not load: ' + e.message; return; }
   const a = d.all;
-  $('rd-sum').innerHTML = `<b>${pct(1 - a.cer_key)} of letters right</b> on whole page scans, across ${a.lines} lines and ${a.letters.toLocaleString()} letters. The error rate is ${pct(a.cer_key)} against traced letters and ${pct(a.cer_zl)} against the published Zandbergen–Landini transcription. Given cleanly cut lines, it gets ${pct(1 - a.cer_strip)} right. Most whole page errors come from finding and cutting the lines.`;
-  $('rd-hands').innerHTML = `<table><thead><tr><th>Davis label</th><th>Pages</th><th>Letters</th><th>Error, whole page</th><th>Against published text</th><th>Error on cut line</th></tr></thead><tbody>${d.hands.map(h => `<tr><td>${esc(h.hand === '@' ? 'mixed' : h.hand)}</td><td>${h.pages}</td><td>${h.letters}</td><td>${pct(h.cer_key)}</td><td>${pct(h.cer_zl)}</td><td>${pct(h.cer_strip)}</td></tr>`).join('')}</tbody></table>`;
+  $('rd-sum').innerHTML = `<b>It gets ${pct(1 - a.cer_key)} of the letters right.</b> That’s on ${a.lines} lines with ${a.letters.toLocaleString()} letters. Most of the mistakes happen when it looks for where each line starts and ends. When I cut out the lines for it, it gets ${pct(1 - a.cer_strip)} right.`;
+  $('rd-hands').innerHTML = `<table><thead><tr><th>Who wrote it</th><th>Pages</th><th>Letters</th><th>Letters right</th><th>Letters right when I cut out the lines</th></tr></thead><tbody>${d.hands.map(h => `<tr><td>${h.hand === '@' ? 'More than one person' : 'Person ' + esc(h.hand)}</td><td>${h.pages}</td><td>${h.letters}</td><td>${pct(1 - h.cer_key)}</td><td>${pct(1 - h.cer_strip)}</td></tr>`).join('')}</tbody></table>`;
   const num = p => { const m = /^f(\d+)([rv])(\d*)$/.exec(p); return m ? [+m[1], m[2], +(m[3] || 0)] : [999, p, 0]; };
   d.pages.sort((x, y) => { const a = num(x.page), b = num(y.page); return a[0] - b[0] || (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0) || a[2] - b[2]; });
-  $('rd-page').innerHTML = d.pages.map((p, i) => `<option value="${i}">${esc(p.page)}, Davis label ${esc(p.hand === '@' ? 'mixed' : p.hand)}, ${p.lines.length} lines, ${pct(p.cer_key)} error</option>`).join('');
+  $('rd-page').innerHTML = d.pages.map((p, i) => `<option value="${i}">Page ${esc(p.page.replace(/^f/, ''))}, ${p.lines.length} lines, ${pct(1 - p.cer_key)} right</option>`).join('');
   const show = i => {
     const p = d.pages[i];
     $('rd-pcer').textContent = `${pct(1 - p.cer_key)} of letters right on this page`;
-    $('rd-lines').innerHTML = p.lines.map(l => `<div class="line"><div class="loc">${esc(l.locus)}</div>${l.crop ? `<img src="${esc(l.crop)}" alt="${esc(l.locus)} in the scan" loading="lazy">` : ''}<div class="t"><div><span class="k">program</span>${l.marked.map(([t, ok]) => ok ? esc(t) : `<span class="bad">${esc(t)}</span>`).join('') || '<i>not found</i>'}</div><div><span class="k">traced</span>${esc(l.key)}</div><div><span class="k">published</span>${esc(l.zl)}</div></div></div>`).join('');
+    $('rd-lines').innerHTML = p.lines.map(l => `<div class="line"><div class="loc">${esc(l.locus)}</div>${l.crop ? `<img src="${esc(l.crop)}" alt="${esc(l.locus)} in the scan" loading="lazy">` : ''}<div class="t"><div><span class="k">typed</span>${l.marked.map(([t, ok]) => ok ? esc(t) : `<span class="bad">${esc(t)}</span>`).join('') || '<i>not found</i>'}</div><div><span class="k">correct</span>${esc(l.key)}</div>${l.zl === l.key ? '' : `<div><span class="k">others say</span>${esc(l.zl)}</div>`}</div></div>`).join('');
   };
   $('rd-page').addEventListener('change', e => show(+e.target.value));
   show(0);
-  $('rd-scans').innerHTML = d.scans.length ? `<table><thead><tr><th>Page</th><th>Photograph</th><th>Error</th><th>Against published text</th><th>Yale's scan</th></tr></thead><tbody>${d.scans.filter(s => s.cer_key).map(s => `<tr><td>${esc(s.page)}</td><td>${esc(s.view)}</td><td>${pct(s.cer_key)}</td><td>${pct(s.cer_zl)}</td><td>${pct(s.cer_yale)}</td></tr>`).join('')}</tbody></table>` : '';
+  $('rd-scans').innerHTML = d.scans.length ? `<table><thead><tr><th>Page</th><th>Photo</th><th>Letters right</th><th>Letters right on Yale’s photo</th></tr></thead><tbody>${d.scans.filter(s => s.cer_key).map(s => `<tr><td>${esc(s.page)}</td><td>${esc(s.view)}</td><td>${pct(1 - s.cer_key)}</td><td>${pct(1 - s.cer_yale)}</td></tr>`).join('')}</tbody></table>` : '';
 })();
 </script>
 </body>

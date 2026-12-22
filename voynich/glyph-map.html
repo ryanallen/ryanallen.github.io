@@ -33,32 +33,32 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
 <main id="gm">
-  <p class="lead">The <b>glyph map</b> ties every traced word and letter of the Voynich manuscript to the exact pixels it covers in Yale's photographs. Most Voynich statistics are counted off a typed transcription. This lets you count, cluster and test on the ink itself. Take it all, or one page at a time.</p>
+  <p class="lead">The <b>glyph map</b> shows exactly where every word and letter is on Yale’s photos of the Voynich, down to the pixel. Most people who study the Voynich count letters from a typed copy. With this you can use the real ink. Download all of it or just one page.</p>
   <a class="all" id="all" href="glyph-map/glyph-map.zip" download>Download everything (zip)</a>
   <p class="small" id="made"></p>
 
-  <p class="lead">The tracing is shared work. Volunteers on the <a href="./">tracing site</a> trace words letter by letter, and I check every tracing, fix what's wrong and trace the rest by hand. <span id="thanks">Thank you to everyone who traces.</span></p>
+  <p class="lead">Volunteers on the <a href="./">tracing site</a> trace the words letter by letter. I check every one, fix what’s wrong and trace the rest. <span id="thanks">Thank you to everyone who traces.</span></p>
 
-  <div class="warn"><b>Most of this is machine work.</b> Only words marked <b>owner-traced</b> or <b>owner-answered</b> have been checked by a person. Many of those were traced by volunteers, then checked and fixed by me. AI or the text reader placed the rest, and no one has checked it yet, so treat it as a draft. Every word and letter has a <code>trust</code> column to filter on. The tracing is still going, and I remake this download as it does.</div>
+  <div class="warn"><b>A computer did most of this, and no one has checked those parts yet.</b> A person has only checked the words marked <b>owner-traced</b> or <b>owner-answered</b>. The <code>trust</code> column tells you which is which, so you can leave out the rest. I update this download as more words get traced.</div>
 
   <h2>How far to trust each letter</h2>
   <div class="wrap"><table class="trust"><thead><tr><th>Trust</th><th class="n">Words</th><th class="n">Letters</th><th>What it means</th></tr></thead><tbody id="trust"></tbody></table></div>
 
   <h2>By page</h2>
-  <p class="small">Click a column to sort. Language is Currier's A or B, the two spelling styles the text splits into. Each zip has that page's words, letters, pixel masks and a README.</p>
+  <p class="small">Click the top of a column to sort. In the 1970s Prescott Currier noticed the book has two kinds of pages, A and B, that use somewhat different words. The Kind column shows which one each page is.</p>
   <div class="wrap"><table id="pages"><thead><tr>
-    <th data-k="page">Page</th><th data-k="section">Section</th><th data-k="language">Language</th><th data-k="hand">Scribe</th>
+    <th data-k="page">Page</th><th data-k="section">Section</th><th data-k="language">Kind</th><th data-k="hand">Who wrote it (Davis)</th>
     <th class="n" data-k="words">Words</th><th class="n" data-k="letters">Letters</th><th class="n" data-k="owner">Checked by a person</th>
     <th class="n" data-k="checked">Looked over by AI</th><th class="n" data-k="auto">Unchecked</th><th class="n" data-k="bytes">Download</th>
   </tr></thead><tbody></tbody></table></div>
 
-  <h2>What's in it</h2>
+  <h2>What’s in it, for programmers</h2>
   <p class="small"><code>words.tsv</code> has one row per word: its ID in the Zandbergen–Landini transliteration (ZL 3b), its reading in EVA (the standard alphabet for typing Voynich letters), trust, word box and the box round its traced ink. <code>letters.tsv</code> has one row per letter, with its box and center. <code>masks/&lt;page&gt;.npz</code> holds every traced pixel, with its word and letter. <code>pages.tsv</code> links each of Yale's images. Coordinates are pixels of Yale's full-size JPEGs. No images are included; fetch them from Yale. The README in each zip gives every field and a short Python example.</p>
   <p class="small">Free to use under CC BY 4.0. Please credit “Ryan Allen, Voynich glyph map, ryanallen.com/voynich”. The transliteration is ZL 3b (CC0), the word boxes come from the Voynichese project (Apache 2.0), and the manuscript is Beinecke MS 408, Yale University. <a href="./">Trace a few letters</a> to help.</p>
 </main>
 <script>
 (function () {
-  var SECTION = {H: "Herbal", A: "Astronomical", C: "Cosmological", Z: "Zodiac", B: "Bathing", P: "Pharmaceutical", S: "Stars", T: "Text only"};
+  var SECTION = {H: "Plants", A: "Sun, moon and stars", C: "Round diagrams", Z: "Zodiac", B: "Bathing", P: "Jars and roots", S: "Paragraphs with stars", T: "Text only"};
   function mb(n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1e3)) + " KB"; }
   function natural(a, b) { return String(a).localeCompare(String(b), undefined, {numeric: true}); }
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
@@ -85,7 +85,7 @@
         tr.appendChild(el("td", p.page));
         tr.appendChild(el("td", SECTION[p.section] || p.section));
         tr.appendChild(el("td", p.language));
-        tr.appendChild(el("td", p.hand && p.hand !== "@" ? "Scribe " + p.hand : ""));
+        tr.appendChild(el("td", p.hand && p.hand !== "@" ? "Person " + p.hand : ""));
         ["words", "letters", "owner", "checked", "auto"].forEach(function (k) { tr.appendChild(el("td", p[k].toLocaleString(), "n")); });
         var td = el("td", null, "n"), a = el("a", "zip, " + mb(p.bytes));
         a.href = "glyph-map/pages/" + encodeURIComponent(p.page) + ".zip"; a.setAttribute("download", "");
