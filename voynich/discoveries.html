@@ -11,10 +11,12 @@
   #nd p,#nd li{max-width:77ch;margin:8px 0}
   #nd h2{font-size:21px;margin-top:34px;padding-top:14px;border-top:1px solid var(--line);scroll-margin-top:12px}
   #nd h3{font-size:18px;margin:0 0 4px;color:var(--text)}
-  #nd article{padding:18px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+  #nd article{display:grid;grid-template-columns:300px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
   #nd .meta{color:var(--muted);font-size:14px}
   #nd .do a{display:inline-block;padding:6px 18px 6px 0;font-weight:600}
+  #nd .pic img{display:block;width:100%;height:auto;border-radius:3px}
   #nd ul{padding-left:20px}
+  @media(max-width:740px){#nd article{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body>
@@ -23,44 +25,80 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
   <main id="nd">
-    <p>These are the things I’ve found in the Voynich research that I haven’t seen anyone else point out. I searched an archive of the Voynich Ninja forum and the web before listing them. That can miss a lot, like a book I haven’t read or a post in another language.</p>
-    <p><b>Did someone get there first?</b> Tell me who, when and where. The link under each finding opens a form on GitHub with the questions filled in. It’s public and needs a free account. If the earlier find checks out, I’ll move the finding to the list at the bottom and credit whoever made it.</p>
+    <p>These are the things I’ve found in the Voynich research that I haven’t seen anyone else point out. Each one says which part is new and links whoever found the rest. I searched an archive of the Voynich Ninja forum and the web before listing them. That can miss a lot, like a book I haven’t read or a post in another language.</p>
+    <p><b>Did someone get there first?</b> Tell me who, when and where. The link under each finding opens a form on GitHub with the questions filled in. It’s public and needs a free account. If an earlier find checks out, I’ll move the finding to the list at the bottom and credit whoever made it.</p>
     <h2>New, as far as I know</h2>
     <article id="veronix">
+      <a class="pic" href="known-languages.html#marix"><img src="data/found-veronix.jpg" width="1300" height="930" alt="Amberg, Provinzialbibliothek, Ms. 77, f. 229r" loading="lazy"></a>
+      <div>
       <h3>A charm word that ends in <i>-ix</i></h3>
-      <p>A book of remedies in Amberg stops bleeding with <i>+ veronix +</i> for a man and <i>+ veronixa +</i> for a woman. It’s the only charm word I’ve found with the same ending as <i>marix</i> and <i>morix</i> on the last page of the Voynich. Koen G found the book. I haven’t seen anyone mention this page.</p>
-      <p class="meta"><a href="https://www.digitale-sammlungen.de/en/view/bsb00119470?page=477">Amberg, Provinzialbibliothek, Ms. 77, f. 229r</a><br>The word is clear. The link to the Voynich is only the ending.<br>Found 22 December 2026.</p>
+      <p>To stop bleeding, a book of remedies in Amberg uses <i>+ veronix +</i> for a man and <i>+ veronixa +</i> for a woman. The last page of the Voynich has <i>marix</i> and <i>morix</i>.</p>
+      <p><b>What’s new:</b> This word. I haven’t found another charm word with the same ending.</p>
+      <p><b>What was known:</b> The book. Koen G <a href="https://www.voynich.ninja/thread-437.html">pointed out a different charm in it</a>, <i>+ max + pax + fax +</i>.</p>
+      <p><b>How sure:</b> The word is clear. Only its ending matches.</p>
+      <p class="meta"><a href="https://www.digitale-sammlungen.de/en/view/bsb00119470?page=477">Amberg, Provinzialbibliothek, Ms. 77, f. 229r</a>. Found 22 December 2026.</p>
       <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20A%20charm%20word%20that%20ends%20in%20-ix&amp;body=Which%20finding%3A%20A%20charm%20word%20that%20ends%20in%20-ix%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23veronix%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <article id="same-book">
-      <h3>The prison charm and the rhyme in one book</h3>
-      <p>The Heidelberg book with the closest match to the Voynich charm also has <i>+ pax + max + nax +</i> for a nosebleed and <i>+ pax wax + fax +</i> for a toothache. People already knew about its prison charm.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0137">Heidelberg, Cod. Pal. germ. 229, ff. 66r and 70r</a><br>The words are clear. They’re on different pages from the prison charm.<br>Found 22 December 2026.</p>
-      <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20prison%20charm%20and%20the%20rhyme%20in%20one%20book&amp;body=Which%20finding%3A%20The%20prison%20charm%20and%20the%20rhyme%20in%20one%20book%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23same-book%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <a class="pic" href="known-languages.html#marix"><img src="data/found-pax.jpg" width="920" height="658" alt="Heidelberg, Cod. Pal. germ. 229, f. 66r" loading="lazy"></a>
+      <div>
+      <h3>Two rhymes in the book with the prison charm</h3>
+      <p>The last page of the Voynich has a prison charm followed by a rhyme, <i>marix morix vix</i>. A Heidelberg book has nearly the same prison charm. It also has rhymes: <i>+ pax + max + nax +</i> for a nosebleed and <i>+ pax wax + fax +</i> for a toothache.</p>
+      <p><b>What’s new:</b> The two rhymes. They show that one person collected both kinds of charm.</p>
+      <p><b>What was known:</b> The prison charm on f. 79v. Tornirisker <a href="https://www.reddit.com/r/voynich/comments/1yqz4vv/the_first_michitonese_line_on_f116v_seems_to_be_a/">posted it on Reddit</a> and oladabas <a href="https://www.voynich.ninja/thread-6437.html">posted it on Voynich Ninja</a>.</p>
+      <p><b>How sure:</b> The words are clear. The rhymes are on different pages from the prison charm.</p>
+      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0137">Heidelberg, Cod. Pal. germ. 229, f. 66r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0145">f. 70r</a>. Found 22 December 2026.</p>
+      <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Two%20rhymes%20in%20the%20book%20with%20the%20prison%20charm&amp;body=Which%20finding%3A%20Two%20rhymes%20in%20the%20book%20with%20the%20prison%20charm%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23same-book%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <article id="arkx">
+      <a class="pic" href="known-languages.html#marix"><img src="data/found-arkx.jpg" width="900" height="644" alt="Heidelberg, Cod. Pal. germ. 264, f. 9r" loading="lazy"></a>
+      <div>
       <h3><i>Arkx olkx molkx</i></h3>
-      <p>A Heidelberg book stops bleeding with three made-up words that share an ending, with a cross after each one, like the Voynich line. Another Heidelberg book and one in Karlsruhe have <i>nox pax mox</i>, <i>pax nax rex</i> and <i>max pax max</i>.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg264/0021">Heidelberg, Cod. Pal. germ. 264, f. 9r, and 267, ff. 13v and 16r. Karlsruhe, Cod. Donaueschingen 787, ff. 102r and 108v</a><br>The words are clear. Rhymes like these were already compared with the Voynich. These pages are the new part.<br>Found 22 December 2026.</p>
+      <p>A Heidelberg book stops bleeding with three made-up words that share an ending, with a cross after each one. The Voynich line works the same way.</p>
+      <p><b>What’s new:</b> These pages. Another Heidelberg book and one in Karlsruhe have <i>nox pax mox</i>, <i>pax nax rex</i> and <i>max pax max</i>.</p>
+      <p><b>What was known:</b> This kind of rhyme. Nick Pelling compared the Voynich line to <a href="https://ciphermysteries.com/2020/02/21/pax-nax-vax-revisited"><i>pax nax vax</i></a> in 2010, and Voynich Portal to <a href="https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/"><i>nox pax mox</i></a> in 2016.</p>
+      <p><b>How sure:</b> The words are clear.</p>
+      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg264/0021">Heidelberg, Cod. Pal. germ. 264, f. 9r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg267">Cod. Pal. germ. 267, ff. 13v and 16r</a>, <a href="https://digital.blb-karlsruhe.de/urn/urn:nbn:de:bsz:31-417836">Karlsruhe, Cod. Donaueschingen 787, ff. 102r and 108v</a>. Found 22 December 2026.</p>
       <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Arkx%20olkx%20molkx&amp;body=Which%20finding%3A%20Arkx%20olkx%20molkx%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23arkx%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <article id="prison">
+      <a class="pic" href="known-languages.html#chains"><img src="data/found-names.jpg" width="850" height="608" alt="Heidelberg, Cod. Pal. germ. 213, f. 134r" loading="lazy"></a>
+      <div>
       <h3>Two more charms against prison</h3>
-      <p>One from about 1420 to 1440 uses two names of God. The other, from 1587, has the prisoner swallow <i>+ hepheson + Tagla + Engetis +</i>. They make the same promise as the Voynich charm under different names.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg213/0277">Heidelberg, Cod. Pal. germ. 213, f. 134r, and 290, f. 61r</a><br>The charms are clear. They aren’t copies of the Voynich one.<br>Found 22 December 2026.</p>
+      <p>One from about 1420 to 1440 says no prison can hold you if you carry two names of God. The other, from 1587, has the prisoner swallow <i>+ hepheson + Tagla + Engetis +</i>.</p>
+      <p><b>What’s new:</b> Both charms. They make the same promise as the Voynich charm with different names.</p>
+      <p><b>What was known:</b> Closer matches to the Voynich words, in five other books. oladabas <a href="https://www.voynich.ninja/thread-6437.html">listed them</a>.</p>
+      <p><b>How sure:</b> The charms are clear. They aren’t copies of the Voynich one.</p>
+      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg213/0277">Heidelberg, Cod. Pal. germ. 213, f. 134r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg290/0127">Cod. Pal. germ. 290, f. 61r</a>. Found 22 December 2026.</p>
       <p class="do"><a href="known-languages.html#chains">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Two%20more%20charms%20against%20prison&amp;body=Which%20finding%3A%20Two%20more%20charms%20against%20prison%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23prison%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <article id="hebrew-letters">
+      <a class="pic" href="known-languages.html#letters"><img src="data/found-letters.jpg" width="1600" height="1145" alt="Munich, Cgm 399, f. 13v" loading="lazy"></a>
+      <div>
       <h3>German hidden in Hebrew letters</h3>
-      <p>The Munich book with the prison charm spells German words in Hebrew letters, left to right. One recipe hides sulfur, saltpeter and powder. A second passage explains a silver ring. The library catalog already mentioned the secret writing. I’m offering readings of it.</p>
-      <p class="meta"><a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=28">Munich, Cgm 399, ff. 13v and 133r</a><br>Most words are clear. It doesn’t show that the Voynich works this way.<br>Found 22 December 2026.</p>
+      <p>A Munich book that also has the prison charm spells some German words in Hebrew letters, left to right. A firework recipe hides sulfur, saltpeter and powder. Another passage explains a silver ring.</p>
+      <p><b>What’s new:</b> The readings. I haven’t found anyone who published what the hidden words say.</p>
+      <p><b>What was known:</b> That the book has secret writing. Karin Schneider’s <a href="https://www.digitale-sammlungen.de/view/bsb00106377?page=165">library catalog</a> mentions it.</p>
+      <p><b>How sure:</b> Most words are clear. This doesn’t show that the Voynich works the same way.</p>
+      <p class="meta"><a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=28">Munich, Cgm 399, f. 13v</a>, <a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=464">f. 133r</a>. Found 22 December 2026.</p>
       <p class="do"><a href="known-languages.html#letters">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20German%20hidden%20in%20Hebrew%20letters&amp;body=Which%20finding%3A%20German%20hidden%20in%20Hebrew%20letters%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23hebrew-letters%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <article id="pen-strokes">
-      <h3>Three c-curves for every i-stroke</h3>
-      <p>Prescott Currier saw in 1976 that most Voynich letters start with a curve or a short upright stroke. I counted them beside Latin and Italian. The Voynich has about three curves for every upright. The other texts have about one.</p>
-      <p class="meta"><a href="strokes.html">The whole manuscript, beside four Latin and Italian texts</a><br>The count is solid. It depends on how you sort the letters.<br>Found 22 December 2026.</p>
-      <p class="do"><a href="strokes.html">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Three%20c-curves%20for%20every%20i-stroke&amp;body=Which%20finding%3A%20Three%20c-curves%20for%20every%20i-stroke%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23pen-strokes%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <a class="pic" href="strokes.html"><img src="data/found-strokes.jpg" width="1300" height="930" alt="The whole manuscript, beside four Latin and Italian texts" loading="lazy"></a>
+      <div>
+      <h3>Three curves for every upright stroke</h3>
+      <p>Most Voynich letters start with either a small curve or a short upright stroke. The Voynich has about three curves for every upright. The Latin and Italian texts I counted have about one.</p>
+      <p><b>What’s new:</b> The count beside other languages.</p>
+      <p><b>What was known:</b> That the letters start with those two strokes. Prescott Currier <a href="https://www.voynich.nu/extra/curr_main.html">said so in 1976</a>, and Brian Cham <a href="https://briancham1994.com/2014/12/17/curve-line-system/">built on it in 2014</a>.</p>
+      <p><b>How sure:</b> The count is solid. It depends on how you sort the letters.</p>
+      <p class="meta"><a href="strokes.html">The whole manuscript, beside four Latin and Italian texts</a>. Found 23 November 2026.</p>
+      <p class="do"><a href="strokes.html">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Three%20curves%20for%20every%20upright%20stroke&amp;body=Which%20finding%3A%20Three%20curves%20for%20every%20upright%20stroke%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23pen-strokes%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
     </article>
     <h2 id="earlier">Someone else found it first</h2>
     <p>I thought these were new until I checked.</p>
