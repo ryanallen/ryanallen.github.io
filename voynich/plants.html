@@ -27,12 +27,12 @@
   #copies{max-width:810px;line-height:1.5}
   #copies .pair{margin:0 12px 10px}
   #copies .pp img{aspect-ratio:1;object-fit:contain}
-  #greens{max-width:780px;margin:20px 12px;line-height:1.55;scroll-margin-top:12px}
-  #greens h2{margin:0;font-size:20px}
-  #greens p{margin:10px 0}
-  #greens img{display:block;width:100%;height:auto;border-radius:4px}
-  #greens .source,#greens details{font-size:14px;color:var(--muted)}
-  #greens summary{cursor:pointer;color:var(--accent)}
+  :is(#greens,#position){max-width:780px;margin:20px 12px;line-height:1.55;scroll-margin-top:12px}
+  :is(#greens,#position) h2{margin:0;font-size:20px}
+  :is(#greens,#position) p{margin:10px 0}
+  :is(#greens,#position) img{display:block;width:100%;height:auto;border-radius:4px}
+  :is(#greens,#position) .source,:is(#greens,#position) details{font-size:14px;color:var(--muted)}
+  :is(#greens,#position) summary{cursor:pointer;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -40,12 +40,28 @@
   <h1><a href="plants.html">Voynich plants</a></h1>
   <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
 </header>
-<div id="intro"><a href="#greens">Compare the greens on folded sheets</a><br><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
+<div id="intro"><a href="#position">Compare the front and back of a plant page</a><br><a href="#greens">Compare the greens on folded sheets</a><br><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
 <div id="filters">
   <label><input type="checkbox" id="pharma" checked> show the pages with jars</label>
   <label><input type="checkbox" id="unknown"> show the unknown ones</label>
 </div>
 <div id="out">Loading…</div>
+<section id="position">
+  <h2 class="group">The green often sits farther right on the back</h2>
+  <p>Each row shows the two sides of one piece of parchment. Start at the blue flower. The green paint is centered on the front. On the back it’s almost four fifths of the way across, right up by the binding. The next pair goes the other way.</p>
+  <a href="data/plant-position.png"><img src="data/plant-position.png" width="1200" height="1898" alt="In the top pair, the center of the green goes from 50% of the way across to 79% on the back. Below, it goes from 63% to 46%." loading="lazy"></a>
+  <p class="source"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 19r, 19v, 18r and 18v. <a href="data/plant-position.tsv" download>Download the measurements and photo links</a>.</p>
+  <p><a href="https://herculeaf.wordpress.com/2018/03/21/voynich-like-layout-in-other-plant-manuscripts/">Koen G</a> showed that the writing usually starts to the left of the plant. <a href="https://www.voynich.ninja/thread-4097-page-2.html#pid45635">MarcoP</a> measured 20 pages and found that the plants tend to sit right of center. I wanted to know if it mattered which side of the parchment I was looking at.</p>
+  <p>I measured where the green paint sits, starting at the left edge each time. On average it was <b>56% of the way across the front and 62% across the back</b>. The right edge is the loose edge on the front. On the back it’s where the book is sewn together.</p>
+  <p>Of 43 pairs, 24 put the green farther right on the back and 6 put it farther left. I called 13 ties because the difference was no more than 5% of the page width. Six of the first seven bundles of folded sheets went the same way on average. The sixth went the other way.</p>
+  <p>The leaves in the top row show how this can leave a wide space for writing. I can’t tell if the artist planned it that way. The dots measure green paint, so a single big leaf can pull the dot well away from the stem.</p>
+  <details>
+    <summary>How I placed the dots</summary>
+    <p>I used the first seven bundles, leaving out the test pages. I found 46 pieces of parchment with plant drawings on both sides. Three had too little green on one side to compare.</p>
+    <p>I scaled each Yale photo to 500 by 700 pixels for the count and estimated the left and right edges of the parchment by eye. I skipped 14 pixels inside each edge and 35 at the top and bottom. On a scale of 0 to 255, I counted pixels with green from 55 to 190 and at least 12 higher than both red and blue. Each side needed more than 500 of those pixels. The dot marks their average distance from the left edge as a share of the page width.</p>
+    <p>Some photos show a stack of pages along the loose edge. Moving my estimate of that edge inward by 10 pixels on every page gave 23 farther right and 8 farther left. Moving it outward by 10 gave 27 and 3. The exact count depends on where you draw the line.</p>
+  </details>
+</section>
 <section id="greens">
   <h2 class="group">The greens match across a folded sheet</h2>
   <p>Look at the two plants in the bottom row. One has leaves like paintbrushes. The other has stripes. Their greens are almost identical. Both plants are on the same sheet of parchment, with another sheet folded inside it.</p>
@@ -148,7 +164,7 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   }
   $('pharma').onchange = $('unknown').onchange = draw;
   draw();
-  if (["#copies", "#greens"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+  if (["#copies", "#greens", "#position"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
 })();
 </script>
 </body>
