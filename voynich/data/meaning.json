@@ -732,6 +732,18 @@
    "charbias_mean": 0.4785,
    "wordlen_autocorr": 0.0633,
    "zipf": 17.8642
+  },
+  {
+   "text": "Lorem ipsum",
+   "kind": "method",
+   "p_madeup": 0.512,
+   "compression": 0.3703,
+   "repeated_words": 0.0151,
+   "repeated_chars": 0.022,
+   "wordbias_mean": 1.159,
+   "charbias_mean": 0.4455,
+   "wordlen_autocorr": -0.0209,
+   "zipf": 14.3409
   }
  ],
  "long": [
@@ -1161,6 +1173,13 @@
    "wordlen_autocorr": 0.0807,
    "repeated_pairs": 0.1842,
    "serial": 0.0083
+  },
+  {
+   "text": "Lorem ipsum",
+   "kind": "method",
+   "wordlen_autocorr": -0.0065,
+   "repeated_pairs": 0.9892,
+   "serial": 0.0103
   }
  ],
  "topics": [
@@ -1303,16 +1322,10 @@
    "bits": 0.0021
   },
   {
-   "text": "Voynich, Currier A (within the hand)",
-   "kind": "voynich",
-   "per_1000": 5.6832,
-   "bits": 0.1278
-  },
-  {
-   "text": "Voynich, Currier B (within the hand)",
-   "kind": "voynich",
-   "per_1000": 6.2927,
-   "bits": 0.2308
+   "text": "Lorem ipsum",
+   "kind": "method",
+   "per_1000": 0.1559,
+   "bits": -0.0037
   }
  ],
  "copies": [

@@ -33,13 +33,13 @@
   <div class="legend" id="legend"></div>
 
   <h2>1. Do the letters and words look made up?</h2>
-  <p>Gaskell and Bowern measured 42 things about each text, like how often a word repeats. They used those to teach a computer to tell real writing from nonsense. Each dot is one text. The further right it is, the more the computer thinks someone made it up. The Voynich is just past the middle.</p>
+  <p>Gaskell and Bowern measured 42 things about each text, like how often a word repeats. They used those to teach a computer to tell real writing from nonsense. Each dot is one text. The further right it is, the more it looks made up to the computer. The Voynich is just past the middle. This is a score, not the real odds that someone made it up.</p>
   <div class="chart" id="c-measures"></div>
   <div class="chart" id="c-compression"></div>
   <div class="chart" id="c-repeats"></div>
 
   <h2>2. Do patterns carry on through the book?</h2>
-  <p>I looked at two things. Do long words tend to sit near other long words? And how often do the same two words show up together again?</p>
+  <p>I looked at two things. Do long words tend to sit near other long words? And how many pairs of neighboring words show up more than once?</p>
   <div class="chart" id="c-autocorr"></div>
   <div class="chart" id="c-pairs"></div>
 
@@ -49,7 +49,7 @@
 
   <section id="sheets">
     <h2>Do the two halves of a sheet share more words?</h2>
-    <p>Fold a sheet of paper in half and you get two leaves. If someone wrote about one subject on each sheet, the two leaves should share more words than leaves from different sheets. I checked 17 sheets with plants on them. They share <b>10.5%</b> of their words. Leaves from different sheets, by the same person and in the same part of the book, share <b>10%</b>. That’s hardly any difference.</p>
+    <p>Fold a sheet of paper in half and you get two leaves. If someone wrote about one subject on each sheet, the two leaves should share more words than leaves from different sheets. I checked 17 sheets with plants on them. They share <b>10.5%</b> of their words. When I pair up leaves every way I can, keeping to the same person and the same part of the book, they share about <b>10%</b>. That’s hardly any difference.</p>
     <p><a href="https://www.voynich.ninja/thread-6219.html">quimqu</a> noticed the two halves also use one letter about equally often. I found that too, but part of it is just the writer’s habit. It gets a lot weaker when I only compare leaves by the same person.</p>
     <p><a href="https://www.voynich.ninja/thread-5131.html">Lisa Fagin Davis and Colin Layfield</a> used a <a href="https://medieval.yale.edu/events/2025-10-10-linguistics-colloquium-on-the-voynich-manuscript">different test</a>. They found that the two halves do go together in the pages with bathing women and the pages with stars, but not in the plant pages.</p>
     <details><summary>The exact numbers</summary>
@@ -59,7 +59,8 @@
   </section>
 
   <h2>4. Do the words go with the pictures?</h2>
-  <p>If a word means “star,” it should show up on pages with stars. So for each word, I checked whether its pages have the same things drawn on them. Then I mixed up which drawings went with which pages, 200 times, to see what luck would give. The real book does no better than the mixed-up one.</p>
+  <p>If a word means “star,” it should show up on pages with stars. So for each word, I checked whether its pages have the same things drawn on them. Then I mixed up which drawings went with which pages, 200 times, to see what luck would give.</p>
+  <p>Across the whole book, words and drawings do go together. None of the 200 mixed-up versions did as well. But that’s probably because each part of the book has its own drawings and its own favorite words. Inside one part, like the plant pages, the real book does no better than the mixed-up one. The table shows that second test.</p>
   <div id="t-pictures"></div>
 
   <section id="filler">
@@ -67,27 +68,43 @@
     <p>Designers use “lorem ipsum” to fill a page before the real words are ready. It’s chopped-up Latin from Cicero, and nobody is meant to read it. Maybe the Voynich is like that: writing that only had to look like writing. Torsten Timm, who studies the text, <a href="https://languagelog.ldc.upenn.edu/nll/?p=65930">made the same comparison</a> in 2024. Here’s the best case I can make for it, and then the best case against it.</p>
     <h3>Why it could be filler</h3>
     <ul>
-      <li><b>The writers seem to copy themselves.</b> Lots of words sit close to a word that’s only one letter different. That happens with 28% of the longer words. In the 12 old books I checked, it’s 1% to 7%. <a href="https://arxiv.org/abs/1407.6639">Timm</a> thinks the writers looked at words they’d just written, changed them a little and wrote them again. He and Andreas Schinner built <a href="https://doi.org/10.1080/01611194.2019.1596999">a program that does this</a>, and it gets 40%.</li>
-      <li><b>The words don’t go with the pictures.</b> Pages with the same things drawn on them don’t share words any more than luck would give.</li>
+      <li><b>The writers may have been copying themselves.</b> Lots of words sit close to a word that’s only one letter different. That happens with 28% of the longer words. In the 12 old books I checked, it’s 1% to 7%. <a href="https://arxiv.org/abs/1407.6639">Timm</a> thinks the writers looked at words they’d just written, changed them a little and wrote them again. He and Andreas Schinner built <a href="https://doi.org/10.1080/01611194.2019.1596999">a program that does this</a>, and it gets 40%.</li>
+      <li><b>The words don’t follow the pictures very closely.</b> Each part of the book has its own favorite words. But inside one part, pages that share a word don’t have more alike drawings than luck would give.</li>
       <li><b>Nobody can read it.</b> People have tried for more than 100 years. If there’s nothing to read, that makes sense.</li>
     </ul>
     <div class="chart" id="c-copies"></div>
     <h3>Why it might not be</h3>
     <ul>
-      <li><b>One real language gets this high.</b> It’s Chinese, spelled in our alphabet. The Gospel of Matthew gets 30%. But so many short Chinese words look alike that mixing them up doesn’t lower the number. Mix up the Voynich and it drops from 28% to 18%, so its look-alikes really do bunch together. I tried 108 more Bible texts, in about 100 languages, and none did both.</li>
-      <li><b>A code can do this too.</b> I ran the same test on real Latin written in <a href="https://doi.org/10.1080/01611194.2025.2566408">a code made to look like the Voynich</a>. It got 19%, and you can still turn it back into Latin. That doesn’t explain everything, though. The code’s look-alike words are spread evenly, and the Voynich’s bunch together.</li>
-      <li><b>People making up nonsense don’t copy themselves this much.</b> In the samples from the 2022 study, the typical person got 3% and the highest got 15%. Those samples are only about a page long, though. Someone filling a whole book might get tired and copy more.</li>
-      <li><b>The writers don’t get lazier.</b> If you’re just filling space, you might copy more by the bottom of the page. I compared the top and bottom halves of 133 pages and found no difference.</li>
+      <li><b>One real language gets this high.</b> It’s Chinese, spelled in our alphabet. The Gospel of Matthew gets 29%. But so many Chinese syllables look alike that mixing them up doesn’t lower the number. Mix up the Voynich and it drops from 28% to 18%, so its look-alikes really do bunch together. I tried 107 more Bible texts, in about 100 languages, and none got past 15%.</li>
+      <li><b>A code can do this too.</b> I ran the same test on real Latin written in <a href="https://doi.org/10.1080/01611194.2025.2566408">a code made to look like the Voynich</a>. It got 19%, and you can still turn it back into Latin. That doesn’t explain everything, though. The code gets 19% even with its words mixed up, so its look-alikes don’t bunch together like the Voynich’s.</li>
+      <li><b>People making up nonsense didn’t do this as much.</b> In the samples from the 2022 study, the typical person got 3% and the highest got 15%. Those samples are only about a page long, though. Someone filling a whole book might get tired and copy more.</li>
+      <li><b>I can’t see the writers getting lazier.</b> If you’re just filling space, you might repeat yourself more by the bottom of the page. I compared the top and bottom halves of 133 pages and found no clear difference.</li>
+      <li><b>Long words sit near other long words.</b> Timm and Schinner’s program doesn’t do that, and neither does lorem ipsum. An old Latin plant book in verse does. But so do some people making up nonsense, so this only counts against those two ways of making filler.</li>
       <li><b>Some words stick to certain pages,</b> the way they do when a real book changes subject. But Timm and Schinner’s program does that as well, so this one doesn’t settle it.</li>
       <li><b>It’s a lot of work for nothing.</b> The book has more than 200 pages of parchment, and <a href="hands.html">several people may have written it</a>.</li>
     </ul>
     <h3>What I think</h3>
-    <p>Filler is a real possibility. The copying is the strongest clue. No real book I checked has this many look-alike words bunched together like this. But a code gets partway there, so I can’t say the Voynich means nothing. If someone turned a few pages into sentences that made sense, using rules that also worked on the rest of the book, that would prove filler wrong.</p>
+    <p>Filler is a real possibility. All those look-alike words are the strongest clue. No real book I checked has this many look-alike words bunched together like this. But a code gets partway there, so I can’t say the Voynich means nothing. If someone worked out rules that turned pages into sentences that made sense, and the rules worked on pages they’d never tried, that would be strong evidence that the whole book isn’t filler.</p>
     <details><summary>Who said it first, and the exact numbers</summary>
       <p>In 1978, Mary D’Imperio <a href="https://archive.org/details/DTIC_ADA070618">wrote about a short secret message hidden in a lot of filler</a>. She thought a writer who had to invent that much of it would repeat nearby words with small changes. In 2004, <a href="https://doi.org/10.1080/0161-110491892755">Gordon Rugg</a> showed how someone could make text like this with a table of word parts and a card with holes in it.</p>
-      <p>I took words of four letters or more, up to the first 20,000 in each text. For each one, I checked whether any of the 15 before it was one letter different. The same word again didn’t count. The Voynich got 28.1%. With all its words mixed up, it got 17.9%, so part of this comes from how alike its words are in general. The coded Latin got 18.8%, and 19% mixed up. Real lorem ipsum got 7.3%. The way people type Voynich letters also changes what counts as one letter, so the exact figure could move.</p>
+      <p>I took words of four letters or more, up to the first 20,000 in each text. I left the shorter words out completely. Then I compared each word with the 15 before it. Adding, dropping or changing one letter counted, but the same word again didn’t. The Voynich got 28.1%. With those same words mixed up, it got 18%, so part of this comes from how alike its words are in general. The coded Latin got 18.8%, and 19% mixed up. Words picked at random from the lorem ipsum passage got 7.3%. Matthew in Chinese got 29.5%, and 33.2% mixed up. The way people type Voynich letters also changes what counts as one letter, so the exact figure could move.</p>
       <p>For the top and bottom of the page, I left out the first line and used pages with at least 60 words after it. This time I counted every word, and the same word again did count. It was 29.2% in the top half and 28.6% in the bottom half. Luck alone would give a gap that big about 47% of the time. The <a href="https://github.com/danielgaskell/voynich">hand-written nonsense</a> is from Daniel Gaskell and Claire Bowern. I used the 34 samples with at least 100 longer words.</p>
     </details>
+  </section>
+
+  <section id="languages">
+    <h2>Does any real language land where the Voynich does?</h2>
+    <p>I ran the same tests on 105 Bible texts, in about 100 languages. The Voynich goes further than all of them on three charts, but plenty of languages match it on the others.</p>
+    <table><thead><tr><th>Test</th><th>The Voynich</th><th>Closest real text</th></tr></thead><tbody>
+      <tr><td>How made up it looks</td><td>0.59</td><td>None. Chinantec, from Mexico, is highest at 0.42</td></tr>
+      <tr><td>Long words near long words</td><td>0.116</td><td>None, but Macer’s old Latin plant book in verse gets 0.100</td></tr>
+      <tr><td>Look-alike words nearby</td><td>28%</td><td>Chinese in our alphabet, at 29%</td></tr>
+      <tr><td>How repetitive it is</td><td>0.382</td><td>Burmese, at 0.383</td></tr>
+      <tr><td>Same word twice in a row</td><td>0.8%</td><td>Galela, from Indonesia, at 0.8%</td></tr>
+      <tr><td>Word pairs that come back</td><td>15%</td><td>Telugu, from India, at 18%</td></tr>
+      <tr><td>Words that stick to certain pages</td><td>0.300</td><td>Barasana, from Colombia, at 0.284</td></tr>
+    </tbody></table>
+    <p>That doesn’t mean the Voynich is in any of these languages. It’s a different one each time, and no single text matches on everything. Bibles also aren’t much like a book of plants and stars, so other kinds of books could land closer.</p>
   </section>
 
   <h2>What this can’t tell you</h2>
@@ -123,11 +140,11 @@ fetch('data/meaning.json').then(r => r.json()).then(d => {
   document.getElementById('answer').innerHTML = esc(d.answer);
   document.getElementById('legend').innerHTML = KINDS.map(k => `<span><i style="background:${COLORS[k]}"></i>${LABEL[k]}</span>`).join('');
   function drawCharts() {
-    strip('c-measures', d.measures, 'p_madeup', 'How likely the computer thinks it was made up (1 = certain)');
+    strip('c-measures', d.measures, 'p_madeup', 'How made up it looks to the computer (further right = more)');
     strip('c-compression', d.measures, 'compression', 'How repetitive it is (further left = more repetitive)');
     strip('c-repeats', d.measures, 'repeated_words', 'How often a word is written twice in a row', v => (100 * v).toFixed(1) + '%');
     strip('c-autocorr', d.long, 'wordlen_autocorr', 'Do long words sit near long words? (further right = more)', v => v.toFixed(3));
-    strip('c-pairs', d.long, 'repeated_pairs', 'How often two words show up together again', v => (100 * v).toFixed(1) + '%');
+    strip('c-pairs', d.long, 'repeated_pairs', 'How many pairs of neighboring words show up more than once', v => (100 * v).toFixed(1) + '%');
     strip('c-copies', d.copies, 'near_copies', 'How often a longer word sits near one that is a letter different', v => (100 * v).toFixed(0) + '%');
     strip('c-topics', d.topics, 'bits', 'How much words stick to certain pages (further right = more)', v => v.toFixed(3));
   }
