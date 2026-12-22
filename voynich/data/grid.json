@@ -1,8 +1,8 @@
 {
  "finding": [
-  "The next Voynich letter is unusually predictable: 2.17 bits of uncertainty, compared with 2.92 to 3.41 in the Latin and Italian texts we tested. A simple letter swap from either language does not explain this.",
-  "Letters fall into groups that behave alike, but the changing endings of related words all fit one row. That is unlike a syllable script such as Linear B.",
-  "The Naibbe cipher comes close to the Voynich's letter predictability (2.08 bits), but misses its repeated words, near matches, and patterns at line and paragraph starts."
+  "The letters follow each other in a very regular way. If you see one letter, you can guess the next about half the time. In Latin or German it\u2019s more like a quarter to a third. So the Voynich isn\u2019t just Latin or German with each letter swapped for a symbol.",
+  "Some letters act alike, so they might be related. It doesn\u2019t look like the kind of writing where each symbol is a syllable, though. In that kind, word endings would use letters from several rows, and here they all come from one.",
+  "A code called Naibbe, published in 2025, makes Latin about as predictable as the Voynich. But it doesn\u2019t repeat words the way the Voynich does or start lines the way the Voynich does."
  ],
  "columns": [
   {

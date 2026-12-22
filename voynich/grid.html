@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voynich letter patterns</title>
-<meta name="description" content="See which Voynich letters behave alike, where they appear in words, and which words share a start.">
+<meta name="description" content="Where each Voynich letter goes in a word, which letters act alike, and what repeats.">
 <link rel="stylesheet" href="style.css?v=56c39c4fa8">
 <style>
   #intro{padding:8px 12px;color:var(--muted);font-size:14px;max-width:900px}#intro b{color:var(--text)}
@@ -41,16 +41,16 @@
   <h1><a href="grid.html">Voynich letter patterns</a></h1>
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
-<div id="intro"><b>Some Voynich letters behave alike.</b> These columns group letters by where they appear in words and which letters appear beside them. The colored bar under each letter shows how often it begins a word, sits inside one, ends one, or stands alone. We have not assigned sounds. The counts use 187 working pages of the published Zandbergen-Landini transcription, written in the common EVA alphabet. The pictures show the actual marks traced from the manuscript.</div>
+<div id="intro"><b>No one knows what sounds the Voynich letters make.</b> But they follow rules. Some almost always start a word and some almost always end one. I sorted them into columns, so the letters in each column act alike. The bar under each letter shows where it goes in a word. The names, like <b>k</b> and <b>ch</b>, are just a way to type the letters. They aren’t sounds.</div>
 <div id="finding"></div>
 <article id="drawings">
   <div>
     <h2>What happens when a plant gets in the way?</h2>
-    <p>Four tall letters, called gallows, almost never come first when the writing picks up on the other side of a drawing. I counted <b>two exceptions in 614 gaps</b>. Both are on the first line of a paragraph.</p>
-    <p>Look at the second line on f40r. The first word past the stem starts with <b>yk</b>. The very next word starts with <b>k</b>. The scribe only had to wait one letter to write that first <b>k</b>.</p>
-    <p>On 266 lines in the middle of paragraphs, <b>k, t, p</b> or <b>f</b> came first 27 times at the left margin and never just past the drawing. A <b>y</b> followed by a gallows came up there 34 times. The other words inside those lines suggest I’d find about 7.</p>
+    <p>Sometimes a drawing cuts a line of writing in two. When the writing picks up on the other side, the first word almost never starts with one of the four tall letters. It happened <b>twice in 614 tries</b>.</p>
+    <p>Look at the second line in the picture, just past the stem. The first word starts with a small letter and then a tall one. The very next word starts with a tall one. So the writer had no trouble with tall letters. They just didn’t put one right after a drawing.</p>
+    <p>If drawings made no difference, I’d expect it about 21 times in the 266 lines I could compare. I found none. Instead, the word often starts with a small letter that looks like a <b>9</b>, and then the tall one. I don’t know why.</p>
     <details>
-      <summary>How I counted the gaps</summary>
+      <summary>How I counted, with the technical details</summary>
       <p>I used the 187 working pages. Zandbergen and Landini mark 614 breaks with &lt;-&gt; in running text. I counted the first EVA letter to the right. A tall letter joined to a horizontal stroke, as in <b>ckh</b>, starts with <b>c</b> in EVA. I counted those 12 cases separately.</p>
       <p>Of the 471 gaps outside the first and last lines of paragraphs, I kept lines with one gap and at least two words on each side. For each of those 266 lines, I took the share of other words starting each way, leaving out the first and last words. Adding those shares gives about 21 starts with a gallows and 7 with <b>y</b> followed by a gallows.</p>
       <p>I also looked for words of the same length after the same letter on other middle lines of the same page. I could match 299 of the 471 gaps that way. The comparison gives about 27 starts with a gallows. I found none.</p>
@@ -64,7 +64,7 @@
     <figcaption>On the right, line 2 starts <b>ykchey kaiin</b>. Six lines down, <b>kcheo</b> starts right up against the stem. Yale, Beinecke MS 408, f40r.</figcaption>
   </figure>
 </article>
-<div class="key"><i class="bi"></i>opens a word<i class="bm"></i>inside<i class="bf"></i>ends a word<i class="ba"></i>a word alone</div>
+<div class="key"><i class="bi"></i>starts a word<i class="bm"></i>in the middle<i class="bf"></i>ends a word<i class="ba"></i>on its own</div>
 <div id="out">Loading…</div>
 <script>
 (async () => {
@@ -84,50 +84,50 @@
       const e = document.createElement('div'); e.className = 'sign';
       const rest = Math.max(0, 1 - s.initial - s.final - s.alone);
       e.innerHTML = `<div class="pics">${s.pictures.map(p => `<img loading="lazy" alt="${esc(s.sign)}" src="${esc(p)}">`).join('')}</div>
-        <b>${esc(s.sign)}</b> · ${s.n.toLocaleString()} times · row ${s.row}
+        <b>${esc(s.sign)}</b> · ${s.n.toLocaleString()} times
         <div class="place"><span class="bi" style="width:${pct(s.initial)}%"></span><span class="bm" style="width:${pct(rest)}%"></span><span class="bf" style="width:${pct(s.final)}%"></span><span class="ba" style="width:${pct(s.alone)}%"></span></div>
-        opens ${pct(s.initial)}% · ends ${pct(s.final)}%<br>most similar neighbors: ${esc(s.nearest)}`;
+        starts a word ${pct(s.initial)}% of the time, ends one ${pct(s.final)}%<br>acts most like ${esc(s.nearest.replace(/:[\d.]+/g, ',').replace(/,$/, ''))}`;
       g.append(e);
     }
   }
-  const h = document.createElement('h2'); h.className = 'col'; h.textContent = 'The columns if joined marks are counted as one sign'; out.append(h);
+  const h = document.createElement('h2'); h.className = 'col'; h.textContent = 'The same columns if letters that touch count as one letter'; out.append(h);
   const p = document.createElement('div'); p.className = 'key'; p.innerHTML = d.currier.map((c, i) => `<b>${i + 1}</b>: ${c.map(esc).join(' ')}`).join(' &nbsp; '); out.append(p);
-  const h2 = document.createElement('h2'); h2.className = 'col'; h2.textContent = 'Words with the same start and different endings'; out.append(h2);
+  const h2 = document.createElement('h2'); h2.className = 'col'; h2.textContent = 'Words that start the same and end differently'; out.append(h2);
   const t = document.createElement('table');
-  t.innerHTML = '<tr><th>Shared start</th><th>Words</th><th>Pages</th><th>Endings (word counts)</th></tr>' +
+  t.innerHTML = '<tr><th>Start</th><th>Words</th><th>Pages</th><th>Endings, and how many times each</th></tr>' +
     d.families.map(f => `<tr><td class="w">${esc(f.stem)}-</td><td>${f.words}</td><td>${f.pages}</td><td class="w">${f.endings.map(esc).join(' ')}</td></tr>`).join('');
   out.append(t);
 })();
 </script>
-<section id="near" class="near"><h2>Passages that come back with small changes</h2><div id="near-body">Loading…</div></section>
+<section id="near" class="near"><h2>The same phrase, written twice with a small change</h2><div id="near-body">Loading…</div></section>
 <script>
 fetch('data/near-repeats.json').then(r => r.json()).then(d => {
   const e = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const s = d.summary;
   const show = a => a.split(' ').map(t => t.includes('/') ? `<mark>${e(t.split('/')[0] === '-' ? '+' + t.split('/')[1] : t.split('/')[1] === '-' ? '−' + t.split('/')[0] : t)}</mark>` : e(t === '.' ? ' ' : t)).join('');
-  document.getElementById('near-body').innerHTML = `<p>Runs of four words that turn up nearly the same on two different pages: ${e(s.pairs)} of them, where the same text with its words shuffled gives about ${e(s.shuffled_mean)} (at most ${e(s.shuffled_max)} in 20 tries). <b>So some passages do recur with small changes.</b> Lined up letter by letter, most changes add or drop a letter (q, i, e, o). Of the ${e(s.substitutions)} letters that swap for another, ${e(s.substitutions_in_grid)} swap within one column or row of the letter grid above, where ${e(s.in_grid_chance)} would by chance (${e(s.in_grid_p)}): the letters a scribe varied are the letters that behave alike, such as n and r, a and o.</p>
+  document.getElementById('near-body').innerHTML = `<p>I found ${e(s.pairs)} places where four words in a row show up again on another page with a small change. When I put all the words in random order, I got about ${Math.round(s.shuffled_mean)}, and never more than ${e(s.shuffled_max)}. So this isn’t luck. The writers were either copying from something or using set phrases, like “once upon a time.”</p><p>Usually a letter was added or left out. When one letter was swapped for another, it was often one that acts the same way in the columns above.</p>
   <table class="near-t"><thead><tr><th>Page</th><th>One copy</th><th>Page</th><th>The other</th><th>Changes</th></tr></thead><tbody>${d.pairs.map(p => `<tr><td>${e(p.locus_a)}</td><td><code>${e(p.words_a.replace(/\./g, ' '))}</code></td><td>${e(p.locus_b)}</td><td><code>${e(p.words_b.replace(/\./g, ' '))}</code></td><td>${e(p.edits)}</td></tr>`).join('')}</tbody></table>`;
 }).catch(e => { document.getElementById('near-body').textContent = 'Did not load: ' + e.message; });
 </script>
-<section id="parts" class="near"><h2>Word parts learned by a machine</h2><div id="parts-body">Loading…</div></section>
+<section id="parts" class="near"><h2>Can a computer find the word endings?</h2><div id="parts-body">Loading…</div></section>
 <script>
 fetch('data/word-parts.json').then(r => r.json()).then(d => {
   const e = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const by = Object.fromEntries(d.rows.map(r => [r.text, r]));
   const m = by['latin-macer'], v = by['voynich'];
-  document.getElementById('parts-body').innerHTML = `<p>We let Morfessor, a program that learns words' stems and endings with no help, split the words, as a check on the word families above. <b>It failed its test first, so it can't check them.</b> On Latin, where the endings are known, only ${Math.round(m.precision * 100)}% of its last pieces are real endings and it finds ${Math.round(m.recall * 100)}% of them; on Italian it finds almost none. Texts this short are too small for it. On the Voynich it splits a family word at its stem in ${Math.round(v.family_agreement * 100)}% of cases, and its cuts fall on Stolfi's layer boundaries ${Math.round(v.stolfi * 100)}% of the time against ${Math.round(v.stolfi_random * 100)}% for a cut put at random: the letters do come in layers, but this learner is not reliable enough to say more.</p>
-  <table class="near-t"><thead><tr><th>Text</th><th>Real endings found</th><th>Its last pieces that are real endings</th><th>Family words split at the stem</th><th>Cuts on Stolfi's layers (random)</th></tr></thead><tbody>${d.rows.map(r => `<tr><td>${e(r.text)}</td><td>${e(r.recall)}</td><td>${e(r.precision)}</td><td>${e(r.family_agreement)}</td><td>${r.stolfi ? e(r.stolfi) + ' (' + e(r.stolfi_random) + ')' : ''}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('parts-body').innerHTML = `<p>English words have parts, like <i>walk</i> and <i>-ing</i>. There’s a program called Morfessor that tries to find parts like that on its own. <b>I tried it, and it isn’t good enough.</b> On Latin, where we know the endings, it only found ${Math.round(m.recall * 100)}% of them. So I don’t trust what it says about the Voynich.</p>
+  <table class="near-t"><thead><tr><th>Text</th><th>Real endings it found</th><th>How often its endings are real</th><th>Splits words where I did</th><th>Splits words where Jorge Stolfi did (and by luck)</th></tr></thead><tbody>${d.rows.map(r => `<tr><td>${e(r.text)}</td><td>${e(r.recall)}</td><td>${e(r.precision)}</td><td>${e(r.family_agreement)}</td><td>${r.stolfi ? e(r.stolfi) + ' (' + e(r.stolfi_random) + ')' : ''}</td></tr>`).join('')}</tbody></table>`;
 }).catch(e => { document.getElementById('parts-body').textContent = 'Did not load: ' + e.message; });
 </script>
-<section id="rare" class="near"><h2>Rare letters and where they fall</h2><div id="rare-body">Loading…</div></section>
+<section id="rare" class="near"><h2>Rare letters</h2><div id="rare-body">Loading…</div></section>
 <script>
 fetch('data/rare-signs.json').then(r => r.json()).then(d => {
   const e = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const g = d.rows.filter(r => r.gathers === 'yes');
   const pct = x => Math.round(Number(x) * 100) + '%';
   const x = d.rows.find(r => r.sign === 'x') || {};
-  document.getElementById('rare-body').innerHTML = `<p>${d.rows.length} rare letters (codes for one-off shapes, and letters seen fewer than 60 times) turn up three times or more on the pages we use. We asked whether each keeps to fewer pages than chance, with its writer's habits allowed for. <b>${g.length} do.</b> The "picnic table" (EVA x) stands on ${e(x.pages)} pages where chance gives ${e(x.pages_chance)}, nine times on the Rosettes foldout, and ${pct(x.in_labels)} of the time in a label (${pct(x.labels_chance)} by chance): a letter of labels and of the foldout. The other is one of the signs in f49v's margin count.</p>
-  <table class="near-t"><thead><tr><th>Letter</th><th>Times</th><th>Pages</th><th>Pages by chance</th><th>In labels</th><th>At a line's start</th><th>Where</th></tr></thead><tbody>${d.rows.map(r => `<tr><td><code>${e(r.sign.replace(/;$/, ''))}</code>${r.gathers ? ' <b>keeps together</b>' : ''}</td><td>${e(r.count)}</td><td>${e(r.pages)}</td><td>${e(r.pages_chance)}</td><td>${pct(r.in_labels)} (${pct(r.labels_chance)})</td><td>${pct(r.line_start)} (${pct(r.line_start_chance)})</td><td>${e(r.where)}</td></tr>`).join('')}</tbody></table>`;
+  document.getElementById('rare-body').innerHTML = `<p>I looked at ${d.rows.length} letters that hardly ever show up, and checked whether each one sticks to a few pages. <b>${g.length} do.</b> One looks like a picnic table. It’s on ${e(x.pages)} pages, when I’d expect about ${Math.round(x.pages_chance)}, and nine of the ${e(x.count)} are on the big fold-out page. The other is one of the letters down the edge of page 49v.</p>
+  <table class="near-t"><thead><tr><th>Letter</th><th>Times</th><th>Pages</th><th>Pages I’d expect</th><th>In a label (expected)</th><th>Starts a line (expected)</th><th>Where</th></tr></thead><tbody>${d.rows.map(r => `<tr><td><code>${e(r.sign.replace(/;$/, ''))}</code>${r.gathers ? ' <b>sticks to a few pages</b>' : ''}</td><td>${e(r.count)}</td><td>${e(r.pages)}</td><td>${e(r.pages_chance)}</td><td>${pct(r.in_labels)} (${pct(r.labels_chance)})</td><td>${pct(r.line_start)} (${pct(r.line_start_chance)})</td><td>${e(r.where)}</td></tr>`).join('')}</tbody></table>`;
 }).catch(e => { document.getElementById('rare-body').textContent = 'Did not load: ' + e.message; });
 </script>
 </body>

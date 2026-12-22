@@ -1,9 +1,9 @@
 {
  "finding": [
-  "The test only asks which texts share its habits: which letters it uses most, how long its words run, which words follow which, and how easy the next letter is to guess. Two texts can share habits and say completely different things.",
-  "The Voynich's own pages sit about 0.8 apart from one another. That's what a real match looks like. Every language sits at 1.9 or more, over twice as far, so none has the Voynich's habits.",
-  "The only texts nearer than the languages are fakes made to look like it: a program built to imitate it, the Voynich's own words shuffled, and a cipher published in 2025 that disguises Latin as Voynich-looking text. They're close because they were built to be. None of them is a reading of the manuscript.",
-  "Rewriting a language in medieval shorthand, without its vowels, or as syllables doesn't bring it into range. Those versions land about where the plain text does, or further away."
+  "I didn\u2019t try to translate anything. I compared habits: which letters each text uses most, how long its words are, which words follow each other, and how easy it is to guess the next letter. Two books can have the same habits and be about completely different things.",
+  "I gave every text a number for how far it is from the Voynich. The Voynich\u2019s own pages are about 0.8 from each other, so that\u2019s what a match should look like. The closest language is 1.9.",
+  "A few texts do come closer than that, but they were all made to look like the Voynich. One is a computer program that imitates it. One is the Voynich\u2019s own words in random order. One is a code from 2025 that makes Latin look like the Voynich.",
+  "I also tried writing each language in medieval shorthand, without its vowels, and in syllables. That didn\u2019t help."
  ],
  "self": {
   "low": 0.49,

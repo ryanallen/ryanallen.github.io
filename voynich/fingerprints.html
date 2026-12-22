@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voynich language comparisons</title>
-<meta name="description" content="Does any language have the Voynich's habits? No. Nothing here is a translation: every language tested sits over twice as far from the Voynich as its own pages sit from each other.">
+<meta name="description" content="Does the Voynich act like Latin, German, Hebrew or any other language I tried? No.">
 <link rel="stylesheet" href="style.css?v=56c39c4fa8">
 <style>
   main{max-width:900px;padding:0 12px 40px}
@@ -52,29 +52,29 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
 <main>
-<p class="lead">Does any language have the Voynich's habits? No.</p>
-<div class="notkey">Nothing on this page cracks the code. No row is a translation, and the closest rows are fakes.</div>
+<p class="lead">Does the Voynich act like any language I tried? No.</p>
+<div class="notkey">This page doesn’t translate anything. The texts closest to the Voynich are fakes made to look like it.</div>
 <div id="finding"></div>
 
 <div class="how">
-  <b>How to read the charts.</b> Each dot is one text. Its distance from the left edge is how different its habits are from the Voynich's. The <b style="color:#276335">green band</b> is where the Voynich lands against its own pages. A language would need a dot in the green band before it's worth trying to read the Voynich in it, and even then it would only be a lead. No language gets there.
-  <div class="ends"><span>← same habits as the Voynich</span><span>different habits →</span></div>
+  <b>How to read the charts.</b> Each dot is one text. The closer it is to the left, the more it acts like the Voynich. The <b style="color:#276335">green band</b> shows how much the Voynich’s own pages differ from each other. If the Voynich were written in one of these languages, its dot should be in the green. None of them gets there.
+  <div class="ends"><span>← more like the Voynich</span><span>less like it →</span></div>
 </div>
 
 <h2 class="sec">Real languages</h2>
-<p class="sub">Eight languages a writer in the Alps around 1400 might have known, each from a real text of the period. The nearest is still more than twice as far as the green band.</p>
-<label class="toggle"><input type="checkbox" id="forms">Also show each text rewritten in medieval shorthand, without vowels, or as syllables</label>
+<p class="sub">Eight languages that someone in or around the Alps could have known in the 1400s. Even the closest one is about twice as far away as the Voynich’s own pages are from each other.</p>
+<label class="toggle"><input type="checkbox" id="forms">Also show each one in medieval shorthand, without its vowels, and written in syllables</label>
 <div class="chart" id="langs">Loading…</div>
 
 <h2 class="sec">Fakes built to look like the Voynich</h2>
-<p class="sub">These are here as a check on the test. Most are made from the Voynich's own letters and words, so of course they land close. None of them means anything, and none is a key.</p>
+<p class="sub">I put these in to make sure the test works. Most of them are made out of the Voynich’s own words, so they should be close, and they are. They don’t mean anything.</p>
 <div class="chart" id="fakes"></div>
 
 <h2 class="sec">Do the pages split into groups?</h2>
-<p class="gmeta">We sorted the pages by their most common letters and word lengths, without telling the test who wrote each page or what it's about. Three groups came out, and they mostly follow the <a href="hands.html">scribes</a>. They don't point to a language.</p>
+<p class="gmeta">I sorted the pages by their most common letters and how long their words are. They fell into three groups, and those mostly match <a href="hands.html">who wrote them</a>. So people wrote a little differently from each other. It doesn’t tell us the language.</p>
 <div id="groups"></div>
 
-<p class="gmeta" style="margin-top:24px">These results use 187 working pages; the test pages are saved for a final check.</p>
+<p class="gmeta" style="margin-top:24px">I used 187 pages and kept the rest aside for a final check.</p>
 </main>
 <script>
 (async () => {
@@ -142,9 +142,9 @@
     const m = document.createElement('div'); m.className = 'gmeta';
     const currier = counts(g.currier, {'-': 'unclassified'}).sort((a, b) => b[1] - a[1]);
     const [main, n] = currier[0];
-    const mix = n === g.pages.length ? `All pages are Currier ${main}` : n / g.pages.length >= 0.75 ? `Mostly Currier ${main} (${n} of ${g.pages.length})` : 'Mixed Currier groups';
+    const mix = n === g.pages.length ? `All of these are the kind called ${main}` : n / g.pages.length >= 0.75 ? `Most of these are the kind called ${main} (${n} of ${g.pages.length})` : 'These are a mix of both kinds';
     const nearest = g.nearest.replace(/([a-z]+(?:-[a-z]+)+) \(([^)]+)\)/g, (_, id, form) => `${(texts[id] || [id])[0]}${forms[form] ? ' (' + forms[form] + ')' : ''}`);
-    m.innerHTML = `<b>${esc(mix)}.</b> Currier A and B are the two writing styles Prescott Currier told apart in the 1970s. <details><summary>Who wrote these pages and what they're about</summary>Currier styles: ${esc(describe(currier))}. Davis's proposed scribes: ${esc(describe(counts(g.hand, {'@': 'mixed'})))}. Subjects: ${esc(describe(counts(g.section, subjects)))}. Nearest languages for this group alone, none as close as the Voynich's pages are to each other:${esc(nearest)}.</details>`; out.append(m);
+    m.innerHTML = `<b>${esc(mix)}.</b> In the 1970s, Prescott Currier noticed that the Voynich has two kinds of pages, A and B, that use somewhat different words. <details><summary>Who wrote these pages and what they're about</summary>Kinds of page: ${esc(describe(currier))}. Who wrote them, by Lisa Fagin Davis’s numbers: ${esc(describe(counts(g.hand, {'@': 'more than one person'})))}. What they’re about: ${esc(describe(counts(g.section, subjects)))}. The closest texts, though none is a match: ${esc(nearest)}.</details>`; out.append(m);
     const p = document.createElement('div'); p.className = 'pages'; out.append(p);
     p.innerHTML = g.pages.map(x => `<div class="pg"><img loading="lazy" alt="${esc(x.page)}" src="${esc(x.iiif)}/${esc(x.region)}/!150,200/0/default.jpg">${esc(x.page)}</div>`).join('');
   }

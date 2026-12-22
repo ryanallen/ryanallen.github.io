@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Made up or meaningful?</title>
-<meta name="description" content="Tests of whether the Voynich text carries meaning, run on the Voynich beside real languages, generated text, and text people made up by hand.">
+<meta name="description" content="Is the Voynich nonsense? I compared it with real languages, computer-made fakes and nonsense people wrote by hand.">
 <link rel="stylesheet" href="style.css?v=56c39c4fa8">
 <style>
   #mt{max-width:980px;margin:0 auto;padding:8px 16px 40px}
@@ -27,46 +27,46 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
 <main id="mt">
-  <p class="lead"><b>Could the Voynich text be made up?</b> People who write nonsense by hand don't write random letters. Gaskell and Bowern (2022) asked 42 volunteers to write made-up text and found it can look a lot like a real language. So the fair test isn't the Voynich against random text. It's the Voynich against text people made up. We ran each test on five kinds of text.</p>
+  <p class="lead"><b>Is the Voynich just nonsense?</b> Nonsense isn’t random when a person writes it. In 2022, Daniel Gaskell and Claire Bowern asked 42 people to make some up, and it looked a lot like a real language. So I compared the Voynich with their nonsense, with real languages and with fakes made by computer.</p>
   <div class="answer" id="answer"></div>
   <div class="legend" id="legend"></div>
 
-  <h2>1. Does it look like made-up text, letter by letter and word by word?</h2>
-  <p>Gaskell and Bowern's 42 measures (repeats, where letters and words fall in a line, how well it compresses, and more), with a classifier trained on their real texts and their made-up samples. Each dot is one text. Further right means more like made-up text.</p>
+  <h2>1. Do the letters and words look made up?</h2>
+  <p>Gaskell and Bowern measured 42 things about each text, like how often a word repeats. They used those to teach a computer to tell real writing from nonsense. Each dot is one text. The further right it is, the more the computer thinks someone made it up. The Voynich is just past the middle.</p>
   <div class="chart" id="c-measures"></div>
   <div class="chart" id="c-compression"></div>
   <div class="chart" id="c-repeats"></div>
 
-  <h2>2. Long-range order</h2>
-  <p>Whether long and short words cluster (word-length autocorrelation over the whole text), and how often a pair of words comes back.</p>
+  <h2>2. Do patterns carry on through the book?</h2>
+  <p>I looked at two things. Do long words tend to sit near other long words? And how often do the same two words show up together again?</p>
   <div class="chart" id="c-autocorr"></div>
   <div class="chart" id="c-pairs"></div>
 
-  <h2>3. Words that keep to their topic</h2>
-  <p>In a real book, some words gather on the pages about one thing. Montemurro and Zanette's measure counts the words that keep to fewer pages than chance would put them on. The made-up samples are too short for this test (Gaskell and Bowern's own limit), so it runs on everything else, cut into pages the length of the Voynich's.</p>
+  <h2>3. Do some words stick to one topic?</h2>
+  <p>In a cookbook, “oven” shows up in the baking chapter and almost nowhere else. This test, from Marcelo Montemurro and Damián Zanette, checks whether words bunch up on certain pages like that. The nonsense people wrote for the study is too short for this one, so it isn’t in the chart.</p>
   <div class="chart" id="c-topics"></div>
 
   <section id="sheets">
     <h2>Do the two halves of a sheet share more words?</h2>
-    <p>Fold a sheet in half and you have two leaves, each with a front and a back. On 17 herbal sheets, the two leaves share <b>10.54%</b> of the distinct words found on either leaf. Pair them at random with leaves by the same scribe in the same bundle of sheets, or quire, and the average is <b>9.97%</b>.</p>
-    <p><a href="https://www.voynich.ninja/thread-6219.html">quimqu</a> noticed that pages on a sheet also resemble each other in how often a word contains the sign transcribed as <i>e</i>. The two leaves differ by 5.4 percentage points on average. Mixing leaves across the book gives a gap of 10.3 points. Keep the scribe and quire the same and it falls to 7.2.</p>
-    <p>So the choice of pages matters. Some of what looks like a shared subject could be a scribe’s habits. <a href="https://www.voynich.ninja/thread-5131.html">Lisa Fagin Davis and Colin Layfield</a> used a <a href="https://medieval.yale.edu/events/2025-10-10-linguistics-colloquium-on-the-voynich-manuscript">different test</a> and found a link between the two halves in the bathing and stars sections. They found no such link in the herbal section.</p>
-    <details><summary>How close were the other pairings?</summary>
-      <p>We used paragraph text from both sides of each leaf on the working pages. Each sheet had to have four herbal pages and at least one other sheet by the same scribe in its quire. We kept the earlier leaves in place and tried every way of pairing them with the later leaves in each group.</p>
-      <p>Of 27,648 arrangements, 1,269 shared at least as much vocabulary and 2,220 came at least as close on <i>e</i>. Those are separate counts. Both comparisons go the same way with a second transcription and when we split words at uncertain spaces. With so few sheets, neither result tells us what the plants were called.</p>
+    <p>Fold a sheet of paper in half and you get two leaves. If someone wrote about one subject on each sheet, the two leaves should share more words than leaves from different sheets. I checked 17 sheets with plants on them. They share <b>10.5%</b> of their words. Leaves from different sheets, by the same person and in the same part of the book, share <b>10%</b>. That’s hardly any difference.</p>
+    <p><a href="https://www.voynich.ninja/thread-6219.html">quimqu</a> noticed the two halves also use one letter about equally often. I found that too, but part of it is just the writer’s habit. It gets a lot weaker when I only compare leaves by the same person.</p>
+    <p><a href="https://www.voynich.ninja/thread-5131.html">Lisa Fagin Davis and Colin Layfield</a> used a <a href="https://medieval.yale.edu/events/2025-10-10-linguistics-colloquium-on-the-voynich-manuscript">different test</a>. They found that the two halves do go together in the pages with bathing women and the pages with stars, but not in the plant pages.</p>
+    <details><summary>The exact numbers</summary>
+      <p>I used the paragraphs on both sides of each leaf. A sheet had to have plants on all four pages and at least one other sheet by the same person in its bundle. Then I tried every way of pairing the leaves, 27,648 in all.</p>
+      <p>The real sheets share 10.54% of their words and the average pairing shares 9.97%. Of all the pairings, 1,269 did as well or better. For the letter typed as <i>e</i>, the two halves differ by 5.4 points, against 7.2 for the average pairing and 10.3 if I mix leaves from the whole book. There, 2,220 pairings did as well. A second typed copy of the Voynich gives the same picture.</p>
     </details>
   </section>
 
-  <h2>4. Words tied to pictures</h2>
-  <p>If a word means something drawn, the pages it appears on should share drawings more than chance. Here, pages' drawings are shuffled within their section 200 times.</p>
+  <h2>4. Do the words go with the pictures?</h2>
+  <p>If a word means “star,” it should show up on pages with stars. So for each word, I checked whether its pages have the same things drawn on them. Then I mixed up which drawings went with which pages, 200 times, to see what luck would give. The real book does no better than the mixed-up one.</p>
   <div id="t-pictures"></div>
 
-  <h2>What this can and can't show</h2>
-  <p>No test can prove a text has no meaning, only fail to find it. And a text can be meaningful and still score like made-up text if its writing system hides its language. The made-up samples are short, and were written by volunteers, most of them Yale students in 2018 and 2019, not by a 1400s scribe. Every number here comes from the development pages; the pages kept for a final test stay closed.</p>
+  <h2>What this can’t tell you</h2>
+  <p>No test can prove a book means nothing. A code can also make real writing look like nonsense. And the people in the study were mostly Yale students, who wrote a page or so each. Someone in the 1400s who filled a whole book might have done it differently.</p>
 </main>
 <script>
 const COLORS = { voynich: '#ab332a', language: '#316389', method: '#a86610', 'made-up': '#70518a', broken: '#616357' };
-const LABEL = { voynich: 'The Voynich', language: 'Real languages', method: 'Made by a method', 'made-up': 'Made up by people', broken: 'The Voynich, meaning broken' };
+const LABEL = { voynich: 'The Voynich', language: 'Real languages', method: 'Fakes and codes', 'made-up': 'Nonsense people wrote', broken: 'The Voynich, words mixed up' };
 const KINDS = ['voynich', 'language', 'method', 'made-up', 'broken'];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function strip(id, rows, key, title, fmt = v => v.toFixed(2)) {
@@ -76,7 +76,7 @@ function strip(id, rows, key, title, fmt = v => v.toFixed(2)) {
   const L = compact ? 24 : 195, R = 27, rowH = compact ? 46 : 26, H = KINDS.length * rowH + 34;
   const vals = rows.map(r => r[key]); let lo = Math.min(...vals), hi = Math.max(...vals);
   if (lo === hi) { lo -= 1; hi += 1; }
-  const pad = (hi - lo) * 0.05; lo -= pad; hi += pad;
+  const pad = (hi - lo) * 0.05; lo = lo >= 0 ? Math.max(0, lo - pad) : lo - pad; hi += pad;
   const x = v => L + (W - L - R) * (v - lo) / (hi - lo);
   let s = `<h3>${esc(title)}</h3><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}">`;
   for (let t = 0; t <= 4; t++) { const v = lo + (hi - lo) * t / 4, X = x(v); s += `<line x1="${X}" x2="${X}" y1="10" y2="${H - 18}" stroke="#d1cdbc"/><text x="${X}" y="${H - 4}" fill="#616357" font-size="11" text-anchor="middle">${fmt(v)}</text>`; }
@@ -94,17 +94,17 @@ fetch('data/meaning.json').then(r => r.json()).then(d => {
   document.getElementById('answer').innerHTML = esc(d.answer);
   document.getElementById('legend').innerHTML = KINDS.map(k => `<span><i style="background:${COLORS[k]}"></i>${LABEL[k]}</span>`).join('');
   function drawCharts() {
-    strip('c-measures', d.measures, 'p_madeup', 'Chance the classifier calls it made up');
-    strip('c-compression', d.measures, 'compression', 'How well it compresses (lower = more repetitive)');
-    strip('c-repeats', d.measures, 'repeated_words', 'Words repeated right after themselves (share)', v => v.toFixed(3));
-    strip('c-autocorr', d.long, 'wordlen_autocorr', 'Word lengths cluster (Moran\'s I over the whole text)', v => v.toFixed(3));
-    strip('c-pairs', d.long, 'repeated_pairs', 'Word pairs that come back (share of pairs)', v => v.toFixed(3));
-    strip('c-topics', d.topics, 'bits', 'Information words carry about their page (bits a word)', v => v.toFixed(3));
+    strip('c-measures', d.measures, 'p_madeup', 'How likely the computer thinks it was made up (1 = certain)');
+    strip('c-compression', d.measures, 'compression', 'How repetitive it is (further left = more repetitive)');
+    strip('c-repeats', d.measures, 'repeated_words', 'How often a word is written twice in a row', v => (100 * v).toFixed(1) + '%');
+    strip('c-autocorr', d.long, 'wordlen_autocorr', 'Do long words sit near long words? (further right = more)', v => v.toFixed(3));
+    strip('c-pairs', d.long, 'repeated_pairs', 'How often two words show up together again', v => (100 * v).toFixed(1) + '%');
+    strip('c-topics', d.topics, 'bits', 'How much words stick to certain pages (further right = more)', v => v.toFixed(3));
   }
   drawCharts();
   window.addEventListener('resize', drawCharts);
-  document.getElementById('t-pictures').innerHTML = '<table><thead><tr><th>Text</th><th>Words tested</th><th>Pages share drawings</th><th>With drawings shuffled</th><th>Chance of this or more</th></tr></thead><tbody>' +
-    d.pictures.map(r => `<tr><td>${esc(r.text)}</td><td>${r.words ?? ''}</td><td>${r.likeness.toFixed(3)}</td><td>${r.null.toFixed(3)}</td><td>${r.p.toFixed(3)}</td></tr>`).join('') + '</tbody></table>';
+  document.getElementById('t-pictures').innerHTML = '<table><thead><tr><th>Text</th><th>Words tested</th><th>How alike the drawings are</th><th>With the drawings mixed up</th><th>How often mixing did as well</th></tr></thead><tbody>' +
+    d.pictures.map(r => `<tr><td>${esc(r.text.replace(' (development pages)', '').replace('shuffled', 'mixed up'))}</td><td>${r.words ?? ''}</td><td>${r.likeness.toFixed(3)}</td><td>${r.null.toFixed(3)}</td><td>${Math.round(100 * r.p)}%</td></tr>`).join('') + '</tbody></table>';
 });
 </script>
 </body>

@@ -45,21 +45,21 @@
   <h1><a href="anchors.html">Voynich labels</a></h1>
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
-<div id="an-intro"><b>Do the words beside the pictures name what they show?</b> So far, repeated words give us no reliable match. Look through the single words written beside stars, zodiac women, jars, roots, and leaves. Each appears with its picture from Yale and a letter-by-letter reading in EVA, the common transcription alphabet. Click a word to find it elsewhere. The badge on each picture tells you how sure we are of what it shows. We’ve saved the pages marked <span class="an-fin">final</span> for a final test. They count in the inventory only.</div>
+<div id="an-intro"><b>Does the word beside a picture say what it is?</b> I can’t tell. If two pictures show the same thing, they should have the same word beside them, and they usually don’t. Look through the single words written beside stars, zodiac women, jars, roots, and leaves. The words are typed with ordinary letters so you can search for them. That isn’t how they sound. Click a word to find it elsewhere. The badge says how sure I am of what the picture shows. I’m saving the pages marked <span class="an-fin">final</span> for one last check, so I don’t use them yet.</div>
 <div id="an-found"></div>
 <div id="nearby" style="margin:4px 12px 10px;max-width:900px;line-height:1.5;scroll-margin-top:12px">
-  <h2 style="font-size:18px;margin:4px 0">Does the text mention the labels nearby?</h2>
-  <p style="margin:4px 0 8px">On <a href="https://collections.library.yale.edu/iiif/2/1006234/545,415,2660,1010/1800,/0/default.jpg">f89v2</a>, <a href="search.html#q=sheol&amp;m=exact">sheol</a> sits below a plant and turns up again in the first line below it. That looks promising until you move the text to the wrong pages. You get about as many matches.</p>
+  <h2 style="font-size:18px;margin:4px 0">Is the word by a picture also in the writing on that page?</h2>
+  <p style="margin:4px 0 8px">On <a href="https://collections.library.yale.edu/iiif/2/1006234/545,415,2660,1010/1800,/0/default.jpg">f89v2</a>, <a href="search.html#q=sheol&amp;m=exact">sheol</a> is written below a plant, and it’s in the first line of writing under it too. That looks like it could be the plant’s name. But when I put the writing on the wrong pages, I got about as many matches.</p>
   <details>
-    <summary style="cursor:pointer;text-decoration:underline">What happened when I moved the text</summary>
-    <p>On ten pharmacy pages, <b>4 of 106</b> plant labels turn up in the writing on their own page. Across all the ways to pair those pages with those sets of labels, the average is <b>3.8</b>. Counting two neighboring words as one gives 5 matches against 4.1.</p>
-    <p>For the bathing pictures I kept the front and back of each leaf together, as <a href="https://www.voynich.ninja/thread-2014.html">Marco Ponzi did on Voynich Ninja</a>. On eight leaves, <b>18 of 60</b> labels turn up on their own leaf. The average across all pairings is <b>16.75</b>. Joining neighboring words gives 20 against 18.</p>
-    <p>I counted each single-word label once, even if it turned up ten times. I used the working pages and kept uncertain spaces closed. I counted exact spellings, including common words. <a href="https://www.voynich.ninja/thread-2013.html">Ponzi also looked for small changes in spelling</a>. A label could still name a plant the paragraph never mentions.</p>
+    <summary style="cursor:pointer;text-decoration:underline">The exact numbers</summary>
+    <p>On ten pages with jars, roots and leaves, 4 of the 106 labels are also in the writing on the same page. With the wrong pages it’s 3.8 on average. If I count two words in a row as one word, it’s 5 against 4.1.</p>
+<p>For the bathing women I counted both sides of a leaf together, like <a href="https://www.voynich.ninja/thread-2014.html">Marco Ponzi did on Voynich Ninja</a>. On eight leaves, 18 of 60 labels are also in the writing. With the wrong leaves it’s 16.75 on average. If I count two words in a row as one word, it’s 20 against 18.</p>
+    <p>I counted each label once and only counted exact spellings. <a href="https://www.voynich.ninja/thread-2013.html">Ponzi also looked for small changes in spelling</a>. A label could still be the name of a plant that the writing never mentions.</p>
   </details>
 </div>
 <div id="an-filters">
-  <label><input type="checkbox" id="an-crops" checked> show each label's own picture</label>
-  <label><input type="checkbox" id="an-final" checked> test pages</label>
+  <label><input type="checkbox" id="an-crops" checked> show a picture of each word</label>
+  <label><input type="checkbox" id="an-final" checked> show the pages I’m saving for the last check</label>
 </div>
 <div id="an-jump"></div>
 <div id="an-out">Loading…</div>
@@ -74,11 +74,11 @@
   try { d = await (await fetch('data/anchors.json')).json(); } catch (e) { $('an-out').textContent = 'The labels did not load: ' + e.message; return; }
   const s = d.summary;
   const secureLabels = d.things.filter(t => t.verdict === 'secure').reduce((n, t) => n + t.labels.length, 0);
-  $('an-found').innerHTML = `<b>What we can identify</b><ul>
-    <li>We can place ${s.placed} of the ${s.labels.toLocaleString('en-US')} labels on a page and connect ${s.matched} to a picture. <b>${secureLabels} labels</b> sit beside pictures marked “secure.” We can recognize a jar without knowing what the word beside it means.</li>
-    <li>On the working pages, the words beside similar pictures match about as often when we shuffle the names.</li>
-    <li>Some words cluster on pages about the same subject, even within one scribe's writing. See the pool and star words below.</li></ul>
-    <details><summary>Counts behind these findings</summary><p>${esc(s.pairs[1] || '')}</p><p>${esc(s.pairs[2] || '')}</p><p>${esc(s.matches)}</p></details>`;
+  $('an-found').innerHTML = `<b>What I know so far</b><ul>
+    <li>There are ${s.labels.toLocaleString('en-US')} labels, and I matched ${s.matched} of them to a picture. For <b>${secureLabels}</b> of those, I’m sure what the picture is. That still doesn’t tell me what the word means.</li>
+    <li>Pictures of the same thing don’t share words any more often than pictures picked at random.</li>
+    <li>Some words do stick to pages about one subject, like the bathing pools or the stars. You can see them further down.</li></ul>
+    <details><summary>The technical details</summary><p>I compared the small plants with the big ones they look like. Of 96 words beside the small plants, 5 are on the page with the big one. With the pages mixed up it’s about 4.6.</p><p>Two pages for the same zodiac sign share about 4% of their words. Pages for different signs share about 2%. There are only two pairs like that, so it could easily be luck. It came out that high 11% of the time when I mixed up the signs.</p><p>I also mixed up which words went with which pictures. The random version shared at least as many words 66% of the time.</p></details>`;
   function draw() {
     const out = $('an-out'); out.replaceChildren();
     const jump = [];
@@ -87,46 +87,47 @@
       jump.push(`<a href="#${id}">${esc(title.replace(/ \(\d+\)$/, ''))}</a>`);
       if (note) { const p = document.createElement('p'); p.className = 'an-note'; p.innerHTML = note; out.append(p); }
     };
-    for (const [k, title] of d.kinds) {
+    for (const [k, t0] of d.kinds) {
+      const title = {"Pharmaceutical specimens": "Loose roots and leaves", "Herbal plants": "Plants"}[t0] || t0;
       const rows = d.things.filter(t => t.kind === k && ($('an-final').checked || t.set !== 'final'));
       if (!rows.length) continue;
-      sec('k-' + k.replace(/\W/g, ''), `${title} (${rows.length})`, k === 'specimen' ? 'Each root or leaf drawn on a pharmacy page, with the label written over or under it.' : '');
+      sec('k-' + k.replace(/\W/g, ''), `${title} (${rows.length})`, k === 'specimen' ? 'These pages show loose roots and leaves next to jars. Each one has a word above or below it.' : '');
       const g = document.createElement('div'); g.className = 'an-grid'; out.append(g);
       for (const t of rows) {
         const many = t.labels.length > 10;
         const labs = t.labels.map(l => `<li>${$('an-crops').checked && l.region && !many ? `<img loading="lazy" alt="label ${esc(l.locus)}" src="${pic(t.iiif, l.region, '!220,60')}">` : ''}${word(l.eva)} <span>${esc(l.locus)}</span></li>`).join('');
         const c = document.createElement('div'); c.className = 'an-card';
         c.innerHTML = `<img loading="lazy" alt="${esc(t.named || t.id)}, ${esc(t.page)}" src="${pic(t.iiif, t.region, '!400,400')}">
-          <b>${esc(t.named || t.id)}</b>${t.verdict ? `<span class="an-v ${esc(t.verdict)}">picture · ${esc(t.verdict)}</span>` : ''}${t.set === 'final' ? '<span class="an-fin">final</span>' : ''}<br>${esc(t.page)} · ${t.labels.length} label${t.labels.length > 1 ? 's' : ''}
+          <b>${esc(t.named || t.id)}</b>${t.verdict ? `<span class="an-v ${esc(t.verdict)}">${esc({secure: "I’m sure", likely: "likely", possible: "maybe"}[t.verdict] || t.verdict)}</span>` : ''}${t.set === 'final' ? '<span class="an-fin">final</span>' : ''}<br>${esc(t.page)} · ${t.labels.length} label${t.labels.length > 1 ? 's' : ''}
           ${many ? `<details><summary>the labels</summary><ul class="an-labs">${labs}</ul></details>` : `<ul class="an-labs">${labs}</ul>`}`;
         g.append(c);
       }
     }
     const tbl = (head, rows) => `<table class="an-tbl"><tr>${head.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map(x => `<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
-    sec('an-pairs', 'Specimens that copy herbal plants', 'Petersen and Knowles found plant parts that copy herbal drawings. Where Zandbergen\'s transliteration ties the fragment to its label, is the label written on the herbal page too?');
-    out.insertAdjacentHTML('beforeend', tbl(['specimen', 'like', 'herbal page', 'its plant', 'label', 'on the herbal page', 'nearest word there'],
+    sec('an-pairs', 'Small plants that match big ones', 'Theodore Petersen and Knowles noticed that some of the small roots and leaves are copies of big plants elsewhere in the book. If the word beside the small one is the plant’s name, it should be on the page with the big one too.');
+    out.insertAdjacentHTML('beforeend', tbl(['small plant', 'how alike', 'page with the big one', 'what plant it may be', 'word beside the small one', 'is it on that page?', 'closest word there'],
       d.pairs.filter(p => $('an-final').checked || p.set !== 'final').map(p => [esc(p.pharma) + (p.set === 'final' ? '<span class="an-fin">final</span>' : ''), esc(p.strength.split(',')[0]), esc(p.herbal), esc(p.plant), word(p.eva), p.on === '0' ? 'no' : esc(p.on), word(p.best)])));
-    sec('an-matches', 'Pictures drawn more than once', 'For each thing drawn two or more times, the word on or beside the most of its drawings, and how often a random set of drawings shares a word as widely (p).');
-    out.insertAdjacentHTML('beforeend', tbl(['thing', 'drawn', 'pages', 'shared word', 'on', 'p'], d.matches.map(m => [esc(m.name), m.drawn, esc(m.pages), m.word ? word(m.word) : '', esc(m.with), esc(m.p)])));
-    sec('an-bax', "Bax's sign values on the plants", "Stephen Bax (2014) proposed sounds for fourteen signs from ten plant and star names. Applied to the first word of each identified plant he did not use (? is a sign he gave no sound):");
-    out.insertAdjacentHTML('beforeend', tbl(['page', 'plant', 'first word', 'read as', 'a name of its plant', 'names of other plants it opens'], d.bax.map(b => [esc(b.page), esc(b.plant), word(b.first_word), esc(b.reading), esc(b.own_matches || 'none'), esc(b.other_matches || 'none')])));
-    sec('an-topics', `Words that cluster by topic (${d.topics.length})`, 'These words appear on pages about the same subject more often than chance predicts, even within one scribe\'s writing. The groups below show which subjects they follow.');
+    sec('an-matches', 'Pictures drawn more than once', 'For anything drawn twice or more, this is the word that shows up beside it most often. The last column says how often random pictures do just as well. 1 means always.');
+    out.insertAdjacentHTML('beforeend', tbl(['picture', 'times drawn', 'pages', 'word they share', 'on how many', 'how often random pictures do as well'], d.matches.map(m => [esc(m.name), m.drawn, esc(m.pages), m.word ? word(m.word) : '', esc(m.with), esc(m.p)])));
+    sec('an-bax', 'Do Stephen Bax’s letter sounds work?', 'In 2014 Stephen Bax suggested what 14 of the letters sound like, based on ten names of plants and stars. I used those sounds to read the first word beside other plants, to see if it gives the plant’s name. A question mark is a letter Bax didn’t give a sound for.');
+    out.insertAdjacentHTML('beforeend', tbl(['page', 'plant', 'first word', 'how it would sound', 'names of this plant it fits', 'names of other plants it fits'], d.bax.map(b => [esc(b.page), esc(b.plant), word(b.first_word), esc(b.reading), esc(b.own_matches || 'none'), esc(b.other_matches || 'none')])));
+    sec('an-topics', `Words that stick to one subject (${d.topics.length})`, 'These words show up mostly on pages with one kind of picture, more than luck explains. It isn’t only because one person wrote those pages.');
     const bySec = {};
     for (const t of d.topics) (bySec[t.keeps_to] ??= []).push(t);
-    const SN = {H: 'Herbal', S: 'Stars', B: 'Biological (the pools)', P: 'Pharmaceutical', T: 'Text', C: 'Cosmological', Z: 'Zodiac', A: 'Astronomical'};
+    const SN = {H: 'Plants', S: 'Paragraphs with stars', B: 'Bathing pools', P: 'Jars, roots and leaves', T: 'Only text', C: 'Round diagrams', Z: 'Zodiac', A: 'Sun, moon and stars'};
     for (const [k, ts] of Object.entries(bySec)) {
-      out.insertAdjacentHTML('beforeend', `<details class="an-more" open><summary>${esc(SN[k] || k)} (${ts.length})</summary>${tbl(['word', 'times', 'pages', 'its sections', 'scribe groups', 'within scribe group', 'also a label'], ts.map(t => [word(t.word), t.count, t.pages, esc(t.sections), esc(t.hands), esc(t.within), t.label ? 'yes' : '']))}</details>`);
+      out.insertAdjacentHTML('beforeend', `<details class="an-more" open><summary>${esc(SN[k] || k)} (${ts.length})</summary>${tbl(['word', 'times', 'pages', 'where it is', 'who wrote it', 'still true for one writer', 'also beside a picture'], ts.map(t => [word(t.word), t.count, t.pages, esc(t.sections), esc(t.hands), esc(t.within), t.label ? 'yes' : '']))}</details>`);
     }
-    sec('an-latin', `Notes and marks (${d.latin.length})`, 'This table includes disputed readings. The <a href="data/english.tsv" download>full list of 43 notes and marks (TSV)</a> also includes six pencil letters and three unread marks. See the <a href="known-languages.html">comparisons with other books</a>.');
-    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'reported reading', 'read here', 'possible meaning', 'proposed language', 'read by'], d.latin.map(n => [esc(n.page), esc(n.where), esc(n.text), esc(n.reading_here), esc(n.page === 'f7r' ? 'Possibly red. The paint obscures the letters.' : n.translation), esc(n.language), esc(n.credit)])));
-    sec('an-colour', 'Notes for the painter', 'On f4r the German word <i>rot</i> means “red.” The stem is bare. On f7r the root is reddish brown, but the paint hides the proposed word. A single letter can fit a color by chance. The notes on f9v and f99v are on test pages.');
+    sec('an-latin', `Notes in ordinary letters (${d.latin.length})`, 'People don’t agree on all of these. The <a href="data/english.tsv" download>full list of 43 notes and marks (TSV)</a> also has six pencil letters and three marks no one can read. <a href="known-languages.html">See the same words in other old books</a>.');
+    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'what others read', 'what I read', 'what it may mean', 'language', 'who read it'], d.latin.map(n => [esc(n.page), esc(n.where), esc(n.text), esc(n.reading_here), esc(n.page === 'f7r' ? 'Possibly red. The paint obscures the letters.' : n.translation), esc(n.language), esc(n.credit)])));
+    sec('an-colour', 'Notes for the painter', 'On page 4r someone wrote <i>rot</i> down a plant stem. It’s German for “red,” but no one ever painted it. The word on 7r is hidden under paint, so I’m less sure. The rest are single letters that fit the color next to them, and that could be luck.');
     out.insertAdjacentHTML('beforeend', '<div id="an-colour-cards" class="an-colour"></div>');
     fetch('data/colour-notes.json').then(r => r.json()).then(c => {
       const el = document.getElementById('an-colour-cards');
       if (!el) return;
       el.innerHTML = c.notes.map(n => `<figure><img loading="lazy" src="${esc(n.crop)}" alt="${esc(n.page)} colour note"><figcaption><b>${esc(n.page)}</b> ${esc(n.where)}<br>Reads: <b>${esc(n.reading_here)}</b> (${esc(n.sure)})<br>Paint: ${n.paint_hex ? `<i style="background:${esc(n.paint_hex)}"></i>` : ''}${esc(n.paint)} · ${esc(n.matches)}</figcaption></figure>`).join('');
     }).catch(() => {});
-    sec('an-runs', 'Runs of single signs', 'A few pages have columns or rings of single signs, the one place the script might list its own signs. Each run below is read from the transcription (EVA); f49v\'s are cut from Yale\'s page.');
+    sec('an-runs', 'Letters in a list', 'A few pages have single letters going down the side or around a circle, not in words. Maybe someone was writing out the alphabet or a key to a code. The ones from page 49v are cut from the page. The rest are typed.');
     out.insertAdjacentHTML('beforeend', '<div id="an-runs-body"></div>');
     fetch('data/sequences.json').then(r => r.json()).then(q => {
       const el = document.getElementById('an-runs-body');
@@ -136,60 +137,59 @@
       const row = (name, note) => `<div class="an-run"><b>${esc(name)}</b> <span class="an-seq">${run(name).map(x => x.crop ? `<img src="${esc(x.crop)}" alt="${esc(x.sign)}" title="${esc(x.locus)}: ${esc(x.sign)}" loading="lazy">` : `<code>${esc(x.sign.replace(/;$/, ''))}</code>`).join(' ')}</span><p class="an-note">${note}</p></div>`;
       const rep = t('f49v', 'signs covered by a 5'), mk = t('f49v', "margin sign is the next");
       const ring = t('f57v ring', 'repeats'), ord = t('f66r column', 'longest');
-      el.innerHTML = row('f49v', `<b>A count, not line markers.</b> The faded numbers 1 to 5 stand beside its first five signs after the gallows (o r y e and a rare sign). That five-sign block, with r swapped for another rare sign, comes back twice more: ${esc(rep.real)} of the 26 signs sit in a repeated five-sign stretch, where shuffles of the same signs give ${esc(rep.chance)}. The signs do not mark the lines beside them: ${esc(mk.real)} matches its line\'s first sign, as ${esc(mk.chance)} would by chance.`) +
-        row('f57v ring', `<b>Eighteen different signs, each once, written four times round the ring.</b> The four copies differ in only two places (${esc(ring.p)}), so the ring lists a fixed set in a fixed order, like an alphabet or a key.`) +
-        row('f66r column', `34 items, 16 different, down the margin. They do not follow the ring\'s order: the longest stretch in f57v\'s order is ${esc(ord.real)} items, as shuffles give ${esc(ord.chance)}.`) +
-        row('f76r', 'Nine single signs between paragraphs. They do not match the first sign of the line after them more than chance.') +
-        row('f75v', 'Six single signs between paragraphs, likewise no match with the lines after them.');
+      el.innerHTML = row('f49v', `<b>The same five letters keep coming back.</b> The first five have the numbers 1 to 5 beside them, though someone may have added those later. The same five come around twice more, with one letter swapped. If this were random, that wouldn’t happen. I also checked whether each letter goes with the line of writing next to it. It doesn’t.`) +
+        row('f57v ring', `<b>It’s 18 letters in a fixed order, written four times around a circle.</b> The four copies are the same except in two places. That looks a lot like an alphabet or a key.`) +
+        row('f66r column', `There are 34 letters down the side, and 16 of them are different. They aren’t in the same order as the circle on 57v.`) +
+        row('f76r', 'Nine single letters between paragraphs. I checked whether each one matches the start of the next line. It doesn’t.') +
+        row('f75v', 'Six single letters between paragraphs. They don’t match the next line either.');
     }).catch(() => {});
-    sec('an-recipes', 'Do the starred paragraphs read like a recipe book?', 'The last section is short paragraphs, each with a star. A recipe book of the period has a fixed shape: entries of a typical length, most opening the same way ("take", "if you want"). Matching shapes needs no reading.');
+    sec('an-recipes', 'Do the starred paragraphs read like a recipe book?', 'The end of the book is short paragraphs with a star beside each one, and many people think they’re recipes. Recipes in the 1400s tend to start the same way, like “take” or “if you want to make.” So you can check without being able to read them.');
     out.insertAdjacentHTML('beforeend', '<div id="an-recipes-body"></div>');
     fetch('data/recipes.json').then(r => r.json()).then(q => {
       const el = document.getElementById('an-recipes-body');
       if (!el) return;
-      const name = {macer: "Macer's herbal (verse)", 'alchemical-herbal': 'the Alchemical Herbal (prose)', ricette: 'the LVII Ricette (Tuscan recipes)'};
+      const name = {macer: 'A Latin poem about plants', 'alchemical-herbal': 'A Latin book about plants', ricette: 'An Italian recipe book'};
       const v = q.books.find(b => b.text.startsWith('voynich')), al = Object.fromEntries(q.align.map(a => [a.book, a]));
-      el.innerHTML = `<table class="an-tbl"><tr><th>Text</th><th>Entries</th><th>Median words</th><th>Commonest opening</th><th>Share opening with it</th><th>Best 20-entry length match</th><th>Chance of as good</th></tr>` +
+      el.innerHTML = `<table class="an-tbl"><tr><th>Book</th><th>Paragraphs</th><th>Usual number of words</th><th>Most common first word</th><th>How many start with it</th><th>How well the lengths line up (1 = perfectly)</th><th>How often random order does as well</th></tr>` +
         q.books.map(b => `<tr><td>${esc(name[b.text] || 'The Voynich, starred paragraphs')}</td><td>${esc(b.entries)}</td><td>${esc(b.median_words)}</td><td><code>${esc(b.top_opening)}</code></td><td>${esc(b.top_opening_share)}</td><td>${al[b.text] ? esc(al[b.text].best_correlation) : ''}</td><td>${al[b.text] ? esc(al[b.text].p) : ''}</td></tr>`).join('') + '</table>' +
-        `<p class="an-note"><b>No.</b> The recipe book opens almost every entry the same way, and the prose herbal two in three. The Voynich's ${esc(v.entries)} starred paragraphs on the development pages open with a different word nearly every time (the commonest, <code>${esc(v.top_opening)}</code>, opens ${esc(v.top_opening_share)} of them). And no run of 20 paragraph lengths follows a run of any book's entries better than the same paragraphs shuffled.</p>`;
+        `<p class="an-note"><b>No.</b> In the Italian recipe book, almost every recipe starts with the same word. In one of the plant books it’s two out of three. I checked ${esc(v.entries)} of the paragraphs in the Voynich, and nearly every one starts with a different word. The lengths don’t line up with the other books either.</p>`;
     }).catch(() => {});
-    sec('an-titles', 'The lines set apart', 'Some paragraphs end on a line the scribe set apart: centred, pushed right, or (on a few pages) a short "title" line. A heading or a name would be a good crib.');
+    sec('an-titles', 'Lines that stand alone', 'Some paragraphs end with a short line in the middle or on the right, a bit like a title. If one of them were the name of the plant on the page, it could help crack the writing.');
     out.insertAdjacentHTML('beforeend', '<div id="an-titles-body"></div>');
     fetch('data/titles.json').then(r => r.json()).then(q => {
       const el = document.getElementById('an-titles-body');
       if (!el) return;
       const s = q.summary, dev = q.lines.filter(l => l.set === 'development');
-      el.innerHTML = `<p class="an-note"><b>They don't read as headings that name the page.</b> Their words turn up elsewhere on their own page ${Math.round(s.own_page * 100)}% of the time, against ${Math.round(s.own_page_chance * 100)}% on another page of the same section, but an ordinary paragraph's last line does that more (${Math.round(s.last_own_page * 100)}% against ${Math.round(s.last_chance * 100)}%), so that is just a page reusing its words. They hold fewer topic words than ordinary last lines (${Math.round(s.topic_share * 100)}% against ${Math.round(s.topic_share_last * 100)}%). The titles proper, on f1r, f8r, f25r and f46v, are mostly words found nowhere else on their page, as names would be, but every plant on those pages is unidentified, so there is no name to test them against. ${s.final_sealed} lines on pages saved for the final test are left out.</p>` +
-        tbl(['line', 'kind', 'words', 'share found elsewhere on its page'], dev.map(l => [esc(l.locus), esc(l.kind), word(l.words.split('.')[0]) + (l.words.includes('.') ? ' <code>' + esc(l.words.split('.').slice(1).join(' ')) + '</code>' : ''), esc(l.own_page)]));
+      el.innerHTML = `<p class="an-note"><b>They don’t look like titles.</b> A title should have words that matter on that page. But these use the same words as any other last line. The four that look most like titles are on pages 1r, 8r, 25r and 46v. Their words mostly aren’t anywhere else on the page, which is what you’d expect from a name. No one knows what plants those are, though, so I can’t check. I left out ${s.final_sealed} lines on pages I’m saving for the last check.</p>` +
+        tbl(['page and line', 'kind', 'words', 'how many are elsewhere on the page'], dev.map(l => [esc(l.locus), esc(l.kind), word(l.words.split('.')[0]) + (l.words.includes('.') ? ' <code>' + esc(l.words.split('.').slice(1).join(' ')) + '</code>' : ''), esc(l.own_page)]));
     }).catch(() => {});
-    sec('an-lost', 'Text known to be there and never read', 'Zandbergen lists the places where the manuscript has writing no transliteration reads: under paint, in the folds of the foldouts, under a stain, eaten by insects. Other copies may show more.');
+    sec('an-lost', 'Writing that’s covered up or gone', 'René Zandbergen made a list of places where there’s writing no one has been able to type out. It’s under paint, in a fold, under a stain or eaten by insects.');
     out.insertAdjacentHTML('beforeend', '<div id="an-lost-body"></div>');
     fetch('data/recovered.json').then(r => r.json()).then(c => {
       const el = document.getElementById('an-lost-body');
       if (!el) return;
       const n = c.rows.length;
-      el.innerHTML = `<p class="an-note"><b>None of the ${n} places can be read further from the copies anyone can get for free.</b> Each was looked at on Yale\'s 2014 image at full size. The copies Zandbergen names as showing more are not online at a size that can be read: the 2004 scans survive as small pictures, the copyflo (a black-and-white printout with the zodiac pages flattened), Friedman\'s photostats and Petersen\'s hand copy are on paper at Yale and the Marshall Library, and the Siloé facsimile is a book for sale. Two places on f116r cannot be recovered from any copy: insects ate the vellum.</p>` +
+      el.innerHTML = `<p class="an-note"><b>I looked at all ${n} places and couldn’t read any more of them.</b> I used Yale’s 2014 photos at full size. Older photos and copies might show more, but I couldn’t find them online at a size you can read. Two spots on page 116r are gone for good, because insects ate the page.</p>` +
         `<div class="an-colour">` + c.rows.filter(r => r.crop).filter((r, i, a) => a.findIndex(x => x.crop === r.crop) === i).map(r => `<figure><img loading="lazy" src="${esc(r.crop)}" alt="${esc(r.locus)} on Yale\'s image"><figcaption><b>${esc(r.page)}</b> ${esc(r.cause)}</figcaption></figure>`).join('') + `</div>` +
-        tbl(['place', 'what ZL has', 'why it is lost', 'may show more', 'status'], c.rows.map(r => [esc(r.locus), r.zl ? `<code>${esc(r.zl)}</code>` : '', esc(r.cause), esc(r.may_show), esc(r.status)]));
+        tbl(['page and line', 'what’s been typed so far', 'why it’s hard to read', 'copies that may show more', 'what I found'], c.rows.map(r => [esc(r.locus), r.zl ? `<code>${esc(r.zl)}</code>` : '', esc(r.cause), esc(r.may_show), esc(r.status)]));
     }).catch(() => {});
-    sec('an-corrections', 'Corrections, and which came first', 'A working cipher or language has rules, so a scribe\'s corrections should follow a pattern; someone making up text has nothing to correct against.');
+    sec('an-corrections', 'Did anyone fix a mistake?', 'If the writing means something, you’d expect someone to make a mistake and fix it now and then. If it’s nonsense, there’s nothing to fix.');
     out.insertAdjacentHTML('beforeend', '<div id="an-corr-body"></div>');
     fetch('data/corrections.json').then(r => r.json()).then(c => {
       const el = document.getElementById('an-corr-body');
       if (!el) return;
-      el.innerHTML = `<p class="an-note"><b>No correction can be seen on Yale\'s images, so there is no pattern to test.</b> We looked at the ${esc(c.eq_words)} words that open with e or qe, noted as perhaps hiding an erased a, o or y, and at the ink spill on f103r: at full size each shows only ordinary strokes, or a stain that cannot be told from the letters under it. That agrees with Anne Nill, who in 1953 had never seen corrections so unobtrusive; a correction scraped from vellum may need the multispectral scans to show. <b>Where text and drawing meet, the drawing came first</b>: the lines stop short of a stem and go on past it, and the colour notes lie under the paint.</p>` +
-        tbl(['page', 'where', 'what went on first', 'what shows it'], c.order.map(o => [esc(o.page), esc(o.where), esc(o.order), esc(o.evidence)]));
+      el.innerHTML = `<p class="an-note"><b>I couldn’t find any.</b> I looked at ${esc(c.eq_words)} words where other people thought a letter might have been rubbed out, and at the ink spill on page 103r. Anne Nill looked too, in 1953, and didn’t see any clear ones. A mistake that was scraped off might only show up in special photos. I did find that <b>the drawings came before the writing</b>. The lines stop at a stem and pick up on the other side.</p>` +
+        tbl(['page', 'where', 'what came first', 'how you can tell'], c.order.map(o => [esc(o.page), esc(o.where), esc(o.order), esc(o.evidence)]));
     }).catch(() => {});
-    sec('an-formula', 'A fixed place for "hot and dry"?', 'A 1400s herbal entry follows a formula: the plant\'s name, then its qualities (hot or cold, dry or moist, and a degree), then its uses. If the Voynich\'s herbal pages did too, one place on each page would hold only a handful of words, and those words would mean hot, cold, dry or moist.');
+    sec('an-formula', 'Do the plant pages say “hot and dry”?', 'In the 1400s, people thought every plant was hot or cold and dry or moist, and books about plants often said which one near the start. If the Voynich does too, there should be one spot on every plant page that only ever has a few different words.');
     out.insertAdjacentHTML('beforeend', '<div id="an-formula-body"></div>');
     fetch('data/formula.json').then(r => r.json()).then(f => {
       const el = document.getElementById('an-formula-body');
       if (!el) return;
       const m = f.period.find(r => r.herbal === 'macer'), a = f.period.find(r => r.herbal === 'alchemical-herbal');
-      const at = f.at_macers_place.map(r => `Currier ${esc(r.currier)}: ${esc(r.distinct)} different words on ${esc(r.pages)} pages`).join('; ');
-      el.innerHTML = `<p class="an-note">Macer\'s herbal poem gives a quality in ${esc(m.with_quality)} of its ${esc(m.entries)} entries, usually in the entry\'s second line, about the third word, from ${esc(m.forms)} word forms. The prose <i>Alchemical Herbal</i> gives one in only ${esc(a.with_quality)} of ${esc(a.entries)}, late in the entry, so the formula belongs to some herbals, not all. <b>The Voynich has no such place.</b> At Macer\'s place (first paragraph, line 2, word 3) the herbal pages have ${at}. Of ${esc(f.places)} places tested (first two paragraphs, first three lines, first four words and the last word), ${f.candidates ? esc(f.candidates) + " are" : "none is"} filled from a closed set more than the lines\' own kind allows.</p>`;
+      el.innerHTML = `<p class="an-note"><b>${f.candidates ? 'Maybe. ' + esc(f.candidates) + ' of the spots fit' : 'I couldn’t find a spot like that'}.</b> I tried ${esc(f.places)} of them. In a Latin poem about plants, ${esc(m.with_quality)} of ${esc(m.entries)} chapters say it, usually around the third word of the second line. In the Voynich that spot has a different word on most pages. Not every old plant book does this, though. Another one only says it for ${esc(a.with_quality)} of its ${esc(a.entries)} plants.</p>`;
     }).catch(() => {});
-    out.insertAdjacentHTML('beforeend', `<details class="an-more"><summary>Labels tied to nothing (${d.unmatched.length})</summary>${tbl(['label', 'page', 'why'], d.unmatched.map(u => [word(u.eva) + ' ' + esc(u.locus), esc(u.page), esc(u.why)]))}</details>`);
+    out.insertAdjacentHTML('beforeend', `<details class="an-more"><summary>Words I couldn’t match to a picture (${d.unmatched.length})</summary>${tbl(['label', 'page', 'why'], d.unmatched.map(u => [word(u.eva) + ' ' + esc(u.locus), esc(u.page), esc(u.why)]))}</details>`);
     $('an-jump').innerHTML = jump.join(' ');
   }
   $('an-crops').onchange = $('an-final').onchange = draw;

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Misread letters</title>
-<meta name="description" content="How often the standard Voynich transcription misreads a letter, and whether each finding still holds when letters are misread.">
+<meta name="description" content="I use a typed copy of the Voynich, and it has some mistakes. Do they change what I found?">
 <link rel="stylesheet" href="style.css?v=56c39c4fa8">
 <style>
   #mr{max-width:960px;margin:0 auto;padding:8px 16px 40px}
@@ -30,42 +30,58 @@
   <nav><a href="./">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="./?credit">Get credited</a></nav>
 </header>
 <main id="mr">
-  <p class="lead"><b>Every finding here still holds when letters are misread.</b> The study reads the standard transcription (Zandbergen and Landini's, called ZL) as the manuscript's letters. ZL is good but not perfect. So we measured how often it misreads a letter, then reran every finding on 50 copies of the text with misreads put in at that rate.</p>
+  <p class="lead"><b>Do typing mistakes change what I found?</b> No. I don’t count letters straight from the old pages. I use a typed copy that René Zandbergen and Gabriel Landini made. It’s good, but it has some mistakes. So I measured how often it gets a letter wrong, made 50 more copies with that many mistakes added, and checked everything again on each one.</p>
 
-  <h2>How often ZL misreads a letter</h2>
-  <p>We compared ZL with the ink on words people checked by hand: words approved on the <a href="./">tracing site</a>, and words Ryan checked because they looked doubtful. The doubtful words were chosen for doubt, so their rate is an upper bound.</p>
+  <h2>How often is a letter wrong?</h2>
+  <p>I compared the typed copy with words people checked against the real page. Some were checked on the <a href="./">tracing site</a>. I picked the others because they looked wrong, so they probably have more mistakes than usual.</p>
   <div class="stats" id="stats"></div>
   <p id="common"></p>
 
-  <h2>Each finding, with misread letters</h2>
-  <p>A finding <span class="mark holds">holds</span> when it stands in at least 95 of every 100 misread copies, and is <span class="mark fragile">fragile</span> otherwise. The last column repeats the test at twice the doubtful words' rate.</p>
+  <h2>What still holds up</h2>
+  <p>If something is still true in at least 95 of every 100 copies with mistakes, I say it <span class="mark holds">holds</span>. If not, it’s <span class="mark fragile">shaky</span>. In the last column I added even more mistakes.</p>
   <table>
-    <thead><tr><th>Page</th><th>Finding</th><th class="hide-phone">On the text as read</th><th>Measured rate</th><th class="hide-phone">Twice the doubtful rate</th></tr></thead>
+    <thead><tr><th>Page</th><th>What I found</th><th>With the usual mistakes</th><th class="hide-phone">With even more mistakes</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
-  <h2>What this does and doesn't show</h2>
-  <p>Misreads change the size of some numbers. The letter-to-letter predictability, for one, drops by about 0.2 bits. None of them changes what a finding says. A result that turns on the exact spelling of a few words is where a misread still matters. Those words go to the front of the tracing queue, and the study will be read again once every word is traced.</p>
+  <h2>When mistakes still matter</h2>
+  <p>Mistakes change some of the numbers a little, but not what they mean. They could still matter when something depends on exactly how one or two words are spelled. Those words get checked first on the tracing site, and I’ll run all of this again when every word has been checked.</p>
 </main>
 <script>
 const pct = x => (100 * x).toFixed(1) + '%';
 const mark = (stands, copies) => stands == null ? '' :
-  `<span class="mark ${stands / copies >= 0.95 ? 'holds' : 'fragile'}">${stands / copies >= 0.95 ? 'holds' : 'fragile'}</span> ${stands} of ${copies}`;
+  `<span class="mark ${stands / copies >= 0.95 ? 'holds' : 'fragile'}">${stands / copies >= 0.95 ? 'holds' : 'shaky'}</span> ${stands} of ${copies}`;
 fetch('data/misreads.json').then(r => r.json()).then(d => {
   const s = d.samples.site, o = d.samples.owner;
   document.getElementById('stats').innerHTML = [
-    [pct(s.sub.rate), `of letters read as another letter (${s.sub.count} of ${s.letters}, approved words)`],
-    [pct(s['zl-only'].rate), `of letters in ZL that the ink doesn't have`],
-    [pct(s['ink-only'].rate), `of words missing a letter in ZL`],
-    [pct(s.breaks.rate), `of words that are really two`],
-    [pct(o.sub.rate), `of letters read as another letter in the ${o.words} doubtful words`],
+    [pct(s.sub.rate), `of letters are typed as the wrong letter (${s.sub.count} of ${s.letters})`],
+    [pct(s['zl-only'].rate), 'of letters were typed but aren’t on the page'],
+    [pct(s['ink-only'].rate), 'of words are missing a letter'],
+    [pct(s.breaks.rate), 'of words are really two words'],
+    [pct(o.sub.rate), `of letters are wrong in the ${o.words} words I picked`],
   ].map(([b, t]) => `<div class="stat"><b>${b}</b>${t}</div>`).join('');
-  document.getElementById('common').textContent = 'The changes seen most: ' +
-    d.common.map(c => `ZL ${c.zl} where the ink has ${c.ink} (${c.count})`).join(', ') + '. Letters are written in EVA, the usual alphabet for this script.';
+  document.getElementById('common').textContent = `The most common mistake is typing an o where the page has an a. It happened ${d.common[0].count} times.`;
+  const SAY = {
+    'next-sign entropy': 'The next letter is easier to guess than in any European language I tested',
+    'word lengths tighter': 'Words are closer to the same length than in any European language I tested',
+    'a word repeated twice': 'The same word is written twice in a row more often than luck explains',
+    'neighbouring words one sign': 'Words that sit next to each other often differ by one letter, more than luck explains',
+    'lines open on': 'Lines tend to start with certain letters',
+    'lines close on': 'Lines tend to end with certain letters',
+    'paragraphs open on': 'Paragraphs start with a tall letter more often than other lines do',
+    'no language comes nearest': 'No real language is the closest match. Imitations and a code are closer',
+    'the Naibbe cipher sits': 'A code called Naibbe is closer to the Voynich than any plain language',
+    'pharmacy labels do not stand': 'The word beside a small plant isn’t on the page with the big drawing of the same plant',
+    'pharmacy labels at page level': 'The same is true when I check every word on the page with the small plant',
+    'pharmacy labels, fragment': 'It’s still true when I allow one letter to be different',
+    'zodiac pages of one sign': 'Two pages for the same zodiac sign don’t share more words than other pages do',
+    'f78v and f81r': 'Pages 78v and 81r share a lot of words, so they were probably side by side once',
+    'no proposed solution': 'No solution anyone has proposed passes every test',
+  };
+  const say = f => (Object.entries(SAY).find(([k]) => f.startsWith(k)) || [0, f])[1];
   document.getElementById('rows').innerHTML = d.findings.map(f => `<tr>
     <td>${f.page ? `<a href="${f.page}">${f.title}</a>` : f.title}</td>
-    <td>${/^f\d/.test(f.finding) ? f.finding : f.finding[0].toUpperCase() + f.finding.slice(1)}</td>
-    <td class="hide-phone">${f.measure}: ${f.clean}</td>
+    <td>${say(f.finding)}</td>
     <td>${mark(f.stands, f.copies)}</td>
     <td class="hide-phone">${mark(f.strong_stands, f.copies)}</td></tr>`).join('');
 });
