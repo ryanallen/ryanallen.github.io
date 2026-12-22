@@ -27,6 +27,12 @@
   #copies{max-width:810px;line-height:1.5}
   #copies .pair{margin:0 12px 10px}
   #copies .pp img{aspect-ratio:1;object-fit:contain}
+  #greens{max-width:780px;margin:20px 12px;line-height:1.55;scroll-margin-top:12px}
+  #greens h2{margin:0;font-size:20px}
+  #greens p{margin:10px 0}
+  #greens img{display:block;width:100%;height:auto;border-radius:4px}
+  #greens .source,#greens details{font-size:14px;color:var(--muted)}
+  #greens summary{cursor:pointer;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -34,12 +40,29 @@
   <h1><a href="plants.html">Voynich plants</a></h1>
   <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
 </header>
-<div id="intro"><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
+<div id="intro"><a href="#greens">Compare the greens on folded sheets</a><br><b>What plants are these?</b> Most of them don’t look like anything real. A few do. Each card has the drawing, what plant it might be, why, and who said so. <b>Secure</b> means it also looks like the same plant in another book from the 1400s. <b>Likely</b> means one plant fits better than the rest. <b>Possible</b> means only one or two things fit. The pages with jars show loose roots and leaves. Turn on “unknown” to see more suggestions from <a href="https://www.voynich.ninja/thread-3617.html">Koen G’s shortlist</a>, including teasel for the plant on the right of f43v.</div>
 <div id="filters">
   <label><input type="checkbox" id="pharma" checked> show the pages with jars</label>
   <label><input type="checkbox" id="unknown"> show the unknown ones</label>
 </div>
 <div id="out">Loading…</div>
+<section id="greens">
+  <h2 class="group">The greens match across a folded sheet</h2>
+  <p>Look at the two plants in the bottom row. One has leaves like paintbrushes. The other has stripes. Their greens are almost identical. Both plants are on the same sheet of parchment, with another sheet folded inside it.</p>
+  <a href="data/plant-greens.png"><img src="data/plant-greens.png" width="1200" height="925" alt="Two plants on one sheet have blue-green leaves. Two on another sheet have olive-green leaves. Each photo has its own color sample." loading="lazy"></a>
+  <p class="source"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 17v, 24v, 19v and 22v. <a href="data/plant-greens.tsv" download>Download the measurements and photo links for all 76 pages</a>.</p>
+  <p><a href="https://www.voynich.ninja/thread-506-page-3.html#pid2855">Anton</a> and <a href="https://www.voynich.ninja/thread-3106-page-2.html#pid42586">Searcher</a> spotted similar greens on the same sheet. <a href="https://www.voynich.ninja/thread-3106.html">Koen G</a> measured plant colors to compare the scribes. Some forum posts need a free account to read.</p>
+  <p><b>How often would the wrong halves match?</b> I measured the green on the front and back of each half. Then I paired each first half with every possible second half in the same bundle of folded sheets. I kept the front and back together.</p>
+  <p>Of 31,104 arrangements, just 39 matched the greens at least as closely as the book itself. That includes the real arrangement. The pattern still showed up when I only swapped halves with writing by the same scribe.</p>
+  <p><b>Did the painter work on one side at a time?</b> Open a sheet flat and you have two pages on each side. On just 9 of 19 sheets, the greens matched better when I compared the pages on the same side. I can’t tell from this when the painter worked or whether the sheets were already sewn together.</p>
+  <details>
+    <summary>How I measured the colors</summary>
+    <p>I used the first seven bundles and left out the pages saved for a final test. I needed four pages with enough green on each sheet. That left 19 sheets. Five bundles had three sheets each and two had two each. Pairing the halves every possible way gives six choices per group of three and two per group of two. That’s 6 × 6 × 6 × 6 × 6 × 2 × 2, or 31,104.</p>
+    <p>I scaled each Yale photo to 720 pixels high and skipped 40 pixels at the top and bottom and 56 on each side. On a scale of 0 to 255, I counted pixels with green from 55 to 190 and at least 12 above both red and blue. I needed 600 such pixels per page. I took the median of each of the three colors separately.</p>
+    <p>For each pairing, I compared both pages on one half with both on the other. I averaged the four distances between their red, green and blue values, then averaged over sheets. Smaller means closer. The book scored 17.85 against an average of 21.21. Limiting swaps to the <a href="hands.html">same scribe</a> left 14 sheets. Just 14 of 576 arrangements did as well as the book, including the book itself.</p>
+    <p>The light parts of the photos also resemble each other on the same sheet. I adjusted each photo so the light areas had the same color and ran the comparison again. This time 136 of 31,104 arrangements did as well. The photos alone can’t tell us how much of the match comes from the paint, the parchment or the lighting.</p>
+  </details>
+</section>
 <div id="copies">
   <h2 class="group">Was one drawing copied from another?</h2>
   <p class="pairs-note">Look at the root. In both drawings it’s a broad oval with rootlets hanging from the rim and separate shoots growing out of the top. They’re even drawn from the same angle. <a href="https://www.voynich.ninja/thread-4067-page-20.html">Jorge Stolfi</a> says that’s the kind of thing to look for before you call something a copy. The flowers are different, though, and I still don’t know what plant it is.</p>
@@ -124,7 +147,7 @@ fetch('data/plant-pairs.json').then(r => r.json()).then(d => {
   }
   $('pharma').onchange = $('unknown').onchange = draw;
   draw();
-  if (location.hash === "#copies") $("copies").scrollIntoView();
+  if (["#copies", "#greens"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
 })();
 </script>
 </body>
