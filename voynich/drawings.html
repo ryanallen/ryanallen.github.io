@@ -75,6 +75,111 @@
 (async () => {
   'use strict';
   const $ = id => document.getElementById(id);
+  const WHY = {
+    "f70v2.a": "Two fish joined by a line. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f70v1.a": "A ram or goat with horns, eating from a bush. This is the darker of the two. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f71r.a": "The lighter of the two rams. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f71v.a": "The lighter of the two bulls. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f72r1.a": "The darker of the two bulls. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f72r2.a": "Two people together, between Taurus and Cancer. That’s where Gemini goes.",
+    "f72r3.a": "Two animals with claws, between Gemini and Leo. That’s where Cancer goes.",
+    "f72v3.a": "It has paws and a long tail, and it’s between Cancer and Virgo. That’s where Leo goes.",
+    "f72v2.a": "The month is written on the page, and it’s between Leo and Libra. Roger Wieck says the dress is from about 1420 to 1430. It could be holding a flower, or a star like the figures around it.",
+    "f72v1.a": "A pair of scales. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f73r.a": "It’s drawn as a lizard instead of a scorpion. A French almanac printed in Paris in 1499 does that too. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f73v.a": "An archer with a crossbow and two human legs. German books from the 1400s draw it that way. The month is written on the page, and the signs come in order, so I’m sure.",
+    "f102r2.a": "The pale one squats like a frog. The blue one has its legs out and a tail. René Zandbergen says they’re a frog and a small lizard.",
+    "f34v.a": "The root has a body, four legs and a head with a face. I can’t tell what animal it is.",
+    "f90v1.a": "It has a long body, a tail, four feet with claws and one end that sticks up like a head.",
+    "f25v.a": "It has scales, four legs with claws and a long neck, and it’s eating the leaf. Dragons in old books usually have wings, and this one doesn’t. Someone said it’s a joke about tarragon, because the name means “little dragon.”",
+    "f43v.a": "The root coils three times and ends in a head with an eye.",
+    "f79v.c": "There are a few small animals with legs and tails at the bottom of the pool. One looks like a lizard. I can’t tell what the others are.",
+    "f49r.a": "Two long wavy bodies along the bottom of the page. The one on the right ends in a head. René Zandbergen says they’re snakes too.",
+    "f7v.a": "I see a bird. But it could just be two round seed heads on stalks, and I haven’t found anyone else who says bird.",
+    "f116v.a": "A small animal with four legs and its head up. It’s faint, and I can’t see horns or wool, so it could even be a dog.",
+    "f86v3.b": "Two faint shapes. One seems to sit and the other seems to fly. They’re only a few lines each.",
+    "f80v.c": "It has a humped back, scales and claws, and it stands above a woman in a tub. No one knows what it is.",
+    "fRos.j": "The walls and the pointed tower look like a castle. The tops of the walls are forked, like in Italian books and some German history books. That doesn’t tell you which castle it is.",
+    "fRos.o": "It’s a cone with lines on it like bricks. It could be a tower, a tent or a hill.",
+    "fRos.n": "It’s a box with notches along the top, like a castle wall. It’s too small to see more.",
+    "fRos.l": "A square tower with a pointed roof. It points outward from the circle, the way towns do around the edge of a round map.",
+    "fRos.p": "Tall shapes with round tops. Barbara says they’re the domes of Jerusalem. Other people say jars or people.",
+    "fRos.m": "Three thin towers with pointed roofs on a wall with arches. They point outward, like on a round map.",
+    "fRos.s": "Rows of small arches in a frame. It could be a wall or just a pattern.",
+    "fRos.r": "Four open tubes tied together, like the ones around the middle circle. Nothing shows that they’re buildings.",
+    "fRos.q": "Short tubes that stick out from the edge, open at the end like pipes or chimneys. They don’t have roofs or windows, so I’m not sure they’re towers.",
+    "fRos.k": "Roads join the nine circles, the way a map joins towns. René Zandbergen isn’t convinced, and I can’t read a single place name on it.",
+    "fRos.e": "Rings of towers around a dome in the middle. Barbara says it’s Jerusalem, which old world maps put in the center.",
+    "f67r2.b": "A star with eight points in the middle.",
+    "f68v2.b": "Stars in sections around the middle.",
+    "f67v1.b": "Stars in twelve sections, with a word beside each one.",
+    "f68r1.b": "A face in a blue crescent.",
+    "f68r2.a": "A face in a crescent.",
+    "f67r1.a": "A face in a circle with sixteen long rays. That’s how people usually drew the sun. Someone has said it’s an eclipse from 1547, but nothing on the page shows that.",
+    "f68v1.a": "A white circle with a face and blue and white rays.",
+    "f68r3.b": "Seven small stars close together, like the group called the Pleiades. René Zandbergen says they could also be the seven planets.",
+    "f68r3.a": "A face in a yellow circle, with a line that joins it to the seven stars.",
+    "f67v1.a": "A face with rays, and a blue crescent across it.",
+    "f68r2.b": "A face in a circle at the bottom, across from the crescent.",
+    "f68r1.a": "A face in a plain circle at the top, across from a crescent.",
+    "f70r2.a": "A face in a circle with long rays. René Zandbergen’s site lists it with the moons.",
+    "f68v2.a": "A blue shape with eight petals and a yellow middle. It could be a star, the sun or a flower.",
+    "f70r2.b": "The rings are lines of writing that go around in a circle.",
+    "f68v1.b": "Sections around the sun, with stars and words in them.",
+    "f67r1.b": "Twelve sections around the sun, each with stars and a word. Old calendars draw the months or the zodiac signs like that.",
+    "f67r2.a": "Twelve sections with a moon in each, and every moon is a different shape.",
+    "f67v2.b": "A circle split into three by a T. Old world maps did that for Asia, Europe and Africa. These parts are colored but have no names, so I’m not sure.",
+    "f68v3.a": "A blue area full of stars inside a ring of loops. In the 1920s William Newbold said it was a galaxy, but no one could have seen that back then. Ellie Velinska compared it to a drawing of the heavens in a French book in Paris.",
+    "f69r.a": "Sixteen spokes in a circle. Ellie Velinska compared it to a drawing of the winds in a book in Oxford. No one is blowing in this one, though.",
+    "f85r2.a": "A blue swirl in the middle with a shape in each corner. They could be the four winds, but nothing says so.",
+    "f69v.a": "Spokes with knobs on the ends, inside rings of writing. I don’t know what it is.",
+    "f70r1.a": "A wavy circle with spokes, inside rings of writing. I don’t know what it is.",
+    "f86v4.a": "Shapes like shells or clouds around a pale circle, inside rings of writing. I don’t know what it is.",
+    "f57v.b": "The letters around it come in the same order four times. People have said it’s an alphabet or the numbers on an astrolabe, but no one has shown it.",
+    "f116v.b": "A standing woman with her hair tied up. She’s drawn like the women on the bathing pages.",
+    "f66r.a": "Someone lies on their side beside some small round things and an open jar. They look sick or dead.",
+    "f42v.a": "A yellow star with a dark eye in the middle, on the end of a stalk. I don’t know what it means.",
+    "f67v2.c": "Four small figures around the middle, blowing or pouring something. Old drawings of the world put the winds in the corners like that.",
+    "f86v3.a": "A cloud in each corner pours something toward the middle. Old drawings of the world show the winds like that. Barbara agrees, and says the circle is a map of the world.",
+    "f46v.a": "Two red shapes on top look like eyes or lips, and the thin roots spread out like hair.",
+    "f17r.a": "Two red shapes like almonds with dark middles. They could just be buds on the root, because there’s no other part of a face.",
+    "f67v2.a": "A face or a flower in a green square, with lines going out. William Newbold said it was an eclipse, but nothing in the drawing shows that.",
+    "f57v.a": "A face like a sun, a shape like a cloud and two heads. People have said they’re the seasons or the winds. I can’t tell.",
+    "f85r2.b": "One holds a bottle, one holds a chain and a stick, and one holds a flower. I don’t know who they are.",
+    "f79v.d": "A woman holds up a cross. It’s the only Christian symbol in the book. René Zandbergen points out that it doesn’t tell us how old the book is.",
+    "f33v.a": "Three round shapes with spokes on the ground by the root. They might be part of the root, or seed heads. I haven’t found anyone who’s said what they are.",
+    "f83r.c": "It could be water spraying, a cloud or an animal. I can’t tell."
+  };
+  const GEN = [
+    [
+        "a circle of loops, cells",
+        "One of the nine circles on the big fold-out page. It’s joined to the others by roads or tubes. No one has said what place it would be."
+    ],
+    [
+        "drawn stars of seven or eight",
+        "There’s a star at the start of each paragraph. No one knows what they mean."
+    ],
+    [
+        "drawn stars with a label",
+        "Stars with a word beside each one."
+    ],
+    [
+        "drawn women with bodies",
+        "Women standing or sitting in water."
+    ],
+    [
+        "drawn women round the sign",
+        "Women around the zodiac sign, each with a star and usually a word. There are about 30 for each sign, so there may be one for each degree or day."
+    ],
+    [
+        "a lidded, banded container",
+        "It has a lid and stripes, and it’s next to roots and leaves. People kept medicine in jars like this. I don’t know what’s in it."
+    ],
+    [
+        "green or blue washed pools",
+        "Green or blue pools joined by pipes. They could be baths, springs or even parts of the body."
+    ]
+  ];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const NAMES = {secure: 'Secure', likely: 'Likely', possible: 'Possible', unknown: 'Unknown'};
   const MANY = new Set(['a pharmacy jar', 'naked women', 'women each holding a star', 'stars marking paragraph starts', 'pools, tubs and pipes', 'stars, each labeled', 'stars']);
@@ -151,7 +256,7 @@
           c.id = 'drawing-' + d.id;
           c.innerHTML = `<a class="scan" href="${esc(d.iiif)}/${x},${y},${w},${hh}/full/0/default.jpg"><img loading="lazy" alt="${esc(d.named)}, ${esc(d.page)}" src="${esc(d.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg" srcset="${esc(d.iiif)}/${x},${y},${w},${hh}/!220,220/0/default.jpg 1x, ${esc(d.iiif)}/${x},${y},${w},${hh}/!440,440/0/default.jpg 2x"></a>
             <b>${esc(d.named || d.id)}</b><span class="v ${esc(d.verdict)}">${esc(d.verdict)}</span><br>${esc(d.page)}${d.count > 1 ? `, ${d.count} drawn` : ''}
-            ${detail ? `<p class="comparison">${esc(detail)}</p>` : comparison}<details><summary>Why it’s called that, and the words nearby</summary><p><b>What is drawn:</b> ${esc(d.features)}</p><p><b>Why I call it that:</b> ${esc(d.reason)}</p>${props ? `<ul>${props}</ul>` : '<p>I haven’t found any other ideas about it.</p>'}${words ? '<p>Words on it or beside it:</p>' + words : ''}</details>`;
+            ${detail ? `<p class="comparison">${esc(detail)}</p>` : comparison}<details><summary>Why it’s called that, and the words nearby</summary><p><b>What is drawn:</b> ${esc(d.features)}</p><p><b>Why I call it that:</b> ${WHY[d.id] || (GEN.find(([k]) => d.reason.startsWith(k)) || [])[1] || esc(d.reason)}</p>${props ? `<ul>${props}</ul>` : '<p>I haven’t found any other ideas about it.</p>'}${words ? '<p>Words on it or beside it:</p>' + words : ''}</details>`;
           g.append(c);
         }
       }

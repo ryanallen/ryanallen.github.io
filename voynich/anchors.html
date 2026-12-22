@@ -70,6 +70,119 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const word = w => `<a class="an-w" href="search.html#q=${encodeURIComponent(String(w).split('.')[0])}&m=exact">${esc(w)}</a>`;
   const pic = (base, r, size) => `${esc(base)}/${r.join(',')}/${size}/0/default.jpg`;
+  const NOTE = {
+    "f1r foot": [
+        "Jacobi à Tepenece",
+        "“Jacob of Tepenec’s book.” Tepenec was a chemist for Emperor Rudolf II",
+        "People have known since the 1920s"
+    ],
+    "f1r right": [
+        "I can read a to f in the first column",
+        "The alphabet, next to some Voynich letters. Someone may have been trying to crack it. I tried it as a key and got nonsense",
+        "Lisa Fagin Davis"
+    ],
+    "f17r top": [
+        "Something like mallier aller",
+        "I don’t know",
+        "Many people, and they don’t agree"
+    ],
+    "f116v line 1": [
+        "po?leber umen",
+        "Maybe “goat’s liver”",
+        "Many people"
+    ],
+    "f116v line 2": [
+        "anchiton oladabas multos te carcere portas",
+        "A line that was supposed to get you out of prison",
+        "oladabas, Gregor Damschen, Tornirisker and others found the same line elsewhere"
+    ],
+    "f116v line 3": [
+        "six marix morix vix",
+        "Made-up words that rhyme, probably to cure or protect someone",
+        "Nick Pelling and others"
+    ],
+    "f116v line 4": [
+        "Two Voynich words, then valsch vbren so nim ga?mich o",
+        "Only a few words are clear. Valsch is “false” and so nim is “then take”",
+        "Many people"
+    ],
+    "f66r foot": [
+        "den mus del",
+        "Maybe a widow’s share of the food, or flour for porridge",
+        "Richard Salomon and René Zandbergen"
+    ],
+    "f49v left": [
+        "1 2 3 4 5",
+        "The numbers one to five",
+        "René Zandbergen’s site"
+    ],
+    "f1v under": [
+        "g",
+        "Maybe German for “green”",
+        "René Zandbergen’s site"
+    ],
+    "f2r under": [
+        "Three or four small letters, too faint to read",
+        "I don’t know. It’s the only one of these in Voynich writing",
+        "René Zandbergen’s site"
+    ],
+    "f4r down": [
+        "rot",
+        "German for “red”",
+        "René Zandbergen’s site"
+    ],
+    "f7r under": [
+        "Nothing. The paint covers it",
+        "Maybe “red”",
+        "René Zandbergen’s site"
+    ],
+    "f9v under": [
+        "I haven’t read this one",
+        "Maybe purple, red and green",
+        "René Zandbergen’s site"
+    ],
+    "f20r on": [
+        "r, or maybe p",
+        "Maybe “red” or “purple”",
+        "René Zandbergen’s site"
+    ],
+    "f29r on": [
+        "A few lines that could be an r",
+        "Maybe “red”",
+        "René Zandbergen’s site"
+    ],
+    "f32r in": [
+        "p, maybe with an r after it",
+        "Maybe “purple”",
+        "René Zandbergen’s site"
+    ],
+    "f99v in": [
+        "I haven’t read this one",
+        "Maybe “purple” or “red”",
+        "René Zandbergen’s site"
+    ],
+    "f57v lower": [
+        "A hook with a line across the top and a long tail",
+        "Maybe a 17, or a number for the bookbinder",
+        "René Zandbergen’s site"
+    ],
+    "f2v beside": [
+        "fo or fa",
+        "Maybe short for “folio,” which means a leaf of a book",
+        "René Zandbergen’s site"
+    ],
+    "f11v left": [
+        "Two small loops, like 88",
+        "A number, or a mark to find the place",
+        "René Zandbergen’s site"
+    ],
+    "f39v between": [
+        "I looked and couldn’t find it",
+        "Maybe a note about paint",
+        "René Zandbergen’s site"
+    ]
+  };
+  const note = n => (Object.entries(NOTE).find(([k]) => (n.page + ' ' + n.where).startsWith(k)) || [0, n.kind === 'month name' ? [n.text.replace(/[()]/g, ''), n.translation, 'René Zandbergen'] : [n.reading_here, n.translation, n.credit]])[1];
   let d;
   try { d = await (await fetch('data/anchors.json')).json(); } catch (e) { $('an-out').textContent = 'The labels did not load: ' + e.message; return; }
   const s = d.summary;
@@ -119,7 +232,7 @@
       out.insertAdjacentHTML('beforeend', `<details class="an-more" open><summary>${esc(SN[k] || k)} (${ts.length})</summary>${tbl(['word', 'times', 'pages', 'where it is', 'who wrote it', 'still true for one writer', 'also beside a picture'], ts.map(t => [word(t.word), t.count, t.pages, esc(t.sections), esc(t.hands), esc(t.within), t.label ? 'yes' : '']))}</details>`);
     }
     sec('an-latin', `Notes in ordinary letters (${d.latin.length})`, 'People don’t agree on all of these. The <a href="data/english.tsv" download>full list of 43 notes and marks (TSV)</a> also has six pencil letters and three marks no one can read. <a href="known-languages.html">See the same words in other old books</a>.');
-    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'what others read', 'what I read', 'what it may mean', 'language', 'who read it'], d.latin.map(n => [esc(n.page), esc(n.where), esc(n.text), esc(n.reading_here), esc(n.page === 'f7r' ? 'Possibly red. The paint obscures the letters.' : n.translation), esc(n.language), esc(n.credit)])));
+    out.insertAdjacentHTML('beforeend', tbl(['page', 'where', 'what others read', 'what I read', 'what it may mean', 'language', 'who read it'], d.latin.map(n => [esc(n.page), esc(n.where.replace('centre', 'center').split(/, about \(| about \(/)[0].replace('first gallows', 'first tall letter')), esc(n.text), esc(note(n)[0]), esc(note(n)[1]), esc(n.kind === 'month name' ? 'French, probably' : n.language.replace(/ charm with a magical name/, '').replace('pseudo-Latin', 'Made-up words').replace(', with Voynich-script words before it', ' and Voynich').replace('Voynich script', 'Voynich')), esc(note(n)[2])])));
     sec('an-colour', 'Notes for the painter', 'On page 4r someone wrote <i>rot</i> down a plant stem. It’s German for “red,” but no one ever painted it. The word on 7r is hidden under paint, so I’m less sure. The rest are single letters that fit the color next to them, and that could be luck.');
     out.insertAdjacentHTML('beforeend', '<div id="an-colour-cards" class="an-colour"></div>');
     fetch('data/colour-notes.json').then(r => r.json()).then(c => {

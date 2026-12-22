@@ -80,7 +80,42 @@
     if (c.family === 'control') return ['none', 'check done'];
     return ['fail', 'fails'];
   };
+  const SAY = {
+    "naibbe 1": "This is a code from 2025 that was built to look like the Voynich. The letters and word lengths match. The way lines start and end doesn’t, and it doesn’t repeat words the way the Voynich does.",
+    "self-citation 1": "This program writes nonsense by copying words it already wrote and changing them a little. It comes close, but the word lengths and the way lines start and end are off, and it makes up words the Voynich never uses.",
+    "grille-rugg 1": "You slide a card with holes over a table of word parts and write down what shows. The word lengths match, because the table was made that way. Not much else does.",
+    "grille-zandbergen 1": "With the right table, this can write anything at all. So there’s nothing to test unless someone finds the table.",
+    "wheel-3ring 1": "You turn three rings with word parts on them and read across. Lines don’t start and end the way they do in the Voynich, and it makes up words the Voynich never uses.",
+    "wheel-3ring 2": "This one hides Latin or Italian three letters at a time. It has the same problems as version 1, and even someone with the rings couldn’t always read it back.",
+    "wheel-3ring 3": "This one hides Latin or Italian a whole word at a time. It has the same problems as version 1.",
+    "nomenclator 1": "In this kind of code, a number or sign stands for a letter or a whole word, and the signs can go in any order. In the Voynich they can’t. Each letter has its usual places and neighbors.",
+    "hannig-hebrew 1": "An early version. It finds fewer Hebrew words in the real Voynich than in the same letters in random order.",
+    "hannig-hebrew 2": "Another early version. It finds fewer Hebrew words in the real Voynich than in the same letters in random order.",
+    "hannig-hebrew 3": "Another early version. It finds fewer Hebrew words in the real Voynich than in the same letters in random order.",
+    "hannig-hebrew 4": "The latest version. It turns 66% of the words into Hebrew, which sounds good. But it does the same with the letters in random order, so it would find Hebrew in anything.",
+    "bax 1": "Stephen Bax guessed the sounds of some letters from names of plants and stars. When I tried those sounds on other labels, they didn’t fit the pictures. There aren’t enough letters to read a whole page.",
+    "mnisovsky 1": "This code switches to a new alphabet with every letter or word. Then you’d almost never see the same word twice in a row, and in the Voynich you do.",
+    "hauer-kondrak 1": "A computer study said it could be Hebrew with the letters in each word mixed up. That reads 48% of the words, and random order reads about 25%. So it does better than luck, but it’s far below the 80% it needs.",
+    "cheshire 1": "I haven’t been able to copy the letter table out of the paper yet, so I haven’t tested it.",
+    "ardic 1": "I haven’t been able to copy their letter table from their pages yet, so I haven’t tested it.",
+    "hildegard 1": "Hildegard of Bingen made up a language in the 1100s. I checked whether the Voynich looks like it. It doesn’t. The letters are different, and her words for similar things often start the same way.",
+    "croatian 1": "No one has published which letter stands for which.",
+    "newbold 1": "William Newbold thought there was tiny writing inside each letter. Those marks are just cracks in the ink.",
+    "feely 1": "It finds less Latin in the real Voynich than in the same letters in random order. It also has no way to write eight of the letters Latin needs.",
+    "strong 1": "Leonell Strong never published the key.",
+    "brumbaugh 1": "It finds less Latin in the real Voynich than in the same letters in random order.",
+    "stojko 1": "The letter table is in a book I don’t have.",
+    "levitov 1": "The letter table is a picture in a book, and I haven’t copied it out yet.",
+    "child 1": "The letter values are in papers I don’t have.",
+    "tucker-talbert 1": "They only read some of the labels. There’s no full list of which letter is which.",
+    "fontana 1": "A real code from Venice in the 1400s. I used it on Latin and Italian. It doesn’t start and end lines or repeat words the way the Voynich does.",
+    "tranchedino 1": "Real codes from Milan in the 1400s. I used them on Latin and Italian. They don’t start and end lines or repeat words the way the Voynich does.",
+    "rebuild 1": "I tried to come up with rules someone could follow by hand to write text like this. The letters, word lengths and starts of lines matched. I couldn’t get the ends of lines and the almost-repeated words right at the same time.",
+    "cognate 1": "It finds words from every language I tried, between 9% and 23% of the time. It finds about as many in computer-made nonsense, so it doesn’t point to any language.",
+    "cappelli 1": "People in the 1400s wrote Latin with lots of shortcuts. I tried that, and it made Latin and Italian look even less like the Voynich."
+  };
   const finding = c => {
+    if (SAY[c.id + ' ' + c.version]) return SAY[c.id + ' ' + c.version];
     if (!c.test) return '';
     if (c.family === 'language') {
       const share = Math.round(100 * Number(c.test.heldout_score));
