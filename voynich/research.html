@@ -11,22 +11,40 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
 .research header{border-bottom-color:var(--text);padding:0;min-height:82px}
 .research header nav{gap:38px}
 .research header .search{display:flex;align-items:center;gap:7px}
-#rs .feature{display:grid;grid-template-columns:44% 53%;gap:3%;padding:46px 0 37px;align-items:center}
-#rs h1{font:normal clamp(64px,6.65vw,101px)/.96 var(--book);letter-spacing:-.028em;margin:26px 0 22px}
-#rs h1 em{font:italic .91em Georgia,serif;color:var(--accent);letter-spacing:-.045em}
-#rs .copy{padding:0 16px 30px 0}
-#rs .copy p{font:clamp(18px,1.55vw,22px)/1.48 Georgia,serif;max-width:414px;color:#3b4237;margin:0;min-height:4.45em}
-#rs .tag,#rs .num{font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:1.9px;color:var(--accent)}
-#rs .tag{display:flex;align-items:center;gap:12px;text-decoration:none}
-#rs .tag:before{content:"";width:33px;height:1px;background:var(--accent)}
+html{overflow-x:clip}
+#rs .finds{position:relative;margin:0 calc(50% - 50vw);height:clamp(600px,calc(100vh - 150px),820px);background:#171711;color:#faf6ec;overflow:hidden}
+#rs .finds h1{position:absolute;z-index:3;top:44px;left:max(5vw,calc(50vw - 635px));font:600 13px/1.4 var(--sans);letter-spacing:.2px;color:#f5ac70;margin:0}
+.find{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility 0s .7s}
+.find.on{opacity:1;visibility:visible;transition:opacity .7s}
+.find .page{position:absolute;right:0;top:0;width:60%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 24%);mask:linear-gradient(90deg,transparent,#000 24%);transform-origin:40% 45%}
+.find .page path{fill:none;stroke:#c8321a;stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;mix-blend-mode:multiply}
+.find .say{position:absolute;z-index:2;left:max(5vw,calc(50vw - 635px));top:50%;transform:translateY(-48%);width:min(35vw,500px)}
+#rs .find h2{font:normal clamp(44px,5.2vw,84px)/.98 var(--book);letter-spacing:-.028em;margin:0 0 22px;color:#faf6ec;text-wrap:balance}
+.find p{font:clamp(17px,1.4vw,20px)/1.48 Georgia,serif;max-width:27em;margin:0;color:#ddd8ca}
+#rs .find figure{margin:24px 0 0}
+#rs .find figure img{display:block;width:100%;height:auto;border-radius:2px}
+#rs .find figcaption{display:block;padding:7px 0 0;font:13px/1.4 var(--sans);color:#bdb8aa}
+.find small{position:absolute;z-index:2;right:max(5vw,calc(50vw - 635px));bottom:28px;background:#171711d9;color:#faf6ec;padding:5px 10px;font:13px var(--sans);border-radius:3px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:26px}
+#rs .go .cta{margin:0}
+#rs .go .second{color:#faf6ec;font-weight:600;font-size:14px;padding:10px 0;text-underline-offset:4px}
+#rs .finds .controls{position:absolute;z-index:3;left:max(5vw,calc(50vw - 635px));bottom:22px}
+#rs .finds .controls span{display:block;margin:0 6px;min-width:36px;text-align:center}
+#rs .finds .controls button{color:#faf6ec;border-color:#8d897c}
+#rs .finds :focus-visible{outline:2px solid #f5ac70;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+ .find.on .page{animation:settle 9s cubic-bezier(.2,.7,.2,1) both}
+ .find.on .page path{animation:ink 1.1s .7s cubic-bezier(.5,0,.3,1) both}
+ .find.on h2,.find.on p,.find.on figure{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+ .find.on p{animation-delay:.1s}.find.on figure{animation-delay:.2s}
+}
+@keyframes settle{from{transform:scale(1.14)}}
+@keyframes ink{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+#rs .num{font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:1.9px;color:var(--accent)}
 #rs .cta{margin-top:32px;background:var(--accent);color:white;padding:15px 22px;gap:32px;border-radius:3px;font-size:14px;display:inline-flex;align-items:center;font-weight:600;text-decoration:none}
 #rs .cta:hover{background:#762b1c}
 #rs .cta span{font-size:21px;line-height:1}
-#rs figure{min-width:0;margin:0}
-#rs figure img{display:block;width:100%;height:clamp(335px,35vw,495px);object-fit:cover;background:#dfc9ac}
-#rs figcaption{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:8px}
-#rs figcaption div:first-child{font:italic 17px Georgia,serif}
-#rs figcaption small{font:12px var(--sans);color:#616356;letter-spacing:.3px;margin-right:16px}
 #rs .controls{display:flex;align-items:center;gap:8px}
 #rs .controls[hidden]{display:none}#rs .controls button{font:21px/1 "Segoe UI Symbol",sans-serif;border:1px solid #adae9e;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;background:none;padding:0}
 #rs .controls button:hover{background:var(--accent);color:var(--bg)}
@@ -53,18 +71,12 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
 #english td:last-child{width:50%;color:var(--muted)}
 #english td small{display:block;font-size:12px;color:var(--muted)}
 #rs .help{border-top:1px solid var(--line);color:var(--muted);padding:20px 0 54px;font-size:14px}
-@media(max-width:900px){.research header nav{gap:16px}#rs figcaption small{display:block;margin:0 0 4px}#rs .controls span{display:none}#rs h2{font-size:29px}}
+@media(max-width:900px){.research header nav{gap:16px}#rs h2{font-size:29px}}
 @media(max-width:740px){
  .research header{min-height:65px;gap:8px;justify-content:space-between}
  .research header nav{margin:0;width:auto;display:block}
  .research header nav .trace,.research header nav .search{display:none}
- #rs .feature{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding:29px 0 22px}
- #rs .copy{padding:0}#rs h1{font-size:clamp(52px,14vw,77px);margin:17px 0 15px}
- #rs .copy p{font-size:17px;line-height:1.45;min-height:0}
  #rs .cta{margin-top:19px;padding:12px 15px;font-size:13px;gap:25px}
- #rs figure img{height:auto;aspect-ratio:1.44}
- #rs figcaption div:first-child{font-size:15px}
- #rs .tag{font-size:11px;letter-spacing:1px}
  #index{grid-template-columns:1fr;gap:30px;padding-top:18px}
  #rs h2{margin:5px 0 12px}#rs .card{padding:10px 0}
  #english table,#english tbody{display:block}#english thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
@@ -74,8 +86,15 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
  #english td small{display:inline;margin-left:8px}
  #english td:nth-child(2):before,#english td:nth-child(3):before{display:block;font-size:12px;color:var(--accent);font-weight:600}
  #english td:nth-child(2):before{content:"Reading"}#english td:nth-child(3):before{content:"English"}
+ #rs .finds{height:auto;display:grid}
+ #rs .finds h1{top:14px;left:5vw;background:#171711d9;padding:4px 9px;border-radius:3px}
+ .find{position:relative;inset:auto;grid-area:1/1;padding-bottom:78px}
+ .find .page{position:static;display:block;width:100%;height:270px;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+ .find .say{position:static;transform:none;width:auto;padding:4px 5vw 0}
+ #rs .find h2{font-size:clamp(40px,12vw,64px);margin:0 0 14px}
+ .find small{top:226px;bottom:auto;right:5vw;font-size:12px}
+ #rs .finds .controls{left:5vw;bottom:18px}
 }
-@media(max-width:365px){#rs .tag:before{display:none}}
 </style>
 <script>
   // Preserve direct links to the individual notes.
@@ -88,24 +107,70 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
   <nav><a href="#index">Research index</a><a class="trace" href="./">Trace the manuscript ↗</a><a class="search" href="search.html"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>Search</a></nav>
 </header>
 <main id="rs">
-  <article class="feature">
-    <div class="copy">
-      <a class="tag" href="https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript">Beinecke MS 408 &nbsp; / &nbsp; Yale Library</a>
-      <h1>What can<br>we <em>read?</em></h1>
-      <p id="note">Look between the two fish. Someone wrote <i>mars</i>, the French word for March. The writing around them is still a mystery.</p>
-      <a href="#english" class="cta">Compare the month names <span aria-hidden="true">→</span></a>
+  <section class="finds" aria-label="New discoveries">
+    <h1>New Voynich discoveries</h1>
+    <div class="find on" id="find-veronix">
+      <svg class="page" viewBox="0 0 1300 930" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Amberg, Ms. 77, f. 229r"><image href="data/found-veronix.jpg" width="1300" height="930"/><path pathLength="1" d="M315 307C510 275 664 316 633 371C602 434 284 440 223 374C192 318 366 287 520 301"/></svg>
+      <div class="say">
+        <h2>+ veronix +</h2>
+        <p>A charm to stop bleeding, in a German library. It’s the only magic word I’ve found that ends like <i>marix</i> and <i>morix</i> on the last page of the Voynich.</p>
+        <figure><img src="data/found-line3.jpg" width="1600" height="138" alt=""><figcaption>The Voynich, last page: six + marix + morix + vix</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#marix">Compare this one</a></div>
+      </div>
+      <small>Amberg, Ms. 77, f. 229r</small>
     </div>
-    <figure aria-label="Zodiac month names">
-      <a id="scan" href="https://collections.library.yale.edu/iiif/2/1006200/1500,1366,1020,816/!1400,1200/0/default.jpg"><img id="photo" fetchpriority="high" src="https://collections.library.yale.edu/iiif/2/1006200/1500,1366,1020,816/!1400,1200/0/default.jpg" alt="The handwritten month mars between the fish on f70v2"></a>
-      <figcaption>
-        <div aria-live="polite" aria-atomic="true"><small id="page">Folio f70v2</small><span id="caption">Pisces · mars / March</span></div>
-        <div class="controls" hidden><span id="position">01 / 12</span>
-          <button type="button" id="prev" aria-label="Previous zodiac drawing">←</button>
-          <button type="button" id="next" aria-label="Next zodiac drawing">→</button>
-        </div>
-      </figcaption>
-    </figure>
-  </article>
+    <div class="find" id="find-pax">
+      <svg class="page" viewBox="0 0 920 658" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heidelberg, Cod. Pal. germ. 229, f. 66r"><image data-href="data/found-pax.jpg" width="920" height="658"/><path pathLength="1" d="M573 258C749 233 888 265 860 309C832 360 546 364 490 311C462 268 620 242 758 254"/></svg>
+      <div class="say">
+        <h2>pax + max + nax</h2>
+        <p>A nosebleed cure in the same book that has the closest match to the Voynich prison charm.</p>
+        <figure><img src="data/found-line3.jpg" width="1600" height="138" alt="" loading="lazy"><figcaption>The Voynich, last page: six + marix + morix + vix</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#marix">Compare this one</a></div>
+      </div>
+      <small>Heidelberg, Cod. Pal. germ. 229, f. 66r</small>
+    </div>
+    <div class="find" id="find-arkx">
+      <svg class="page" viewBox="0 0 900 644" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heidelberg, Cod. Pal. germ. 264, f. 9r"><image data-href="data/found-arkx.jpg" width="900" height="644"/><path pathLength="1" d="M258 309C443 288 589 315 560 351C531 392 228 396 170 353C141 316 306 296 453 305"/></svg>
+      <div class="say">
+        <h2>arkx + olkx + molkx</h2>
+        <p>Three made-up words that rhyme, with a cross after each one. The Voynich line works the same way.</p>
+        <figure><img src="data/found-line3.jpg" width="1600" height="138" alt="" loading="lazy"><figcaption>The Voynich, last page: six + marix + morix + vix</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#marix">Compare this one</a></div>
+      </div>
+      <small>Heidelberg, Cod. Pal. germ. 264, f. 9r</small>
+    </div>
+    <div class="find" id="find-names">
+      <svg class="page" viewBox="0 0 850 608" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heidelberg, Cod. Pal. germ. 213, f. 134r"><image data-href="data/found-names.jpg" width="850" height="608"/><path pathLength="1" d="M239 271C351 256 440 275 422 301C404 331 221 333 186 302C168 277 269 262 357 269"/></svg>
+      <div class="say">
+        <h2>Two names against prison</h2>
+        <p>Carry these two names of God and no prison can hold you. The Voynich charm makes the same promise with a different name.</p>
+        <figure><img src="data/found-line1.jpg" width="1600" height="130" alt="" loading="lazy"><figcaption>The Voynich, last page: anchiton oladabas</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#chains">Compare this one</a></div>
+      </div>
+      <small>Heidelberg, Cod. Pal. germ. 213, f. 134r</small>
+    </div>
+    <div class="find" id="find-letters">
+      <svg class="page" viewBox="0 0 1600 1145" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Munich, Cgm 399, f. 13v"><image data-href="data/found-letters.jpg" width="1600" height="1145"/><path pathLength="1" d="M451 172C636 143 782 179 753 229C724 286 422 291 363 231C334 182 500 153 646 166"/></svg>
+      <div class="say">
+        <h2>Saltpeter in Hebrew letters</h2>
+        <p>A firework recipe hides its German ingredients in Hebrew letters. This book also has the prison charm.</p>
+        <figure><img src="data/found-line4.jpg" width="1600" height="162" alt="" loading="lazy"><figcaption>The Voynich mixes letters too: two Voynich words, then German</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#letters">Compare this one</a></div>
+      </div>
+      <small>Munich, Cgm 399, f. 13v</small>
+    </div>
+    <div class="find" id="find-strokes">
+      <svg class="page" viewBox="0 0 1300 930" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Voynich, f. 103v"><image data-href="data/found-strokes.jpg" width="1300" height="930"/></svg>
+      <div class="say">
+        <h2>Three curves to one</h2>
+        <p>The Voynich has about three curved pen strokes for every upright one. The Latin and Italian texts I counted have about one.</p>
+        <figure><img src="data/found-colored.jpg" width="980" height="110" alt="" loading="lazy"><figcaption>The same page with each stroke colored by its shape</figcaption></figure>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="strokes.html">Compare this one</a></div>
+      </div>
+      <small>Voynich, f. 103v</small>
+    </div>
+    <div class="controls" hidden><button type="button" id="prev" aria-label="Previous discovery">←</button><span id="position" aria-live="polite">1 / 6</span><button type="button" id="next" aria-label="Next discovery">→</button></div>
+  </section>
   <div id="index">
     <div class="cards">
       <span class="num">01</span><h2>The pictures</h2>
@@ -165,23 +230,6 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
   if (!response.ok) throw Error('English readings unavailable');
   const [keys, ...lines] = (await response.text()).trimEnd().split(/\r?\n/).map(line => line.split('\t'));
   const rows = lines.map(values => Object.fromEntries(keys.map((key,i) => [key,values[i]])));
-  const months = rows.filter(row => row.status === 'Month');
-  const opening = $('note').innerHTML;
-  let index = 0;
-  function change(step) {
-    index = (index + step + months.length) % months.length;
-    const item = months[index];
-    $('scan').href = $('photo').src = item.yale_image;
-    $('photo').alt = item.reading + ' on ' + item.page + ', ' + item.location;
-    $('page').textContent = 'Folio ' + item.page;
-    $('caption').textContent = item.location + ' · ' + item.reading + ' / ' + item.english;
-    $('position').textContent = String(index+1).padStart(2,'0') + ' / ' + months.length;
-    if (index === 0) $('note').innerHTML = opening;
-    else $('note').textContent = item.evidence;
-  }
-  $('prev').onclick = () => change(-1);
-  $('next').onclick = () => change(1);
-  document.querySelector('.controls').hidden = false;
   function link(url, text) {
     const a = document.createElement('a');
     a.href = url;
@@ -205,7 +253,23 @@ body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;lin
   $('scope').onchange = list;
   list();
   $('ledger').hidden = false;
-})().catch(() => { document.querySelector('.cta').href = 'known-languages.html#months'; });
+})().catch(() => {});
+{
+  const finds = [...document.querySelectorAll('.find')];
+  let now = 0;
+  const load = i => { const image = finds[i].querySelector('image'); if (image.dataset.href) { image.setAttribute('href', image.dataset.href); delete image.dataset.href; } };
+  const go = step => {
+    finds[now].classList.remove('on');
+    now = (now + step + finds.length) % finds.length;
+    load(now); load((now + 1) % finds.length);
+    finds[now].classList.add('on');
+    document.getElementById('position').textContent = (now + 1) + ' / ' + finds.length;
+  };
+  document.getElementById('prev').onclick = () => go(-1);
+  document.getElementById('next').onclick = () => go(1);
+  document.querySelector('.controls').hidden = false;
+  addEventListener('load', () => load(1));
+}
 </script>
 </body>
 </html>
