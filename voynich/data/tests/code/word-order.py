@@ -5,8 +5,9 @@
 Order. Montemurro and Zanette (2011) found that putting the words of a book in random order costs about the same in every language, some 3.5 bits a
 word. Karl Kluge asked on the mailing list that May what the Voynich gives. Bits a letter are estimated from how long a stretch of text, starting
 at each letter, has already been seen (Kontoyiannis and others 1998), and turned into bits a word. order: mixed up over the whole book less as
-written. page: mixed up only inside each page less as written, so page subjects don't count. The first 120,000 letters and spaces of every text.
-Writes meaning/word-order.tsv.
+written. page: mixed up only inside each page less as written, so page subjects don't count. The first 120,000 letters and spaces of every text that
+long, and the first 40,000 of every text, so older and shorter books can stand beside it: a longer stretch shows more order, so only rows of one
+length compare. Writes meaning/word-order.tsv.
 
 Paths. Berj Ensanian asked in June 2009 for other reading paths. In the Voynich the last letter of a word goes with the first letter of the word
 read next. If the text ran another way, that link would be stronger along the true path. Each path gives pairs of words; the link is in bits, less
@@ -16,7 +17,7 @@ comparison. Writes meaning/reading-paths.tsv.
 import concurrent.futures as cf, importlib, math, pathlib, random, re, statistics as st, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import texts_all as T
-ROOT, SIZE, MIXES = T.grid.ROOT, 120000, 2
+ROOT, SIZES, MIXES = T.grid.ROOT, (120000, 40000), 2
 J, LC = importlib.import_module("joins"), importlib.import_module("line-code")
 
 
@@ -33,7 +34,7 @@ def bits(s):
 
 
 def order(job):
-    name, kind, P = job
+    name, kind, P, SIZE = job
     pages, n = [], 0
     for p in P:
         w = [x for l in p for x in l]
@@ -107,15 +108,21 @@ def main():
         for f in sorted(books.glob("*.txt")):
             jobs.append((f.stem, "fake" if "fake" in f.stem else "in a code", read(f)))
         jobs += [(n, "real language", P) for n, P in T.bible(folder).items()]
-        O = sorted(ex.map(order, jobs), key=lambda t: t[4])
+        jobs += [("German, " + n[2:], "German manuscript", P) for n, P in rem.items()]
+        for w, say in (("A", "first way"), ("B", "second way")):
+            jobs += [(f"{t}, {say}", "Voynich", T.pages([l for l in T.copy(c) if T.CUR[l["page"]] == w])) for c, t in (("ZL", "Voynich"), ("IT", "Voynich, second typed copy"))]
+        jobs += [(n, {"language": "old book", "method": "fake or code"}[k], P) for n, (k, P) in importlib.import_module("meaning").texts().items() if k in ("language", "method")]
+        long = lambda P: sum(len(w) + 1 for p in P for l in p for w in l)
+        O = sorted(ex.map(order, [(*j, s) for s in SIZES for j in jobs if long(j[2]) >= s]), key=lambda t: (-t[2], t[4]))
     with open(ROOT / "meaning/word-order.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("# written by tools/word-order.py\ntext\tkind\tletters\tbits_a_word\torder\tpage\n")
         for n, k, s, b, o, p in O:
             f.write(f"{n}\t{k}\t{s}\t{b:.2f}\t{o:.3f}\t{p:.3f}\n")
             if k != "real language":
                 print(n, k, s, f"{b:.2f} {o:.3f} {p:.3f}")
-    L = [t for t in O if t[1] == "real language"]
-    print(len(L), "languages, order: lowest", [(t[0], round(t[4], 2), round(t[5], 2)) for t in L[:4]], "middle", round(st.median(t[4] for t in L), 2), "highest", round(L[-1][4], 2), "| page: lowest", round(min(t[5] for t in L), 2), "middle", round(st.median(t[5] for t in L), 2))
+    for s in SIZES:
+        L = [t for t in O if t[1] in ("real language", "German manuscript", "old book") and t[2] == s]
+        print(s, len(L), "languages, order: lowest", [(t[0], round(t[4], 2), round(t[5], 2)) for t in L[:4]], "middle", round(st.median(t[4] for t in L), 2), "highest", round(L[-1][4], 2), "| page: lowest", round(min(t[5] for t in L), 2), "middle", round(st.median(t[5] for t in L), 2))
 
 
 if __name__ == "__main__":
