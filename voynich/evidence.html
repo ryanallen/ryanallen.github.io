@@ -79,6 +79,10 @@
   <p>For every two words in a row, I measured how much one letter tells you about another. The touching letters are the end of the first word and the start of the second. The far letters are the start of the first word and the end of the second. Zero means one tells you nothing about the other. I left out one-letter words and words written twice in a row. The “word code” rows are Bibles where I swapped each word for a Voynich word. Chinese, Japanese and Thai aren’t here because they don’t put spaces between words.</p>
   <div class="data" data-src="data/tests/far-letters.tsv">Loading…</div>
   <p class="get"><a href="data/tests/far-letters.tsv" download>Download this table</a> <a href="data/tests/code/far-letters.py" download>The program that made it (far-letters.py)</a></p>
+  <h2 id="code-choices">How many choices would a code need?</h2>
+  <p>I hid Latin, Italian and German Bibles by giving each letter, each pair of letters or each word its own set of Voynich words. Sometimes the writer picks the one that best fits the word before, and sometimes any of them. I set how often so the touching letters are linked as much as they are in the Voynich. Then I checked the far letters. If they’re linked more than the Voynich’s, that code doesn’t fit. Each row is nine books.</p>
+  <div class="data" data-src="data/tests/code-choices.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/code-choices.tsv" download>Download this table</a> <a href="data/tests/code/code-choices.py" download>The program that made it (code-choices.py)</a></p>
   <h2 id="line-scramble">Mixing up the letters</h2>
   <p>I took real Bibles and mixed up the letters in several ways, keeping every word the same length. Then I measured how much each letter tells you about the next one. The last two columns only look at words with three letters or more. If a word’s letters are in alphabetical order, a letter can’t come back after a different one. I treated Voynich shapes like <i>ch</i> and <i>sh</i> as one letter each.</p>
   <div class="data" data-src="data/tests/line-scramble.tsv">Loading…</div>

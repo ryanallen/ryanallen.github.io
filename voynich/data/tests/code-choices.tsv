@@ -1,0 +1,57 @@
+Way of writing copied	What each made-up word stands for	Made-up words to pick from	How often the writer picks the best fit (%)	Link between the touching letters	Link between the far letters	Lowest of 9 books	Highest of 9 books
+first way	the Voynich			0.081	0.008		
+first way	letter	1		0.091	0.100	0.063	0.133
+first way	letter	2	32	0.081	0.052	0.038	0.083
+first way	letter	3	27	0.076	0.029	0.018	0.044
+first way	letter	4	24	0.078	0.022	0.011	0.034
+first way	letter	5	24	0.080	0.017	0.008	0.022
+first way	letter	7	22	0.080	0.012	0.005	0.027
+first way	letter	10	19	0.082	0.007	0.002	0.015
+first way	letter	20	16	0.082	0.003	-0.002	0.009
+first way	letter	50	12	0.082	-0.000	-0.005	0.004
+first way	pair of letters	1		0.032	0.035	0.017	0.061
+first way	pair of letters	2	55	0.081	0.013	0.006	0.019
+first way	pair of letters	3	38	0.084	0.006	0.001	0.013
+first way	pair of letters	4	31	0.083	0.003	0.002	0.007
+first way	pair of letters	5	27	0.084	0.002	-0.002	0.008
+first way	pair of letters	7	24	0.086	0.002	-0.000	0.004
+first way	pair of letters	10	20	0.082	-0.000	-0.003	0.002
+first way	pair of letters	20	16	0.082	0.001	-0.002	0.004
+first way	pair of letters	50	12	0.085	0.001	-0.001	0.004
+first way	word	1		0.015	0.017	0.007	0.029
+first way	word	2	53	0.082	0.007	0.002	0.012
+first way	word	3	38	0.083	0.004	0.001	0.010
+first way	word	4	31	0.080	0.003	0.000	0.005
+first way	word	5	28	0.083	0.001	-0.001	0.003
+first way	word	7	24	0.081	0.002	-0.001	0.005
+first way	word	10	20	0.083	-0.000	-0.004	0.003
+first way	word	20	16	0.080	0.001	-0.001	0.004
+first way	word	50	12	0.081	-0.000	-0.005	0.005
+second way	the Voynich			0.202	0.007		
+second way	letter	1		0.094	0.094	0.037	0.173
+second way	letter	2	64	0.200	0.065	0.030	0.089
+second way	letter	3	52	0.205	0.047	0.030	0.083
+second way	letter	4	46	0.199	0.021	0.008	0.034
+second way	letter	5	42	0.208	0.022	0.012	0.032
+second way	letter	7	38	0.203	0.014	0.011	0.019
+second way	letter	10	33	0.199	0.009	0.003	0.015
+second way	letter	20	28	0.199	0.003	0.000	0.007
+second way	letter	50	22	0.204	0.000	-0.002	0.003
+second way	pair of letters	1		0.027	0.021	0.016	0.036
+second way	pair of letters	2	87	0.201	0.014	0.008	0.022
+second way	pair of letters	3	61	0.203	0.006	0.002	0.009
+second way	pair of letters	4	51	0.202	0.004	-0.001	0.008
+second way	pair of letters	5	46	0.197	0.003	-0.002	0.010
+second way	pair of letters	7	40	0.200	0.002	-0.001	0.005
+second way	pair of letters	10	36	0.199	0.001	-0.001	0.005
+second way	pair of letters	20	29	0.201	-0.000	-0.005	0.002
+second way	pair of letters	50	23	0.201	0.000	-0.004	0.003
+second way	word	1		0.010	0.012	0.007	0.021
+second way	word	2	85	0.201	0.009	0.003	0.013
+second way	word	3	61	0.205	0.005	0.001	0.011
+second way	word	4	51	0.200	0.003	-0.002	0.005
+second way	word	5	46	0.200	0.003	-0.002	0.008
+second way	word	7	41	0.204	0.001	-0.002	0.004
+second way	word	10	35	0.198	0.001	-0.001	0.004
+second way	word	20	28	0.194	0.001	-0.004	0.005
+second way	word	50	22	0.199	0.000	-0.003	0.002
