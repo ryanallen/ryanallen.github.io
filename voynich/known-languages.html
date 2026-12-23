@@ -18,6 +18,10 @@
   #kl td a{color:var(--accent)}
   #kl p,#kl li{max-width:77ch;margin:8px 0}
   #kl figure{margin:18px 0 0}
+  #kl .shares{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+  #kl .shares figure>a{aspect-ratio:1.65;display:block;overflow:hidden;border-radius:6px}
+  #kl .shares img{width:185%;max-width:none;border:0}
+  #kl .shares .wolf img{width:240%;transform:translateX(-22%)}
   #kl img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}
   #kl figcaption,#kl details{color:var(--muted);font-size:13px;margin-top:8px}
   #kl summary{cursor:pointer;color:var(--accent);padding:6px 0;font-weight:600}
@@ -134,14 +138,26 @@
     <p>I don’t think the Voynich has this recipe. The two phrases are at the top and bottom of the page with the prison line between them. <i>Pox leber</i> could also be <a href="https://www.startresearching.com/voynich-blog/dating-medieval-blasphemy-bans-to-trace-the-use-of-bocks-box-and-pox">swearing</a>. In a play by Hans Sachs, someone curses with <a href="https://www.digitale-sammlungen.de/en/search?query=%22pox%20leber%22"><i>pox leber und lung</i></a>, “God’s liver and lungs.”</p>
     <p><a href="https://www.voynich.ninja/thread-6285.html">JustAnotherTheory</a> found the same spelling in a <a href="https://www.digitale-sammlungen.de/en/view/bsb00070214?page=16,17">fishing book from 1518</a>. It’s in <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb00070214_00017/full/750,/0/default.jpg">chapter twelve</a>. You take a goat’s liver, roast it, sprinkle it with saffron and use it as bait.</p>
     <h3 id="f66r">Three short words by a tub</h3>
-    <p>On page 66r there’s a person lying down beside a tub, two circles and three short words. I read them as <i>den</i>, <i>mus</i> and <i>del</i>, but someone wrote over one letter, so the last word could also be <i>mel</i>. That changes what it means. Richard Salomon suggested <i>musdel</i>, the share of the food a widow got to keep. René Zandbergen suggested <a href="https://fwb-online.de/lemma/musmel.s.2n"><i>musmel</i></a>, flour for porridge.</p>
-    <p>The letter looks more like a <i>d</i> to me, which would make it the widow’s food. But I’ve found more old books that use the word for porridge flour. Around 1350 a woman owed a man in Augsburg four measures of it. A medical book from 1529 has you mix elder bark into it when you’re constipated. An old dictionary says it’s oatmeal. All three are from southern Germany.</p>
+    <p>On page 66r one person lies beside a tub and two circles. Of the three words nearby, I can read <i>mus</i> best. The first looks like <i>den</i> to me. It could be <i>dau</i> or <i>dou</i>. Someone wrote over the first letter of the last word. I see a <i>d</i>, but I can’t tell what was there first.</p>
+    <p>That one letter changes what’s for dinner. Richard Salomon read <i>der Mussdel</i>, a widow’s share of the stored food. René Zandbergen suggested <a href="https://fwb-online.de/lemma/musmel.s.2n"><i>musmel</i></a>, flour for porridge.</p>
+    <p>Around 1350 a woman owed a man in Augsburg four measures of porridge flour. A medical book from 1529 has you mix elder bark into it when you’re constipated. An old dictionary says it’s oatmeal. All three are from southern Germany.</p>
     <figure><a href="data/latin-musmel.jpg"><img src="data/latin-musmel.jpg" width="2600" height="1494" loading="lazy" alt="The three words on page 66r beside the word musmel in an Augsburg court book and in a medical book from 1529."></a>
       <figcaption><a href="https://www.digitale-sammlungen.de/en/view/bsb11253681?page=40">Augsburg court book, f. 126v</a>, printed by Ferdinand Frensdorff. <a href="https://www.digitale-sammlungen.de/en/view/bsb00034007?page=26">Johannes Schöner, 1529</a>. <a href="https://www.digitale-sammlungen.de/en/view/bsb11096025?page=173">Bernhard Stocker’s dictionary, 1798</a>.</figcaption></figure>
-    <p>I’ve only found the widow’s food in one old book, a law book from northern Germany. The picture there shows two people dividing up food under rows of circles.</p>
+    <h4 id="widow">Do the two circles mean equal shares?</h4>
+    <p>In the Oldenburg copy of a German law book called the <i>Sachsenspiegel</i>, the widow and the heir each get nine rings. Look just above their hands. <a href="https://www.mundart-kommission.lwl.org/media/filer_public/01/e6/01e63e79-4a40-4c5c-92ea-6092a481cb8e/ndw_43_schmidt-wiegand_musdel_und_herwede_in_der_oldenburger_bilderhandschrift_des_sachsenspiegels.pdf#page=8">Ruth Schmidt-Wiegand</a> thinks the rings may be baked goods. The equal count shows the food split in half.</p>
     <figure><a href="data/f66r-food.webp"><img src="data/f66r-food.webp" width="2400" height="2272" loading="lazy" alt="The three words on page 66r beside a law book from Oldenburg, where two people divide up food under rows of circles."></a>
-      <figcaption><a href="https://commons.wikimedia.org/wiki/File:CIM_I_410_(Oldenburg_Sachsenspiegel).pdf#page=37">Oldenburg, CIM I 410, f. 18r</a>. The word is split across two lines, <i>musde</i> and <i>len</i>. It says the woman has to divide the stored food with the heirs.</figcaption>
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:CIM_I_410_(Oldenburg_Sachsenspiegel).pdf#page=37">Oldenburg, CIM I 410, 18r</a>. The word beside the picture is a verb. Put <i>musde</i> and <i>len</i> together across the line break and you get <i>musdelen</i>, “to divide the food.”</figcaption>
     </figure>
+    <p>What did they call the share itself? In the same book I found <a href="data/copies/pages/oldenburg-16v.webp"><i>musdele</i> on 16v</a>, at the end of the seventh line. On <a href="data/copies/pages/oldenburg-73r.webp">73r</a>, start at the blue <i>M</i> on the fourth line. It says <i>Mos</i> there and <i>dele</i> on the next line.</p>
+    <p>Two other copies show the same rule. In both, two heirs bring the widow a dish and a cup. Schmidt-Wiegand traces the Wolfenbüttel picture back to Dresden, so I’d count them together.</p>
+    <div class="shares">
+      <figure><a href="data/copies/pages/dresden-10v.webp"><img src="data/copies/pages/dresden-10v.webp" loading="lazy" alt="Two heirs approach a seated widow. The cup is still bright red and gold."></a>
+        <figcaption><a href="https://digital.slub-dresden.de/werkansicht/dlf/6439/28">SLUB Dresden, M.32, 10v</a>. Schmidt-Wiegand sees fish in the dish.</figcaption></figure>
+      <figure><a class="wolf" href="data/copies/pages/wolfenbuettel-16v.webp"><img src="data/copies/pages/wolfenbuettel-16v.webp" loading="lazy" alt="The same scene in color. The widow raises a hand toward the cup."></a>
+        <figcaption><a href="https://diglib.hab.de/mss/3-1-aug-2f/00062.jpg">Herzog August Bibliothek, Wolfenbüttel, Cod. Guelf. 3.1 Aug. 2°, 16v</a>.</figcaption></figure>
+    </div>
+    <p>The two circles in the Voynich sit together beside one person. I can’t see anyone dividing anything, so the picture doesn’t help me choose between <i>musdel</i> and <i>musmel</i>.</p>
+    <p class="meta">Open either picture to see the whole page or <a href="data/tests/page-copies.tsv" download>download the list of scans and their sources</a>.</p>
     <h2 id="in-french">French</h2>
     <h3 id="months">Where do the month names come from?</h3>
     <p>The Voynich has pages for the signs of the zodiac, and someone wrote a month in the middle of each one. The spelling is odd, like <i>octembre</i> for October and <i>jong</i> for June. A French astrolabe from about 1300, a brass tool for reading the stars, spells most of them almost the same way. August is the exception. The Voynich has <i>augst</i> and the astrolabe has <i>aoust</i>.</p>

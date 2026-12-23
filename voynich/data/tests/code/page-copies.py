@@ -22,6 +22,9 @@ KASSEL = "https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/"
 BY_HAND = {f"{KASSEL}{n}/": ("Kasseler Arzneibuch, 4° Ms. med. 10", "Kassel University Library", [(f"kassel-{n:03d}", f"k{n:03d}.jpg", 0)]) for n in (8, 15, 18, 28, 142)}
 BY_HAND["https://digital.blb-karlsruhe.de/urn/urn:nbn:de:bsz:31-417836"] = ("Cod. Donaueschingen 787", "Baden State Library, Karlsruhe", [("karlsruhe-787-102r", "charm-books/don787/don787.pdf", 208), ("karlsruhe-787-108v", "charm-books/don787/don787.pdf", 221)])
 BY_HAND["https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00014749/Chart-A-00980_00346.tif"] = ("Gothaer Arzneibuch, Chart. A 980", "Gotha Research Library", [("gotha-980-171v", "gotha-980-171v.jpg", 0)])
+BY_HAND["https://digital.slub-dresden.de/werkansicht/dlf/6439/28"] = ("Sachsenspiegel, Mscr.Dresd.M.32, 10v", "SLUB Dresden", [("dresden-10v", "dresden10v.jpg", 0)])
+BY_HAND["https://diglib.hab.de/mss/3-1-aug-2f/00062.jpg"] = ("Sachsenspiegel, Cod. Guelf. 3.1 Aug. 2°, 16v", "Herzog August Bibliothek, Wolfenbüttel", [("wolfenbuettel-16v", "wolf-16v.jpg", 0)])
+BY_HAND["https://commons.wikimedia.org/wiki/File:CIM_I_410_(Oldenburg_Sachsenspiegel).pdf"] = ("Sachsenspiegel, CIM I 410", "Landesbibliothek Oldenburg", [(f"oldenburg-{leaf}", f"work/m/o{page}.jpg", 0) for leaf, page in (("16v", 34), ("18r", 37), ("73r", 147))])
 
 
 def small(b):
