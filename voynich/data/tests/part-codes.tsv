@@ -12,6 +12,18 @@ first way	a start and an end for each two letters, favorites more often	5	0.093	
 first way	a start and an end for each two letters, favorites more often	10	0.086	32	0.003	3475	55
 first way	a start and an end for each two letters, favorites more often	20	0.084	32	0.003	4326	63
 first way	a start and an end for each two letters, favorites more often	40	0.080	32	0.002	5018	69
+first way	a start, a middle and an end for each three letters, any of them alike	2	0.108	32	0.003	4552	54
+first way	a start, a middle and an end for each three letters, any of them alike	3	0.085	32	0.002	5744	62
+first way	a start, a middle and an end for each three letters, any of them alike	5	0.086	32	0.001	7437	72
+first way	a start, a middle and an end for each three letters, any of them alike	10	0.080	32	0.002	9283	83
+first way	a start, a middle and an end for each three letters, any of them alike	20	0.083	32	-0.000	9839	85
+first way	a start, a middle and an end for each three letters, any of them alike	40	0.087	32	-0.000	10050	87
+first way	a start, a middle and an end for each three letters, favorites more often	2	0.121	31	0.004	3808	51
+first way	a start, a middle and an end for each three letters, favorites more often	3	0.097	32	0.006	4930	60
+first way	a start, a middle and an end for each three letters, favorites more often	5	0.086	31	0.003	6166	68
+first way	a start, a middle and an end for each three letters, favorites more often	10	0.084	31	0.003	7495	77
+first way	a start, a middle and an end for each three letters, favorites more often	20	0.084	32	0.003	7969	80
+first way	a start, a middle and an end for each three letters, favorites more often	40	0.085	32	0.003	8089	80
 second way	the Voynich		0.208	40	0.004	3524	72
 second way	a start and an end for each two letters, any of them alike	2	0.210	39	0.010	979	22
 second way	a start and an end for each two letters, any of them alike	3	0.206	39	0.007	1506	31
@@ -25,6 +37,18 @@ second way	a start and an end for each two letters, favorites more often	5	0.201
 second way	a start and an end for each two letters, favorites more often	10	0.204	39	0.005	2732	49
 second way	a start and an end for each two letters, favorites more often	20	0.208	40	0.002	3795	60
 second way	a start and an end for each two letters, favorites more often	40	0.202	40	0.005	4068	63
+second way	a start, a middle and an end for each three letters, any of them alike	2	0.203	34	0.004	3703	46
+second way	a start, a middle and an end for each three letters, any of them alike	3	0.212	36	0.004	4735	54
+second way	a start, a middle and an end for each three letters, any of them alike	5	0.210	37	-0.000	6332	64
+second way	a start, a middle and an end for each three letters, any of them alike	10	0.206	38	0.000	8162	74
+second way	a start, a middle and an end for each three letters, any of them alike	20	0.210	36	-0.001	9628	84
+second way	a start, a middle and an end for each three letters, any of them alike	40	0.223	36	0.000	10120	87
+second way	a start, a middle and an end for each three letters, favorites more often	2	0.204	34	0.004	3323	45
+second way	a start, a middle and an end for each three letters, favorites more often	3	0.204	37	0.003	3904	51
+second way	a start, a middle and an end for each three letters, favorites more often	5	0.208	39	0.002	5073	61
+second way	a start, a middle and an end for each three letters, favorites more often	10	0.201	40	0.003	6192	69
+second way	a start, a middle and an end for each three letters, favorites more often	20	0.211	40	0.002	6718	74
+second way	a start, a middle and an end for each three letters, favorites more often	40	0.216	40	0.002	6795	74
 	the Naibbe code, real Latin		0.007	39	0.001	3321	55
 	the Naibbe code, some spaces moved		0.005	38	0.002	3602	59
 first way	fake 1, says nothing		0.087	32	0.003	2776	68

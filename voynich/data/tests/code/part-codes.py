@@ -1,5 +1,5 @@
 
-"""Can a code that builds each word from two parts, each hiding a letter, match the Voynich on everything at once?
+"""Can a code that builds each word from two or three parts, each hiding a letter, match the Voynich on everything at once?
 
     python voynich/tools/part-codes.py FOLDER          FOLDER as in texts_all.py
 
@@ -10,7 +10,8 @@ a word is a start for the first letter and an end for the second. The writer som
 sometimes the end that best fits the start just written, and otherwise either any of the N alike or the ones common in the Voynich more often (favorites); how often is set so that two numbers match the Voynich: the link between touching letters across a space,
 and how much a letter gives away the next one inside a word. Nothing is set for the other three: the link between far letters, how many different words there are
 in 12,000, and how many are used once. The Naibbe code (Greshko 2025, real Latin, two or one letters a word) is measured the same way, as published.
-Links as in far-letters.py, sharing as in line-scramble.py. The mean of three Bibles and two code books. Writes meaning/part-codes.tsv.
+Three parts are the same with a middle: a start, a middle and an end for each three letters, the middle and the end each fitted to the part before (words
+of two signs can't be cut in three, so this code never writes them). Links as in far-letters.py, sharing as in line-scramble.py. The mean of three Bibles and two code books. Writes meaning/part-codes.tsv.
 """
 import collections, concurrent.futures as cf, importlib, math, pathlib, random, re, sys
 import numpy as np
@@ -36,6 +37,23 @@ def cut(words):
     return a, b
 
 
+def cut3(words):
+    """words: {word: count}, three signs or more. The start, middle and end of each word."""
+    split = lambda w: [(i, j) for i in range(1, len(w) - 1) for j in range(i + 1, len(w))]
+    c = [collections.Counter() for _ in range(3)]
+    for w, n in words.items():
+        for i, j in split(w):
+            for k, x in enumerate((w[:i], w[i:j], w[j:])):
+                c[k][x] += n / len(split(w))
+    for _ in range(20):
+        at = {w: max(split(w), key=lambda q: c[0][w[:q[0]]] * c[1][w[q[0]:q[1]]] * c[2][w[q[1]:]]) for w in words}
+        c = [collections.Counter() for _ in range(3)]
+        for w, (i, j) in at.items():
+            for k, x in enumerate((w[:i], w[i:j], w[j:])):
+                c[k][x] += words[w]
+    return c
+
+
 def likes(pairs):
     """How much more often y follows x than it comes anywhere."""
     both, x, y = collections.Counter(pairs), collections.Counter(a for a, _ in pairs), collections.Counter(b for _, b in pairs)
@@ -55,35 +73,35 @@ def pages(out):
     return [L[i:i + 23] for i in range(0, len(L), 23)]
 
 
-def kit(P):
+def kit(P, k=2):
     """What the writer needs to copy the habits of the pages P: the numbers to match, the starts and ends with their counts, and what follows what."""
-    a, b = cut(collections.Counter(w for page in P for l in page for w in l if len(w) > 1))
+    W = collections.Counter(w for page in P for l in page for w in l if len(w) >= k)
+    parts = cut(W) if k == 2 else cut3(W)
     over = likes([(v[-1], w[0]) for page in P for l in page for v, w in zip(l, l[1:])])
     within = likes([(x, y) for page in P for l in page for w in l for x, y in zip(w, w[1:])])
-    return numbers(P, random.Random(1)), a, b, over, within
+    return numbers(P, random.Random(1)), parts, over, within
 
 
 def write(kit, text, n, seed, space, inside, lean=False):
-    """text: letters two at a time. A word for each two, in pages, with N starts and N ends for each letter."""
-    _, a, b, over, within = kit
+    """text: letters two or three at a time. A word for each, in pages, with N choices for each letter in each part."""
+    _, parts, over, within = kit
     g, r, names = np.random.default_rng(seed), random.Random(seed), sorted({c for q in text for c in q})
     book = []
-    for c in (a, b):
+    for c in parts:
         X, p = list(c), np.array(list(c.values()), float)
         drawn = g.choice(len(X), min(n * len(names), len(X)), replace=False, p=p / p.sum())  # one part, one letter, so the reader can undo it
         book.append({x: [X[i] for i in drawn[j::len(names)]] for j, x in enumerate(names)})
     pick = (lambda q, c: r.choices(q, [c[z] for z in q])[0]) if lean else (lambda q, c: r.choice(q))
     out = []
-    for at, (x, y) in enumerate(text):
-        s, e = book[0][x], book[1][y]
-        if at % 8 and r.random() < space:
-            v = [over(out[-1][-1], q[0]) for q in s]
-            s = [q for q, z in zip(s, v) if z == max(v)]
-        s = pick(s, a)
-        if r.random() < inside:
-            v = [within(s[-1], q[0]) for q in e]
-            e = [q for q, z in zip(e, v) if z == max(v)]
-        out.append(s + pick(e, b))
+    for at, group in enumerate(text):
+        w = ()
+        for k, x in enumerate(group):
+            q, fit = book[k][x], (over, out[-1][-1]) if k == 0 and at % 8 and out else (within, w[-1] if w else None)
+            if fit[1] is not None and r.random() < (space if k == 0 else inside):
+                v = [fit[0](fit[1], z[0]) for z in q]
+                q = [z for z, y in zip(q, v) if y == max(v)]
+            w += pick(q, parts[k])
+        out.append(w)
     return pages(out)
 
 
@@ -103,8 +121,8 @@ def tuned(kit, text, n, seed, lean=False):
 
 
 def one(job):
-    P, text, n, seed, lean = job
-    return numbers(tuned(kit(P), text, n, seed, lean), random.Random(2))
+    P, text, n, seed, lean, k = job
+    return numbers(tuned(kit(P, k), text, n, seed, lean), random.Random(2))
 
 
 def main():
@@ -116,20 +134,22 @@ def main():
         print(*rows[-1], sep="\t", flush=True)
     code = lambda P: [[[tuple(F.CUR.get(u, "*") for u in grid.currier_signs(w)) for w in l] for l in page] for page in P]
     T.cut.__defaults__ = (60000,)
-    B, plain = T.bible(sys.argv[1]), []
-    for k in ("Latin", "Italian", "German"):
-        s = [c for page in B["Bible, " + k] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:2 * WORDS]
-        plain.append([s[i:i + 2] for i in range(0, len(s), 2)])
+    B, plain = T.bible(sys.argv[1]), {2: [], 3: []}
+    for lang in ("Latin", "Italian", "German"):
+        s = [c for page in B["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)]
+        for k in plain:
+            plain[k].append([s[i:i + k] for i in range(0, k * WORDS, k)])
     for way, said in (("A", "first way"), ("B", "second way")):
         P = code(T.pages([l for l in T.copy("ZL") if l["page"] in T.DEV and T.CUR[l["page"]] == way]))
         K = kit(P)
         say(said, "the Voynich", "", K[0])
         with cf.ProcessPoolExecutor(12) as ex:
-            for lean, what in ((False, "any of them alike"), (True, "favorites more often")):
-                todo = [(P, text, n, seed, lean) for n in CHOICES for text in plain for seed in range(2)]
-                got = list(ex.map(one, todo))
-                for i, n in enumerate(CHOICES):
-                    say(said, f"a start and an end for each two letters, {what}", n, np.mean(got[6 * i:6 * i + 6], 0))
+            for k, unit in ((2, "a start and an end for each two letters"), (3, "a start, a middle and an end for each three letters")):
+                for lean, what in ((False, "any of them alike"), (True, "favorites more often")):
+                    todo = [(P, text, n, seed, lean, k) for n in CHOICES for text in plain[k] for seed in range(2)]
+                    got = list(ex.map(one, todo))
+                    for i, n in enumerate(CHOICES):
+                        say(said, f"{unit}, {what}", n, np.mean(got[6 * i:6 * i + 6], 0))
     for name, f in (("the Naibbe code, real Latin", "naibbe/nathist_output_ciphertext.txt"), ("the Naibbe code, some spaces moved", "naibbe/nathist_output_ciphertext_respaced.txt")):
         w = [q for q in re.split(r"[.\s]+", (grid.ROOT / "sources/controls" / f).read_text(encoding="utf-8")) if q]
         say("", name, "", numbers(code(pages(w)), random.Random(1)))

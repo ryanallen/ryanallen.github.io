@@ -1,18 +1,23 @@
-Text	How much word order helps	The same with look-alike words swapped	What is left (higher is more like hidden letters)	Share of the hidden letters it got right
-Voynich	0.107	0.092	0.016	
-Voynich, second typed copy	0.114	0.096	0.018	
-my fake 2, message in 25% of the words	0.015	0.013	0.002	0.030
-my fake 2, message in 50% of the words	-0.022	-0.028	0.006	0.049
-my fake 2, message in 75% of the words	0.015	-0.037	0.051	0.218
-my fake 2, message in 25% of the pages	0.029	0.024	0.005	0.034
-my fake 2, message in 50% of the pages	0.031	0.000	0.031	0.160
-my fake 3, message in 25% of the words	0.016	0.013	0.003	0.029
-my fake 3, message in 50% of the words	-0.018	-0.019	0.001	0.044
-my fake 3, message in 75% of the words	0.004	-0.041	0.045	0.184
-my fake 3, message in 25% of the pages	0.028	0.026	0.002	0.030
-my fake 3, message in 50% of the pages	0.030	-0.012	0.042	0.191
-quimqu's fake 1	0.077	0.076	0.001	
-quimqu's fake 2	0.086	0.080	0.006	
-quimqu's fake 3	0.086	0.086	-0.000	
-quimqu's fake 4	0.074	0.069	0.005	
-quimqu's fake 5	0.083	0.081	0.002	
+Text	Letter habits it was held to	How much word order helps	The same with look-alike words swapped	What is left (higher is more like hidden letters)	Share of the hidden letters it got right
+Voynich	German	0.107	0.092	0.016	
+Voynich, second typed copy	German	0.114	0.096	0.018	
+my fake 2, message in 25% of the words	German	0.015	0.013	0.002	0.030
+my fake 2, message in 50% of the words	German	-0.022	-0.028	0.006	0.049
+my fake 2, message in 75% of the words	German	0.015	-0.037	0.051	0.218
+my fake 2, message in 25% of the pages	German	0.029	0.024	0.005	0.034
+my fake 2, message in 50% of the pages	German	0.031	0.000	0.031	0.160
+my fake 3, message in 25% of the words	German	0.016	0.013	0.003	0.029
+my fake 3, message in 50% of the words	German	-0.018	-0.019	0.001	0.044
+my fake 3, message in 75% of the words	German	0.004	-0.041	0.045	0.184
+my fake 3, message in 25% of the pages	German	0.028	0.026	0.002	0.030
+my fake 3, message in 50% of the pages	German	0.030	-0.012	0.042	0.191
+quimqu's fake 1	German	0.077	0.076	0.001	
+quimqu's fake 2	German	0.086	0.080	0.006	
+quimqu's fake 3	German	0.086	0.086	-0.000	
+quimqu's fake 4	German	0.074	0.069	0.005	
+quimqu's fake 5	German	0.083	0.081	0.002	
+my fake 1	German	0.097	0.084	0.013	
+my fake 2	German	0.082	0.070	0.012	
+my fake 3	German	0.075	0.067	0.007	
+my fake 4	German	0.080	0.078	0.001	
+my fake 5	German	0.079	0.071	0.008	
