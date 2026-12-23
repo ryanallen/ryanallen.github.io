@@ -6,15 +6,17 @@ steady-swaps.py finds pairs of letters picked as if by a coin toss, in the Voyni
 where a letter has two signs. If two signs stand for one letter, writing them as one sign takes the choice away and the words under it should act
 like a language again: the order of the words should matter more (word-order.py). If the words are made up, joining letters brings nothing back.
 
-Join, one pair at a time, the two letters whose swap is closest to a coin toss over all places in the word together (score under LIMIT, 8 rests
-or more), until none is left or half the letters are gone. Then measure word order before and after. Joining any letters makes words more alike, so
+Join, one pair at a time, the two letters whose swap is closest to a coin toss over all places in the word together (score under LIMIT, 5 rests
+or more, each seen 4 times or more; a pair with more rests goes first when scores are close), until none is left. Then measure word order before and after. Joining any letters makes words more alike, so
 the same number of joins is also done with pairs picked at random, five times. gain = after the joins less before; the test is gain against the
-random joins. 40,000 letters of every text (Loagaeth: all it has, and everything again at that length). Writes meaning/merge-swaps.tsv.
+random joins. Harder codes: three or four signs a letter, and two signs a letter that change with the letter's place (first, inside, last). For
+those the Voynich is run again with each letter in each place as a sign of its own. For coded texts, right = joins of two signs for one letter.
+80,000 letters of every text (Loagaeth: all it has). Writes meaning/merge-swaps.tsv.
 """
 import collections, concurrent.futures as cf, importlib, pathlib, random, statistics as st, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import texts_all as T
-ROOT, LIMIT, RANDOM = T.grid.ROOT, .1, 5
+ROOT, LIMIT, RESTS, LEAST, RANDOM = T.grid.ROOT, .12, 5, 4, 5
 S, W, LC, H = (importlib.import_module(m) for m in ("steady-swaps", "word-order", "line-code", "hidden-letters"))
 
 
@@ -32,13 +34,42 @@ def closest(ws):
     for w, k in c.items():
         for i in range(len(w)):
             g[w[:i] + "_" + w[i + 1:]][w[i]] += k
-    top, best = [x for x, _ in collections.Counter(x for w in ws for x in w).most_common(26)], None
-    for i, a in enumerate(top):
-        for b in top[i + 1:]:
-            s = [(v[a], v[b]) for v in g.values() if v[a] + v[b] >= 8]
-            if len(s) >= 8 and (u := S.uneven(s)) and u[1] < LIMIT and (best is None or u[1] < best[0]):
-                best = (u[1], a, b)
+    ok = {x for x, _ in collections.Counter(x for w in ws for x in w).most_common(120)}
+    both, alone = collections.defaultdict(list), collections.defaultdict(list)
+    for v in g.values():
+        L = sorted(x for x in v if x in ok)
+        for a in L:
+            if v[a] >= LEAST:
+                alone[a].append(v)
+        for i, a in enumerate(L):
+            for b in L[i + 1:]:
+                if v[a] + v[b] >= LEAST:
+                    both[a, b].append((v[a], v[b]))
+    best = None
+    for (a, b), s in both.items():
+        s = s + [(v[a], 0) for v in alone[a] if not v[b]] + [(0, v[b]) for v in alone[b] if not v[a]]
+        if len(s) >= RESTS and (u := S.uneven(s)) and u[1] < LIMIT:
+            q = u[1] - 1e-4 * len(s)
+            if best is None or q < best[0]:
+                best = (q, a, b)
     return best
+
+
+def placed(w, code={}):
+    """Each letter in each place (first, inside, last, alone) as a sign of its own."""
+    return "".join(code.setdefault((c, "a" if len(w) == 1 else "f" if i == 0 else "l" if i == len(w) - 1 else "m"), chr(0xE000 + len(code))) for i, c in enumerate(w))
+
+
+def signs(ws, n, place, r):
+    """Every letter gets n signs, picked at random each time; place: other signs for the first, the last and the inside letters."""
+    tab, out = {}, []
+    for w in ws:
+        o = ""
+        for i, c in enumerate(w):
+            k = (c, ("f" if i == 0 else "l" if i == len(w) - 1 else "m") if place else "")
+            o += chr(0x3400 + n * tab.setdefault(k, len(tab)) + r.randrange(n))
+        out.append(o)
+    return out
 
 
 def join(ws, a, b):
@@ -46,7 +77,7 @@ def join(ws, a, b):
 
 
 def test(job):
-    name, kind, ws, size = job
+    name, kind, ws, size, each = job
     n, cut = 0, []
     for w in ws:
         cut.append(w)
@@ -55,17 +86,18 @@ def test(job):
             break
     ws, start = cut, len({x for w in cut for x in w})
     before, pairs, now = order(ws), [], ws
-    while len(pairs) < start // 2 and (q := closest(now)):
+    while len(pairs) < start - 5 and (q := closest(now)):
         pairs.append(q[1:])
         now = join(now, *q[1:])
     after, r, luck = order(now) if pairs else before, random.Random(8), []
     for _ in range(RANDOM if pairs else 0):
         t = ws
         for _ in pairs:
-            top = [x for x, _ in collections.Counter(x for w in t for x in w).most_common(18)]
+            top = [x for x, _ in collections.Counter(x for w in t for x in w).most_common(max(18, start // 2))]
             t = join(t, *r.sample(top, 2))
         luck.append(order(t))
-    return name, kind, n, start, " ".join(a + b for a, b in pairs), before, after, st.mean(luck) if luck else before, max(luck) if luck else before
+    right = sum((ord(a) - 0x3400) // each == (ord(b) - 0x3400) // each for a, b in pairs) if each else ""
+    return name, kind, n, start, " ".join(a + b for a, b in pairs), len(pairs), right, before, after, st.mean(luck) if luck else before, max(luck) if luck else before
 
 
 def main():
@@ -77,29 +109,27 @@ def main():
     for c, t in (("ZL", "Voynich"), ("IT", "Voynich, second typed copy")):
         for w, say in (("A", "first way"), ("B", "second way")):
             texts.append((f"{t}, {say}", "Voynich", [LC.voynich(x) for l in T.copy(c) if T.CUR[l["page"]] == w for x in l["w"]]))
+    texts = [(*t, 0) for t in texts] + [(n + ", by place", k, [placed(w) for w in ws], 0) for n, k, ws in texts if k == "Voynich"]
     r = random.Random(6)
     for n, say in (("latin-macer", "Latin"), ("french-menagier", "French"), ("greek-nt", "Greek")):
-        ws = flat(M[n][1])
-        texts.append((say, "real language", ws))
-        top = [x for x, _ in collections.Counter(x for w in ws for x in w).most_common(10)]
-        for k, sure in (("two signs a letter", .5), ("two signs a letter, one used 7 times in 10", .7)):
-            two = {x: x.upper() if x.upper() != x and len(x.upper()) == 1 else chr(0x2460 + i) for i, x in enumerate(top)}
-            texts.append((f"{say} in a code, {k}", "in a code", ["".join(two[x] if x in two and r.random() > sure else x for x in w) for w in ws]))
+        ws = flat(M[n][1])[:30000]
+        texts.append((say, "real language", ws, 0))
+        for k, place, how in ((2, False, "two signs a letter"), (3, False, "three signs a letter"), (4, False, "four signs a letter"), (2, True, "two signs a letter, other ones by place")):
+            texts.append((f"{say} in a code, {how}", "in a code", signs(ws, k, place, r), k))
     for f in [*sorted((ROOT / "sources/controls/quimqu-skribe/repo/scribe/manuscript_out").glob("scribe_seed*.txt"))[:3], *sorted(pathlib.Path(sys.argv[2]).glob("*.txt"))]:
         P, _ = H.book(f, {p for p in T.DEV if T.CUR[p] == "B"})
         name = f"quimqu's fake {f.stem[-1]}" if "seed" in f.stem else f.stem
-        texts.append((name, "fake" if "fake" in name else "in my code", [LC.voynich(w) for w in flat(P)]))
-    texts.append(("Timm and Schinner's copying program", "fake", flat(M["self-citation (Timm and Schinner) (C2)"][1])))
-    least = sum(len(w) + 1 for w in texts[0][2])
+        texts.append((name, "fake" if "fake" in name else "in my code", [LC.voynich(w) for w in flat(P)], 0))
+    texts.append(("Timm and Schinner's copying program", "fake", flat(M["self-citation (Timm and Schinner) (C2)"][1]), 0))
     with cf.ProcessPoolExecutor(6) as ex:
-        R = list(ex.map(test, [(*t, s) for s in (40000, least) for t in texts if s == least or sum(len(w) + 1 for w in t[2]) >= s]))
+        R = list(ex.map(test, [(*t[:3], 80000, t[3]) for t in texts]))
     show = lambda p: " ".join("=".join(S.SAY.get(x, x) for x in q) for q in p.split())
     with open(ROOT / "meaning/merge-swaps.tsv", "w", encoding="utf-8", newline="\n") as f:
-        f.write("# written by tools/merge-swaps.py\ntext\tkind\tletters\tsigns\tjoined\tbefore\tafter\trandom\trandom_top\n")
-        for n, k, size, start, p, b, a, l, m in R:
-            p = show(p) if k in ("Voynich", "fake", "in my code") else " ".join("=".join(q) for q in p.split())
-            f.write(f"{n}\t{k}\t{size}\t{start}\t{p}\t{b:.3f}\t{a:.3f}\t{l:.3f}\t{m:.3f}\n")
-            print(n[:48].ljust(50), size, f"before {b:.2f} after {a:.2f} random {l:.2f} (top {m:.2f})", p)
+        f.write("# written by tools/merge-swaps.py\ntext\tkind\tletters\tsigns\tjoins\tright\tjoined\tbefore\tafter\trandom\trandom_top\n")
+        for n, k, size, start, p, J, good, b, a, l, m in R:
+            p = "" if good != "" or "by place" in n else show(p) if k in ("Voynich", "fake", "in my code") else " ".join("=".join(q) for q in p.split())
+            f.write(f"{n}\t{k}\t{size}\t{start}\t{J}\t{good}\t{p}\t{b:.3f}\t{a:.3f}\t{l:.3f}\t{m:.3f}\n")
+            print(n[:48].ljust(50), size, f"before {b:.2f} after {a:.2f} random {l:.2f} (top {m:.2f})", J, "joins, right:", good, p)
 
 
 if __name__ == "__main__":
