@@ -6,6 +6,11 @@
   nav.setAttribute('aria-label', 'On this page');
   nav.innerHTML = '<button type="button" aria-expanded="false" aria-controls="outline-list">On this page</button><div id="outline-list"></div>';
   const button = nav.firstChild, list = nav.lastChild;
+  const page = location.pathname.split('/').pop();
+  const past = document.createElement('a');
+  past.className = 'past';
+  past.href = 'https://github.com/ryanallen/ryanallen.github.io/commits/main/voynich/' + (page.endsWith('.html') ? page : page + '.html');
+  past.textContent = 'When this page changed';
   let heads = [], links = [], seen = '';
 
   const text = h => h.textContent.replace(/\s+/g, ' ').trim();
@@ -48,7 +53,7 @@
       stack.push({ level, li, ol: root });
       return a;
     });
-    list.replaceChildren(root);
+    list.replaceChildren(root, past);
     const on = heads.length > 2;
     nav.hidden = !on;
     document.body.classList.toggle('outlined', on);
