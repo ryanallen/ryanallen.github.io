@@ -1,0 +1,543 @@
+Text	Kind	Where in the word	One letter	The other	Words that take both or either	Times written	Share with the other	How much the word decides (0 is a coin toss)
+Voynich, first way	Voynich	first	k	t	10	193	0.41	0.0000
+Voynich, second way	Voynich	first	r	s	9	319	0.71	0.0000
+Voynich, second typed copy, first way	Voynich	first	k	t	11	246	0.38	0.0000
+quimqu's fake 4, second way	fake	first	k	t	16	397	0.61	0.0000
+Latin Bible, u or v by coin toss	coin toss	inside	u	v	72	2290	0.50	0.0000
+quimqu's fake 4, first way	fake	first	k	t	11	222	0.40	0.0002
+my fake 5, first way	fake	first	k	t	14	277	0.48	0.0040
+my fake 2, second way	fake	first	k	t	15	399	0.46	0.0066
+quimqu's fake 2, first way	fake	first	k	t	11	204	0.41	0.0070
+Latin Bible, u or v by coin toss	coin toss	first	u	v	13	330	0.51	0.0096
+my fake 5, second way	fake	first	ch	sh	43	2146	0.39	0.0133
+Latin in a code, version 2, second way	in a code	first	ch	sh	42	2093	0.38	0.0134
+quimqu's fake 4, second way	fake	last	d	s	8	116	0.58	0.0135
+quimqu's fake 4, first way	fake	first	cth	ckh	8	220	0.23	0.0139
+my fake 1, first way	fake	inside	k	t	46	1168	0.40	0.0157
+German in a code, version 2, second way	in a code	first	d	s	14	794	0.23	0.0169
+Voynich, second typed copy, second way	Voynich	first	r	s	9	319	0.76	0.0171
+quimqu's fake 1, second way	fake	inside	t	p	36	1247	0.10	0.0176
+my fake 2, first way	fake	first	cth	ckh	10	264	0.23	0.0186
+quimqu's fake 2, first way	fake	first	sh	ckh	13	413	0.11	0.0187
+German in a code, version 3, second way	in a code	first	r	s	8	295	0.66	0.0192
+Italian in a code, version 2, second way	in a code	first	d	r	15	702	0.14	0.0195
+my fake 1, first way	fake	inside	ch	sh	23	463	0.21	0.0196
+quimqu's fake 2, second way	fake	first	ch	sh	43	2224	0.36	0.0199
+German in a code, version 3, second way	in a code	first	ch	sh	39	2081	0.39	0.0212
+my fake 2, first way	fake	inside	ch	sh	22	397	0.17	0.0220
+quimqu's fake 5, first way	fake	last	l	r	48	1718	0.46	0.0222
+Latin in a code, version 2, first way	in a code	first	k	t	10	213	0.38	0.0224
+quimqu's fake 5, second way	fake	inside	t	p	40	1383	0.11	0.0233
+my fake 3, first way	fake	last	l	r	53	1607	0.47	0.0236
+German in a code, version 2, second way	in a code	first	ch	sh	38	1986	0.39	0.0240
+Italian in a code, version 2, first way	in a code	first	cth	ckh	10	346	0.26	0.0240
+quimqu's fake 2, second way	fake	inside	ch	sh	29	575	0.32	0.0242
+my fake 4, second way	fake	first	k	t	16	461	0.42	0.0252
+Italian in a code, version 2, first way	in a code	last	r	m	27	827	0.12	0.0269
+Voynich, second typed copy, second way	Voynich	first	ch	sh	41	2333	0.43	0.0274
+my fake 2, first way	fake	first	sh	ckh	14	441	0.16	0.0279
+my fake 1, second way	fake	first	ch	sh	41	2152	0.42	0.0281
+quimqu's fake 5, first way	fake	inside	ch	sh	23	435	0.16	0.0285
+my fake 1, second way	fake	first	d	r	15	700	0.12	0.0286
+my fake 1, first way	fake	first	k	t	15	266	0.30	0.0291
+quimqu's fake 2, second way	fake	inside	t	p	32	1113	0.12	0.0295
+my fake 4, second way	fake	first	ch	sh	42	2224	0.44	0.0296
+my fake 1, first way	fake	last	l	r	47	1569	0.46	0.0305
+Voynich, second way	Voynich	first	ch	sh	45	2328	0.40	0.0305
+quimqu's fake 3, first way	fake	last	l	r	47	1660	0.46	0.0310
+quimqu's fake 4, second way	fake	first	ch	sh	46	2157	0.35	0.0312
+my fake 4, first way	fake	inside	ch	sh	26	441	0.16	0.0328
+quimqu's fake 1, second way	fake	first	d	r	14	734	0.11	0.0328
+German in a code, version 2, first way	in a code	first	k	t	9	183	0.44	0.0329
+German in a code, version 2, first way	in a code	last	r	m	25	776	0.11	0.0331
+my fake 1, second way	fake	first	k	t	18	489	0.47	0.0332
+German in a code, version 1, second way	in a code	first	ch	sh	38	1945	0.41	0.0333
+quimqu's fake 5, second way	fake	first	ch	sh	41	2186	0.39	0.0350
+my fake 5, second way	fake	first	r	s	9	273	0.77	0.0357
+my fake 1, first way	fake	last	r	s	27	669	0.10	0.0361
+quimqu's fake 4, second way	fake	first	r	s	10	297	0.81	0.0365
+quimqu's fake 3, second way	fake	first	ch	sh	44	2240	0.39	0.0370
+my fake 2, first way	fake	first	k	t	8	190	0.33	0.0375
+quimqu's fake 3, first way	fake	first	d	s	17	950	0.14	0.0378
+my fake 2, second way	fake	first	ch	sh	47	2091	0.38	0.0378
+Voynich, second typed copy, second way	Voynich	first	d	r	14	847	0.11	0.0382
+quimqu's fake 3, first way	fake	inside	ch	sh	21	401	0.10	0.0385
+my fake 3, first way	fake	inside	ch	sh	25	514	0.19	0.0388
+my fake 3, first way	fake	first	ch	sh	34	1259	0.28	0.0391
+my fake 4, first way	fake	first	ch	cth	27	1077	0.18	0.0397
+quimqu's fake 5, second way	fake	first	k	t	15	354	0.57	0.0400
+my fake 3, first way	fake	first	k	t	11	223	0.35	0.0400
+Voynich, first way	Voynich	inside	ch	sh	29	508	0.16	0.0401
+quimqu's fake 2, second way	fake	last	d	s	8	117	0.51	0.0406
+Latin in a code, version 2, second way	in a code	first	r	s	10	304	0.66	0.0408
+Voynich, second typed copy, first way	Voynich	inside	d	l	11	218	0.14	0.0410
+my fake 2, first way	fake	last	l	r	49	1649	0.47	0.0414
+my fake 3, second way	fake	first	ch	sh	43	2123	0.44	0.0418
+German in a code, version 1, second way	in a code	first	d	s	16	760	0.27	0.0421
+Voynich, second typed copy, first way	Voynich	inside	k	t	45	1170	0.46	0.0422
+Voynich, second way	Voynich	last	r	m	36	1138	0.14	0.0430
+quimqu's fake 1, second way	fake	first	ch	sh	39	2161	0.41	0.0434
+quimqu's fake 2, first way	fake	last	l	r	45	1692	0.46	0.0435
+my fake 5, first way	fake	last	l	r	52	1674	0.46	0.0437
+Italian in a code, version 2, second way	in a code	first	ch	sh	40	2117	0.43	0.0437
+Italian in a code, version 2, first way	in a code	last	l	m	32	1015	0.11	0.0438
+quimqu's fake 1, first way	fake	inside	d	l	11	240	0.11	0.0438
+quimqu's fake 3, first way	fake	first	ch	sh	39	1499	0.28	0.0448
+my fake 4, first way	fake	first	ch	sh	32	1315	0.31	0.0456
+quimqu's fake 4, first way	fake	last	l	r	47	1696	0.45	0.0461
+quimqu's fake 1, first way	fake	last	l	r	50	1700	0.47	0.0463
+my fake 1, first way	fake	first	ch	sh	36	1328	0.35	0.0474
+Voynich, second typed copy, first way	Voynich	last	l	r	51	2176	0.46	0.0475
+Voynich, second typed copy, first way	Voynich	last	r	m	35	1066	0.14	0.0488
+my fake 4, first way	fake	first	k	t	10	219	0.31	0.0489
+quimqu's fake 4, first way	fake	first	ch	sh	32	1519	0.30	0.0491
+Voynich, first way	Voynich	last	l	r	49	1895	0.47	0.0493
+my fake 2, first way	fake	inside	k	t	48	1170	0.38	0.0498
+Voynich, first way	Voynich	last	r	m	33	920	0.13	0.0501
+quimqu's fake 1, first way	fake	first	ch	sh	35	1486	0.28	0.0504
+my fake 2, first way	fake	first	ch	sh	40	1527	0.32	0.0508
+Voynich, second way	Voynich	first	d	r	12	661	0.16	0.0510
+quimqu's fake 3, first way	fake	inside	k	t	45	1141	0.41	0.0511
+German in a code, version 2, first way	in a code	first	ch	sh	33	1482	0.32	0.0512
+my fake 2, first way	fake	first	ch	cth	29	1209	0.19	0.0512
+my fake 3, second way	fake	first	d	r	12	629	0.12	0.0516
+my fake 5, first way	fake	first	ch	sh	39	1420	0.30	0.0519
+quimqu's fake 1, first way	fake	first	d	s	17	964	0.12	0.0533
+quimqu's fake 1, first way	fake	first	k	t	9	183	0.43	0.0533
+quimqu's fake 3, second way	fake	first	k	t	14	324	0.55	0.0535
+my fake 3, first way	fake	inside	k	t	57	1432	0.45	0.0543
+my fake 2, second way	fake	first	d	r	13	720	0.13	0.0543
+quimqu's fake 4, first way	fake	first	sh	ckh	12	438	0.12	0.0551
+my fake 3, first way	fake	first	o	y	37	832	0.28	0.0552
+quimqu's fake 3, first way	fake	first	sh	ckh	11	373	0.16	0.0554
+quimqu's fake 1, second way	fake	first	k	t	14	342	0.56	0.0557
+quimqu's fake 1, first way	fake	first	sh	ckh	12	377	0.14	0.0558
+my fake 3, first way	fake	first	sh	ckh	12	335	0.16	0.0558
+Italian in a code, version 2, second way	in a code	first	t	p	8	150	0.25	0.0560
+my fake 4, second way	fake	first	d	s	13	828	0.28	0.0561
+my fake 4, first way	fake	last	l	r	52	1682	0.48	0.0562
+Latin in a code, version 2, second way	in a code	first	d	r	14	737	0.17	0.0573
+Voynich, second typed copy, first way	Voynich	first	d	s	17	1160	0.12	0.0581
+my fake 3, second way	fake	first	k	t	16	432	0.42	0.0583
+Voynich, first way	Voynich	inside	d	r	8	183	0.14	0.0587
+Voynich, first way	Voynich	inside	k	t	38	1019	0.44	0.0588
+Voynich, second typed copy, second way	Voynich	last	r	m	38	1469	0.14	0.0591
+Voynich, second typed copy, first way	Voynich	first	ch	sh	37	1686	0.36	0.0603
+quimqu's fake 2, first way	fake	first	d	s	19	995	0.14	0.0611
+my fake 2, second way	fake	last	r	m	35	1305	0.20	0.0612
+quimqu's fake 1, second way	fake	first	r	s	9	309	0.77	0.0613
+quimqu's fake 2, second way	fake	last	r	m	38	1277	0.17	0.0616
+German in a code, version 1, first way	in a code	last	l	r	43	1779	0.43	0.0619
+quimqu's fake 2, first way	fake	inside	d	l	15	319	0.11	0.0620
+my fake 5, second way	fake	first	d	r	13	710	0.12	0.0622
+Voynich, first way	Voynich	first	ch	sh	37	1501	0.35	0.0631
+Voynich, second typed copy, first way	Voynich	inside	d	r	11	216	0.13	0.0631
+quimqu's fake 3, second way	fake	last	r	m	37	1439	0.19	0.0631
+quimqu's fake 3, second way	fake	first	r	s	9	279	0.80	0.0632
+German in a code, version 3, first way	in a code	first	ch	sh	33	1475	0.32	0.0637
+quimqu's fake 5, first way	fake	first	ch	cth	28	1210	0.16	0.0637
+my fake 4, first way	fake	inside	k	t	45	1190	0.36	0.0653
+German in a code, version 3, second way	in a code	first	d	r	14	693	0.18	0.0654
+quimqu's fake 2, second way	fake	first	d	r	13	734	0.12	0.0655
+my fake 1, first way	fake	first	sh	cth	15	570	0.34	0.0656
+quimqu's fake 4, second way	fake	last	r	m	43	1399	0.18	0.0660
+quimqu's fake 2, first way	fake	first	ch	sh	28	1427	0.29	0.0661
+Italian in a code, version 2, first way	in a code	first	ch	sh	33	1451	0.34	0.0661
+German in a code, version 2, second way	in a code	last	r	m	37	1077	0.12	0.0662
+my fake 5, second way	fake	first	k	t	14	350	0.53	0.0666
+quimqu's fake 1, first way	fake	inside	ch	sh	25	427	0.15	0.0667
+quimqu's fake 5, first way	fake	first	ch	sh	35	1475	0.28	0.0667
+Voynich, first way	Voynich	first	d	s	17	1024	0.14	0.0672
+my fake 1, first way	fake	first	o	y	34	831	0.24	0.0675
+Italian in a code, version 2, second way	in a code	first	d	s	15	806	0.26	0.0678
+quimqu's fake 4, first way	fake	inside	k	t	52	1198	0.40	0.0678
+quimqu's fake 4, second way	fake	first	d	r	13	702	0.10	0.0682
+quimqu's fake 1, first way	fake	first	ch	cth	28	1218	0.16	0.0683
+quimqu's fake 5, second way	fake	first	d	r	13	686	0.14	0.0689
+my fake 1, first way	fake	first	k	p	10	179	0.17	0.0692
+German in a code, version 3, second way	in a code	first	d	s	15	800	0.29	0.0694
+quimqu's fake 5, second way	fake	first	r	s	11	308	0.73	0.0694
+my fake 4, first way	fake	inside	t	p	19	341	0.13	0.0702
+quimqu's fake 5, first way	fake	first	k	t	10	199	0.53	0.0713
+German in a code, version 3, first way	in a code	first	d	s	19	917	0.16	0.0725
+my fake 4, second way	fake	first	r	s	10	312	0.71	0.0727
+Voynich, second way	Voynich	first	k	t	11	274	0.43	0.0727
+Italian in a code, version 2, first way	in a code	first	k	t	11	223	0.43	0.0727
+German in a code, version 2, first way	in a code	last	l	r	46	1783	0.44	0.0740
+my fake 5, first way	fake	inside	k	t	50	1193	0.49	0.0740
+quimqu's fake 5, second way	fake	inside	ch	sh	32	680	0.37	0.0744
+my fake 1, second way	fake	first	d	s	17	868	0.28	0.0745
+German in a code, version 2, first way	in a code	first	cth	ckh	8	280	0.26	0.0749
+German in a code, version 1, first way	in a code	first	d	s	20	930	0.15	0.0752
+my fake 1, second way	fake	first	r	s	10	296	0.76	0.0753
+German in a code, version 1, first way	in a code	first	cth	ckh	8	328	0.33	0.0760
+Latin in a code, version 2, first way	in a code	first	ch	ckh	27	1049	0.10	0.0761
+my fake 1, first way	fake	first	ch	cth	28	1029	0.21	0.0768
+Voynich, first way	Voynich	last	l	m	32	1041	0.12	0.0781
+my fake 3, second way	fake	first	d	s	13	756	0.27	0.0782
+my fake 4, first way	fake	first	sh	cth	15	530	0.34	0.0783
+quimqu's fake 1, second way	fake	last	r	m	32	1334	0.18	0.0783
+quimqu's fake 2, second way	fake	first	r	s	9	284	0.72	0.0784
+my fake 3, first way	fake	first	d	s	16	868	0.13	0.0786
+my fake 2, second way	fake	first	r	s	9	265	0.71	0.0793
+Latin in a code, version 2, first way	in a code	last	l	r	49	1836	0.43	0.0793
+my fake 5, second way	fake	last	r	m	38	1223	0.22	0.0794
+Italian in a code, version 2, first way	in a code	inside	k	t	41	1006	0.43	0.0800
+Latin in a code, version 2, second way	in a code	last	r	m	33	1022	0.14	0.0803
+quimqu's fake 2, first way	fake	inside	k	t	46	1113	0.42	0.0821
+German in a code, version 2, first way	in a code	inside	k	t	41	992	0.43	0.0822
+Voynich, second typed copy, first way	Voynich	inside	ch	sh	31	556	0.15	0.0830
+quimqu's fake 2, first way	fake	first	ch	cth	26	1197	0.16	0.0832
+Voynich, second way	Voynich	first	d	s	12	789	0.29	0.0833
+my fake 3, second way	fake	inside	ch	sh	34	735	0.36	0.0833
+quimqu's fake 4, first way	fake	first	ch	cth	29	1245	0.17	0.0834
+Italian in a code, version 2, first way	in a code	first	d	s	22	936	0.16	0.0834
+quimqu's fake 1, second way	fake	inside	ch	sh	34	639	0.36	0.0837
+quimqu's fake 5, first way	fake	first	d	s	18	967	0.14	0.0844
+German in a code, version 3, first way	in a code	inside	k	t	40	972	0.42	0.0852
+my fake 4, first way	fake	first	d	s	15	951	0.12	0.0855
+Voynich, second typed copy, first way	Voynich	last	l	m	33	1222	0.12	0.0859
+Latin in a code, version 2, first way	in a code	last	r	m	27	786	0.12	0.0859
+my fake 5, first way	fake	inside	ch	sh	29	514	0.18	0.0861
+Latin in a code, version 2, first way	in a code	inside	d	r	12	242	0.15	0.0864
+German in a code, version 2, second way	in a code	first	d	r	12	707	0.16	0.0872
+quimqu's fake 3, first way	fake	first	o	y	34	881	0.22	0.0880
+quimqu's fake 5, second way	fake	last	r	m	39	1257	0.19	0.0880
+German in a code, version 2, second way	in a code	first	r	s	8	262	0.60	0.0881
+my fake 1, second way	fake	inside	ch	sh	45	854	0.40	0.0882
+quimqu's fake 5, second way	fake	first	d	s	12	805	0.28	0.0887
+quimqu's fake 2, second way	fake	first	d	s	14	875	0.26	0.0888
+Italian in a code, version 2, first way	in a code	last	l	r	43	1772	0.46	0.0889
+my fake 5, first way	fake	first	o	y	32	765	0.26	0.0891
+my fake 3, second way	fake	last	r	m	36	1204	0.22	0.0891
+quimqu's fake 1, first way	fake	first	sh	cth	14	515	0.34	0.0893
+my fake 1, second way	fake	last	l	r	46	2000	0.51	0.0894
+German in a code, version 3, second way	in a code	first	k	t	13	262	0.50	0.0895
+quimqu's fake 3, second way	fake	first	d	s	17	904	0.27	0.0896
+Voynich, second way	Voynich	inside	ch	sh	33	736	0.26	0.0902
+Voynich, first way	Voynich	inside	d	l	10	201	0.15	0.0904
+quimqu's fake 3, first way	fake	first	k	t	9	209	0.41	0.0905
+German in a code, version 3, first way	in a code	last	l	r	46	1860	0.46	0.0909
+my fake 4, second way	fake	last	l	r	49	2027	0.53	0.0917
+Latin in a code, version 2, first way	in a code	first	ch	sh	32	1394	0.30	0.0924
+my fake 2, first way	fake	first	o	y	39	961	0.24	0.0929
+quimqu's fake 3, first way	fake	first	y	l	8	100	0.10	0.0930
+Bible, Xhosa	real language	first	y	s	12	268	0.12	0.0935
+quimqu's fake 2, second way	fake	first	k	t	14	323	0.55	0.0935
+German in a code, version 3, first way	in a code	first	cth	ckh	10	370	0.22	0.0940
+quimqu's fake 1, first way	fake	inside	d	r	12	248	0.10	0.0942
+German in a code, version 3, first way	in a code	first	k	t	11	215	0.47	0.0944
+quimqu's fake 4, first way	fake	first	d	s	16	896	0.14	0.0948
+quimqu's fake 4, first way	fake	inside	ch	sh	25	431	0.17	0.0954
+German in a code, version 1, second way	in a code	first	d	r	13	650	0.18	0.0956
+quimqu's fake 1, first way	fake	inside	k	t	44	1095	0.42	0.0962
+quimqu's fake 3, first way	fake	first	sh	cth	14	519	0.36	0.0973
+German in a code, version 1, second way	in a code	last	r	m	30	936	0.11	0.0975
+German in a code, version 2, first way	in a code	inside	d	r	12	244	0.21	0.0977
+my fake 4, second way	fake	last	r	m	36	1276	0.21	0.0983
+quimqu's fake 3, second way	fake	last	l	r	48	2389	0.51	0.0983
+my fake 2, second way	fake	first	d	s	13	826	0.25	0.0985
+my fake 2, second way	fake	inside	ch	sh	40	776	0.34	0.0986
+quimqu's fake 1, second way	fake	first	d	s	18	948	0.29	0.0988
+German in a code, version 3, second way	in a code	inside	ch	sh	41	922	0.37	0.0988
+quimqu's fake 3, second way	fake	inside	k	t	73	3724	0.34	0.0988
+quimqu's fake 3, second way	fake	first	r	t	11	223	0.74	0.0990
+quimqu's fake 1, second way	fake	first	o	y	63	2543	0.14	0.0994
+Voynich, second typed copy, second way	Voynich	first	k	t	15	443	0.44	0.0994
+German in a code, version 1, first way	in a code	first	ch	sh	32	1405	0.31	0.1000
+my fake 5, second way	fake	first	d	s	14	858	0.27	0.1000
+quimqu's fake 3, first way	fake	first	ch	cth	26	1182	0.17	0.1006
+quimqu's fake 3, second way	fake	inside	ch	sh	29	573	0.31	0.1007
+quimqu's fake 3, second way	fake	last	d	s	8	122	0.66	0.1007
+my fake 4, second way	fake	first	d	r	13	695	0.14	0.1007
+my fake 1, first way	fake	first	d	s	16	809	0.14	0.1020
+Italian in a code, version 2, second way	in a code	first	k	t	12	279	0.49	0.1022
+quimqu's fake 4, second way	fake	inside	ch	sh	27	470	0.27	0.1023
+Voynich, second typed copy, second way	Voynich	inside	ch	sh	39	799	0.27	0.1024
+my fake 3, second way	fake	last	l	r	46	2030	0.49	0.1027
+my fake 3, second way	fake	inside	k	t	78	4187	0.35	0.1028
+quimqu's fake 4, second way	fake	first	d	s	14	883	0.28	0.1031
+Voynich, first way	Voynich	first	o	y	31	759	0.25	0.1033
+my fake 2, first way	fake	first	d	s	17	1069	0.12	0.1033
+Voynich, second way	Voynich	inside	k	t	74	3900	0.29	0.1036
+German in a code, version 1, first way	in a code	first	ch	ckh	26	1057	0.11	0.1037
+German in a code, version 1, second way	in a code	first	l	p	15	396	0.12	0.1041
+quimqu's fake 2, second way	fake	last	l	r	49	2353	0.48	0.1043
+my fake 3, first way	fake	first	ch	cth	24	1011	0.18	0.1044
+Latin in a code, version 2, first way	in a code	first	sh	ckh	11	448	0.22	0.1044
+my fake 5, first way	fake	first	ch	cth	32	1180	0.20	0.1048
+quimqu's fake 5, first way	fake	inside	k	t	49	1161	0.41	0.1049
+Latin in a code, version 2, second way	in a code	first	k	t	12	267	0.43	0.1050
+German in a code, version 2, first way	in a code	first	ch	cth	26	1208	0.21	0.1051
+my fake 1, second way	fake	inside	k	t	75	3768	0.37	0.1052
+quimqu's fake 1, second way	fake	inside	k	t	73	3778	0.34	0.1053
+my fake 4, second way	fake	inside	k	t	73	3432	0.37	0.1054
+my fake 5, second way	fake	last	l	r	48	2022	0.50	0.1058
+quimqu's fake 1, second way	fake	last	l	r	47	2359	0.50	0.1062
+German in a code, version 1, second way	in a code	inside	ch	sh	45	997	0.36	0.1064
+German, Wien-Münchner Evangelienübersetzung (M067-G1)	German manuscript	first	u	v	13	1003	0.26	0.1065
+my fake 1, second way	fake	last	r	m	39	1284	0.22	0.1071
+my fake 2, second way	fake	last	l	r	47	2167	0.51	0.1074
+quimqu's fake 2, first way	fake	first	sh	cth	14	557	0.33	0.1074
+German in a code, version 1, first way	in a code	inside	k	t	41	1006	0.43	0.1075
+quimqu's fake 5, first way	fake	first	sh	ckh	12	410	0.18	0.1075
+Voynich, first way	Voynich	first	ch	cth	31	1214	0.23	0.1077
+Italian in a code, version 2, second way	in a code	last	r	m	34	1033	0.13	0.1078
+Voynich, second typed copy, second way	Voynich	inside	k	t	76	3897	0.32	0.1082
+quimqu's fake 4, first way	fake	inside	d	r	19	352	0.11	0.1084
+German in a code, version 2, first way	in a code	first	o	y	32	767	0.21	0.1087
+quimqu's fake 5, first way	fake	first	sh	cth	13	512	0.32	0.1088
+Voynich, second typed copy, second way	Voynich	first	o	y	66	2759	0.13	0.1090
+Italian in a code, version 2, second way	in a code	inside	k	t	84	3795	0.33	0.1090
+my fake 2, first way	fake	first	sh	cth	16	603	0.36	0.1102
+Voynich, second typed copy, first way	Voynich	first	o	y	33	881	0.24	0.1103
+quimqu's fake 5, second way	fake	last	l	r	50	2241	0.48	0.1105
+quimqu's fake 5, second way	fake	inside	k	t	76	3814	0.35	0.1107
+German in a code, version 2, first way	in a code	inside	ch	sh	26	463	0.23	0.1120
+quimqu's fake 4, second way	fake	inside	k	t	80	3783	0.37	0.1123
+German in a code, version 1, second way	in a code	first	o	y	65	2459	0.11	0.1125
+Voynich, second typed copy, first way	Voynich	first	ch	cth	32	1363	0.23	0.1126
+German in a code, version 1, second way	in a code	last	l	r	45	1945	0.47	0.1136
+German in a code, version 3, second way	in a code	first	o	y	66	2506	0.11	0.1138
+my fake 5, second way	fake	inside	ch	sh	34	795	0.34	0.1138
+Italian in a code, version 2, first way	in a code	inside	d	r	14	266	0.20	0.1139
+German in a code, version 1, first way	in a code	first	k	t	12	247	0.42	0.1140
+German in a code, version 3, second way	in a code	last	l	r	52	2085	0.47	0.1148
+quimqu's fake 2, second way	fake	inside	k	t	73	3585	0.31	0.1152
+quimqu's fake 4, second way	fake	last	l	r	50	2483	0.47	0.1162
+Latin in a code, version 2, second way	in a code	inside	k	t	77	3750	0.36	0.1170
+Voynich, second typed copy, second way	Voynich	first	d	s	14	1009	0.25	0.1178
+my fake 5, second way	fake	inside	k	t	80	4039	0.32	0.1182
+German in a code, version 1, first way	in a code	first	sh	ckh	13	474	0.23	0.1184
+German, Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	German manuscript	first	u	v	12	480	0.86	0.1190
+quimqu's fake 5, second way	fake	first	o	y	63	2555	0.15	0.1194
+Voynich, second way	Voynich	first	o	y	64	2355	0.11	0.1194
+quimqu's fake 4, second way	fake	first	o	y	59	2514	0.14	0.1197
+German in a code, version 1, second way	in a code	first	r	s	8	280	0.64	0.1206
+German in a code, version 3, second way	in a code	inside	k	t	72	3723	0.34	0.1217
+Latin in a code, version 2, first way	in a code	first	d	s	20	957	0.16	0.1217
+Voynich, second typed copy, second way	Voynich	first	r	t	12	263	0.68	0.1218
+Latin in a code, version 2, first way	in a code	inside	k	t	42	1034	0.41	0.1219
+my fake 3, second way	fake	first	r	s	9	258	0.72	0.1219
+my fake 2, second way	fake	inside	k	t	74	3921	0.32	0.1227
+my fake 3, second way	fake	first	o	y	58	2198	0.17	0.1232
+Bible, Xhosa	real language	first	s	z	8	164	0.85	0.1236
+German in a code, version 1, second way	in a code	inside	k	t	81	4042	0.33	0.1237
+German in a code, version 2, first way	in a code	first	d	s	22	966	0.17	0.1238
+Voynich, second way	Voynich	last	l	m	34	1299	0.11	0.1238
+German in a code, version 2, second way	in a code	last	l	r	50	2125	0.48	0.1241
+German in a code, version 1, first way	in a code	last	r	m	30	805	0.14	0.1242
+Voynich, second typed copy, first way	Voynich	first	sh	cth	16	810	0.36	0.1243
+my fake 4, second way	fake	first	o	y	69	2506	0.17	0.1247
+Voynich, second typed copy, second way	Voynich	last	l	r	51	2861	0.46	0.1253
+German in a code, version 1, first way	in a code	first	ch	cth	25	1179	0.21	0.1254
+German in a code, version 2, second way	in a code	first	r	t	10	223	0.52	0.1255
+quimqu's fake 3, second way	fake	first	o	y	64	2585	0.14	0.1259
+Latin in a code, version 2, second way	in a code	first	d	s	17	851	0.26	0.1262
+German, Vorauer Sündenklage (M223-N1)	German manuscript	last	n	m	12	286	0.10	0.1274
+my fake 5, first way	fake	first	d	s	16	975	0.14	0.1296
+Italian in a code, version 2, first way	in a code	first	ch	cth	28	1236	0.25	0.1298
+quimqu's fake 4, first way	fake	first	o	y	35	870	0.23	0.1312
+my fake 4, first way	fake	first	o	y	34	832	0.22	0.1319
+German in a code, version 2, first way	in a code	first	sh	cth	16	666	0.36	0.1329
+quimqu's fake 1, second way	fake	first	l	p	17	344	0.23	0.1330
+German in a code, version 3, first way	in a code	first	sh	ckh	14	499	0.17	0.1336
+German in a code, version 2, first way	in a code	first	sh	ckh	14	491	0.15	0.1345
+my fake 2, second way	fake	last	l	m	33	1250	0.21	0.1345
+quimqu's fake 4, second way	fake	first	t	r	13	276	0.20	0.1348
+my fake 3, second way	fake	last	d	s	8	122	0.47	0.1353
+my fake 4, second way	fake	first	l	p	19	399	0.18	0.1355
+Latin in a code, version 2, first way	in a code	inside	l	r	8	129	0.30	0.1359
+my fake 5, first way	fake	first	k	p	9	152	0.22	0.1360
+my fake 5, second way	fake	first	o	y	72	2695	0.17	0.1362
+German, Hugo von Langenstein: Martina (M317-G1)	German manuscript	first	v	u	11	1086	0.28	0.1364
+Latin in a code, version 2, second way	in a code	last	l	m	34	1179	0.11	0.1373
+my fake 1, second way	fake	first	l	p	20	418	0.23	0.1377
+Voynich, first way	Voynich	first	sh	cth	15	714	0.36	0.1381
+my fake 4, first way	fake	first	k	p	10	187	0.19	0.1384
+my fake 3, second way	fake	first	t	r	10	207	0.32	0.1385
+quimqu's fake 4, first way	fake	first	sh	cth	13	570	0.31	0.1391
+German in a code, version 3, first way	in a code	first	ch	cth	28	1292	0.25	0.1392
+Latin in a code, version 2, first way	in a code	first	ch	cth	28	1244	0.24	0.1393
+German in a code, version 1, second way	in a code	first	k	t	13	308	0.48	0.1398
+German in a code, version 2, second way	in a code	first	k	t	11	255	0.52	0.1406
+quimqu's fake 4, second way	fake	first	t	p	15	319	0.26	0.1408
+quimqu's fake 4, second way	fake	first	k	r	9	174	0.29	0.1409
+Voynich, second way	Voynich	last	l	r	49	2249	0.46	0.1426
+Voynich, second typed copy, second way	Voynich	first	l	p	16	386	0.15	0.1431
+Bible, Zulu-NT	real language	first	s	y	11	286	0.85	0.1433
+my fake 1, second way	fake	first	o	y	58	2228	0.17	0.1439
+Italian in a code, version 2, second way	in a code	last	l	r	49	1995	0.49	0.1443
+quimqu's fake 2, first way	fake	inside	ch	sh	25	426	0.17	0.1452
+quimqu's fake 2, first way	fake	first	o	y	34	853	0.21	0.1459
+quimqu's fake 5, first way	fake	first	o	y	32	823	0.25	0.1479
+German in a code, version 2, second way	in a code	inside	k	t	82	4036	0.33	0.1497
+quimqu's fake 3, first way	fake	last	o	y	54	1497	0.87	0.1500
+quimqu's fake 2, second way	fake	first	y	l	24	614	0.49	0.1501
+Italian in a code, version 2, second way	in a code	last	l	m	29	1068	0.12	0.1505
+Latin in a code, version 2, second way	in a code	inside	ch	sh	42	1010	0.35	0.1512
+German in a code, version 3, first way	in a code	inside	l	d	11	229	0.75	0.1521
+quimqu's fake 2, second way	fake	last	l	m	30	1315	0.14	0.1526
+my fake 4, second way	fake	first	k	r	14	351	0.26	0.1533
+Italian in a code, version 2, first way	in a code	first	o	y	34	818	0.20	0.1562
+Voynich, second typed copy, second way	Voynich	last	l	m	38	1678	0.12	0.1564
+quimqu's fake 3, second way	fake	first	k	r	9	180	0.30	0.1572
+quimqu's fake 2, second way	fake	first	o	y	61	2694	0.14	0.1575
+my fake 3, first way	fake	first	sh	cth	13	451	0.37	0.1593
+quimqu's fake 1, first way	fake	last	o	y	57	1539	0.85	0.1594
+German in a code, version 2, second way	in a code	inside	ch	sh	44	949	0.37	0.1599
+quimqu's fake 3, first way	fake	inside	d	cth	13	290	0.10	0.1600
+German in a code, version 3, first way	in a code	inside	l	t	17	317	0.87	0.1609
+my fake 2, second way	fake	first	y	l	25	641	0.43	0.1615
+my fake 3, second way	fake	first	k	r	13	314	0.23	0.1618
+Italian in a code, version 2, first way	in a code	first	sh	cth	16	710	0.39	0.1620
+quimqu's fake 1, first way	fake	first	o	y	35	928	0.25	0.1621
+German in a code, version 1, first way	in a code	last	l	m	29	1038	0.10	0.1621
+quimqu's fake 3, second way	fake	first	t	p	11	223	0.28	0.1626
+Latin in a code, version 2, first way	in a code	first	sh	cth	14	647	0.43	0.1632
+my fake 5, first way	fake	first	sh	cth	15	557	0.39	0.1646
+Italian in a code, version 2, second way	in a code	inside	ch	sh	41	853	0.38	0.1648
+German, Kaiserchronik A (V) (M121y2-N)	German manuscript	last	i	o	8	933	0.34	0.1650
+Latin in a code, version 2, first way	in a code	inside	r	t	19	360	0.88	0.1655
+quimqu's fake 4, second way	fake	first	l	p	15	304	0.23	0.1660
+Voynich, second typed copy, second way	Voynich	first	t	p	9	226	0.30	0.1664
+German in a code, version 3, second way	in a code	first	t	p	11	158	0.21	0.1673
+my fake 2, second way	fake	first	l	p	17	327	0.19	0.1676
+Latin in a code, version 2, second way	in a code	first	o	y	70	2564	0.11	0.1683
+my fake 1, second way	fake	first	k	r	12	303	0.23	0.1692
+Latin in a code, version 2, second way	in a code	last	l	r	54	2119	0.46	0.1698
+quimqu's fake 5, first way	fake	last	o	y	52	1512	0.86	0.1698
+my fake 1, second way	fake	first	t	r	12	265	0.27	0.1702
+my fake 4, second way	fake	inside	ch	sh	42	877	0.41	0.1709
+German in a code, version 1, first way	in a code	first	sh	cth	14	612	0.39	0.1726
+German, Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	German manuscript	last	r	m	11	394	0.13	0.1727
+German in a code, version 1, first way	in a code	first	o	y	33	778	0.21	0.1738
+my fake 5, second way	fake	first	r	t	12	244	0.71	0.1742
+Latin in a code, version 2, first way	in a code	first	o	y	38	857	0.24	0.1745
+Italian in a code, version 2, second way	in a code	first	r	t	12	227	0.61	0.1746
+quimqu's fake 5, second way	fake	first	l	p	14	317	0.18	0.1751
+German, Winsbeke und Winsbekin (I[J]) (M355-G1)	German manuscript	last	r	m	23	805	0.11	0.1759
+quimqu's fake 5, second way	fake	last	l	m	35	1330	0.17	0.1762
+my fake 3, second way	fake	last	l	m	29	1230	0.20	0.1762
+quimqu's fake 3, second way	fake	first	y	l	24	575	0.47	0.1763
+my fake 4, first way	fake	last	o	y	57	1426	0.89	0.1784
+quimqu's fake 2, first way	fake	first	t	sh	16	460	0.83	0.1791
+German in a code, version 3, first way	in a code	last	r	s	34	873	0.11	0.1796
+my fake 4, first way	fake	inside	d	r	17	321	0.11	0.1797
+quimqu's fake 2, first way	fake	first	ch	k	25	1121	0.12	0.1819
+German in a code, version 3, first way	in a code	first	sh	cth	17	737	0.43	0.1826
+German in a code, version 3, second way	in a code	last	r	m	38	1040	0.14	0.1826
+quimqu's fake 2, first way	fake	last	o	y	53	1420	0.86	0.1849
+Latin in a code, version 2, second way	in a code	first	r	t	9	196	0.47	0.1853
+my fake 5, second way	fake	last	l	m	34	1201	0.20	0.1855
+quimqu's fake 2, first way	fake	inside	l	t	19	369	0.89	0.1856
+my fake 5, second way	fake	first	k	r	11	218	0.28	0.1863
+my fake 2, first way	fake	last	o	y	56	1488	0.89	0.1876
+my fake 2, second way	fake	first	o	y	64	2480	0.17	0.1879
+quimqu's fake 3, first way	fake	first	ch	k	31	1181	0.14	0.1902
+my fake 2, second way	fake	first	k	r	13	292	0.29	0.1904
+my fake 4, second way	fake	last	l	m	29	1101	0.23	0.1909
+quimqu's fake 5, second way	fake	inside	r	p	9	114	0.66	0.1911
+my fake 3, first way	fake	last	o	y	61	1518	0.89	0.1920
+Italian in a code, version 2, first way	in a code	inside	ch	sh	26	477	0.20	0.1921
+quimqu's fake 4, second way	fake	inside	l	r	21	355	0.21	0.1927
+quimqu's fake 1, first way	fake	first	ch	k	32	1200	0.12	0.1929
+my fake 3, second way	fake	inside	l	r	24	394	0.13	0.1931
+quimqu's fake 2, second way	fake	first	r	t	14	259	0.68	0.1934
+Italian in a code, version 2, first way	in a code	first	sh	ckh	13	507	0.18	0.1938
+quimqu's fake 3, second way	fake	inside	l	r	22	349	0.19	0.1940
+Voynich, second typed copy, first way	Voynich	last	o	y	54	1581	0.81	0.1940
+quimqu's fake 4, second way	fake	last	l	m	34	1474	0.15	0.1946
+my fake 1, first way	fake	last	o	y	54	1362	0.87	0.1948
+quimqu's fake 1, second way	fake	last	l	m	34	1339	0.16	0.1954
+quimqu's fake 5, first way	fake	first	y	l	8	110	0.12	0.1955
+German in a code, version 2, second way	in a code	first	t	s	11	293	0.58	0.1956
+quimqu's fake 2, second way	fake	inside	l	r	19	386	0.17	0.1966
+quimqu's fake 3, second way	fake	last	l	m	35	1352	0.18	0.1970
+my fake 3, second way	fake	first	y	l	23	565	0.43	0.1981
+Latin in a code, version 2, first way	in a code	first	d	t	17	873	0.10	0.1983
+Voynich, second typed copy, second way	Voynich	first	k	r	14	325	0.26	0.1989
+German, Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	German manuscript	last	n	m	12	346	0.13	0.2002
+German, Die Hochzeit (M112-G1)	German manuscript	last	n	m	15	528	0.19	0.2003
+Voynich, second typed copy, first way	Voynich	first	ch	s	32	1195	0.12	0.2014
+my fake 5, first way	fake	last	o	y	52	1332	0.87	0.2019
+my fake 2, second way	fake	first	r	t	13	256	0.68	0.2021
+quimqu's fake 3, second way	fake	first	l	p	14	298	0.20	0.2024
+my fake 5, second way	fake	first	y	l	25	711	0.49	0.2031
+Voynich, first way	Voynich	last	o	y	49	1337	0.84	0.2045
+German, Hugo von Langenstein: Martina (M317-G1)	German manuscript	last	r	m	26	1285	0.18	0.2055
+quimqu's fake 2, second way	fake	first	k	r	10	204	0.34	0.2056
+quimqu's fake 3, first way	fake	last	r	m	27	784	0.16	0.2063
+Italian in a code, version 2, first way	in a code	inside	r	t	17	353	0.87	0.2068
+quimqu's fake 4, first way	fake	first	y	l	9	115	0.11	0.2071
+German in a code, version 3, first way	in a code	first	o	y	35	801	0.25	0.2074
+Bible, Gaelic-PART	real language	last	n	m	37	1564	0.13	0.2074
+my fake 4, second way	fake	first	r	t	13	266	0.67	0.2076
+Voynich, second way	Voynich	first	r	t	9	187	0.51	0.2079
+my fake 5, second way	fake	first	l	p	18	415	0.21	0.2105
+German in a code, version 3, first way	in a code	last	o	y	54	1350	0.83	0.2107
+German in a code, version 2, second way	in a code	first	o	y	68	2526	0.11	0.2108
+quimqu's fake 2, second way	fake	first	l	p	15	339	0.24	0.2128
+my fake 1, first way	fake	last	r	m	30	772	0.19	0.2131
+Latin in a code, version 2, first way	in a code	inside	ch	sh	27	485	0.22	0.2133
+quimqu's fake 1, second way	fake	inside	l	r	19	315	0.20	0.2143
+my fake 3, second way	fake	first	e	t	9	145	0.90	0.2146
+quimqu's fake 1, first way	fake	last	r	m	26	807	0.18	0.2151
+my fake 3, second way	fake	first	t	p	14	273	0.38	0.2153
+German, Hartmann von Aue: Iwein (B) (M312-G1)	German manuscript	last	r	m	27	1534	0.15	0.2155
+Latin in a code, version 2, first way	in a code	last	o	y	59	1476	0.85	0.2164
+quimqu's fake 2, first way	fake	first	d	t	20	960	0.10	0.2166
+quimqu's fake 5, second way	fake	first	t	p	11	244	0.27	0.2175
+Voynich, first way	Voynich	first	ch	s	31	1070	0.13	0.2191
+my fake 1, first way	fake	first	ch	s	26	901	0.11	0.2197
+German in a code, version 3, first way	in a code	inside	d	r	12	232	0.25	0.2197
+quimqu's fake 1, second way	fake	first	y	l	29	621	0.48	0.2215
+quimqu's fake 5, first way	fake	first	ch	k	31	1152	0.10	0.2220
+German in a code, version 2, first way	in a code	last	o	y	59	1441	0.83	0.2222
+my fake 4, second way	fake	first	k	s	15	484	0.48	0.2229
+Italian in a code, version 2, second way	in a code	first	o	y	69	2430	0.11	0.2234
+Voynich, second way	Voynich	first	y	l	24	655	0.69	0.2238
+German in a code, version 2, first way	in a code	inside	l	d	11	240	0.75	0.2239
+quimqu's fake 1, second way	fake	first	t	p	15	283	0.30	0.2246
+German in a code, version 1, second way	in a code	first	t	p	8	158	0.28	0.2247
+German, König Rother (H) (M206-N1)	German manuscript	first	v	u	19	721	0.18	0.2257
+German, Baumgarten geistlicher Herzen (L) (M401-G1)	German manuscript	last	r	m	24	1152	0.18	0.2260
+German in a code, version 1, first way	in a code	inside	l	t	20	395	0.86	0.2262
+Voynich, second typed copy, first way	Voynich	first	t	s	10	201	0.57	0.2266
+quimqu's fake 2, second way	fake	first	e	t	9	158	0.89	0.2274
+Bible, Ojibwa-NT	real language	last	ᓂ	ᑭ	9	521	0.23	0.2277
+quimqu's fake 3, second way	fake	first	d	k	16	791	0.19	0.2302
+German in a code, version 3, second way	in a code	first	k	r	10	226	0.46	0.2308
+quimqu's fake 4, first way	fake	first	ch	k	28	1179	0.14	0.2314
+my fake 3, second way	fake	first	k	s	14	435	0.44	0.2328
+Bible, Croatian	real language	last	m	z	11	379	0.18	0.2336
+my fake 1, second way	fake	last	l	m	32	1164	0.23	0.2337
+my fake 2, second way	fake	inside	l	r	27	496	0.22	0.2338
+quimqu's fake 5, second way	fake	inside	l	r	21	364	0.17	0.2342
+German in a code, version 3, second way	in a code	last	l	m	34	1166	0.12	0.2348
+quimqu's fake 2, first way	fake	first	k	sh	15	487	0.76	0.2349
+quimqu's fake 1, second way	fake	first	r	t	13	255	0.71	0.2352
+German in a code, version 2, first way	in a code	last	r	s	26	774	0.12	0.2353
+my fake 4, second way	fake	first	r	p	8	149	0.47	0.2355
+German in a code, version 3, first way	in a code	first	d	t	19	876	0.12	0.2365
+Latin in a code, version 2, first way	in a code	first	t	s	10	202	0.62	0.2384
+German in a code, version 3, first way	in a code	inside	t	ckh	18	316	0.10	0.2391
+German, Vorauer Joseph (Bücher Mosis 2) (M116-N1)	German manuscript	last	i	o	8	887	0.35	0.2392
+German in a code, version 1, first way	in a code	inside	k	ckh	28	546	0.10	0.2393
+German in a code, version 2, second way	in a code	first	d	t	16	754	0.19	0.2398
+my fake 3, second way	fake	first	r	p	10	167	0.58	0.2400
+quimqu's fake 4, second way	fake	first	k	s	12	370	0.65	0.2419
+Latin in a code, version 2, second way	in a code	first	k	p	8	162	0.15	0.2428
+my fake 5, first way	fake	first	ch	s	31	1073	0.13	0.2434
+my fake 3, first way	fake	last	r	m	30	772	0.19	0.2440
+German in a code, version 1, first way	in a code	last	o	y	55	1382	0.85	0.2443
+Latin in a code, version 2, second way	in a code	first	t	s	13	320	0.67	0.2448
+quimqu's fake 3, first way	fake	first	t	sh	14	418	0.78	0.2449
+quimqu's fake 2, second way	fake	first	t	p	11	241	0.36	0.2450
+Latin in a code, version 2, second way	in a code	first	k	r	11	256	0.41	0.2451
+German, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German manuscript	first	ſ	s	22	1042	0.29	0.2470
+German in a code, version 2, first way	in a code	first	ch	s	30	1126	0.13	0.2474
+my fake 2, second way	fake	first	t	p	12	223	0.28	0.2483
+Voynich, second way	Voynich	first	l	p	16	459	0.10	0.2490
+my fake 5, first way	fake	last	r	m	32	828	0.20	0.2490
+quimqu's fake 4, first way	fake	first	k	ckh	9	170	0.29	0.2498
