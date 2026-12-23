@@ -4,6 +4,7 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const S = window.VoynichSearch;
+  const searchHelp = $('summary').innerHTML;
   const THUMB = 150;                       // a thumbnail's width
   const SOURCE = { h: '#ff3b5c', c: '#ff9f1c', m: '#c77dff' };
   const BOX = '#7fd3ff';
@@ -55,7 +56,7 @@
     const q = $('q').value.trim();
     writeHash();
     $('grid').replaceChildren();
-    if (!q) { $('summary').innerHTML = 'Type EVA letters. <b>*</b> is one or more letters, <b>^</b> a word\'s start, <b>$</b> its end.'; return; }
+    if (!q) { $('summary').innerHTML = searchHelp; return; }
     let res;
     try {
       res = S.filtered(ready, groups, q, { reader: $('reader').value, exact: $('match').value === 'exact', across: $('match').value === 'across' }, fv());

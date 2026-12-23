@@ -28,7 +28,7 @@
   <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><a class="all" href="evidence.html">See every test</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="fake.html">Fake Voynich maker</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
 </header>
 <main id="fk">
-  <p><b>This page writes fake Voynich.</b> The program follows a few habits a person might have, like copying a word from the page and changing a letter. The words don’t mean anything. The letters are real, though. They were traced by hand from photos of the book.</p>
+  <p><b>Every letter here came from a photo of the Voynich.</b> People traced them by hand. The program makes up the words as it goes, sometimes by copying one farther up the page and changing a letter. None of it means anything.</p>
   <p id="status">Loading…</p>
   <div class="go"><button id="write" type="button" disabled>Write a new page</button></div>
   <div><canvas id="page" role="img" aria-label="A made-up page of Voynich writing"></canvas></div>
@@ -37,7 +37,7 @@
   <div id="controls">
     <label>Kind of page<select id="kind"></select><small>Each part of the book is written a little differently.</small></label>
     <label>Copying<input id="copy" type="range" min="0" max="3" step="1" value="1"><small>How often the writer copies a word from higher up the page.</small></label>
-    <label>Memory<input id="memory" type="range" min="0" max="3" step="1" value="1"><small>How often a word brings back the one that came after it before.</small></label>
+    <label>Memory<input id="memory" type="range" min="0" max="3" step="1" value="1"><small>How often the writer repeats a pair of words in the same order.</small></label>
     <label>Look-alikes<input id="alike" type="range" min="0" max="3" step="1" value="1"><small>How much a word looks like the ones around it.</small></label>
   </div>
   <div class="go"><button id="usual" type="button">Put them back</button></div>
