@@ -1,0 +1,209 @@
+Kind	Text	Pairs of words	Link between the touching letters	Link between the far letters	Highest far link by luck	Far link next to the touching one (%)	Link between the two first letters	Link between the two last letters
+Voynich	Voynich, first way	6000	0.084	0.006	0.007	7	0.036	0.010
+Voynich	Voynich, second way	6000	0.207	0.005	0.004	3	0.047	0.013
+Voynich	Voynich, second typed copy, first way	6000	0.104	0.006	0.005	6	0.036	0.009
+Voynich	Voynich, second typed copy, second way	6000	0.222	0.007	0.002	3	0.056	0.015
+fake	fake 1	6000	0.142	0.000	0.005	0	0.010	0.001
+fake	fake 2	6000	0.134	0.002	0.004	2	0.007	0.002
+fake	fake 3	6000	0.159	0.003	0.009	2	0.009	-0.000
+fake	fake 4	6000	0.131	0.003	0.005	2	0.007	0.001
+fake	fake 5	6000	0.133	-0.001	0.004	-1	0.010	-0.000
+coded book	German letter alike jumbled	6000	0.128	0.003	0.007	2	0.006	0.003
+coded book	German letter alike	6000	0.133	0.001	0.006	1	0.008	0.005
+coded book	German letter	6000	0.140	0.005	0.009	4	0.012	0.003
+coded book	Italian letter alike	6000	0.142	0.001	0.004	0	0.005	0.001
+coded book	Latin letter alike	6000	0.123	0.000	0.006	0	0.004	0.002
+coded book	my fake 1	6000	0.153	-0.000	0.004	-0	0.009	0.005
+coded book	my fake 2	6000	0.154	0.003	0.010	2	0.012	0.002
+coded book	my fake 3	6000	0.152	0.003	0.007	2	0.008	0.005
+coded book	my fake 4	6000	0.148	0.002	0.003	2	0.012	0.006
+coded book	my fake 5	6000	0.139	0.001	0.004	0	0.007	0.006
+word code	Latin, 1 made-up word for each real one	6000	0.009	0.010	0.006		0.009	0.005
+word code	Latin, 3 made-up words for each real one	6000	0.001	-0.003	0.005		0.002	0.002
+word code	Latin, 10 made-up words for each real one	6000	-0.002	-0.001	0.005		0.001	0.000
+word code	Italian, 1 made-up word for each real one	6000	0.009	0.005	0.007		0.011	0.004
+word code	Italian, 3 made-up words for each real one	6000	0.002	0.002	0.007		0.000	-0.003
+word code	Italian, 10 made-up words for each real one	6000	0.001	0.001	0.003		0.002	-0.003
+word code	German, 1 made-up word for each real one	6000	0.017	0.012	0.004	72	0.024	0.003
+word code	German, 3 made-up words for each real one	6000	0.004	0.002	0.004		0.001	-0.001
+word code	German, 10 made-up words for each real one	6000	0.001	0.003	0.003		-0.000	0.002
+Bible	Bible, Achuar-NT	6000	0.105	0.028	0.006	27	0.043	0.064
+Bible	Bible, Afrikaans	6000	0.086	0.086	0.007	100	0.095	0.070
+Bible	Bible, Aguaruna-NT	6000	0.070	0.019	0.004	27	0.033	0.031
+Bible	Bible, Akawaio-NT	6000	0.115	0.059	0.004	51	0.128	0.040
+Bible	Bible, Albanian	6000	0.063	0.062	0.003	99	0.082	0.050
+Bible	Bible, Amharic	6000	0.163	0.200	0.021	122	0.204	0.136
+Bible	Bible, Amuzgo-NT	6000	0.042	0.039	0.004	92	0.057	0.025
+Bible	Bible, Arabic	6000	0.081	0.037	0.007	46	0.057	0.051
+Bible	Bible, Armenian-PART	6000	0.143	0.094	0.011	65	0.073	0.120
+Bible	Bible, Ashaninka-NT	6000	0.028	0.014	0.002	50	0.083	0.006
+Bible	Bible, Aukan-NT	6000	0.125	0.065	0.003	52	0.173	0.027
+Bible	Bible, Barasana-NT	6000	0.272	0.122	0.003	45	0.204	0.167
+Bible	Bible, Basque-NT	6000	0.061	0.022	0.006	37	0.050	0.021
+Bible	Bible, Bulgarian	6000	0.055	0.077	0.007	142	0.077	0.059
+Bible	Bible, Burmese	6000	0.080	0.014	0.008	18	0.023	0.045
+Bible	Bible, Cabecar-NT	6000	0.074	0.032	0.009	43	0.079	0.023
+Bible	Bible, Cakchiquel-NT	6000	0.167	0.167	0.008	100	0.145	0.169
+Bible	Bible, Camsa-NT	6000	0.094	0.029	0.007	31	0.095	0.028
+Bible	Bible, Cebuano	6000	0.142	0.065	0.007	46	0.169	0.054
+Bible	Bible, Chamorro-PART	6000	0.100	0.076	0.007	76	0.142	0.071
+Bible	Bible, Cherokee-NT	6000	0.214	0.155	0.023	72	0.184	0.240
+Bible	Bible, Chinantec-NT	6000	0.165	0.141	0.007	85	0.148	0.123
+Bible	Bible, Chinese-tok	3976	0.432	0.234	0.018	54	0.271	0.329
+Bible	Bible, Coptic-NT	6000	0.175	0.061	0.006	35	0.108	0.088
+Bible	Bible, Creole	6000	0.078	0.078	0.007	100	0.082	0.087
+Bible	Bible, Croatian	6000	0.053	0.046	0.009	87	0.038	0.057
+Bible	Bible, Czech	6000	0.074	0.082	0.011	111	0.064	0.142
+Bible	Bible, Danish	6000	0.082	0.116	0.008	142	0.108	0.098
+Bible	Bible, Dinka-NT	6000	0.117	0.065	0.004	55	0.094	0.068
+Bible	Bible, Dutch	6000	0.049	0.051	0.005	103	0.047	0.035
+Bible	Bible, English-WEB	6000	0.090	0.083	0.006	92	0.098	0.089
+Bible	Bible, English	6000	0.107	0.135	0.007	126	0.153	0.094
+Bible	Bible, Esperanto	6000	0.139	0.224	0.004	161	0.119	0.344
+Bible	Bible, Estonian-PART	6000	0.053	0.079	0.007	148	0.055	0.056
+Bible	Bible, Ewe-NT	6000	0.072	0.039	0.006	54	0.132	0.029
+Bible	Bible, Farsi	6000	0.110	0.069	0.007	63	0.085	0.074
+Bible	Bible, Finnish	6000	0.019	0.071	0.006	366	0.043	0.032
+Bible	Bible, French	6000	0.090	0.113	0.006	126	0.149	0.114
+Bible	Bible, Gaelic-PART	6000	0.111	0.064	0.005	57	0.076	0.057
+Bible	Bible, Galela-NT	6000	0.080	0.048	0.003	59	0.233	0.018
+Bible	Bible, German	6000	0.098	0.092	0.007	95	0.127	0.089
+Bible	Bible, Greek	6000	0.070	0.118	0.004	168	0.120	0.100
+Bible	Bible, Gujarati-NT	6000	0.135	0.060	0.010	44	0.144	0.066
+Bible	Bible, Hebrew	6000	0.073	0.023	0.005	31	0.059	0.033
+Bible	Bible, Hindi	6000	0.228	0.137	0.008	60	0.208	0.167
+Bible	Bible, Hungarian	6000	0.120	0.060	0.010	50	0.097	0.074
+Bible	Bible, Icelandic	6000	0.060	0.093	0.007	157	0.076	0.075
+Bible	Bible, Indonesian	6000	0.065	0.057	0.004	87	0.109	0.043
+Bible	Bible, Italian	6000	0.082	0.063	0.007	76	0.067	0.114
+Bible	Bible, Jakalteko-NT	6000	0.160	0.191	0.008	120	0.171	0.181
+Bible	Bible, K'iche'-NT-SIL	6000	0.169	0.178	0.003	105	0.154	0.183
+Bible	Bible, K'iche'-NT	6000	0.213	0.139	0.006	65	0.194	0.158
+Bible	Bible, Kabyle-NT	6000	0.244	0.107	0.005	44	0.260	0.106
+Bible	Bible, Kannada	6000	0.157	0.026	0.010	17	0.051	0.064
+Bible	Bible, Korean	6000	0.610	0.138	0.021	23	0.260	0.351
+Bible	Bible, Latin	6000	0.035	0.031	0.004	90	0.037	0.050
+Bible	Bible, Latvian-NT	6000	0.073	0.097	0.006	132	0.067	0.118
+Bible	Bible, Lithuanian	6000	0.041	0.067	0.009	163	0.033	0.079
+Bible	Bible, Lukpa-NT	6000	0.081	0.102	0.006	125	0.089	0.071
+Bible	Bible, Malagasy	6000	0.129	0.036	0.003	28	0.130	0.038
+Bible	Bible, Malayalam	6000	0.084	0.020	0.010	24	0.058	0.026
+Bible	Bible, Mam-NT	6000	0.082	0.093	0.005	114	0.091	0.076
+Bible	Bible, Manx-PART	6000	0.105	0.113	0.009	108	0.116	0.087
+Bible	Bible, Maori	6000	0.059	0.022	0.003	37	0.102	0.013
+Bible	Bible, Marathi	6000	0.100	0.045	0.007	45	0.078	0.046
+Bible	Bible, Nahuatl-NT	6000	0.065	0.078	0.008	121	0.120	0.058
+Bible	Bible, Nepali	6000	0.220	0.061	0.016	28	0.096	0.148
+Bible	Bible, Norwegian	6000	0.069	0.101	0.006	146	0.082	0.097
+Bible	Bible, Ojibwa-NT	6000	0.236	0.115	0.017	49	0.088	0.213
+Bible	Bible, Paite	6000	0.110	0.039	0.004	35	0.100	0.038
+Bible	Bible, Polish	6000	0.055	0.078	0.007	141	0.053	0.116
+Bible	Bible, Portuguese	6000	0.039	0.041	0.006	103	0.074	0.083
+Bible	Bible, Potawatomi-PART	6000	0.114	0.046	0.005	40	0.053	0.098
+Bible	Bible, Q'eqchi'	6000	0.415	0.214	0.004	52	0.301	0.251
+Bible	Bible, Quichua-NT	6000	0.029	0.022	0.008	77	0.040	0.009
+Bible	Bible, Romani-NT	6000	0.077	0.118	0.005	154	0.120	0.070
+Bible	Bible, Romanian	6000	0.055	0.091	0.005	166	0.072	0.080
+Bible	Bible, Russian	6000	0.057	0.079	0.008	138	0.051	0.149
+Bible	Bible, Serbian	6000	0.045	0.074	0.011	164	0.067	0.067
+Bible	Bible, Shona	6000	0.044	0.024	0.005	55	0.216	0.027
+Bible	Bible, Shuar-NT	6000	0.075	0.025	0.004	33	0.031	0.043
+Bible	Bible, Slovak	6000	0.078	0.090	0.012	115	0.070	0.148
+Bible	Bible, Slovene	6000	0.049	0.071	0.007	143	0.065	0.081
+Bible	Bible, Somali	6000	0.088	0.063	0.007	72	0.101	0.053
+Bible	Bible, Spanish	6000	0.063	0.100	0.009	160	0.077	0.119
+Bible	Bible, Swahili-NT	6000	0.055	0.028	0.006	51	0.132	0.015
+Bible	Bible, Swedish	6000	0.066	0.095	0.008	144	0.063	0.106
+Bible	Bible, Syriac-NT	6000	0.063	0.029	0.007	47	0.068	0.039
+Bible	Bible, Tachelhit-NT	6000	0.105	0.070	0.006	67	0.091	0.068
+Bible	Bible, Tagalog	6000	0.200	0.064	0.004	32	0.112	0.082
+Bible	Bible, Telugu	6000	0.097	0.008	0.004	9	0.030	0.020
+Bible	Bible, Thai-tok	6000	0.153	0.155	0.008	102	0.156	0.140
+Bible	Bible, Tuareg-PART	6000	0.117	0.055	0.010	47	0.102	0.064
+Bible	Bible, Turkish	6000	0.058	0.019	0.008	32	0.043	0.032
+Bible	Bible, Ukranian-NT	6000	0.107	0.086	0.008	81	0.087	0.116
+Bible	Bible, Uma-NT	6000	0.066	0.044	0.003	66	0.138	0.015
+Bible	Bible, Uspanteco-NT	6000	0.204	0.254	0.007	124	0.262	0.170
+Bible	Bible, Vietnamese-tok	6000	0.114	0.151	0.008	133	0.109	0.155
+Bible	Bible, Vietnamese	6000	0.114	0.156	0.011	136	0.116	0.158
+Bible	Bible, Wolaytta-NT	6000	0.075	0.014	0.004	18	0.083	0.028
+Bible	Bible, Wolof-NT	6000	0.066	0.074	0.005	113	0.082	0.063
+Bible	Bible, Xhosa	6000	0.030	0.011	0.004	36	0.120	0.008
+Bible	Bible, Zarma	6000	0.083	0.043	0.006	52	0.084	0.034
+Bible	Bible, Zulu-NT	6000	0.026	0.010	0.002	38	0.115	0.004
+language	Ancient Hebrew	6000	0.093	0.030	0.003	32	0.064	0.029
+language	Armenian	6000	0.051	0.019	0.015	37	0.014	0.051
+language	Coptic	6000	0.055	0.018	0.008	32	0.047	0.026
+language	Georgian	6000	0.061	0.034	0.009	55	0.044	0.057
+language	Gothic	6000	0.043	0.055	0.005	128	0.068	0.055
+language	Hungarian	6000	0.062	0.009	0.010	14	0.024	0.020
+language	Icelandic	6000	0.040	0.058	0.008	143	0.047	0.050
+language	Middle French	6000	0.095	0.082	0.005	86	0.145	0.100
+language	Old Church Slavonic	6000	0.034	0.053	0.009	155	0.069	0.080
+language	Old East Slavic	6000	0.044	0.035	0.008	80	0.025	0.064
+language	Ottoman Turkish	6000	0.043	0.013	0.004	30	0.031	0.018
+language	Persian	6000	0.038	0.029	0.010	77	0.026	0.025
+language	Uyghur	6000	0.026	0.008	0.008	32	0.009	0.029
+language	Akkadian	6000	0.101	0.077	0.005	76	0.111	0.092
+old German book	V Straßburger Alexander (M008-G1)	6000	0.050	0.030	0.006	61	0.062	0.055
+old German book	V Balaam, Vorauer (Bücher Mosis 5) (M028-N1)	1629	0.041	0.027	0.016	65	0.009	0.072
+old German book	V Linzer Entechrist (M065-G1)	4318	0.043	0.042	0.008	99	0.052	0.073
+old German book	P Wien-Münchner Evangelienübersetzung (M067-G1)	6000	0.071	0.081	0.007	114	0.080	0.084
+old German book	P Gebete u. Benediktionen von Muri (M077-G1)	4315	0.075	0.089	0.010	117	0.091	0.106
+old German book	V Wiener Genesis (M088-N1)	6000	0.049	0.026	0.004	53	0.036	0.062
+old German book	V Graf Rudolf (M100-G1)	5507	0.075	0.029	0.007	39	0.071	0.050
+old German book	V Der arme Hartmann: Rede vom Glauben (M103-G1)	6000	0.065	0.045	0.005	69	0.068	0.060
+old German book	V Heinrich: 'Litanei' (G) (M107G-G1)	3824	0.077	0.032	0.010	41	0.068	0.071
+old German book	V Die Hochzeit (M112-G1)	4111	0.042	0.044	0.010	104	0.063	0.056
+old German book	V Vorauer Joseph (Bücher Mosis 2) (M116-N1)	6000	0.049	0.033	0.005	67	0.050	0.059
+old German book	V Die Jüngere Judith (M119-N1)	6000	0.058	0.051	0.004	87	0.058	0.069
+old German book	V Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	3064	0.057	0.034	0.015	59	0.075	0.080
+old German book	V Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	6000	0.062	0.033	0.008	54	0.049	0.057
+old German book	V Kaiserchronik A (V) (M121y2-N)	6000	0.064	0.036	0.008	56	0.054	0.061
+old German book	V Vorauer Moses  (Bücher Mosis 3) (M149-N1)	4879	0.057	0.035	0.006	60	0.062	0.052
+old German book	P Wiener Physiologus (Jüngerer Physiologus) (M157-G1)	4720	0.059	0.066	0.011	113	0.078	0.085
+old German book	P Hoffmannsche Predigtsammlung (M165-G1)	6000	0.113	0.084	0.008	74	0.103	0.098
+old German book	P Leysersche Predigten (M/G T 15) (M168-N1)	6000	0.074	0.064	0.010	87	0.058	0.085
+old German book	P Trierer Interlinearversion zum Psalter (M188-G1)	6000	0.065	0.048	0.006	74	0.052	0.073
+old German book	P Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	6000	0.049	0.075	0.008	154	0.069	0.086
+old German book	P Windberger Psalter (M195-G1)	6000	0.040	0.053	0.005	135	0.087	0.093
+old German book	V Mittelfränkische Reimbibel (A) (M199A-G1)	3027	0.064	0.036	0.011	57	0.077	0.045
+old German book	V Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	6000	0.056	0.031	0.004	55	0.075	0.051
+old German book	V König Rother (H) (M206-N1)	6000	0.041	0.024	0.009	59	0.067	0.031
+old German book	V Vorauer Sündenklage (M223-N1)	2990	0.045	0.037	0.015	84	0.058	0.067
+old German book	P Wiener Notker (M242-G1)	6000	0.083	0.065	0.005	79	0.060	0.109
+old German book	V Der Wilde Mann: Dichtungen (M243-N1)	6000	0.042	0.028	0.006	68	0.038	0.024
+old German book	P Bartholomäus (M1) (M302-G1)	6000	0.133	0.084	0.007	63	0.121	0.117
+old German book	V Leben der heiligen Elisabeth (A) (M305-G1)	6000	0.079	0.043	0.006	55	0.075	0.055
+old German book	V Frauenfelder Flore (Bruchstücke) (M307-G1)	2593	0.073	0.046	0.015	64	0.060	0.071
+old German book	V Marien Himmelfahrt (M310-G1)	6000	0.048	0.026	0.006	55	0.031	0.032
+old German book	V Hartmann von Aue: Iwein (B) (M312-G1)	6000	0.059	0.027	0.007	45	0.054	0.053
+old German book	V Landgraf Ludwigs Kreuzfahrt (M315-G1)	6000	0.060	0.063	0.006	104	0.063	0.061
+old German book	V Hugo von Langenstein: Martina (M317-G1)	6000	0.075	0.041	0.006	55	0.056	0.053
+old German book	P Mühlhäuser Rechtsbuch (N) (M320-G1)	6000	0.086	0.066	0.009	77	0.078	0.089
+old German book	P Nikolaus von Straßburg: Predigten (C) (M322-G1)	6000	0.074	0.064	0.005	86	0.084	0.076
+old German book	V Wolfram von Eschenbach: Parzival (D) (M325-G1)	6000	0.070	0.033	0.006	47	0.047	0.050
+old German book	P Mitteldeutsche Predigten (K) (M330-G1)	6000	0.060	0.046	0.008	77	0.074	0.060
+old German book	P Schwarzwälder Predigten (Gr) (M332-G1)	6000	0.102	0.095	0.009	94	0.111	0.105
+old German book	V Rheinisches Marienlob (M335-G1)	6000	0.041	0.028	0.004	70	0.050	0.054
+old German book	P Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	6000	0.071	0.035	0.007	49	0.059	0.063
+old German book	P Johannes Tauler: Predigten (W2) (M340-G1)	6000	0.035	0.036	0.008	101	0.048	0.034
+old German book	V Gottfried von Straßburg: Tristan (M342-G1)	6000	0.053	0.025	0.006	46	0.041	0.042
+old German book	V Winsbeke und Winsbekin (I[J]) (M355-G1)	6000	0.084	0.036	0.008	43	0.038	0.049
+old German book	V Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	6000	0.110	0.044	0.009	40	0.083	0.074
+old German book	P Baumgarten geistlicher Herzen (L) (M401-G1)	6000	0.057	0.031	0.006	55	0.028	0.057
+old German book	P Berliner Evangelistar (M402y-N1)	6000	0.105	0.086	0.005	82	0.098	0.098
+old German book	P Rede von den 15 Graden (P) (M404-G1)	6000	0.049	0.036	0.012	74	0.063	0.051
+old German book	P David von Augsburg: Traktate (M405y-N1)	4555	0.046	0.035	0.007	76	0.029	0.050
+old German book	P Hermann von Fritzlar: Heiligenleben (M407-G1)	6000	0.050	0.057	0.006	114	0.071	0.059
+old German book	P Jenaer Martyrologium (M408-G1)	6000	0.173	0.127	0.007	73	0.195	0.170
+old German book	P Augsburger Stadtbuch (M411-G1)	6000	0.105	0.069	0.004	66	0.081	0.113
+old German book	V Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	6000	0.044	0.040	0.008	91	0.047	0.046
+old German book	P Admonter Benediktinerregel (M508-N0)	6000	0.074	0.031	0.004	43	0.057	0.066
+old German book	V Vorauer Novelle (M512-N0)	1693	0.098	0.065	0.023	66	0.054	0.105
+old German book	P Franziskanerregel (Augsburger Drittordensregel) (M521-N1)	1941	0.095	0.103	0.016	109	0.113	0.102
+old German book	P Deutschordensregeln und -statuten (M527-N0)	6000	0.068	0.036	0.009	53	0.081	0.063
+old German book	V St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	6000	0.119	0.139	0.007	117	0.098	0.160
+old German book	PV Das Buch von guter Speise (A) (M539-N0)	6000	0.114	0.127	0.008	111	0.177	0.104
+old German book	V Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)	2585	0.059	0.032	0.019	55	0.028	0.057
+old German book	P Kölner Klosterpredigten (M547-N)	6000	0.031	0.038	0.005	121	0.044	0.032

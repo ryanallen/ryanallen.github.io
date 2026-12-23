@@ -75,6 +75,10 @@
   <p>In 1995 Robert Firth listed 23 ways a Voynich word can start and 21 ways it can end, and guessed that each one stood for a letter. I counted how many words fit the list. Then I measured how much each part tells you about the next one, inside a word and across a space. For the Bibles, I cut the text into pairs of letters.</p>
   <div class="data" data-src="data/tests/firth-parts.tsv">Loading…</div>
   <p class="get"><a href="data/tests/firth-parts.tsv" download>Download this table</a> <a href="data/tests/code/firth-parts.py" download>The program that made it (firth-parts.py)</a></p>
+  <h2 id="far-letters">Letters that touch, and letters that don’t</h2>
+  <p>For every two words in a row, I measured how much one letter tells you about another. The touching letters are the end of the first word and the start of the second. The far letters are the start of the first word and the end of the second. Zero means one tells you nothing about the other. I left out one-letter words and words written twice in a row. The “word code” rows are Bibles where I swapped each word for a Voynich word. Chinese, Japanese and Thai aren’t here because they don’t put spaces between words.</p>
+  <div class="data" data-src="data/tests/far-letters.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/far-letters.tsv" download>Download this table</a> <a href="data/tests/code/far-letters.py" download>The program that made it (far-letters.py)</a></p>
   <h2 id="line-scramble">Mixing up the letters</h2>
   <p>I took real Bibles and mixed up the letters in several ways, keeping every word the same length. Then I measured how much each letter tells you about the next one. The last two columns only look at words with three letters or more. If a word’s letters are in alphabetical order, a letter can’t come back after a different one. I treated Voynich shapes like <i>ch</i> and <i>sh</i> as one letter each.</p>
   <div class="data" data-src="data/tests/line-scramble.tsv">Loading…</div>
