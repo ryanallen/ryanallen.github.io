@@ -1,33 +1,33 @@
 Text	Kind	Line breaks counted	Link inside a line	Link across the line break	How much is left (%)	How much is left if I cut every seven words (%)
-columella_columella.rr10	Roman poem	438	0.114	-0.024	-21	78
-lucretius_lucretius1	Roman poem	1109	0.145	0.007	5	82
-lucretius_lucretius6	Roman poem	1288	0.180	0.006	3	62
-manilius1	Roman poem	926	0.114	0.016	14	112
-ovid_ovid.fasti1	Roman poem	732	0.241	-0.011	-4	52
-ovid_ovid.met1	Roman poem	778	0.143	-0.004	-3	78
-vergil_aen1	Roman poem	745	0.108	0.028	26	71
-vergil_geo1	Roman poem	514	0.082	0.015	18	65
-vergil_geo2	Roman poem	542	0.098	-0.043	-44	101
-vergil_geo3	Roman poem	566	0.082	-0.016	-19	175
-vergil_geo4	Roman poem	566	0.095	-0.008	-8	81
-Albert, Eduard (0001)	Czech poems	1319	0.025	-0.014	-55	83
-Dyk, Viktor (0115)	Czech poems	857	0.032	-0.026	-82	
-Heyduk, Adolf (0225)	Czech poems	2763	0.028	0.003	11	91
-Kaminský, Bohdan (0334)	Czech poems	2006	0.063	0.018	28	62
-Kulda, Beneš Metod (0452)	Czech poems	982	0.048	-0.031	-64	
-Machar, Josef Svatopluk (0618)	Czech poems	1815	0.042	0.017	40	
-Neumann, Stanislav Kostka (0726)	Czech poems	1251	0.069	0.009	13	
-Racek, Adolf (0854)	Czech poems	1046	0.043	0.018	41	98
-Tomíček, Jan Slavomír (0969)	Czech poems	1903	0.041	-0.012	-30	
-Vrchlický, Jaroslav (1077)	Czech poems	2874	0.041	-0.002	-4	132
-Škampa, Alois (1187)	Czech poems	2571	0.057	0.013	23	85
+Columella, On Farming, book 10	Roman poem	438	0.114	-0.024	-21	78
+Lucretius, On the Nature of Things, book 1	Roman poem	1109	0.145	0.007	5	82
+Lucretius, On the Nature of Things, book 6	Roman poem	1288	0.180	0.006	3	62
+Manilius, Astronomica, book 1	Roman poem	926	0.114	0.016	14	112
+Ovid, Fasti, book 1	Roman poem	732	0.241	-0.011	-4	52
+Ovid, Metamorphoses, book 1	Roman poem	778	0.143	-0.004	-3	78
+Virgil, Aeneid, book 1	Roman poem	745	0.108	0.028	26	71
+Virgil, Georgics, book 1	Roman poem	514	0.082	0.015	18	65
+Virgil, Georgics, book 2	Roman poem	542	0.098	-0.043	-44	101
+Virgil, Georgics, book 3	Roman poem	566	0.082	-0.016	-19	175
+Virgil, Georgics, book 4	Roman poem	566	0.095	-0.008	-8	81
+Albert, Eduard	Czech poems	1319	0.025	-0.014	-55	83
+Dyk, Viktor	Czech poems	857	0.032	-0.026	-82	
+Heyduk, Adolf	Czech poems	2763	0.028	0.003	11	91
+Kaminský, Bohdan	Czech poems	2006	0.063	0.018	28	62
+Kulda, Beneš Metod	Czech poems	982	0.048	-0.031	-64	
+Machar, Josef Svatopluk	Czech poems	1815	0.042	0.017	40	
+Neumann, Stanislav Kostka	Czech poems	1251	0.069	0.009	13	
+Racek, Adolf	Czech poems	1046	0.043	0.018	41	98
+Tomíček, Jan Slavomír	Czech poems	1903	0.041	-0.012	-30	
+Vrchlický, Jaroslav	Czech poems	2874	0.041	-0.002	-4	132
+Škampa, Alois	Czech poems	2571	0.057	0.013	23	85
 Publilius Syrus, 1258 sayings	list, one to a line	1257	0.052	-0.002	-3	82
 Dante, Divine Comedy	Italian poem	14133	0.138	0.009	6	88
-bodmer_168	French poem, as the scribe wrote it	1861	0.044	0.008	18	115
-vaticane_reg	French poem, as the scribe wrote it	1657	0.057	0.014	25	92
-bnf_fr_24428	French poem, as the scribe wrote it	1219	0.052	0.015	29	102
-pennsylvania_codex_909	French poem, as the scribe wrote it	2443	0.038	0.007	19	82
-LaurentianusPluteus33.31	Latin poem, as the scribe wrote it	194	0.058	-0.101	-175	55
-LaurentianusPluteus39.34	Latin poem, as the scribe wrote it	111	0.106	-0.097	-91	-66
-Latin8236	Latin poem, as the scribe wrote it	189	0.102	-0.030	-29	16
-CCCC-MSS-236	Latin poem, as the scribe wrote it	154	0.069	-0.024	-35	229
+Bodmer Library, manuscript 168	French poem, as the scribe wrote it	1861	0.044	0.008	18	115
+Vatican Library, Reg. manuscript	French poem, as the scribe wrote it	1657	0.057	0.014	25	92
+National Library of France, fr. 24428	French poem, as the scribe wrote it	1219	0.052	0.015	29	102
+University of Pennsylvania, Codex 909	French poem, as the scribe wrote it	2443	0.038	0.007	19	82
+Laurentian Library, Plut. 33.31	Latin poem, as the scribe wrote it	194	0.058	-0.101	-175	55
+Laurentian Library, Plut. 39.34	Latin poem, as the scribe wrote it	111	0.106	-0.097	-91	-66
+National Library of France, lat. 8236	Latin poem, as the scribe wrote it	189	0.102	-0.030	-29	16
+Corpus Christi College, Cambridge, MS 236	Latin poem, as the scribe wrote it	154	0.069	-0.024	-35	229

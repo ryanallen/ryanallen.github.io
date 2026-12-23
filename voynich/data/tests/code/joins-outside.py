@@ -18,6 +18,12 @@ CREM = {"cremma-medieval": ("bodmer_168", "vaticane_reg", "bnf_fr_24428", "penns
         "CREMMA-Medieval-LAT": ("LaurentianusPluteus33.31", "LaurentianusPluteus39.34", "Latin8236", "CCCC-MSS-236")}
 plain = lambda w: "".join(c for c in unicodedata.normalize("NFD", html.unescape(w).lower()) if unicodedata.category(c)[0] == "L")
 whole = lambda w: "".join(c for c in unicodedata.normalize("NFC", w).lower() if c.isalpha())
+NAMES = {"columella_columella.rr10": "Columella, On Farming, book 10", "lucretius_lucretius1": "Lucretius, On the Nature of Things, book 1",
+         "lucretius_lucretius6": "Lucretius, On the Nature of Things, book 6", "manilius1": "Manilius, Astronomica, book 1", "ovid_ovid.fasti1": "Ovid, Fasti, book 1",
+         "ovid_ovid.met1": "Ovid, Metamorphoses, book 1", "vergil_aen1": "Virgil, Aeneid, book 1", **{f"vergil_geo{i}": f"Virgil, Georgics, book {i}" for i in range(1, 5)},
+         "bodmer_168": "Bodmer Library, manuscript 168", "vaticane_reg": "Vatican Library, Reg. manuscript", "bnf_fr_24428": "National Library of France, fr. 24428",
+         "pennsylvania_codex_909": "University of Pennsylvania, Codex 909", "LaurentianusPluteus33.31": "Laurentian Library, Plut. 33.31",
+         "LaurentianusPluteus39.34": "Laurentian Library, Plut. 39.34", "Latin8236": "National Library of France, lat. 8236", "CCCC-MSS-236": "Corpus Christi College, Cambridge, MS 236"}
 rows = []
 
 
@@ -56,7 +62,7 @@ def add(name, kind, blocks):
         return print(name, "too few", n)
     mean = lambda Q: st.mean(tie(r.sample(Q, min(n, len(Q)))) for _ in range(5))
     i, x, c = mean(I), mean(X), mean(C) if len(C) >= n * .5 else None
-    rows.append((name, kind, len(X), f"{i:.3f}", f"{x:.3f}", f"{100 * x / i:.0f}", "" if c is None else f"{100 * c / i:.0f}"))
+    rows.append((NAMES.get(name, name), kind, len(X), f"{i:.3f}", f"{x:.3f}", f"{100 * x / i:.0f}", "" if c is None else f"{100 * c / i:.0f}"))
     print(*rows[-1], sep="\t", flush=True)
 
 
@@ -68,7 +74,7 @@ for f in sorted((F / "ll").glob("*.html")):
 for f in sorted((F / "cz").glob("*.json")):
     P = json.loads(f.read_text(encoding="utf-8"))
     B = [(0, [l for l in ([w for w in (whole(x) for x in re.findall(r"[^\W\d_]+", v["text"])) if w] for v in s) if len(l) > 2]) for p in P for s in p["body"]]
-    add(f"{P[0]['b_author']['name']} ({f.stem})", "Czech poems", B)
+    add(f"{P[0]['b_author']['name']}", "Czech poems", B)
 L = [l for l in ([whole(w) for w in re.findall(r"[^\W\d_]+", x)] for x in text(F / "syrus.html")) if 3 <= len(l) <= 14]
 add(f"Publilius Syrus, {len(L)} sayings", "list, one to a line", [(0, L)])
 V = collections.defaultdict(list)
