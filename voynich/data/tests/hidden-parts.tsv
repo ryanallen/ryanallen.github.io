@@ -1,0 +1,115 @@
+Kind	Text	Letter habits it was held to	How much the letters help, in bits a part	Share of the hidden letters found
+Voynich	Voynich, first way	Latin	0.130	
+Voynich	Voynich, first way	Italian	0.125	
+Voynich	Voynich, first way	German	0.168	
+Voynich	Voynich, second typed copy, first way	Latin	0.133	
+Voynich	Voynich, second typed copy, first way	Italian	0.138	
+Voynich	Voynich, second typed copy, first way	German	0.157	
+fake, says nothing	fake 1, first way	Latin	0.143	
+fake, says nothing	fake 1, first way	Italian	0.135	
+fake, says nothing	fake 1, first way	German	0.179	
+fake, says nothing	fake 2, first way	Latin	0.133	
+fake, says nothing	fake 2, first way	Italian	0.124	
+fake, says nothing	fake 2, first way	German	0.153	
+fake, says nothing	fake 3, first way	Latin	0.120	
+fake, says nothing	fake 3, first way	Italian	0.139	
+fake, says nothing	fake 3, first way	German	0.173	
+fake, says nothing	fake 4, first way	Latin	0.137	
+fake, says nothing	fake 4, first way	Italian	0.124	
+fake, says nothing	fake 4, first way	German	0.188	
+fake, says nothing	fake 5, first way	Latin	0.137	
+fake, says nothing	fake 5, first way	Italian	0.118	
+fake, says nothing	fake 5, first way	German	0.165	
+hidden Latin	Latin, 10 choices, first way	Latin	0.287	0.094
+hidden Latin	Latin, 10 choices, first way	Italian	0.286	0.096
+hidden Latin	Latin, 10 choices, first way	German	0.365	0.093
+hidden Latin, jumbled	Latin, 10 choices, first way	Latin	0.232	0.085
+hidden Latin, jumbled	Latin, 10 choices, first way	Italian	0.206	0.086
+hidden Latin, jumbled	Latin, 10 choices, first way	German	0.277	0.074
+hidden Latin	Latin, 20 choices, first way	Latin	0.230	0.037
+hidden Latin	Latin, 20 choices, first way	Italian	0.196	0.038
+hidden Latin	Latin, 20 choices, first way	German	0.253	0.038
+hidden Latin, jumbled	Latin, 20 choices, first way	Latin	0.257	0.042
+hidden Latin, jumbled	Latin, 20 choices, first way	Italian	0.236	0.039
+hidden Latin, jumbled	Latin, 20 choices, first way	German	0.322	0.033
+hidden Italian	Italian, 10 choices, first way	Latin	0.285	0.280
+hidden Italian	Italian, 10 choices, first way	Italian	0.312	0.355
+hidden Italian	Italian, 10 choices, first way	German	0.288	0.198
+hidden Italian, jumbled	Italian, 10 choices, first way	Latin	0.169	0.089
+hidden Italian, jumbled	Italian, 10 choices, first way	Italian	0.148	0.088
+hidden Italian, jumbled	Italian, 10 choices, first way	German	0.217	0.081
+hidden Italian	Italian, 20 choices, first way	Latin	0.236	0.035
+hidden Italian	Italian, 20 choices, first way	Italian	0.224	0.042
+hidden Italian	Italian, 20 choices, first way	German	0.298	0.040
+hidden Italian, jumbled	Italian, 20 choices, first way	Latin	0.270	0.035
+hidden Italian, jumbled	Italian, 20 choices, first way	Italian	0.216	0.038
+hidden Italian, jumbled	Italian, 20 choices, first way	German	0.311	0.040
+hidden German	German, 10 choices, first way	Latin	0.229	0.154
+hidden German	German, 10 choices, first way	Italian	0.193	0.135
+hidden German	German, 10 choices, first way	German	0.305	0.234
+hidden German, jumbled	German, 10 choices, first way	Latin	0.128	0.089
+hidden German, jumbled	German, 10 choices, first way	Italian	0.101	0.096
+hidden German, jumbled	German, 10 choices, first way	German	0.137	0.083
+hidden German	German, 20 choices, first way	Latin	0.246	0.043
+hidden German	German, 20 choices, first way	Italian	0.224	0.044
+hidden German	German, 20 choices, first way	German	0.313	0.046
+hidden German, jumbled	German, 20 choices, first way	Latin	0.255	0.045
+hidden German, jumbled	German, 20 choices, first way	Italian	0.248	0.041
+hidden German, jumbled	German, 20 choices, first way	German	0.329	0.040
+Voynich	Voynich, second way	Latin	0.233	
+Voynich	Voynich, second way	Italian	0.234	
+Voynich	Voynich, second way	German	0.271	
+Voynich	Voynich, second typed copy, second way	Latin	0.252	
+Voynich	Voynich, second typed copy, second way	Italian	0.245	
+Voynich	Voynich, second typed copy, second way	German	0.292	
+fake, says nothing	fake 1, second way	Latin	0.218	
+fake, says nothing	fake 1, second way	Italian	0.207	
+fake, says nothing	fake 1, second way	German	0.258	
+fake, says nothing	fake 2, second way	Latin	0.247	
+fake, says nothing	fake 2, second way	Italian	0.230	
+fake, says nothing	fake 2, second way	German	0.307	
+fake, says nothing	fake 3, second way	Latin	0.249	
+fake, says nothing	fake 3, second way	Italian	0.260	
+fake, says nothing	fake 3, second way	German	0.301	
+fake, says nothing	fake 4, second way	Latin	0.207	
+fake, says nothing	fake 4, second way	Italian	0.202	
+fake, says nothing	fake 4, second way	German	0.270	
+fake, says nothing	fake 5, second way	Latin	0.211	
+fake, says nothing	fake 5, second way	Italian	0.214	
+fake, says nothing	fake 5, second way	German	0.257	
+hidden Latin	Latin, 10 choices, second way	Latin	0.305	0.096
+hidden Latin	Latin, 10 choices, second way	Italian	0.293	0.086
+hidden Latin	Latin, 10 choices, second way	German	0.382	0.080
+hidden Latin, jumbled	Latin, 10 choices, second way	Latin	0.268	0.076
+hidden Latin, jumbled	Latin, 10 choices, second way	Italian	0.271	0.077
+hidden Latin, jumbled	Latin, 10 choices, second way	German	0.342	0.074
+hidden Latin	Latin, 20 choices, second way	Latin	0.238	0.047
+hidden Latin	Latin, 20 choices, second way	Italian	0.212	0.047
+hidden Latin	Latin, 20 choices, second way	German	0.285	0.046
+hidden Latin, jumbled	Latin, 20 choices, second way	Latin	0.259	0.043
+hidden Latin, jumbled	Latin, 20 choices, second way	Italian	0.228	0.044
+hidden Latin, jumbled	Latin, 20 choices, second way	German	0.290	0.044
+hidden Italian	Italian, 10 choices, second way	Latin	0.291	0.088
+hidden Italian	Italian, 10 choices, second way	Italian	0.295	0.094
+hidden Italian	Italian, 10 choices, second way	German	0.372	0.086
+hidden Italian, jumbled	Italian, 10 choices, second way	Latin	0.269	0.073
+hidden Italian, jumbled	Italian, 10 choices, second way	Italian	0.248	0.085
+hidden Italian, jumbled	Italian, 10 choices, second way	German	0.334	0.073
+hidden Italian	Italian, 20 choices, second way	Latin	0.243	0.051
+hidden Italian	Italian, 20 choices, second way	Italian	0.200	0.044
+hidden Italian	Italian, 20 choices, second way	German	0.292	0.041
+hidden Italian, jumbled	Italian, 20 choices, second way	Latin	0.251	0.049
+hidden Italian, jumbled	Italian, 20 choices, second way	Italian	0.205	0.048
+hidden Italian, jumbled	Italian, 20 choices, second way	German	0.305	0.041
+hidden German	German, 10 choices, second way	Latin	0.327	0.090
+hidden German	German, 10 choices, second way	Italian	0.319	0.087
+hidden German	German, 10 choices, second way	German	0.405	0.082
+hidden German, jumbled	German, 10 choices, second way	Latin	0.274	0.080
+hidden German, jumbled	German, 10 choices, second way	Italian	0.278	0.085
+hidden German, jumbled	German, 10 choices, second way	German	0.329	0.078
+hidden German	German, 20 choices, second way	Latin	0.256	0.045
+hidden German	German, 20 choices, second way	Italian	0.232	0.050
+hidden German	German, 20 choices, second way	German	0.328	0.051
+hidden German, jumbled	German, 20 choices, second way	Latin	0.242	0.046
+hidden German, jumbled	German, 20 choices, second way	Italian	0.233	0.046
+hidden German, jumbled	German, 20 choices, second way	German	0.310	0.041

@@ -1,0 +1,49 @@
+Pages	Text	Words	Across a space	Across a space, with words traded on their page	How much that moves from one trade to the next	What the order of words adds
+second way, all	Voynich	16686	0.001	-0.012	0.002	0.013
+second way, all	Voynich, second typed copy	17674	0.003	-0.010	0.002	0.013
+second way, all	quimqu's fake 1	16550	-0.014	-0.014	0.002	-0.000
+second way, all	quimqu's fake 2	16550	-0.011	-0.014	0.002	0.004
+second way, all	quimqu's fake 3	16550	-0.016	-0.015	0.001	-0.000
+second way, all	quimqu's fake 4	16550	-0.013	-0.015	0.003	0.002
+second way, all	quimqu's fake 5	16550	-0.016	-0.013	0.002	-0.003
+second way, all	my fake 1	16550	-0.011	-0.016	0.002	0.005
+second way, all	my fake 2	16550	-0.011	-0.013	0.002	0.002
+second way, all	my fake 3	16550	-0.011	-0.016	0.002	0.004
+second way, all	my fake 4	16550	-0.014	-0.015	0.001	0.001
+second way, all	my fake 5	16550	-0.008	-0.011	0.002	0.003
+second way, scribe 2	Voynich	8950	-0.011	-0.016	0.002	0.004
+second way, scribe 2	Voynich, second typed copy	9505	-0.011	-0.013	0.003	0.001
+second way, scribe 2	quimqu's fake 1	8879	-0.015	-0.014	0.003	-0.001
+second way, scribe 2	quimqu's fake 2	8879	-0.015	-0.015	0.003	0.000
+second way, scribe 2	quimqu's fake 3	8879	-0.015	-0.017	0.004	0.002
+second way, scribe 2	quimqu's fake 4	8879	-0.018	-0.017	0.002	-0.001
+second way, scribe 2	quimqu's fake 5	8879	-0.018	-0.016	0.003	-0.003
+second way, scribe 2	my fake 1	8879	-0.023	-0.018	0.003	-0.005
+second way, scribe 2	my fake 2	8879	-0.013	-0.016	0.003	0.003
+second way, scribe 2	my fake 3	8879	-0.018	-0.017	0.003	-0.001
+second way, scribe 2	my fake 4	8879	-0.011	-0.020	0.002	0.009
+second way, scribe 2	my fake 5	8879	-0.007	-0.012	0.002	0.005
+second way, scribe 3	Voynich	6912	0.002	-0.019	0.003	0.021
+second way, scribe 3	Voynich, second typed copy	7345	-0.003	-0.019	0.004	0.016
+second way, scribe 3	quimqu's fake 1	6852	-0.017	-0.023	0.002	0.006
+second way, scribe 3	quimqu's fake 2	6852	-0.019	-0.018	0.003	-0.001
+second way, scribe 3	quimqu's fake 3	6852	-0.025	-0.024	0.005	-0.001
+second way, scribe 3	quimqu's fake 4	6852	-0.022	-0.022	0.002	0.000
+second way, scribe 3	quimqu's fake 5	6852	-0.018	-0.022	0.002	0.004
+second way, scribe 3	my fake 1	6852	-0.014	-0.024	0.003	0.010
+second way, scribe 3	my fake 2	6852	-0.023	-0.021	0.003	-0.003
+second way, scribe 3	my fake 3	6852	-0.021	-0.025	0.002	0.004
+second way, scribe 3	my fake 4	6852	-0.013	-0.025	0.004	0.012
+second way, scribe 3	my fake 5	6852	-0.032	-0.023	0.002	-0.009
+first way, all	Voynich	8446	-0.008	-0.013	0.002	0.006
+first way, all	Voynich, second typed copy	8923	-0.003	-0.009	0.003	0.006
+first way, all	quimqu's fake 1	8320	-0.016	-0.016	0.003	0.000
+first way, all	quimqu's fake 2	8320	-0.015	-0.015	0.003	-0.000
+first way, all	quimqu's fake 3	8320	-0.023	-0.019	0.005	-0.004
+first way, all	quimqu's fake 4	8320	-0.013	-0.016	0.003	0.003
+first way, all	quimqu's fake 5	8320	-0.017	-0.015	0.003	-0.001
+first way, all	my fake 1	8320	-0.020	-0.018	0.003	-0.002
+first way, all	my fake 2	8320	-0.013	-0.016	0.002	0.003
+first way, all	my fake 3	8320	-0.004	-0.009	0.003	0.005
+first way, all	my fake 4	8320	-0.019	-0.018	0.002	-0.001
+first way, all	my fake 5	8320	-0.011	-0.016	0.002	0.004

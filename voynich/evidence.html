@@ -91,6 +91,21 @@
   <p>Each made-up word hides two letters of a Latin, Italian or German Bible, one in its beginning and one in its end. The pieces come from real Voynich words, and no two letters share one, so someone with the list could read it. The writer either picks any of the choices or goes for favorites more often. I set how often the writer picks the best fit so the touching letters and the letters inside words match the Voynich. The last three columns are the test, because I didn’t set anything for them. Each row for a code is the average of six books. The rows with a start, a middle and an end hide three letters in each word the same way.</p>
   <div class="data" data-src="data/tests/part-codes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/part-codes.tsv" download>Download this table</a> <a href="data/tests/code/part-codes.py" download>The program that made it (part-codes.py)</a></p>
+  <h3 id="parts-sort">Breaking that code by sorting the parts</h3>
+  <p>The program cuts every word into a beginning and an end. It sorts the beginnings into 24 groups and the endings into 24 groups, by which parts stand next to them. First it takes out what the last letter before a part already explains. It learns on four fifths of the pages and is scored on the rest. Each hidden book comes twice: once with a real Bible in it and once with the same letters jumbled, which says nothing. The last column but one is the test. It’s how much the score across a space drops when words trade places with other words on their page that begin and end the same way.</p>
+  <div class="data" data-src="data/tests/parts-sort.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/parts-sort.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort.py" download>The program that made it (parts-sort.py)</a></p>
+  <h4 id="parts-sort-scribes">The same, scribe by scribe</h4>
+  <p>The Voynich and the ten fakes again, on the pages each scribe wrote, with the words traded eight times over.</p>
+  <div class="data" data-src="data/tests/parts-sort-scribes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/parts-sort-scribes.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort-scribes.py" download>The program that made it (parts-sort-scribes.py)</a></p>
+  <h4 id="hidden-parts">Two earlier tries that didn’t work</h4>
+  <p>Before that I tried two programs that search for the letters. The first cuts each word once. It found the letters in 2 of 12 hidden Bibles, and it scored the Voynich the same as the fakes.</p>
+  <div class="data" data-src="data/tests/hidden-parts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/hidden-parts.tsv" download>Download this table</a> <a href="data/tests/code/hidden-parts.py" download>The program that made it (hidden-parts.py)</a></p>
+  <p>The second tries every place a word could be cut. Started from the right answer it keeps most of the letters. Started blind it gets stuck, so I never ran it on the Voynich.</p>
+  <div class="data" data-src="data/tests/parts-search.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/parts-search.tsv" download>Download this table</a> <a href="data/tests/code/parts-search.py" download>The program that made it (parts-search.py)</a></p>
   <h2 id="line-scramble">Mixing up the letters</h2>
   <p>I took real Bibles and mixed up the letters in several ways, keeping every word the same length. Then I measured how much each letter tells you about the next one. The last two columns only look at words with three letters or more. If a word’s letters are in alphabetical order, a letter can’t come back after a different one. I treated Voynich shapes like <i>ch</i> and <i>sh</i> as one letter each.</p>
   <div class="data" data-src="data/tests/line-scramble.tsv">Loading…</div>
@@ -228,6 +243,10 @@
   <p>This one starts 384 times at once, keeps the best answers, shakes up a third of their words and tries again, six times over. On messages I hid in three quarters of the words or half the pages, it got 16% to 22% of the letters right. Starting from the right answer gets 23% to 29%, so it’s close. It still sees nothing in a quarter or half of the words. The fakes and the Voynich have no hidden message I know of, so they have no share to show. “My fake” is one of the five I made that copy more of the writer’s habits than quimqu’s do.</p>
   <div class="data" data-src="data/tests/hidden-many.tsv">Loading…</div>
   <p class="get"><a href="data/tests/hidden-many.tsv" download>Download this table</a> <a href="data/tests/code/hidden-letters.py" download>The program that made it (hidden-letters.py)</a></p>
+  <h3 id="words-sort">A quick second check</h3>
+  <p>This one doesn’t search. It sorts the words into 24 groups by which words stand next to them, after taking out what the last letter of a word already explains. It’s scored on pages kept back. It finds a letter hidden in every word, and it can’t see a message in only some of the words.</p>
+  <div class="data" data-src="data/tests/words-sort.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/words-sort.tsv" download>Download this table</a> <a href="data/tests/code/words-sort.py" download>The program that made it (words-sort.py)</a></p>
   <h2 id="line-beat">Do the lines have a steady number of syllables?</h2>
   <p>Nobody knows which Voynich letters are vowels, so I tried every set of the 13 most common letters, 8,191 sets in all. This table has the set that made the lines steadiest. I picked it on half the pages and scored it on the other half. At 1, the lines are no steadier than words poured in at random.</p>
   <div class="data" data-src="data/tests/line-beat.tsv">Loading…</div>

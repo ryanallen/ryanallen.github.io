@@ -1,0 +1,33 @@
+Text	How much the groups help, in bits a word	How much that moves between fifths of the pages	Share of the hidden letters found, over luck
+Voynich	-0.015	0.007	
+Voynich, second typed copy	-0.020	0.008	
+quimqu's fake 1	-0.027	0.010	
+quimqu's fake 2	-0.026	0.003	
+quimqu's fake 3	-0.024	0.003	
+quimqu's fake 4	-0.033	0.010	
+quimqu's fake 5	-0.026	0.008	
+German letter alike	0.150	0.018	0.376
+Latin letter alike	0.025	0.004	0.230
+Italian letter alike	0.049	0.009	0.213
+German letter alike jumbled	-0.028	0.004	0.046
+German letter	0.152	0.016	0.332
+my fake 1	-0.026	0.003	
+my fake 2	-0.015	0.009	
+my fake 3	-0.021	0.002	
+my fake 4	-0.018	0.006	
+my fake 5	-0.012	0.010	
+German k6 jumbled	-0.028	0.004	0.024
+German letter jumbled	-0.028	0.003	0.040
+Latin letter	0.027	0.011	0.162
+Italian letter	0.054	0.008	0.178
+German k6	-0.022	0.007	0.063
+my fake 2, message in 25% of the words	-0.026	0.004	0.053
+my fake 2, message in 50% of the words	-0.026	0.006	0.062
+my fake 2, message in 75% of the words	-0.017	0.010	0.114
+my fake 2, message in 25% of the pages	-0.019	0.011	0.052
+my fake 2, message in 50% of the pages	-0.017	0.003	0.096
+my fake 3, message in 25% of the words	-0.025	0.004	0.045
+my fake 3, message in 50% of the words	-0.024	0.008	0.074
+my fake 3, message in 75% of the words	-0.012	0.009	0.105
+my fake 3, message in 25% of the pages	-0.023	0.009	0.073
+my fake 3, message in 50% of the pages	-0.017	0.003	0.134

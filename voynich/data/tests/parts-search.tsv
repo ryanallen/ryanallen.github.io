@@ -1,0 +1,7 @@
+Way of writing copied	Search	Score on the pages it learned from	Score on pages kept back	Share of the hidden letters found
+second way	started from the right answer	1.083	1.138	0.735
+second way	32 blind starts	0.095	-0.763	0.169
+second way	32 blind starts, shaken up 12 times	0.512	-0.443	0.166
+first way	started from the right answer	1.442	2.212	0.793
+first way	32 blind starts	0.163	-0.890	0.091
+first way	32 blind starts, shaken up 12 times	0.561	-0.625	0.115
