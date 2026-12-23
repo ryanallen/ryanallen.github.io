@@ -4,226 +4,192 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>New Voynich discoveries</title>
-<meta name="description" content="Things I found in the Voynich manuscript that I haven’t seen anyone else point out.">
+<meta name="description" content="What I found in the Voynich manuscript, what I tested, and who got there first.">
 <link rel="stylesheet" href="style.css?v=06117626dd">
 <style>
-  #nd{max-width:960px;margin:0 auto;padding:8px 16px 40px;line-height:1.55}
+  #nd{width:100%;max-width:960px;margin:0 auto;padding:8px 16px 40px;line-height:1.55}
   #nd p,#nd li{max-width:77ch;margin:8px 0}
   #nd h2{font-size:21px;margin-top:34px;padding-top:14px;border-top:1px solid var(--line);scroll-margin-top:12px}
   #nd h3{font-size:18px;margin:0 0 4px;color:var(--text)}
-  #nd article{display:grid;grid-template-columns:300px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+  #nd article,#nd .item{display:grid;grid-template-columns:300px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
   #nd .when{color:var(--muted);font-size:14px;margin:0 0 10px}
   #nd .meta{color:var(--muted);font-size:14px}
   #nd .do a{display:inline-block;padding:6px 18px 6px 0;font-weight:600}
   #nd .pic img{display:block;width:100%;height:auto;border-radius:3px}
   #nd ul{padding-left:20px}
-  @media(max-width:740px){#nd article{grid-template-columns:1fr;gap:14px}}
+  #nd article>div,#nd .item>div{min-width:0}
+  #nd .wide{overflow-x:auto}
+  #nd table{border-collapse:collapse;width:100%;max-width:77ch;margin:12px 0}
+  #nd th,#nd td{text-align:left;vertical-align:top;padding:7px 14px 7px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+  #nd summary{cursor:pointer;text-decoration:underline}
+  @media(max-width:740px){#nd article,#nd .item{grid-template-columns:1fr;gap:14px}}
 </style>
 <script src="outline.js?v=ca2a2aa9a1" defer></script>
 </head>
 <body>
 <header>
   <h1><a href="discoveries.html">New discoveries</a></h1>
-  <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="fake.html">Fake Voynich maker</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
+  <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><a class="all" href="evidence.html">See every test</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="fake.html">Fake Voynich maker</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
 </header>
   <main id="nd">
-    <p>The Voynich is a book from the early 1400s in writing no one can read. Its last page also has a few lines in ordinary letters. One is a lot like a line in other old books that was supposed to keep you out of prison. Back then people wrote lines like that on paper and carried them, wore them or even swallowed them. Most of what’s here comes from finding the same kind of line in other old books.</p>
-    <p>I haven’t seen anyone else point these out. I checked the Voynich Ninja forum, the old <a href="https://www.voynich.nu/hist/list/">Voynich mailing list</a> and the web, but I can’t read everything. The time on each one is Arizona time. It links to the public record of when I first posted it.</p>
-    <p><b>Did someone find one before me?</b> Click “Someone found this first” and tell me who and where. It opens a public form on GitHub, which needs a free account. If it checks out, I’ll move it to the bottom of this page and give them the credit.</p>
-    <h2>New, as far as I know</h2>
-    <article id="line-ends">
-      <a class="pic" href="meaning.html#line-ends"><img src="data/found-line-ends.png" width="1200" height="850" alt="How much of the link between words is left across a line break: old Tibetan verse 7%, the Voynich 8%, German poems 12%, other German texts 60%" loading="lazy"></a>
+    <p>The Voynich is a book from the early 1400s in writing no one can read. I keep three lists here: things I found that I haven’t seen anywhere else, things other people noticed that I tested, and things I thought were mine until I saw someone had them first.</p>
+    <p>I checked the Voynich Ninja forum, the old <a href="https://www.voynich.nu/hist/list/">Voynich mailing list</a> and the web, but I can’t read everything. If someone found one before me, click “Someone found this first” and tell me who. It opens a public form on GitHub, which needs a free account.</p>
+    <p>Every one links to <a href="evidence.html">the full list of what I tried</a>, so you can check it yourself.</p>
+    <h2 id="new">New, as far as I know</h2>
+    <article id="spells">
+      <a class="pic" href="known-languages.html#marix"><img src="data/found-arkx.jpg" width="900" height="644" alt="Heidelberg, Cod. Pal. germ. 264, f. 9r: arkx + olkx + molkx" loading="lazy"></a>
       <div>
-      <h3>Each Voynich line acts like its own piece</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
-      <p>In the Voynich, how a word ends affects how the next word starts. But that nearly stops at the end of every line. The next line starts almost as if the last one never happened. Lines in medieval German poems and old Tibetan verse act like that too. In most other books, the scribe just ran out of room and kept going.</p>
-      <p>The first word of a line is odd too. About 16% of them are a known word with one more letter on the front. For the third word it’s 4%.</p>
-      <p><b>What’s new:</b> Comparing it with medieval German texts and Tibetan verse, where we know exactly where each line ended. None of the German texts adds letters to first words as often. The highest is 10%.</p>
-      <p><b>What people already knew:</b> Prescott Currier <a href="https://www.voynich.nu/extra/curr_main.html">said in 1976</a> that each line works like its own unit. Robert Firth <a href="https://www.voynich.nu/hist/list/a1992.txt">wondered in 1992</a> if that means it’s poetry. René Zandbergen <a href="https://www.voynich.nu/hist/list/a1998K.txt">wrote in 1998</a> that the first word is often a normal word with a letter added. Emma May Smith and Marco Ponzi <a href="https://doi.org/10.1080/01611194.2019.1596998">wrote about how the words join in 2019</a>. Patrick Feaster <a href="https://griffonagedotcom.wordpress.com/2020/08/24/ruminations-on-the-voynich-manuscript/">noticed in 2020</a> that it’s weaker from line to line. Xin Zhang and Victor Sheng <a href="https://arxiv.org/abs/2610.34499">showed in November 2026</a>, before I did, that it all but disappears there. Per Kummervold <a href="https://arxiv.org/abs/2612.17262">showed it again on 10 December</a> for each writer, and found that it doesn’t happen in old Latin books, old Greek books or English recipes.</p>
-      <p><b>How sure I am:</b> The count is solid. What it means isn’t. Three of the 33 German texts that aren’t poems do it too. So could a list, or a code that starts over on each line. And quimqu’s <a href="meaning.html#best-fake">fake Voynich</a>, which means nothing, does both things too, because it follows rules measured from the real book.</p>
-      <p class="meta">I left out the pages I’m saving for a final test. The German texts are from the <a href="https://www.linguistics.ruhr-uni-bochum.de/rem/">Referenzkorpus Mittelhochdeutsch</a>.</p>
-      <p class="do"><a href="meaning.html#line-ends">See the numbers</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Each%20Voynich%20line%20acts%20like%20its%20own%20piece&amp;body=Which%20finding%3A%20Each%20Voynich%20line%20acts%20like%20its%20own%20piece%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23line-ends%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="starting-q">
-      <a class="pic" href="meaning.html#starting-q"><img src="data/found-q.png" width="1200" height="850" alt="A word gets a q in front 66% of the time after y, 38% after l, 22% after n and 19% after r" loading="lazy"></a>
-      <div>
-      <h3>The q comes and goes with the word before it</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
-      <p>Some Voynich words are written two ways, with a <i>q</i> in front or without it. In the usual typed version, that’s <i>okedy</i> and <i>qokedy</i>. I found 44 words like that. Every one of them gets the <i>q</i> more often after a word that ends in <i>y</i>. So the <i>q</i> may not be part of the word at all. It could be a small word stuck on the front, like “the” or “and.” Or it could just help two words run together.</p>
-      <p><b>What’s new:</b> Looking for the same thing in 117 texts in real languages. Only six have a first letter that comes and goes on 20 or more words. None depends on the word before as much as the Voynich does. The closest is Mam, a Mayan language, and then Hebrew and Arabic.</p>
-      <p><b>What people already knew:</b> That <i>q</i> likes to follow <i>y</i>. René Zandbergen <a href="https://www.voynich.nu/hist/list/a1998B.txt">called it well known in 1998</a>. Smith and Ponzi <a href="https://doi.org/10.1080/01611194.2019.1596998">wrote about it in 2019</a>, and hansolothe3rd <a href="https://www.voynich.ninja/thread-6265.html">showed in November 2026</a> that the same word changes to fit its neighbor.</p>
-      <p><b>How sure I am:</b> The pattern is clear. It doesn’t mean the Voynich is in Mam, Hebrew or Arabic. A made-up system could have a rule like this too.</p>
-      <p class="meta">I left out the pages I’m saving for a final test. Most of the real texts are Bible translations.</p>
-      <p class="do"><a href="meaning.html#starting-q">See the numbers</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20q%20comes%20and%20goes%20with%20the%20word%20before%20it&amp;body=Which%20finding%3A%20The%20q%20comes%20and%20goes%20with%20the%20word%20before%20it%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23starting-q%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <h3>The last page of the Voynich looks like a spell</h3>
+      <p>Most of the Voynich is in writing no one can read. But the last page has a few lines in ordinary letters. One is about getting out of prison. The next goes <i>six + marix + morix + vix</i>. <i>Marix</i> and <i>morix</i> aren’t real words, as far as I can tell.</p>
+      <p><img src="data/found-line3.jpg" width="1600" height="138" alt="A line of old handwriting: six + marix + morix + vix" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px"></p>
+      <p>Old books of cures are full of lines like that. People made up words that rhymed or sounded holy, because they believed <a href="https://www.psupress.org/books/titles/0-271-02722-3.html">the words had power</a>. The + is a cross, and you probably made the sign of the cross there. Not everyone liked it. Next to one spell, a later reader wrote <a href="known-languages.html#crosses">“that’s called sorcery.”</a></p>
+      <p>I looked through old books for more. These are the ones I found, and what each one has in common with the Voynich line.</p>
+      <div class="wide"><table><thead><tr><th>The words</th><th>What they were for</th><th>What’s like the Voynich</th><th>Where</th></tr></thead><tbody><tr id="arkx"><td><i>arkx + olkx + molkx</i></td><td>To stop bleeding. You tied it to your skin</td><td>Three made-up words that rhyme and end in <i>x</i>, with crosses</td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg264/0021">Heidelberg, Cpg 264</a></td></tr><tr id="same-book"><td><i>pax + max + nax</i></td><td>To stop a nosebleed</td><td>Rhymes, ends in <i>x</i>, crosses. The book also has nearly the same prison line</td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0137">Heidelberg, Cpg 229</a></td></tr><tr id="worms"><td><i>yron + baroon + astron + pax + max + ymax</i></td><td>To get rid of worms. You wrote it on bread and butter and ate it</td><td>Made-up words with crosses, and the last ones end in <i>x</i>. The book also has the prison name</td><td><a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/28/">Kassel, Ms. med. 10</a></td></tr><tr><td><i>nox pax mox</i></td><td>To cure a fever</td><td>Rhymes and ends in <i>x</i></td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg267/0035">Heidelberg, Cpg 267</a></td></tr><tr id="veronix"><td><i>veronix</i></td><td>To stop bleeding. For a woman it was <i>veronixa</i></td><td>One made-up word that ends in <i>ix</i>, like <i>marix</i> and <i>morix</i></td><td><a href="https://www.digitale-sammlungen.de/en/view/bsb00119470?page=477">Amberg, Ms. 77</a></td></tr><tr id="seal"><td><i>ely elyon Anthyonodabas +</i></td><td>I don’t know. It’s written around a drawing, next to names of God</td><td>The name. The Voynich’s prison line starts <i>anchiton oladabas</i></td><td><a href="https://www.digitale-sammlungen.de/en/view/bsb00069155?page=388">Munich, Clm 671</a></td></tr><tr id="prison"><td><i>hepheson Tagla Engetis</i></td><td>To get out of prison. The prisoner swallowed it</td><td>Only what it’s for</td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg290/0127">Heidelberg, Cpg 290</a></td></tr><tr><td><i>Two secret names of God</i></td><td>No prison could hold you if you carried them</td><td>Only what it’s for</td><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg213/0277">Heidelberg, Cpg 213</a></td></tr><tr><td><i>Jesus, Mary and the prisoner’s name</i></td><td>To get out of prison. You kept them under your tongue on three leaves</td><td>Only what it’s for</td><td><a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/8/">Kassel, Ms. med. 10</a></td></tr></tbody></table></div>
+      <p><b>Who knew what:</b> Nick Pelling <a href="https://ciphermysteries.com/2020/02/21/pax-nax-vax-revisited">said in 2010</a> that the line looks like one of these rhymes. Tornirisker and <a href="https://www.voynich.ninja/thread-6437.html">oladabas</a> found the prison line in other books. I found the ones in the table.</p>
+      <p><b>What it tells us about the Voynich:</b> Someone who had the book wrote a spell or two on its last page. They may have done it later. It doesn’t help read the rest.</p>
+      <p><b>Could I be wrong?</b> None of these is the same line. Rhymes and crosses were common, so looking alike doesn’t mean one was copied from another. I still haven’t found <i>marix</i> or <i>morix</i> in any other book.</p>
+      <p class="do"><a href="evidence.html#spells">See every spell</a> <a href="known-languages.html#marix">Read more about them</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20last%20page%20of%20the%20Voynich%20looks%20like%20a%20spell&amp;body=Which%20finding%3A%20The%20last%20page%20of%20the%20Voynich%20looks%20like%20a%20spell%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23spells%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <article id="lines">
       <a class="pic" href="plants.html#lines"><img src="data/plant-lines.png" width="1200" height="1180" alt="The first sheet has 35 lines on one half and 36 on the other. The next sheet has 24 and 23." loading="lazy"></a>
       <div>
-      <h3>The line counts match across the fold</h3>
+      <h3>Two halves of a sheet have about the same number of lines</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/33c2f39170f5aa59cb86a322cbbd5c6bae106d9a"><time datetime="2026-12-22T14:37:57-07:00">22 December 2026, 2:37pm</time></a></p>
-      <p>Fold a sheet in half and you have four pages to write on. On the top sheet, the writer fit 12 lines on the front and 23 on the back. That’s 35 lines on one half. The other half has 36.</p>
-      <p><b>What’s new</b><br>I tried every way to pair the halves of 22 plant sheets within their bundles. I added up the differences in line counts. Of nearly 1.5 million arrangements, 2,304 tied for the closest match. The book is one of them.</p>
-      <p><b>What people already knew</b><br><a href="https://herculeaf.wordpress.com/2018/02/20/voynich-page-layout/">Koen G</a> counted lines on plant pages. <a href="https://www.voynich.nu/q03/index.html">René Zandbergen</a> lists the pages that belong together.</p>
-      <p><b>How sure I am</b><br>Four bundles account for the result. In the other three, every arrangement tied. The counts alone can’t tell us which pages belong together or whether the writer planned how much to write.</p>
-      <p class="meta"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 17r–v, 24r–v, 18r–v and 23r–v.</p>
-      <p class="do"><a href="plants.html#lines">Try the two sheets</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20line%20counts%20match%20across%20the%20fold&amp;body=Which%20finding%3A%20The%20line%20counts%20match%20across%20the%20fold%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23lines%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <p>The Voynich is made of sheets folded in half, so each sheet has two halves. Count the lines of writing on the plant pages. On one sheet, one half has 35 lines and the other has 36. On another it’s 24 and 23.</p>
+      <p>Is that just luck? I tried pairing the halves up wrong, every way there is. That’s about 1.5 million ways. Some tied with the real book, but none matched better.</p>
+      <p><b>Who knew what:</b> I haven’t seen anyone compare the two halves before. <a href="https://herculeaf.wordpress.com/2018/02/20/voynich-page-layout/">Koen G</a> counted lines on plant pages, and <a href="https://www.voynich.nu/q03/index.html">René Zandbergen</a> lists which pages share a sheet.</p>
+      <p><b>What it tells us about the Voynich:</b> Not much yet. Someone may have planned how much to write on each sheet. Or pages that were written together just came out about the same.</p>
+      <p><b>Could I be wrong?</b> Yes. Only four of the seven bundles of sheets made any difference. In the other three, every way of pairing them came out the same.</p>
+      <p class="do"><a href="evidence.html#lines">See all 1,492,992 ways</a> <a href="plants.html#lines">Try it with two sheets</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Two%20halves%20of%20a%20sheet%20have%20about%20the%20same%20number%20of%20lines&amp;body=Which%20finding%3A%20Two%20halves%20of%20a%20sheet%20have%20about%20the%20same%20number%20of%20lines%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23lines%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <article id="position">
       <a class="pic" href="plants.html#position"><img src="data/plant-position.png" width="1200" height="1898" alt="In the top pair, the center of the green goes from 50% of the way across to 79% on the back. Below, it goes from 63% to 46%." loading="lazy"></a>
       <div>
-      <h3>The green often sits farther right on the back</h3>
+      <h3>On the back of a page, the green sits farther right</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/462500af464495c6355194a5932110d65fc44b39"><time datetime="2026-12-22T14:31:25-07:00">22 December 2026, 2:31pm</time></a></p>
-      <p>Look at the blue flower in the top row. The green leaves spread across the page. Turn it over and the green on the next plant is mostly over by the binding. The writing fills a lot of the space to its left.</p>
-      <p><b>What’s new</b><br>I compared the front and back of 43 leaves. On 24, the green paint sat farther right on the back. On 6 it sat farther left. The other 13 were too close to call.</p>
-      <p><b>What people already knew</b><br><a href="https://herculeaf.wordpress.com/2018/03/21/voynich-like-layout-in-other-plant-manuscripts/">Koen G</a> showed that the writing usually starts to the left of the plant. <a href="https://www.voynich.ninja/thread-4097-page-2.html#pid45635">MarcoP</a> measured 20 pages and found that the plants tend to sit right of center.</p>
-      <p><b>How sure I am</b><br>I counted a difference of up to 5% of the page width as a tie. The edges are hard to see in some photos. I can’t tell if anyone planned the two sides together.</p>
-      <p class="meta"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 19r, 19v, 18r and 18v.</p>
-      <p class="do"><a href="plants.html#position">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20green%20often%20sits%20farther%20right%20on%20the%20back&amp;body=Which%20finding%3A%20The%20green%20often%20sits%20farther%20right%20on%20the%20back%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23position%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <p>Look at the blue flower in the picture. Its green leaves spread across the page. Turn the page over, and the green on the next plant is mostly over by the binding.</p>
+      <p>I measured that on 43 pages. The green was farther right on the back of 24 and farther left on 6. On the other 13 it was too close to call.</p>
+      <p><b>Who knew what:</b> I haven’t seen anyone compare the front with the back. <a href="https://herculeaf.wordpress.com/2018/03/21/voynich-like-layout-in-other-plant-manuscripts/">Koen G</a> showed that the writing usually starts left of the plant, and <a href="https://www.voynich.ninja/thread-4097-page-2.html#pid45635">MarcoP</a> found that plants tend to sit right of center.</p>
+      <p><b>What it tells us about the Voynich:</b> Not much yet. The plant may have been moved over to leave room for writing, but I can’t show that anyone meant to.</p>
+      <p><b>Could I be wrong?</b> The edges of the page are hard to see in some photos, and moving them changes the count a little.</p>
+      <p class="do"><a href="evidence.html#position">See every page</a> <a href="plants.html#position">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20On%20the%20back%20of%20a%20page%2C%20the%20green%20sits%20farther%20right&amp;body=Which%20finding%3A%20On%20the%20back%20of%20a%20page%2C%20the%20green%20sits%20farther%20right%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23position%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
+    </article>
+    <h2 id="tested">Other people noticed these, and I tested them</h2>
+    <article id="line-ends">
+      <a class="pic" href="meaning.html#line-ends"><img src="data/found-line-ends.png" width="1200" height="850" alt="How much of the link between words is left across a line break: old Tibetan verse 7%, the Voynich 8%, German poems 15%, other German texts 53%" loading="lazy"></a>
+      <div>
+      <h3>Each line starts over</h3>
+      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
+      <p>In the Voynich, the way a word ends affects how the next word starts. At the end of a line, that nearly stops. The next line starts almost as if the last one never happened.</p>
+      <p>I wanted to know what else does that, so I tried books where we know where the scribe ended each line. Old Tibetan verse does it, and so do a lot of medieval German poems. Other German books mostly don’t.</p>
+      <p><b>Who knew what:</b> Everyone below noticed this before me. Prescott Currier said each line works like its own unit in 1976. I added the German and Tibetan books.</p>
+      <p><b>What it tells us about the Voynich:</b> If you’re trying to read it, treat each line as its own piece. It could be verse, a list, a code that starts over, or a habit of someone making it up.</p>
+      <p><b>Could I be wrong?</b> The count is solid. But a <a href="meaning.html#best-fake">computer fake that means nothing</a> does it too, so it doesn’t prove the book says anything.</p>
+      <details><summary>Everyone who worked on this</summary><p>Prescott Currier <a href="https://www.voynich.nu/extra/curr_main.html">said in 1976</a> that each line works like its own unit. Robert Firth <a href="https://www.voynich.nu/hist/list/a1992.txt">wondered in 1992</a> if that means it’s poetry. René Zandbergen <a href="https://www.voynich.nu/hist/list/a1998K.txt">wrote in 1998</a> that the first word is often a normal word with a letter added. Emma May Smith and Marco Ponzi <a href="https://doi.org/10.1080/01611194.2019.1596998">wrote about how the words join in 2019</a>. Patrick Feaster <a href="https://griffonagedotcom.wordpress.com/2020/08/24/ruminations-on-the-voynich-manuscript/">noticed in 2020</a> that it’s weaker from line to line. Xin Zhang and Victor Sheng <a href="https://arxiv.org/abs/2610.34499">showed in November 2026</a>, before I did, that it all but disappears there. Per Kummervold <a href="https://arxiv.org/abs/2612.17262">showed it again on 10 December</a> for each writer, and found that it doesn’t happen in old Latin books, old Greek books or English recipes.</p></details>
+      <p class="do"><a href="evidence.html#line-ends">See every book I tried</a> <a href="meaning.html#line-ends">Read more</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Each%20line%20starts%20over&amp;body=Which%20finding%3A%20Each%20line%20starts%20over%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23line-ends%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      </div>
+    </article>
+    <article id="starting-q">
+      <a class="pic" href="meaning.html#starting-q"><img src="data/found-q.png" width="1200" height="850" alt="A word gets a q in front 66% of the time after y, 38% after l, 22% after n and 19% after r" loading="lazy"></a>
+      <div>
+      <h3>The q depends on the word before it</h3>
+      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
+      <p>Some Voynich words are written with a <i>q</i> in front or without it, like <i>okedy</i> and <i>qokedy</i>. I found 44 like that. All 44 get the <i>q</i> more often after a word that ends in <i>y</i>.</p>
+      <p>Do real languages do that? I looked for a first letter like it in 117 texts. Only six have one that comes and goes on 20 or more words, and none depends on the word before as much. The closest is Mam, a Mayan language. That doesn’t mean the Voynich is in Mam.</p>
+      <p><b>Who knew what:</b> People have known since at least 1998 that <i>q</i> likes to follow <i>y</i>. I added the 44 words and the comparison with real languages.</p>
+      <p><b>What it tells us about the Voynich:</b> The <i>q</i> may not belong to the word. Anyone trying to read the book should try leaving it off.</p>
+      <p><b>Could I be wrong?</b> The pattern is clear, but I can’t tell what causes it. A made-up system could have a rule like this too.</p>
+      <details><summary>Everyone who worked on this</summary><p>That <i>q</i> likes to follow <i>y</i>. René Zandbergen <a href="https://www.voynich.nu/hist/list/a1998B.txt">called it well known in 1998</a>. Smith and Ponzi <a href="https://doi.org/10.1080/01611194.2019.1596998">wrote about it in 2019</a>, and hansolothe3rd <a href="https://www.voynich.ninja/thread-6265.html">showed in November 2026</a> that the same word changes to fit its neighbor.</p></details>
+      <p class="do"><a href="evidence.html#starting-q">See all 44 words and every language</a> <a href="meaning.html#starting-q">Read more</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20q%20depends%20on%20the%20word%20before%20it&amp;body=Which%20finding%3A%20The%20q%20depends%20on%20the%20word%20before%20it%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23starting-q%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <article id="greens">
       <a class="pic" href="plants.html#greens"><img src="data/plant-greens.png" width="1200" height="925" alt="Two plants on one sheet have blue-green leaves. Two on another sheet have olive-green leaves. Each photo has its own color sample." loading="lazy"></a>
       <div>
-      <h3>The greens match across a folded sheet</h3>
+      <h3>The greens match on two halves of a sheet</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/4fbc228dbe5ec5546227c7dc3c9caeea492c984d"><time datetime="2026-12-22T14:17:33-07:00">22 December 2026, 2:17pm</time></a></p>
-      <p>The two plants in the top row are 14 pages apart. They’re on the same piece of parchment. Someone folded it in half and tucked other sheets inside. Could you tell which halves belong together just by looking at the green?</p>
-      <p><b>What’s new</b><br>I took 19 sheets and tried every way to pair first halves with second halves in the same bundle. Out of 31,104 arrangements, only 39 matched the greens as closely as the book does, including the book itself.</p>
-      <p><b>What people already knew</b><br><a href="https://www.voynich.ninja/thread-506-page-3.html#pid2855">Anton</a> and <a href="https://www.voynich.ninja/thread-3106-page-2.html#pid42586">Searcher</a> spotted similar greens on the same sheet. <a href="https://www.voynich.ninja/thread-3106.html">Koen G</a> measured plant colors to compare the scribes.</p>
-      <p><b>How sure I am</b><br>When I picked the closest green for each first half, I got 13 right and 6 wrong. The parchment and the lighting can change how the green looks in a photo.</p>
-      <p class="meta"><a href="https://collections.library.yale.edu/catalog/2002046">Yale, Beinecke MS 408</a>, ff. 17v, 24v, 19v and 22v.</p>
-      <p class="do"><a href="plants.html#greens">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20greens%20match%20across%20a%20folded%20sheet&amp;body=Which%20finding%3A%20The%20greens%20match%20across%20a%20folded%20sheet%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23greens%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="seal">
-      <a class="pic" href="known-languages.html#seal"><img src="data/found-seal.jpg" width="1167" height="890" alt="Munich, Clm 671, f. 180v" loading="lazy"></a>
-      <div>
-      <h3>A strange name in the Voynich is also in a Munich book</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/74164da7307d8d7b85b30e79a3747b6a9ae9dafd"><time datetime="2026-12-22T11:36:27-07:00">22 December 2026, 11:36am</time></a></p>
-      <p>The last page of the Voynich has a line that other old books used to keep people out of prison. It starts with a strange name, <i>anchiton oladabas</i>. I found nearly the same name, <i>Anthyonodabas</i>, in a book in Munich. It’s written around the edge of a round drawing, next to names of God. So the strange words in the Voynich may be another spelling of a name for God.</p>
-      <p><b>What’s new:</b> Finding the name in this drawing.</p>
-      <p><b>What people already knew:</b> Other old books have the name too. oladabas <a href="https://www.voynich.ninja/thread-6437.html">listed them</a>, and Imran <a href="https://www.voynich.ninja/thread-6437-page-5.html">pointed out</a> that some use it as a name of God. Elizabeth Wade-Sirabian <a href="http://manuscriptevidence.org/wpme/2010-international-congress-on-medieval-studies/">gave a talk about the secret writing in this Munich book</a> in 2010, and <a href="https://www.cambridge.org/core/books/abs/fifteenthcentury-studies-37/thinking-on-paper-reference-tools-tables-and-diagrams-in-conrad-buitzrusss-compendium-clm-671/59A0D0FA4013508BA2041CD5DE8C45F4">wrote about its diagrams</a> in 2012. I searched inside the 2012 article, and it doesn’t have the name or this page number. I haven’t read all of it, and I haven’t seen the talk.</p>
-      <p><b>How sure I am:</b> The name is easy to read. Some of the writing around it is in code. I’ve only worked out a few words, so I don’t know what the drawing was for.</p>
-      <p class="meta"><a href="https://www.digitale-sammlungen.de/en/view/bsb00069155?page=388">Munich, Clm 671, f. 180v</a>.</p>
-      <p class="do"><a href="known-languages.html#seal">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20A%20strange%20name%20in%20the%20Voynich%20is%20also%20in%20a%20Munich%20book&amp;body=Which%20finding%3A%20A%20strange%20name%20in%20the%20Voynich%20is%20also%20in%20a%20Munich%20book%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23seal%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="veronix">
-      <a class="pic" href="known-languages.html#marix"><img src="data/found-veronix.jpg" width="1300" height="930" alt="Amberg, Provinzialbibliothek, Ms. 77, f. 229r" loading="lazy"></a>
-      <div>
-      <h3>A made-up word that ends like two in the Voynich</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/daa7074915d78fce62aa7c56ff0ae0e5ad2c1353"><time datetime="2026-12-22T11:13:35-07:00">22 December 2026, 11:13am</time></a></p>
-      <p>The last page of the Voynich has two words no one can explain, <i>marix</i> and <i>morix</i>. A book of cures in Amberg, Germany, has a made-up word with the same ending. To stop bleeding, you used <i>veronix</i> for a man and <i>veronixa</i> for a woman.</p>
-      <p><b>What’s new:</b> This word. I haven’t found anyone who connected it to the Voynich.</p>
-      <p><b>What people already knew:</b> The book. Koen G <a href="https://www.voynich.ninja/thread-437.html">found a different cure in it</a> that uses the words <i>max pax fax</i>.</p>
-      <p><b>How sure I am:</b> The word is easy to read. Only the ending matches, so it could be a coincidence.</p>
-      <p class="meta"><a href="https://www.digitale-sammlungen.de/en/view/bsb00119470?page=477">Amberg, Provinzialbibliothek, Ms. 77, f. 229r</a>.</p>
-      <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20A%20made-up%20word%20that%20ends%20like%20two%20in%20the%20Voynich&amp;body=Which%20finding%3A%20A%20made-up%20word%20that%20ends%20like%20two%20in%20the%20Voynich%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23veronix%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="same-book">
-      <a class="pic" href="known-languages.html#marix"><img src="data/found-pax.jpg" width="920" height="658" alt="Heidelberg, Cod. Pal. germ. 229, f. 66r" loading="lazy"></a>
-      <div>
-      <h3>One old book has both things on the Voynich’s last page</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/0d4928d1a913367f316c6ce0c755b234a870f0a0"><time datetime="2026-12-22T10:55:09-07:00">22 December 2026, 10:55am</time></a></p>
-      <p>The last page of the Voynich has a line like the ones for staying out of prison, and then what looks like a nonsense rhyme, <i>marix morix vix</i>. A book in Heidelberg has nearly the same prison line. I found nonsense rhymes in it too. You wrote <i>pax max nax</i> to stop a nosebleed and <i>pax wax fax</i> on your cheek for a toothache. So the Voynich isn’t the only book where someone wrote down both.</p>
-      <p>A notebook in Munich comes close. It has the <a href="#seal">strange name from the prison line</a> around a drawing. For a toothache it says to write <i>rex pax fax</i> on your cheek in ink, followed by four crosses.</p>
-      <p><b>What’s new:</b> Finding the two rhymes in the same book as the prison line, and the name in the Munich notebook.</p>
-      <p><b>What people already knew:</b> The prison line. Tornirisker <a href="https://www.reddit.com/r/voynich/comments/1yqz4vv/the_first_michitonese_line_on_f116v_seems_to_be_a/">posted it on Reddit</a> and oladabas <a href="https://www.voynich.ninja/thread-6437.html">posted it on Voynich Ninja</a>. MarcoP <a href="https://www.voynich.ninja/thread-437-post-5560.html#pid5560">found the Munich rhyme</a> in 2016 and compared it to the Voynich. When I posted about the name on Reddit, Marc_Op replied with that rhyme, and that’s how I saw they’re in the same book.</p>
-      <p><b>How sure I am:</b> The words are easy to read. In the Heidelberg book they’re on different pages from the prison line. The Munich notebook has only the name, not the rest of the line, and it’s a long way from the rhyme.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0137">Heidelberg, Cod. Pal. germ. 229, f. 66r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg229/0145">f. 70r</a>. <a href="https://www.digitale-sammlungen.de/en/view/bsb00069155?page=154">Munich, Clm 671, f. 72v</a>.</p>
-      <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20One%20old%20book%20has%20both%20things%20on%20the%20Voynich%E2%80%99s%20last%20page&amp;body=Which%20finding%3A%20One%20old%20book%20has%20both%20things%20on%20the%20Voynich%E2%80%99s%20last%20page%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23same-book%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="worms">
-      <a class="pic" href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/28/"><img src="data/found-worms.jpg" width="880" height="630" alt="Kassel, 4° Ms. med. 10, f. 12v" loading="lazy"></a>
-      <div>
-      <h3>Bread and butter with nonsense words, to get rid of worms</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/6fc16f133ccdf84571800e6871116a338e5082bc"><time datetime="2026-12-22T13:07:55-07:00">22 December 2026, 1:07pm</time></a></p>
-      <p>A book of cures from about 1400 to 1425 says what to do if worms are eating a person or an animal. You wrote a row of words on bread and butter, with crosses between them. It starts <i>yron + baroon + astron + pax + max + ymax</i>, and then it goes on in Latin. The sick person ate it in three bites and drank a small cup of beer in three gulps. The last page of the Voynich has a row like that too, <i>marix + morix + vix</i>. The same book also has names that were supposed to keep you out of prison, and so does the Voynich page.</p>
-      <p><b>What’s new:</b> Connecting these words to the Voynich. The book has another row like it for a fever, <i>grof + ghore + gare</i>, written on lead and hung around your neck. A book in Hannover from about the same time has <a href="known-languages.html#marix"><i>pax max nax ymax</i></a>, written on bread for a sick dog.</p>
-      <p><b>What people already knew:</b> The words themselves. Hartmut Broszinski printed the start of both rows in the <a href="https://handschriftenportal.de/workspace?type=hsp:description&amp;id=HSP-7a5ff0ee-dd0d-3a49-8871-3938dc4f64ad">library’s catalog</a> in 1976. oladabas <a href="https://www.voynich.ninja/thread-6437.html">posted the prison names</a> on Voynich Ninja.</p>
-      <p><b>How sure I am:</b> The words are easy to read, and the catalog reads the first three the same way. None of them is in the Voynich line, and lots of old cures put crosses between words. So this shows what kind of line the Voynich one could be, not where it came from. The prison names are on a different page of the book.</p>
-      <p class="meta"><a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/28/">Kassel, 4° Ms. med. 10, f. 12v</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/18/">f. 7v</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/15/">f. 6r</a>.</p>
-      <p class="do"><a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/28/">See the page</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Bread%20and%20butter%20with%20nonsense%20words%2C%20to%20get%20rid%20of%20worms&amp;body=Which%20finding%3A%20Bread%20and%20butter%20with%20nonsense%20words%2C%20to%20get%20rid%20of%20worms%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23worms%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="arkx">
-      <a class="pic" href="known-languages.html#marix"><img src="data/found-arkx.jpg" width="900" height="644" alt="Heidelberg, Cod. Pal. germ. 264, f. 9r" loading="lazy"></a>
-      <div>
-      <h3><i>Arkx olkx molkx</i> was supposed to stop bleeding</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/4c49b3dda4b4d93b311e38c47bd5511f75c61a4a"><time datetime="2026-12-22T09:53:04-07:00">22 December 2026, 9:53am</time></a></p>
-      <p>You wrote these three nonsense words on a slip of paper and tied it to your skin. They rhyme, and there’s a cross after each one. The Voynich has a line that looks a lot like that: <i>marix + morix + vix</i>. So that line may have been meant to cure or protect someone too.</p>
-      <p><b>What’s new:</b> This cure, and <i>nox pax mox</i> in another Heidelberg book. I also connected two rhymes from a Karlsruhe book, <i>pax nax rex</i> and <i>max pax max</i>, to the Voynich.</p>
-      <p><b>What people already knew:</b> That the Voynich line looks like one of these rhymes. Nick Pelling compared it to <a href="https://ciphermysteries.com/2020/02/21/pax-nax-vax-revisited"><i>pax nax vax</i></a> in 2010, and Voynich Portal to <a href="https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/"><i>nox pax mox</i></a> in 2016. The two Karlsruhe rhymes are printed in the <a href="https://handschriftenportal.de/workspace?type=hsp:description&amp;id=HSP-2abe4159-0ab4-3947-bc9d-b22315e59a52">library’s catalog</a> by Werner Hoffmann and Katrin Sturm.</p>
-      <p><b>How sure I am:</b> The words are easy to read. None of them is the exact line in the Voynich.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg264/0021">Heidelberg, Cod. Pal. germ. 264, f. 9r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg267">Cod. Pal. germ. 267, ff. 13v and 16r</a>, <a href="https://digital.blb-karlsruhe.de/urn/urn:nbn:de:bsz:31-417836">Karlsruhe, Cod. Donaueschingen 787, ff. 102r and 108v</a>.</p>
-      <p class="do"><a href="known-languages.html#marix">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Arkx%20olkx%20molkx%20was%20supposed%20to%20stop%20bleeding&amp;body=Which%20finding%3A%20Arkx%20olkx%20molkx%20was%20supposed%20to%20stop%20bleeding%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23arkx%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="prison">
-      <a class="pic" href="known-languages.html#chains"><img src="data/found-names.jpg" width="850" height="608" alt="Heidelberg, Cod. Pal. germ. 213, f. 134r" loading="lazy"></a>
-      <div>
-      <h3>Three more ways to get out of prison</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/a3fa8ff01aa6ed0d3e8c06fe393ab00c476e4cca"><time datetime="2026-12-22T13:21:36-07:00">22 December 2026, 1:21pm</time></a></p>
-      <p>A book from about 1420 to 1440 says no prison can hold you if you carry two secret names of God. A book from 1587 has you write <i>hepheson Tagla Engetis</i> on parchment and give it to the prisoner to swallow. A third, from about 1400 to 1425, has you write <i>Jesus</i>, <i>Mary</i> and the prisoner’s name on three leaves of rue, an herb. You wrap them in candle wax and lead, and the prisoner keeps them under their tongue. The line in the Voynich makes the same kind of promise. It also has a lone letter that looks like an <i>n</i>, and that could be where the prisoner’s name goes.</p>
-      <p><b>What’s new:</b> Connecting these three to the Voynich.</p>
-      <p><b>What people already knew:</b> Five other books come closer to the Voynich’s words. oladabas <a href="https://www.voynich.ninja/thread-6437.html">listed them</a>. The words from 1587 are printed in <a href="http://archiv.ub.uni-heidelberg.de/volltextserver/8469/">Heidelberg’s 2005 catalog</a>, and the cure with the leaves is listed in the <a href="https://handschriftenportal.de/workspace?type=hsp:description&amp;id=HSP-7a5ff0ee-dd0d-3a49-8871-3938dc4f64ad">Kassel library’s 1976 catalog</a>.</p>
-      <p><b>How sure I am:</b> The instructions are easy to read. I’m less sure of the two secret names in the first book. The names are different, so they aren’t copies of the line in the Voynich.</p>
-      <p class="meta"><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg213/0277">Heidelberg, Cod. Pal. germ. 213, f. 134r</a>, <a href="https://digi.ub.uni-heidelberg.de/diglit/cpg290/0127">Cod. Pal. germ. 290, f. 61r</a>, <a href="https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/8/">Kassel, 4° Ms. med. 10, f. 2v</a>.</p>
-      <p class="do"><a href="known-languages.html#chains">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Three%20more%20ways%20to%20get%20out%20of%20prison&amp;body=Which%20finding%3A%20Three%20more%20ways%20to%20get%20out%20of%20prison%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23prison%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
-      </div>
-    </article>
-    <article id="hebrew-letters">
-      <a class="pic" href="known-languages.html#letters"><img src="data/found-letters.jpg" width="1600" height="1145" alt="Munich, Cgm 399, f. 13v" loading="lazy"></a>
-      <div>
-      <h3>German words written in Hebrew letters</h3>
-      <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/2a30123d51058c057499318609946fe420fa0c46"><time datetime="2026-12-22T09:16:37-07:00">22 December 2026, 9:16am</time></a></p>
-      <p>A book in Munich has the same prison line as the Voynich. The same book has German words spelled in Hebrew letters. In a firework recipe, they say sulfur, saltpeter and powder. The prison line is on a separate piece added to the book, so different people may have written the two.</p>
-      <p><b>What’s new:</b> Reading those three words. I haven’t found anyone who published them.</p>
-      <p><b>What people already knew:</b> That the book has German in Hebrew letters. Rainer Leng <a href="https://kdih.badw.de/datenbank/handschrift/39/2/3">described it in 2010</a>, and Karin Schneider’s <a href="https://www.digitale-sammlungen.de/view/bsb00106377?page=165">library catalog</a> mentions it.</p>
-      <p><b>How sure I am:</b> Most of the words are clear. It doesn’t mean the Voynich hides German the same way.</p>
-      <p class="meta"><a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=28">Munich, Cgm 399, f. 13v</a>, <a href="https://www.digitale-sammlungen.de/view/bsb00122140?page=464">f. 133r</a>.</p>
-      <p class="do"><a href="known-languages.html#letters">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20German%20words%20hidden%20in%20Hebrew%20letters&amp;body=Which%20finding%3A%20German%20words%20hidden%20in%20Hebrew%20letters%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23hebrew-letters%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <p>The two plants in the top row are 14 pages apart, but they’re on the same folded sheet. Their greens are almost the same.</p>
+      <p>I measured the green on 19 sheets and tried every way to pair up the halves. Out of 31,104 ways, only 39 matched as well as the real book or better, counting the book itself.</p>
+      <p><b>Who knew what:</b> Anton and Searcher noticed the matching greens first. I measured them and tried the wrong pairs.</p>
+      <p><b>What it tells us about the Voynich:</b> Both halves of a sheet may have been painted around the same time with the same paint. If so, the green could help show which pages belong together.</p>
+      <p><b>Could I be wrong?</b> The color of the parchment and the light in the photo change how the green looks. When I corrected for that, 136 ways matched as well instead of 39.</p>
+      <details><summary>Everyone who worked on this</summary><p><a href="https://www.voynich.ninja/thread-506-page-3.html#pid2855">Anton</a> and <a href="https://www.voynich.ninja/thread-3106-page-2.html#pid42586">Searcher</a> spotted similar greens on the same sheet. <a href="https://www.voynich.ninja/thread-3106.html">Koen G</a> measured plant colors to compare the scribes.</p></details>
+      <p class="do"><a href="evidence.html#greens">See all 31,104 ways</a> <a href="plants.html#greens">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20greens%20match%20on%20two%20halves%20of%20a%20sheet&amp;body=Which%20finding%3A%20The%20greens%20match%20on%20two%20halves%20of%20a%20sheet%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23greens%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <article id="repeats">
       <a class="pic" href="grid.html#near"><img src="data/found-repeats.jpg" width="1600" height="1024" alt="Two pairs of Voynich passages, each repeated on another page with one word changed" loading="lazy"></a>
       <div>
-      <h3>The same phrase, written twice with a small change</h3>
+      <h3>The same phrase twice, with a small change</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/ecc6a76637433e661b6ba83573d40add82e1e721"><time datetime="2026-11-17T01:38:37-07:00">17 November 2026, 1:38am</time></a></p>
-      <p>Look at the top two strips in the picture. They’re from different pages, but they have the same four words. Only one letter in the first word is different. The bottom two are another pair. I found 19 pairs that are nearly the same like this, though most have more than one letter different. When I put the words in random order, I got about four on average and never more than six. Maybe the writers were copying from something, or using set phrases, like “once upon a time.”</p>
-      <p><b>What’s new:</b> The list of 19 pairs and what changed in each one.</p>
-      <p><b>What people already knew:</b> The Voynich is full of words that are one or two letters apart. Torsten Timm <a href="https://arxiv.org/abs/1407.6639">argued in 2014</a> that the writers copied their own words and changed them a little as they went.</p>
-      <p><b>How sure I am:</b> It’s probably not luck. I tried 20 random orders, and none came close. I can’t tell which explanation is right.</p>
-      <p class="meta">Voynich, ff. 86v6 and 89v1, ff. 76r and 83r.</p>
-      <p class="do"><a href="grid.html#near">See all 19</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20same%20phrase%2C%20written%20twice%20with%20a%20small%20change&amp;body=Which%20finding%3A%20The%20same%20phrase%2C%20written%20twice%20with%20a%20small%20change%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23repeats%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <p>Look at the top two strips in the picture. They’re from different pages, but they have the same four words, and only one letter is different. I found 19 pairs that are nearly the same like that.</p>
+      <p>When I put all the words in random order, I got about four pairs, and never more than six.</p>
+      <p><b>Who knew what:</b> Torsten Timm said in 2014 that the writers copied their own words and changed them a little. I made the list of 19 and checked it against random orders.</p>
+      <p><b>What it tells us about the Voynich:</b> The writers didn’t make up every line from nothing. They were copying from something, or they had set phrases in mind. A real text and a fake can both do that.</p>
+      <p><b>Could I be wrong?</b> It’s probably not luck. I can’t tell you which explanation is right.</p>
+      <details><summary>Everyone who worked on this</summary><p>The Voynich is full of words that are one or two letters apart. Torsten Timm <a href="https://arxiv.org/abs/1407.6639">argued in 2014</a> that the writers copied their own words and changed them a little as they went.</p></details>
+      <p class="do"><a href="evidence.html#repeats">See all 19, and the random ones</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20The%20same%20phrase%20twice%2C%20with%20a%20small%20change&amp;body=Which%20finding%3A%20The%20same%20phrase%20twice%2C%20with%20a%20small%20change%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23repeats%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <article id="pen-strokes">
       <a class="pic" href="strokes.html"><img src="data/found-strokes.jpg" width="1300" height="930" alt="Voynich letters, beside four Latin and Italian texts" loading="lazy"></a>
       <div>
-      <h3>Voynich letters are mostly curves</h3>
+      <h3>Most of the letters start with a curve</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/06443f4d9f4d1c08e02f124c9605c6f5d515a424"><time datetime="2026-11-23T18:02:11-07:00">23 November 2026, 6:02pm</time></a></p>
       <p>Most Voynich letters start with one of two pen strokes: a small curve like a <i>c</i>, or a short straight line like an <i>i</i>. The Voynich has about three curves for every straight line. In the Latin and Italian I counted, it’s about even.</p>
-      <p><b>What’s new:</b> Counting them and comparing the Voynich with other languages.</p>
-      <p><b>What people already knew:</b> That the letters are built from those two strokes. Prescott Currier <a href="https://www.voynich.nu/extra/curr_main.html">said so in 1976</a>, and Brian Cham <a href="https://briancham1994.com/2014/12/17/curve-line-system/">added to it in 2014</a>.</p>
-      <p><b>How sure I am:</b> The count is solid. The exact number depends on how you sort the letters.</p>
-      <p class="meta"><a href="strokes.html">Voynich letters, beside four Latin and Italian texts</a>. I left out the pages I’m saving for a final test.</p>
-      <p class="do"><a href="strokes.html">See the comparison</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Voynich%20letters%20are%20mostly%20curves&amp;body=Which%20finding%3A%20Voynich%20letters%20are%20mostly%20curves%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23pen-strokes%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
+      <p><b>Who knew what:</b> Prescott Currier described the two strokes in 1976, and Brian Cham added to it in 2014. I counted them and compared them with other languages.</p>
+      <p><b>What it tells us about the Voynich:</b> It isn’t ordinary Latin or Italian with each letter swapped for one that starts with the same stroke.</p>
+      <p><b>Could I be wrong?</b> The exact number depends on how you sort the letters.</p>
+      <details><summary>Everyone who worked on this</summary><p>That the letters are built from those two strokes. Prescott Currier <a href="https://www.voynich.nu/extra/curr_main.html">said so in 1976</a>, and Brian Cham <a href="https://briancham1994.com/2014/12/17/curve-line-system/">added to it in 2014</a>.</p></details>
+      <p class="do"><a href="evidence.html#pen-strokes">See the counts</a> <a href="strokes.html">Read more</a> <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20Most%20of%20the%20letters%20start%20with%20a%20curve&amp;body=Which%20finding%3A%20Most%20of%20the%20letters%20start%20with%20a%20curve%0Ahttps%3A%2F%2Fryanallen.com%2Fvoynich%2Fdiscoveries.html%23pen-strokes%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Someone found this first</a></p>
       </div>
     </article>
     <h2 id="earlier">Someone else found it first</h2>
     <p>I thought these were new until I checked.</p>
-    <ul>
-      <li id="magic-words"><b>Not a list of holy names.</b> Could the Voynich be made-up names for God and angels? The letters don’t follow each other the way they do in those names, so probably not. Karl Kluge <a href="https://www.voynich.nu/hist/list/a1992.txt">checked this in November 1992</a> with the angel names John Dee and Edward Kelley wrote down, and saw the same thing. I used names from two older books. <a href="known-languages.html#magic-words">See the comparison</a>.</li>
-      <li><b>Women in tubs.</b> The Voynich has drawings of ten zodiac signs, with small women around most of them. They only stand in tubs on the pages for spring, which is when old German calendars told people to bathe. Nick Pelling <a href="https://ciphermysteries.com/2017/07/22/zodiac-bath-hypothesis">connected the pages to bathing calendars</a> in 2017. Linda <a href="https://www.voynich.ninja/thread-2673.html">asked why only the spring months have tubs</a> in 2019. <a href="calendar.html">See the pages</a>.</li>
-      <li><b>Goat’s liver.</b> Some words on the last page may say “goat’s liver” and “then take.” A recipe in Zürich says “then take the goat’s liver.” René Zandbergen <a href="https://www.voynich.ninja/thread-437.html">posted it in January 2017</a>. <a href="known-languages.html#goat">See the recipe</a>.</li>
-      <li><b>Tall letters avoid the drawings.</b> When a drawing interrupts a line of writing, the next word almost never starts with one of the four tall letters. Marco Ponzi <a href="https://www.voynich.ninja/thread-2945.html">compared the letters around drawings</a> in 2019, and quimqu has <a href="https://www.voynich.ninja/thread-6265-page-3.html">looked at it since</a>. <a href="grid.html">See my count</a>.</li>
-      <li><b>A plant book with a code.</b> An Italian plant book from the 1400s hides words by swapping each vowel for the letter after it. So <i>oro</i>, the word for gold, turns into <i>prp</i>. Voynich Portal <a href="https://voynichportal.com/2020/09/22/an-enciphered-herbal/">explained the code</a> in 2020, and MarcoP <a href="https://www.voynich.ninja/thread-2038.html">read the gold and silver line</a> in 2021. <a href="herbals.html">See the book beside the Voynich</a>.</li>
-    </ul>
+    <div class="item" id="magic-words">
+      <a class="pic" href="known-languages.html#magic-words"><img src="data/found-magic.jpg" alt="Bar chart of how often you can guess the next letter in the Voynich, real languages and lists of holy names" loading="lazy"></a>
+      <div>
+      <h3>Not a list of holy names</h3>
+      <p>Could the Voynich be made-up names for God and angels? The letters don’t follow each other the way they do in those names, so probably not. Karl Kluge <a href="https://www.voynich.nu/hist/list/a1992.txt">checked this in November 1992</a> with the angel names John Dee and Edward Kelley wrote down, and saw the same thing.</p>
+      <p class="do"><a href="known-languages.html#magic-words">See the comparison</a></p>
+      </div>
+    </div>
+    <div class="item" id="tubs">
+      <a class="pic" href="calendar.html"><img src="https://collections.library.yale.edu/iiif/2/1006202/0,0,2794,3762/!700,900/0/default.jpg" alt="Voynich page 71r, small women standing in tubs around a ram" loading="lazy"></a>
+      <div>
+      <h3>Women in tubs</h3>
+      <p>Ten zodiac signs in the Voynich have small women around them. They only stand in tubs on the pages for spring, which is when old German calendars told people to bathe. Nick Pelling <a href="https://ciphermysteries.com/2017/07/22/zodiac-bath-hypothesis">compared the pages with bathing calendars</a> in 2017. Linda <a href="https://www.voynich.ninja/thread-2673.html">asked why only the spring months have tubs</a> in 2019.</p>
+      <p class="do"><a href="calendar.html">See the pages</a></p>
+      </div>
+    </div>
+    <div class="item" id="goats-liver">
+      <a class="pic" href="known-languages.html#goat"><img src="data/latin-recipe.jpg" alt="Lines from the last page of the Voynich beside a recipe for goat’s liver" loading="lazy"></a>
+      <div>
+      <h3>Goat’s liver</h3>
+      <p>Some words on the last page may say “goat’s liver” and “then take.” A recipe in Zürich says “then take the goat’s liver.” René Zandbergen <a href="https://www.voynich.ninja/thread-437.html">posted it in January 2017</a>.</p>
+      <p class="do"><a href="known-languages.html#goat">See the recipe</a></p>
+      </div>
+    </div>
+    <div class="item" id="tall-letters">
+      <a class="pic" href="grid.html#drawings"><img src="https://collections.library.yale.edu/iiif/2/1006152/700,755,860,695/860,/0/default.jpg" alt="Lines of writing split by a green stem on page 40r of the Voynich" loading="lazy"></a>
+      <div>
+      <h3>Tall letters avoid the drawings</h3>
+      <p>When a drawing interrupts a line of writing, the next word almost never starts with one of the four tall letters. Marco Ponzi <a href="https://www.voynich.ninja/thread-2945.html">compared the letters around drawings</a> in 2019, and quimqu has <a href="https://www.voynich.ninja/thread-6265-page-3.html">looked at it since</a>.</p>
+      <p class="do"><a href="grid.html#drawings">See my count</a></p>
+      </div>
+    </div>
+    <div class="item" id="plant-code">
+      <a class="pic" href="herbals.html"><img src="data/erbario/67r.a.jpg" alt="A plant with checkered leaves in the Erbario" loading="lazy"></a>
+      <div>
+      <h3>A plant book with a code</h3>
+      <p>An Italian plant book from the 1400s hides words by swapping each vowel for the letter after it. So <i>oro</i>, the word for gold, turns into <i>prp</i>. Voynich Portal <a href="https://voynichportal.com/2020/09/22/an-enciphered-herbal/">explained the code</a> in 2020, and MarcoP <a href="https://www.voynich.ninja/thread-2038.html">read the gold and silver line</a> in 2021. The picture is a plant from that book.</p>
+      <p class="do"><a href="herbals.html">See it beside the Voynich</a></p>
+      </div>
+    </div>
+    <p id="hebrew-letters">I also read three German words written in Hebrew letters in a Munich book. That doesn’t tell us anything about the Voynich, so it’s <a href="known-languages.html#letters">with my other notes</a> instead.</p>
     <p>Found something that isn’t here? <a href="https://github.com/ryanallen/ryanallen.github.io/issues/new?title=Already%20found%3A%20something%20else%20on%20the%20site&amp;body=Which%20finding%3A%20something%20else%20on%20the%20site%0Ahttps%3A//ryanallen.com/voynich/discoveries.html%23earlier%0A%0AWho%20found%20it%20first%3A%0A%0AWhen%3A%0A%0ALink%20or%20book%20and%20page%3A%0A%0AWhat%20it%20says%20there%3A%0A">Tell me about that too</a>.</p>
 </main>
 </body>

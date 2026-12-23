@@ -1,0 +1,147 @@
+Text	Kind	Letter	Words with and without it	Places counted	How much the word before decides	Highest by luck	Some of the words
+Voynich, pages written the second way	Voynich	q	33	3813	0.133	0.003	okaiin okain okedy okeey okar okeedy
+Voynich	Voynich	q	44	4978	0.118	0.003	okaiin okeey okain okedy okal okar
+Bible, Mam-NT	real language	t	24	2989	0.098	0.008	kubˈ ok xi el ja kawbˈil
+Bible, Hebrew	real language	ה	28	2652	0.050	0.010	זה עם אלהים דבר אדם לא
+Bible, Arabic	real language	و	36	4909	0.030	0.003	كان قال لا من احد لم
+Bible, Syriac-NT	real language	ܕ	33	4392	0.029	0.004	ܠܐ ܐܝܬ ܐܠܗܐ ܐܢܫܐ ܡܢ ܐܡܪ
+arabic-quran	real language	w	30	4752	0.027	0.003	an allh mn al£yn hw hm
+Bible, Cabecar-NT	real language	i	32	8683	0.025	0.003	te rä je jewa wa̱ ia̱
+Rugg's grille (G1)	code or computer fake	y	22	2683	0.012	0.002	y dy ky key ty tdy
+the Naibbe cipher (C1)	code or computer fake	o	21	1730	0.012	0.004	lkaiin lkain kar taiin kal tedy
+cipher-naibbe-pliny	code or computer fake	o	22	1804	0.006	0.004	lkaiin lkain kar taiin kal tedy
+three-ring wheels, random (G2)	code or computer fake	o	31	1067	0.005	0.005	dal dy al dar ody ar
+Voynich, words mixed up on each page	Voynich, mixed up	y	20	1769	0.001	0.006	kaiin kar keey keedy tedy taiin
+Voynich, pages written the first way	Voynich	none	0	0	0.000	0.000	
+latin-alchemical-herbal	real language	none	0	0	0.000	0.000	
+latin-macer	real language	none	0	0	0.000	0.000	
+latin-trotula	real language	none	0	0	0.000	0.000	
+latin-naibbe-plain	real language	none	0	0	0.000	0.000	
+italian-ricette	real language	none	0	0	0.000	0.000	
+italian-erbario	real language	none	0	0	0.000	0.000	
+german-guter-spise	real language	none	0	0	0.000	0.000	
+french-menagier	real language	none	0	0	0.000	0.000	
+czech-dalimil	real language	none	0	0	0.000	0.000	
+hebrew-tanakh	real language	none	0	0	0.000	0.000	
+greek-nt	real language	none	0	0	0.000	0.000	
+three-ring wheels, a vocabulary (G5)	code or computer fake	none	0	0	0.000	0.000	
+self-citation (Timm and Schinner) (C2)	code or computer fake	none	0	0	0.000	0.000	
+Latin, letter substitution (F1)	code or computer fake	none	0	0	0.000	0.000	
+Lorem ipsum	code or computer fake	none	0	0	0.000	0.000	
+Bible, Achuar-NT	real language	none	0	0	0.000	0.000	
+Bible, Afrikaans	real language	none	0	0	0.000	0.000	
+Bible, Aguaruna-NT	real language	none	0	0	0.000	0.000	
+Bible, Akawaio-NT	real language	none	0	0	0.000	0.000	
+Bible, Albanian	real language	none	0	0	0.000	0.000	
+Bible, Amharic	real language	none	0	0	0.000	0.000	
+Bible, Amuzgo-NT	real language	none	0	0	0.000	0.000	
+Bible, Armenian-PART	real language	none	0	0	0.000	0.000	
+Bible, Ashaninka-NT	real language	none	0	0	0.000	0.000	
+Bible, Aukan-NT	real language	none	0	0	0.000	0.000	
+Bible, Barasana-NT	real language	none	0	0	0.000	0.000	
+Bible, Basque-NT	real language	none	0	0	0.000	0.000	
+Bible, Bulgarian	real language	none	0	0	0.000	0.000	
+Bible, Burmese	real language	none	0	0	0.000	0.000	
+Bible, Cakchiquel-NT	real language	none	0	0	0.000	0.000	
+Bible, Camsa-NT	real language	none	0	0	0.000	0.000	
+Bible, Cebuano	real language	none	0	0	0.000	0.000	
+Bible, Chamorro-PART	real language	none	0	0	0.000	0.000	
+Bible, Cherokee-NT	real language	none	0	0	0.000	0.000	
+Bible, Chinantec-NT	real language	none	0	0	0.000	0.000	
+Bible, Chinese-tok	real language	none	0	0	0.000	0.000	
+Bible, Coptic-NT	real language	none	0	0	0.000	0.000	
+Bible, Creole	real language	none	0	0	0.000	0.000	
+Bible, Croatian	real language	none	0	0	0.000	0.000	
+Bible, Czech	real language	none	0	0	0.000	0.000	
+Bible, Danish	real language	none	0	0	0.000	0.000	
+Bible, Dinka-NT	real language	none	0	0	0.000	0.000	
+Bible, Dutch	real language	none	0	0	0.000	0.000	
+Bible, English-WEB	real language	none	0	0	0.000	0.000	
+Bible, English	real language	none	0	0	0.000	0.000	
+Bible, Esperanto	real language	none	0	0	0.000	0.000	
+Bible, Estonian-PART	real language	none	0	0	0.000	0.000	
+Bible, Ewe-NT	real language	none	0	0	0.000	0.000	
+Bible, Farsi	real language	none	0	0	0.000	0.000	
+Bible, Finnish	real language	none	0	0	0.000	0.000	
+Bible, French	real language	none	0	0	0.000	0.000	
+Bible, Gaelic-PART	real language	none	0	0	0.000	0.000	
+Bible, Galela-NT	real language	none	0	0	0.000	0.000	
+Bible, German	real language	none	0	0	0.000	0.000	
+Bible, Greek	real language	none	0	0	0.000	0.000	
+Bible, Gujarati-NT	real language	none	0	0	0.000	0.000	
+Bible, Hindi	real language	none	0	0	0.000	0.000	
+Bible, Hungarian	real language	none	0	0	0.000	0.000	
+Bible, Icelandic	real language	none	0	0	0.000	0.000	
+Bible, Indonesian	real language	none	0	0	0.000	0.000	
+Bible, Italian	real language	none	0	0	0.000	0.000	
+Bible, Jakalteko-NT	real language	none	0	0	0.000	0.000	
+Bible, Japanese-tok	real language	none	0	0	0.000	0.000	
+Bible, K'iche'-NT-SIL	real language	none	0	0	0.000	0.000	
+Bible, K'iche'-NT	real language	none	0	0	0.000	0.000	
+Bible, Kabyle-NT	real language	none	0	0	0.000	0.000	
+Bible, Kannada	real language	none	0	0	0.000	0.000	
+Bible, Korean	real language	none	0	0	0.000	0.000	
+Bible, Latin	real language	none	0	0	0.000	0.000	
+Bible, Latvian-NT	real language	none	0	0	0.000	0.000	
+Bible, Lithuanian	real language	none	0	0	0.000	0.000	
+Bible, Lukpa-NT	real language	none	0	0	0.000	0.000	
+Bible, Malagasy	real language	none	0	0	0.000	0.000	
+Bible, Malayalam	real language	none	0	0	0.000	0.000	
+Bible, Manx-PART	real language	none	0	0	0.000	0.000	
+Bible, Maori	real language	none	0	0	0.000	0.000	
+Bible, Marathi	real language	none	0	0	0.000	0.000	
+Bible, Nahuatl-NT	real language	none	0	0	0.000	0.000	
+Bible, Nepali	real language	none	0	0	0.000	0.000	
+Bible, Norwegian	real language	none	0	0	0.000	0.000	
+Bible, Ojibwa-NT	real language	none	0	0	0.000	0.000	
+Bible, Paite	real language	none	0	0	0.000	0.000	
+Bible, Polish	real language	none	0	0	0.000	0.000	
+Bible, Portuguese	real language	none	0	0	0.000	0.000	
+Bible, Potawatomi-PART	real language	none	0	0	0.000	0.000	
+Bible, Q'eqchi'	real language	none	0	0	0.000	0.000	
+Bible, Quichua-NT	real language	none	0	0	0.000	0.000	
+Bible, Romani-NT	real language	none	0	0	0.000	0.000	
+Bible, Romanian	real language	none	0	0	0.000	0.000	
+Bible, Russian	real language	none	0	0	0.000	0.000	
+Bible, Serbian	real language	none	0	0	0.000	0.000	
+Bible, Shona	real language	none	0	0	0.000	0.000	
+Bible, Shuar-NT	real language	none	0	0	0.000	0.000	
+Bible, Slovak	real language	none	0	0	0.000	0.000	
+Bible, Slovene	real language	none	0	0	0.000	0.000	
+Bible, Somali	real language	none	0	0	0.000	0.000	
+Bible, Spanish	real language	none	0	0	0.000	0.000	
+Bible, Swahili-NT	real language	none	0	0	0.000	0.000	
+Bible, Swedish	real language	none	0	0	0.000	0.000	
+Bible, Tachelhit-NT	real language	none	0	0	0.000	0.000	
+Bible, Tagalog	real language	none	0	0	0.000	0.000	
+Bible, Telugu	real language	none	0	0	0.000	0.000	
+Bible, Thai-tok	real language	none	0	0	0.000	0.000	
+Bible, Tuareg-PART	real language	none	0	0	0.000	0.000	
+Bible, Turkish	real language	none	0	0	0.000	0.000	
+Bible, Ukranian-NT	real language	none	0	0	0.000	0.000	
+Bible, Uma-NT	real language	none	0	0	0.000	0.000	
+Bible, Uspanteco-NT	real language	none	0	0	0.000	0.000	
+Bible, Vietnamese-tok	real language	none	0	0	0.000	0.000	
+Bible, Vietnamese	real language	none	0	0	0.000	0.000	
+Bible, Wolaytta-NT	real language	none	0	0	0.000	0.000	
+Bible, Wolof-NT	real language	none	0	0	0.000	0.000	
+Bible, Xhosa	real language	none	0	0	0.000	0.000	
+Bible, Zarma	real language	none	0	0	0.000	0.000	
+Bible, Zulu-NT	real language	none	0	0	0.000	0.000	
+Treebank, Basque-BDT	real language	none	0	0	0.000	0.000	
+Treebank, Breton-KEB	real language	none	0	0	0.000	0.000	
+Treebank, Classical_Armenian-CAVaL	real language	none	0	0	0.000	0.000	
+Treebank, Finnish-TDT	real language	none	0	0	0.000	0.000	
+Treebank, Irish-IDT	real language	none	0	0	0.000	0.000	
+Treebank, Italian-Old	real language	none	0	0	0.000	0.000	
+Treebank, Manx-Cadhan	real language	none	0	0	0.000	0.000	
+Treebank, Occitan-TTB	real language	none	0	0	0.000	0.000	
+Treebank, Old_French-PROFITEROLE	real language	none	0	0	0.000	0.000	
+Treebank, Old_Irish-DipSGG	real language	none	0	0	0.000	0.000	
+Treebank, Old_Irish-DipWBG	real language	none	0	0	0.000	0.000	
+Treebank, Sanskrit-UFAL	real language	none	0	0	0.000	0.000	
+Treebank, Sanskrit-Vedic	real language	none	0	0	0.000	0.000	
+Treebank, Scottish_Gaelic-ARCOSG	real language	none	0	0	0.000	0.000	
+Treebank, Turkish-BOUN	real language	none	0	0	0.000	0.000	
+Treebank, Welsh-CCG	real language	none	0	0	0.000	0.000	
+Voynich, words mixed up across the book	Voynich, mixed up	q	46	4794	-0.000	0.003	okaiin okeey okain okedy okal okar

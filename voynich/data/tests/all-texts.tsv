@@ -1,0 +1,167 @@
+Text	Kind	Pairs of words	Link inside a line
+Bible, Japanese-tok	real language	8000	1.043
+Bible, Chinese-tok	real language	8000	0.789
+Bible, Korean	real language	8000	0.653
+Bible, Q'eqchi'	real language	8000	0.480
+Bible, Ojibwa-NT	real language	8000	0.340
+Bible, Barasana-NT	real language	8000	0.298
+Made up by hand, DC_16	made up by a person	279	0.289
+Bible, Hindi	real language	8000	0.266
+latin-alchemical-herbal	real language	5908	0.240
+Bible, Nepali	real language	8000	0.240
+Bible, Tagalog	real language	8000	0.238
+Made up by hand, DC_32	made up by a person	251	0.228
+Bible, Kabyle-NT	real language	8000	0.227
+Bible, Uspanteco-NT	real language	8000	0.225
+Bible, Thai-tok	real language	8000	0.224
+Bible, Cherokee-NT	real language	8000	0.221
+Bible, Armenian-PART	real language	8000	0.200
+Bible, Coptic-NT	real language	8000	0.199
+Voynich, pages written the second way	Voynich	8000	0.196
+Bible, K'iche'-NT	real language	8000	0.195
+Bible, Chinantec-NT	real language	8000	0.192
+Bible, Amharic	real language	8000	0.186
+Made up by hand, DA_02	made up by a person	301	0.184
+Made up by hand, DC_09	made up by a person	178	0.184
+Bible, K'iche'-NT-SIL	real language	8000	0.180
+Voynich	Voynich	8000	0.177
+Bible, Cakchiquel-NT	real language	8000	0.176
+Made up by hand, DC_42	made up by a person	283	0.174
+Bible, Gaelic-PART	real language	8000	0.173
+Made up by hand, DC_40	made up by a person	302	0.171
+Bible, Jakalteko-NT	real language	8000	0.170
+czech-dalimil	real language	8000	0.164
+Bible, Gujarati-NT	real language	8000	0.163
+Bible, Kannada	real language	8000	0.162
+italian-ricette	real language	8000	0.159
+Bible, Chamorro-PART	real language	8000	0.159
+Bible, Malagasy	real language	8000	0.158
+Bible, Esperanto	real language	8000	0.155
+Bible, Manx-PART	real language	8000	0.152
+Bible, Zarma	real language	8000	0.151
+Bible, Farsi	real language	8000	0.150
+german-guter-spise	real language	7608	0.149
+Bible, Vietnamese-tok	real language	8000	0.147
+Bible, Cebuano	real language	8000	0.146
+Bible, Hungarian	real language	8000	0.145
+Bible, Paite	real language	8000	0.145
+Made up by hand, DC_04	made up by a person	222	0.144
+Made up by hand, DC_18	made up by a person	374	0.144
+Bible, Dinka-NT	real language	8000	0.143
+Bible, Vietnamese	real language	8000	0.140
+Bible, French	real language	8000	0.139
+Bible, Romani-NT	real language	8000	0.139
+Bible, Akawaio-NT	real language	8000	0.137
+Bible, Tuareg-PART	real language	8000	0.136
+Made up by hand, DC_33	made up by a person	158	0.135
+Bible, Mam-NT	real language	8000	0.135
+Bible, Ukranian-NT	real language	8000	0.131
+Bible, Achuar-NT	real language	8000	0.125
+Bible, English	real language	8000	0.125
+Made up by hand, DC_37	made up by a person	283	0.121
+Bible, Marathi	real language	8000	0.119
+arabic-quran	real language	8000	0.117
+Made up by hand, DC_23	made up by a person	102	0.116
+latin-macer	real language	8000	0.115
+Made up by hand, DA_01	made up by a person	162	0.115
+Bible, Danish	real language	8000	0.111
+Bible, German	real language	8000	0.111
+Bible, Potawatomi-PART	real language	8000	0.110
+Bible, Tachelhit-NT	real language	8000	0.110
+Bible, Norwegian	real language	8000	0.107
+Bible, Somali	real language	8000	0.107
+french-menagier	real language	8000	0.105
+Bible, English-WEB	real language	8000	0.105
+Bible, Galela-NT	real language	8000	0.103
+Bible, Slovak	real language	8000	0.103
+Bible, Telugu	real language	8000	0.101
+Bible, Camsa-NT	real language	8000	0.100
+Made up by hand, DC_36	made up by a person	144	0.099
+Bible, Aukan-NT	real language	8000	0.099
+Bible, Afrikaans	real language	8000	0.097
+Made up by hand, DC_26	made up by a person	200	0.095
+Bible, Latvian-NT	real language	8000	0.095
+Bible, Arabic	real language	8000	0.091
+Bible, Malayalam	real language	8000	0.091
+Voynich, pages written the first way	Voynich	7203	0.090
+Bible, Albanian	real language	8000	0.090
+Bible, Romanian	real language	8000	0.090
+Made up by hand, DC_38	made up by a person	256	0.089
+Bible, Burmese	real language	8000	0.089
+Bible, Greek	real language	8000	0.089
+Made up by hand, DC_06	made up by a person	281	0.088
+Bible, Maori	real language	8000	0.088
+Bible, Creole	real language	8000	0.087
+Bible, Shuar-NT	real language	8000	0.087
+Made up by hand, DC_01	made up by a person	312	0.086
+Bible, Cabecar-NT	real language	8000	0.086
+Bible, Hebrew	real language	8000	0.086
+Bible, Swedish	real language	8000	0.086
+Bible, Uma-NT	real language	8000	0.084
+Bible, Wolof-NT	real language	8000	0.084
+Bible, Czech	real language	8000	0.083
+Bible, Italian	real language	8000	0.083
+Bible, Nahuatl-NT	real language	8000	0.083
+Latin, letter substitution (F1)	code or computer fake	8000	0.082
+Made up by hand, DC_31	made up by a person	303	0.082
+hebrew-tanakh	real language	8000	0.080
+Bible, Aguaruna-NT	real language	8000	0.080
+Bible, Indonesian	real language	8000	0.080
+Bible, Lukpa-NT	real language	8000	0.080
+Bible, Spanish	real language	8000	0.077
+Bible, Syriac-NT	real language	8000	0.077
+Made up by hand, DC_29	made up by a person	157	0.076
+Bible, Basque-NT	real language	8000	0.074
+Made up by hand, DC_27	made up by a person	279	0.073
+Bible, Ewe-NT	real language	8000	0.072
+italian-erbario	real language	3534	0.071
+Bible, Wolaytta-NT	real language	8000	0.071
+Bible, Icelandic	real language	8000	0.069
+Bible, Turkish	real language	8000	0.069
+Bible, Slovene	real language	8000	0.068
+Bible, Estonian-PART	real language	8000	0.066
+Made up by hand, DC_28	made up by a person	177	0.065
+Bible, Swahili-NT	real language	8000	0.060
+greek-nt	real language	8000	0.059
+Bible, Polish	real language	8000	0.059
+Bible, Russian	real language	8000	0.059
+Made up by hand, DC_08	made up by a person	212	0.058
+Made up by hand, DC_35	made up by a person	241	0.057
+Bible, Shona	real language	8000	0.056
+Bible, Dutch	real language	8000	0.055
+Made up by hand, DC_15	made up by a person	404	0.052
+Made up by hand, DC_20	made up by a person	226	0.052
+Bible, Bulgarian	real language	8000	0.052
+Bible, Serbian	real language	8000	0.051
+Bible, Portuguese	real language	8000	0.044
+Bible, Lithuanian	real language	8000	0.042
+Bible, Amuzgo-NT	real language	8000	0.041
+latin-trotula	real language	4889	0.040
+Rugg's grille (G1)	code or computer fake	8000	0.038
+Bible, Croatian	real language	8000	0.037
+Bible, Latin	real language	8000	0.037
+Bible, Quichua-NT	real language	8000	0.034
+Bible, Zulu-NT	real language	8000	0.033
+Made up by hand, DC_21	made up by a person	252	0.030
+Bible, Finnish	real language	8000	0.027
+Bible, Xhosa	real language	8000	0.024
+Made up by hand, DC_03	made up by a person	203	0.023
+Bible, Ashaninka-NT	real language	8000	0.022
+self-citation (Timm and Schinner) (C2)	code or computer fake	8000	0.020
+latin-naibbe-plain	real language	7855	0.018
+Made up by hand, DC_11	made up by a person	167	0.017
+Made up by hand, DC_34	made up by a person	230	0.014
+three-ring wheels, a vocabulary (G5)	code or computer fake	8000	0.005
+Made up by hand, DC_25	made up by a person	134	0.005
+cipher-naibbe-pliny	code or computer fake	8000	0.002
+Voynich, words mixed up across the book	Voynich, mixed up	8000	0.002
+the Naibbe cipher (C1)	code or computer fake	8000	0.001
+three-ring wheels, random (G2)	code or computer fake	8000	-0.000
+Voynich, words mixed up on each page	Voynich, mixed up	8000	-0.001
+Lorem ipsum	code or computer fake	8000	-0.002
+Made up by hand, DC_39	made up by a person	272	-0.006
+Made up by hand, DC_30	made up by a person	276	-0.007
+Made up by hand, DC_12	made up by a person	161	-0.012
+Made up by hand, DC_41	made up by a person	127	-0.018
+Made up by hand, DC_05	made up by a person	175	-0.042
+Made up by hand, DC_10	made up by a person	178	-0.084

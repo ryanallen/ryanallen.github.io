@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See every test I ran on the Voynich</title>
+<meta name="description" content="Everything I tried on the Voynich manuscript, in tables you can search, sort and download.">
+<link rel="stylesheet" href="style.css?v=06117626dd">
+<style>
+  #ev{width:100%;max-width:1060px;margin:0 auto;padding:8px 16px 40px;line-height:1.55}
+  #ev p{max-width:77ch;margin:8px 0}
+  #ev h2{font-size:21px;margin-top:38px;padding-top:14px;border-top:1px solid var(--line);scroll-margin-top:12px}
+  #ev h3{font-size:17px;margin:22px 0 4px}
+  #ev .data{min-height:420px;margin:12px 0}
+  #ev .wide{overflow-x:auto}
+  #ev table{border-collapse:collapse;width:100%;font-size:13.5px}
+  #ev th,#ev td{text-align:left;vertical-align:top;padding:6px 14px 6px 0;border-bottom:1px solid var(--line)}
+  #ev th button{background:none;border:0;padding:0;min-height:0;text-align:left;font-weight:700;color:var(--text)}
+  #ev .real td{background:var(--hover)}
+  #ev [data-pairs] td span{white-space:nowrap}
+  #ev .moved{color:var(--accent)}
+  #ev .dot{display:inline-block;width:14px;height:14px;border-radius:3px;margin:0 2px;vertical-align:-2px}
+  #ev .bars{display:flex;align-items:flex-end;gap:2px;height:130px;margin-top:14px;max-width:760px;border-bottom:1px solid var(--text)}
+  #ev .bars i{flex:1;background:#8fa3ad}
+  #ev .bars .book{background:var(--accent)}
+  #ev .axis{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:13px;color:var(--muted);max-width:760px}
+  #ev .axis .mark{color:var(--accent);font-weight:700}
+  #ev .tools,#ev .pager{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:12px 0}
+  #ev input,#ev select{font:inherit;padding:4px 8px;min-height:32px;border:1px solid var(--edge);border-radius:6px;background:var(--button);color:var(--text);max-width:100%}
+  #ev input[type=number]{width:120px}
+  #ev .get a{margin-right:18px}
+</style>
+<script src="outline.js?v=ca2a2aa9a1" defer></script>
+<script src="evidence.js" defer></script>
+</head>
+<body>
+<header>
+  <h1><a href="evidence.html">See every test</a></h1>
+  <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="fake.html">Fake Voynich maker</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
+</header>
+<main id="ev">
+  <p>When I say I tried something, this is where you can see all of it. Click the top of a column to sort. You can download every table, and the program that made it.</p>
+  <p>I’m still adding to this. So far it covers everything on <a href="discoveries.html">New discoveries</a>. I left out 40 pages of the Voynich that I’m saving for one last test.</p>
+  <h2 id="spells">Every spell</h2>
+  <p>These are the old spells I compared with the last page of the Voynich, and who found each one. The words are how I read them. An empty date means I don’t have a good one.</p>
+  <div class="data" data-src="data/tests/spells.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/spells.tsv" download>Download this table</a></p>
+  <h2 id="lines">Every way to pair the line counts</h2>
+  <p>Each sheet of the Voynich is folded in half. I counted the lines of writing on both halves of 22 sheets. Then I kept the first halves where they are and moved the second halves around, inside the same bundle of sheets, until I’d tried every way there is.</p>
+  <p>Number 1 is the real book. In each pair, the first number is a page. The number in parentheses is how many lines it has, front and back together. Halves that got moved are in red.</p>
+  <p>Your browser works these out from the counts, so you can check any of them by hand.</p>
+  <div class="data" data-pairs="lines">Working them out…</div>
+  <h3>The line counts</h3>
+  <div class="data" data-src="data/plant-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/plant-lines.tsv" download>Download the counts</a> <a href="evidence.js" download>The program that pairs them (evidence.js)</a></p>
+  <h2 id="greens">Every way to pair the greens</h2>
+  <p>This is the same idea with paint. I measured the green on all four pages of 19 sheets, then tried every way to pair the halves. The squares are the greens I measured. “Off by” is how different the greens are, averaged over all the sheets. Lower is closer.</p>
+  <div class="data" data-pairs="greens">Working them out…</div>
+  <h3>The greens I measured</h3>
+  <p>Each color is how much red, green and blue it has, from 0 to 255. The last column is Yale’s photo.</p>
+  <div class="data" data-src="data/plant-greens.tsv">Loading…</div>
+  <p class="get"><a href="data/plant-greens.tsv" download>Download the greens</a> <a href="data/tests/code/plant-greens.py" download>The program that made it (plant-greens.py)</a></p>
+
+  <h2 id="position">Where the green sits on every page</h2>
+  <p>0 is the left edge of the page and 100 is the right edge. I counted a difference of 5 or less as too close to call.</p>
+  <div class="data" data-src="data/tests/positions.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/positions.tsv" download>Download this table</a> <a href="data/tests/code/evidence.py" download>The program that made it (evidence.py)</a></p>
+
+  <h2 id="line-ends">Every book I tried for the line ends</h2>
+  <p>In a lot of writing, the last letter of a word gives you a hint about the first letter of the next. The first number is how strong the hint is inside a line. The second is how strong it is from the end of one line to the start of the next. The last column is how much is left.</p>
+  <p>Some are below zero. That means the hint across the line was weaker than luck would give, so nothing is left.</p>
+  <div class="data" data-src="data/tests/line-texts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/line-texts.tsv" download>Download this table</a> <a href="data/tests/code/evidence.py" download>The program that made it (evidence.py)</a> <a href="data/tests/code/joins.py" download>The program that made it (joins.py)</a></p>
+
+  <h3>Words with an extra letter on the front</h3>
+  <p>In the Voynich, the first word of a line is often a known word with one more letter on the front. Here’s how often that happens in each book, and every word it found.</p>
+  <div class="data" data-src="data/tests/first-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-words.tsv" download>Download this table</a> <a href="data/tests/code/evidence.py" download>The program that made it (evidence.py)</a></p>
+
+  <h3>The hint inside lines, in every text</h3>
+  <p>These include languages where I don’t have the real line ends.</p>
+  <div class="data" data-src="data/tests/all-texts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/all-texts.tsv" download>Download this table</a> <a href="data/tests/code/joins.py" download>The program that made it (joins.py)</a></p>
+
+  <h2 id="starting-q">Every word with and without a q</h2>
+  <p>“3 of 10” means it came up 10 times after a word with that ending, and had the <i>q</i> 3 of those times.</p>
+  <div class="data" data-src="data/tests/q-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/q-words.tsv" download>Download this table</a> <a href="data/tests/code/evidence.py" download>The program that made it (evidence.py)</a></p>
+
+  <h3>The same thing in every language</h3>
+  <p>For each text, this is the first letter that comes and goes the most. A higher number means the word before decides it more. “None” means no letter does it on at least 20 words.</p>
+  <div class="data" data-src="data/tests/q-texts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/q-texts.tsv" download>Download this table</a> <a href="data/tests/code/movable-letters.py" download>The program that made it (movable-letters.py)</a></p>
+
+  <h2 id="repeats">Every repeated phrase</h2>
+  <p>These are four words in a row that come back on another page with a small change. The places are page and line.</p>
+  <div class="data" data-src="data/tests/repeats.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/repeats.tsv" download>Download this table</a> <a href="data/tests/code/near-repeats.py" download>The program that made it (near-repeats.py)</a></p>
+
+  <h3>The same search with the words in random order</h3>
+  <p>I mixed up the words 20 times and searched each one the same way. This is everything it found.</p>
+  <div class="data" data-src="data/tests/repeats-random.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/repeats-random.tsv" download>Download this table</a> <a href="data/tests/code/near-repeats.py" download>The program that made it (near-repeats.py)</a></p>
+
+  <h2 id="pen-strokes">The pen strokes I counted</h2>
+  <div class="data" data-src="data/tests/strokes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/strokes.tsv" download>Download this table</a> <a href="data/tests/code/strokes.py" download>The program that made it (strokes.py)</a></p>
+
+</main>
+</body>
+</html>
