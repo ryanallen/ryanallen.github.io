@@ -150,6 +150,18 @@
   <p>Text cut into syllables has lots of look-alike words, and a list in ABC order bunches them together. So I tried both at once.</p>
   <div class="data" data-src="data/tests/syllable-lists.tsv">Loading…</div>
   <p class="get"><a href="data/tests/syllable-lists.tsv" download>Download this table</a> <a href="data/tests/code/line-beat.py" download>The program that made it (line-beat.py)</a></p>
+  <h2 id="drawing-gap">Guessing where the drawing is from the words</h2>
+  <p>I took every line that a drawing cuts in two, took the drawing away, and had a program guess where it was. It learned from other sheets, never the one it was guessing on.</p>
+  <div class="data" data-src="data/tests/drawing-gap.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/drawing-gap.tsv" download>Download this table</a> <a href="data/tests/code/drawing-gap.py" download>The program that made it (drawing-gap.py)</a></p>
+  <h2 id="joins-avoid">Do all the writers avoid the same letters side by side?</h2>
+  <p>A join is the last letter of a word and the first letter of the next. Luck means the same words on the same page in random order. A writer avoids a join if it comes up less than half as often as luck would give. The writers are the five that Lisa Fagin Davis found.</p>
+  <div class="data" data-src="data/tests/joins-avoid.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-avoid.tsv" download>Download this table</a> <a href="data/tests/code/joins-avoid.py" download>The program that made it (joins-avoid.py)</a></p>
+  <h3>Every join</h3>
+  <p>C, S, T, K, P and F stand for <i>ch, sh, cth, ckh, cph</i> and <i>cfh</i>, which I count as one letter each. An empty box means the writer didn’t write enough to tell.</p>
+  <div class="data" data-src="data/tests/joins-avoid-list.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-avoid-list.tsv" download>Download this table</a> <a href="data/tests/code/joins-avoid.py" download>The program that made it (joins-avoid.py)</a></p>
   <h2 id="plant-order">Plant pages beside three old plant books</h2>
   <p>If the plant pages were one of these books in a code, with one plant to a page and in the same order, long entries would land on long pages. I also made up 40 cases where that’s true, to make sure the test could see it.</p>
   <div class="data" data-src="data/tests/plant-order.tsv">Loading…</div>
