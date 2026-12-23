@@ -1,0 +1,272 @@
+Text	Kind	What counts as a letter	The vowels it picks	Share of the letters, %	Taking turns, over luck, %	Words with no vowel, %	Same in both halves, %	How much the next letter gives it away	Bits to guess the next letter
+Voynich, first way	Voynich	strokes as typed	o h y a n	45.55	12.34	1.79	68.12	0.59	2.16
+Voynich, first way	Voynich	ch and benches joined	o y a e n	46.30	16.66	2.05	100.00	0.55	2.35
+Voynich, first way	Voynich	Stolfi’s groups	o y a e	42.53	23.32	2.36	99.36	0.51	2.56
+Voynich, second typed copy, first way	Voynich	strokes as typed	o h y a n	45.62	11.86	2.50	99.99	0.60	2.14
+Voynich, second typed copy, first way	Voynich	ch and benches joined	o y a e n	45.91	16.59	2.83	100.00	0.54	2.33
+Voynich, second typed copy, first way	Voynich	Stolfi’s groups	o y a e	42.19	22.96	3.21	100.00	0.51	2.52
+quimqu's fake 1, first way	fake	strokes as typed	o h y a n	44.85	12.78	2.19	67.37	0.60	2.10
+quimqu's fake 1, first way	fake	ch and benches joined	o y e a n	47.13	15.37	2.38	100.00	0.57	2.27
+quimqu's fake 1, first way	fake	Stolfi’s groups	o y a e	42.13	23.06	2.81	100.00	0.56	2.52
+quimqu's fake 2, first way	fake	strokes as typed	o h y a n	44.84	13.31	1.77	67.22	0.62	2.07
+quimqu's fake 2, first way	fake	ch and benches joined	o e y a n	47.03	16.20	2.17	100.00	0.59	2.24
+quimqu's fake 2, first way	fake	Stolfi’s groups	o y a e	41.93	23.97	2.60	99.87	0.58	2.49
+quimqu's fake 3, first way	fake	strokes as typed	o h y a n	44.67	12.40	1.99	67.15	0.61	2.10
+quimqu's fake 3, first way	fake	ch and benches joined	o e y a n	47.09	15.77	2.40	100.00	0.58	2.27
+quimqu's fake 3, first way	fake	Stolfi’s groups	o y a e	42.30	22.73	2.89	99.79	0.57	2.52
+quimqu's fake 4, first way	fake	strokes as typed	o h y a n	44.87	12.56	1.64	67.31	0.61	2.08
+quimqu's fake 4, first way	fake	ch and benches joined	o y e a n	46.75	16.38	2.05	99.89	0.58	2.25
+quimqu's fake 4, first way	fake	Stolfi’s groups	o y a e	41.88	23.61	2.39	100.00	0.56	2.49
+quimqu's fake 5, first way	fake	strokes as typed	o h y a n	44.72	12.01	1.80	100.00	0.61	2.10
+quimqu's fake 5, first way	fake	ch and benches joined	o e y a n	46.96	16.08	2.17	99.85	0.57	2.28
+quimqu's fake 5, first way	fake	Stolfi’s groups	o y a e	42.03	23.08	2.48	99.34	0.56	2.51
+German letter alike jumbled, first way	real words in a code I made	strokes as typed	o h y a n	45.25	12.50	1.82	100.00	0.59	2.19
+German letter alike jumbled, first way	real words in a code I made	ch and benches joined	o y e a n	46.94	16.69	2.36	99.63	0.56	2.38
+German letter alike jumbled, first way	real words in a code I made	Stolfi’s groups	o y a e ee	42.90	23.61	2.74	99.05	0.53	2.60
+German letter alike, first way	real words in a code I made	strokes as typed	o h y a n	45.35	12.47	1.73	99.84	0.59	2.19
+German letter alike, first way	real words in a code I made	ch and benches joined	o y e a n	46.96	16.68	2.10	99.82	0.55	2.38
+German letter alike, first way	real words in a code I made	Stolfi’s groups	o y a e	42.94	23.38	2.57	99.33	0.52	2.59
+German letter, first way	real words in a code I made	strokes as typed	o h y a n	45.07	12.68	1.45	99.27	0.60	2.20
+German letter, first way	real words in a code I made	ch and benches joined	o y e a n	46.82	16.74	1.82	99.24	0.56	2.39
+German letter, first way	real words in a code I made	Stolfi’s groups	o y a e	42.83	23.59	2.12	99.14	0.53	2.60
+Italian letter alike, first way	real words in a code I made	strokes as typed	o h y a n	45.43	12.74	1.45	67.94	0.59	2.19
+Italian letter alike, first way	real words in a code I made	ch and benches joined	o y e a n	46.91	17.03	1.96	99.86	0.55	2.38
+Italian letter alike, first way	real words in a code I made	Stolfi’s groups	o y a e	42.61	23.43	2.35	99.40	0.53	2.59
+Latin letter alike, first way	real words in a code I made	strokes as typed	o h y a n p	45.88	13.10	1.30	99.21	0.59	2.19
+Latin letter alike, first way	real words in a code I made	ch and benches joined	o y e a n	46.96	16.27	1.69	99.83	0.57	2.38
+Latin letter alike, first way	real words in a code I made	Stolfi’s groups	o y a e	42.82	23.48	2.09	98.90	0.54	2.59
+my fake 1, first way	fake	strokes as typed	o h y a n	45.05	12.69	1.15	99.32	0.61	2.13
+my fake 1, first way	fake	ch and benches joined	o y e a n	47.00	16.02	1.36	99.26	0.57	2.32
+my fake 1, first way	fake	Stolfi’s groups	o y a e	41.95	22.77	1.91	98.67	0.56	2.56
+my fake 2, first way	fake	strokes as typed	o h y a n	45.12	12.17	1.12	99.92	0.62	2.09
+my fake 2, first way	fake	ch and benches joined	o y e a n	46.88	16.17	1.41	99.88	0.59	2.26
+my fake 2, first way	fake	Stolfi’s groups	o y a e	41.99	23.21	1.86	99.85	0.59	2.50
+my fake 3, first way	fake	strokes as typed	o h y a n	44.76	12.29	1.39	100.00	0.61	2.11
+my fake 3, first way	fake	ch and benches joined	o y e a n	46.77	16.98	1.71	99.90	0.57	2.29
+my fake 3, first way	fake	Stolfi’s groups	o y a e	42.01	23.23	2.05	99.89	0.56	2.51
+my fake 4, first way	fake	strokes as typed	o h y a n	45.00	12.62	1.30	99.90	0.61	2.11
+my fake 4, first way	fake	ch and benches joined	o y e a n	46.68	16.21	1.41	99.73	0.59	2.29
+my fake 4, first way	fake	Stolfi’s groups	o y a e	41.83	23.23	1.86	99.67	0.58	2.52
+my fake 5, first way	fake	strokes as typed	o h y a n	45.33	12.26	1.51	74.03	0.62	2.10
+my fake 5, first way	fake	ch and benches joined	o y a e n	45.45	16.62	1.79	99.91	0.59	2.29
+my fake 5, first way	fake	Stolfi’s groups	o y a e	41.20	23.19	2.10	99.82	0.58	2.50
+Voynich, second way	Voynich	strokes as typed	e o y a c n s	54.98	22.16	0.65	100.00	0.66	1.99
+Voynich, second way	Voynich	ch and benches joined	e o y a n	50.37	17.33	1.44	99.97	0.65	2.09
+Voynich, second way	Voynich	Stolfi’s groups	o y a che e ch	50.80	22.18	1.26	96.77	0.59	2.38
+Voynich, second typed copy, second way	Voynich	strokes as typed	e o y a c s n	53.88	24.37	0.70	81.08	0.64	1.96
+Voynich, second typed copy, second way	Voynich	ch and benches joined	e o y a n	48.66	19.99	1.49	99.92	0.65	2.04
+Voynich, second typed copy, second way	Voynich	Stolfi’s groups	o d a e p ckh	40.68	18.62	7.65	65.02	0.57	2.28
+quimqu's fake 1, second way	fake	strokes as typed	e o y a c s n	54.56	25.08	0.62	100.00	0.65	1.92
+quimqu's fake 1, second way	fake	ch and benches joined	e o y a n	49.69	20.60	1.21	99.95	0.65	2.00
+quimqu's fake 1, second way	fake	Stolfi’s groups	o d a e ckh	40.47	19.25	6.85	62.54	0.58	2.24
+quimqu's fake 2, second way	fake	strokes as typed	e o y a c s n	54.47	23.97	0.41	99.96	0.64	1.96
+quimqu's fake 2, second way	fake	ch and benches joined	e o y a n	49.51	19.66	1.12	99.89	0.64	2.03
+quimqu's fake 2, second way	fake	Stolfi’s groups	o y a che e she ch sh	52.55	24.39	0.76	99.60	0.55	2.29
+quimqu's fake 3, second way	fake	strokes as typed	o e y a c s n	54.33	24.34	0.46	81.58	0.64	1.93
+quimqu's fake 3, second way	fake	ch and benches joined	o e y a n	49.17	20.15	1.12	99.80	0.65	2.02
+quimqu's fake 3, second way	fake	Stolfi’s groups	o y a che e she ch sh	52.66	24.71	0.88	98.92	0.56	2.27
+quimqu's fake 4, second way	fake	strokes as typed	o e y h a n	52.38	16.55	0.69	82.16	0.59	1.97
+quimqu's fake 4, second way	fake	ch and benches joined	o e y a n	48.67	20.34	1.20	99.90	0.64	2.04
+quimqu's fake 4, second way	fake	Stolfi’s groups	o y a che e ch she sh	51.68	25.04	0.80	99.06	0.55	2.29
+quimqu's fake 5, second way	fake	strokes as typed	e o y a c s n	54.57	25.09	0.44	99.96	0.64	1.93
+quimqu's fake 5, second way	fake	ch and benches joined	e o y a n	49.72	20.71	1.14	99.96	0.64	2.01
+quimqu's fake 5, second way	fake	Stolfi’s groups	o d a e	39.83	20.06	6.98	63.85	0.59	2.26
+German letter alike jumbled, second way	real words in a code I made	strokes as typed	o e y a c s n	54.20	23.53	0.43	70.86	0.65	2.00
+German letter alike jumbled, second way	real words in a code I made	ch and benches joined	o e y a n	49.49	18.77	0.85	99.98	0.65	2.10
+German letter alike jumbled, second way	real words in a code I made	Stolfi’s groups	o y a che e ch she sh	52.70	24.34	0.61	99.46	0.55	2.36
+German letter alike, second way	real words in a code I made	strokes as typed	e o y a c s n	54.46	23.51	0.62	100.00	0.65	2.01
+German letter alike, second way	real words in a code I made	ch and benches joined	e o y a n	49.97	18.79	1.15	99.95	0.64	2.09
+German letter alike, second way	real words in a code I made	Stolfi’s groups	o y a e che she ch sh	52.95	24.48	0.76	99.94	0.54	2.36
+German letter, second way	real words in a code I made	strokes as typed	e o y a c s n	54.36	23.63	0.49	99.96	0.64	2.01
+German letter, second way	real words in a code I made	ch and benches joined	e o y a n	49.73	18.74	1.10	99.94	0.64	2.10
+German letter, second way	real words in a code I made	Stolfi’s groups	o y a e che she ch sh	52.71	25.05	0.92	98.86	0.54	2.36
+Italian letter alike, second way	real words in a code I made	strokes as typed	e o y a c s n	54.42	23.27	0.53	70.78	0.64	2.02
+Italian letter alike, second way	real words in a code I made	ch and benches joined	e o y a n	49.76	18.51	0.89	99.97	0.64	2.11
+Italian letter alike, second way	real words in a code I made	Stolfi’s groups	o y a e che she ch sh	52.92	24.55	0.75	99.81	0.54	2.38
+Latin letter alike, second way	real words in a code I made	strokes as typed	o y h a n	41.07	15.86	0.81	70.42	0.63	2.03
+Latin letter alike, second way	real words in a code I made	ch and benches joined	e o y a n	49.30	18.64	1.06	99.94	0.63	2.12
+Latin letter alike, second way	real words in a code I made	Stolfi’s groups	o y a che e she ch sh	52.67	24.68	0.78	99.93	0.53	2.40
+my fake 1, second way	fake	strokes as typed	e y o a c s n	54.34	24.88	0.29	100.00	0.65	1.95
+my fake 1, second way	fake	ch and benches joined	e y o a n	48.96	19.42	0.75	99.29	0.67	2.04
+my fake 1, second way	fake	Stolfi’s groups	y o a she e che ch sh	52.74	24.93	0.56	64.92	0.57	2.29
+my fake 2, second way	fake	strokes as typed	o e y a c s n	53.31	25.48	0.26	100.00	0.65	1.91
+my fake 2, second way	fake	ch and benches joined	o e y a n	48.45	21.25	0.81	99.91	0.66	1.98
+my fake 2, second way	fake	Stolfi’s groups	o d a e ch	42.16	19.27	4.70	67.04	0.58	2.21
+my fake 3, second way	fake	strokes as typed	o e y a c s n	53.21	26.16	0.21	100.00	0.65	1.89
+my fake 3, second way	fake	ch and benches joined	o e y a n	48.41	21.68	0.64	100.00	0.67	1.96
+my fake 3, second way	fake	Stolfi’s groups	o y a e che she ch sh	51.28	26.17	0.36	67.41	0.57	2.19
+my fake 4, second way	fake	strokes as typed	e y o a c s n	54.60	25.02	0.34	79.70	0.65	1.95
+my fake 4, second way	fake	ch and benches joined	e y o a n	48.99	19.34	0.84	99.78	0.66	2.05
+my fake 4, second way	fake	Stolfi’s groups	o d a e p ckh	40.89	17.82	6.00	99.25	0.58	2.30
+my fake 5, second way	fake	strokes as typed	e o y a c s n	53.46	26.03	0.25	81.62	0.66	1.89
+my fake 5, second way	fake	ch and benches joined	e o y a n	48.54	21.59	0.79	99.20	0.67	1.96
+my fake 5, second way	fake	Stolfi’s groups	o d a e p	40.64	19.79	5.11	62.52	0.63	2.20
+Bible, Achuar-NT	real language	letters	a i u e c g ú	50.43	22.88	0	100.00	0.25	2.95
+Bible, Afrikaans	real language	letters	e a i o u y ê	44.44	12.51	1.18	99.86	0.29	3.01
+Bible, Aguaruna-NT	real language	letters	a i u e h	50.72	22.84	0	100.00	0.14	3.06
+Bible, Akawaio-NT	real language	letters	a ɨ e i o ʉ u	52.76	27.08	0	100.00	0.12	2.64
+Bible, Albanian	real language	letters	ë e i a h u o g y	49.70	19.57	0.97	99.99	0.20	3.18
+Bible, Amharic	real language	letters	ን ም ው ት ር በ ስ ለ ል ይ መ የ ደ ላ ች ከ ብ ገ ሉ ራ ጥ ዲ ዚ	55.21	7.48	3.16	81.52	0.26	3.92
+Bible, Amuzgo-NT	real language	letters	a o e t u c d ñ	47.11	11.75	0.18	97.30	0.45	2.77
+Bible, Arabic	real language	letters	ا ي و م ه ر ت ة ى	51.94	6.27	3.91	82.69	0.17	3.62
+Bible, Armenian-PART	real language	letters	ա ե ո ի է ը օ	39.22	22.22	2.59	98.17	0.28	3.34
+Bible, Ashaninka-NT	real language	letters	a i e o q	53.68	28.56	0	100.00	0.23	2.60
+Bible, Aukan-NT	real language	letters	a e i o u	51.85	21.61	0	100.00	0.13	2.70
+Bible, Barasana-NT	real language	letters	a i u e o ĩ ã õ ẽ ũ ú	52.15	33.53	0	100.00	0.26	2.75
+Bible, Basque-NT	real language	letters	a e i u o	48.23	23.60	0	99.99	0.13	3.12
+Bible, Bulgarian	real language	letters	а и о е я у ъ	47.01	25.27	3.10	100.00	0.08	3.26
+Bible, Burmese	real language	letters	် ိ ေ း ့ ြ ှ အ ူ ျ ွ ါ ံ ဘ ဟ	47.22	20.96	0.56	99.88	0.37	3.18
+Bible, Cabecar-NT	real language	letters	a i e ä u h o	48.60	22.13	0	100.00	0.16	2.89
+Bible, Cakchiquel-NT	real language	letters	i a c e u o z	49.20	24.19	5.06	100.00	0.32	2.81
+Bible, Camsa-NT	real language	letters	a e s o ë á g i ÿ é	48.56	21.24	6.22	99.53	0.31	2.90
+Bible, Cebuano	real language	letters	a i u o e	43.83	24.10	0	100.00	0.17	2.82
+Bible, Chamorro-PART	real language	letters	a i o e u	47.81	24.29	8.45	99.98	0.14	2.97
+Bible, Cherokee-NT	real language	letters	ꮝ ꭰ ꭲ ꮒ ꮓ ꮅ ꮑ ꮫ ꮕ ꮩ ꮹ ᏹ ꮢ ꮈ ꮺ ꮻ ꮆ ꮃ ꭵ ꭽ ꮟ ᏺ	48.47	8.25	4.04	81.73	0.28	3.74
+Bible, Chinantec-NT	real language	letters	a i ˈ ɨ o g s r í é ú q ʉ ó	46.58	17.90	7.61	99.07	0.40	2.76
+Bible, Chinese-tok	real language	letters	的 他 們 人 穌 了 在 是 有 來 不 裡 子 一 上 這 要 為 麼 門 著 見 從 個	54.43	6.11	25.34	67.69	0.14	3.74
+Bible, Coptic-NT	real language	letters	ⲉ ⲟ ⲁ ⲓ ⲱ ⲏ ϯ	44.11	20.85	0.31	99.75	0.23	3.36
+Bible, Creole	real language	letters	a e o i è ò c	40.68	21.46	4.60	100.00	0.22	2.83
+Bible, Croatian	real language	letters	i a e o u	46.00	24.71	1.11	100.00	0.07	3.27
+Bible, Czech	real language	letters	e o a i u í y á ě é ý	42.47	23.68	3.34	95.83	0.09	3.48
+Bible, Danish	real language	letters	e o a i u å ø æ y	38.92	20.12	0.19	100.00	0.22	3.06
+Bible, Dinka-NT	real language	letters	e i a u ɔ o ɛ h	50.21	14.41	0	100.00	0.18	3.02
+Bible, Dutch	real language	letters	e a i o u c	41.81	16.08	0.09	100.00	0.31	3.08
+Bible, English-WEB	real language	letters	e t a o i u g	49.43	14.80	1.14	100.00	0.26	3.12
+Bible, English	real language	letters	e t a o i d u g	54.40	15.27	0.95	98.35	0.29	3.06
+Bible, Esperanto	real language	letters	i a e o u c	43.86	23.04	0	100.00	0.18	3.04
+Bible, Estonian-PART	real language	letters	a e i u o ä ü	46.48	20.70	3.96	99.99	0.14	3.12
+Bible, Ewe-NT	real language	letters	e a o i u ɔ p ò ã	51.67	19.35	0	99.97	0.11	2.85
+Bible, Farsi	real language	letters	ا د ی و ب ت ک گ آ پ ج	55.42	7.85	3.34	89.09	0.15	3.39
+Bible, Finnish	real language	letters	a i e ä u o y	47.72	18.64	0	100.00	0.11	3.18
+Bible, French	real language	letters	e i a u o é	44.31	12.98	4.08	99.93	0.20	3.15
+Bible, Gaelic-PART	real language	letters	a i h u o	48.92	11.29	8.33	100.00	0.25	2.94
+Bible, Galela-NT	real language	letters	a o i e u	52.93	32.18	0	100.00	0.06	2.86
+Bible, German	real language	letters	e i a h u o p ü	44.38	13.30	0.39	91.55	0.21	3.06
+Bible, Greek	real language	letters	α ε ο υ η ω	43.83	20.67	0.90	100.00	0.14	3.06
+Bible, Gujarati-NT	real language	letters	ા ે ો ્ ી ુ હ ઈ િ આ અ ૂ	44.28	22.58	3.31	96.29	0.35	3.16
+Bible, Hebrew	real language	letters	ו י א ה ר ע כ ג ך ט	56.23	4.93	3.65	97.14	0.13	3.44
+Bible, Hindi	real language	letters	ा े र ् ो ि ी उ ु ब ै ू आ ़ अ	45.73	16.85	5.53	99.37	0.26	3.19
+Bible, Hungarian	real language	letters	e a é i o á y õ ö u ó í	42.93	26.49	0	100.00	0.15	3.44
+Bible, Icelandic	real language	letters	a i e u o á í y ú ö ó é æ	39.25	19.35	0	100.00	0.16	3.28
+Bible, Indonesian	real language	letters	a e i u g o	47.93	28.84	0.03	100.00	0.19	2.93
+Bible, Italian	real language	letters	e i a o u h	48.59	18.30	0.64	100.00	0.13	3.13
+Bible, Jakalteko-NT	real language	letters	a i o e u ̈ z k	41.63	24.64	0	99.95	0.24	3.02
+Bible, Japanese-tok	real language	letters	た の に い な れ し か こ エ す き う 人 言 く さ り け	47.73	8.41	40.52	77.30	0.20	3.27
+Bible, K'iche'-NT-SIL	real language	letters	i a c u e o ä ú z	50.45	22.33	0	98.59	0.31	2.87
+Bible, K'iche'-NT	real language	letters	a i e u h o b z	45.70	26.30	0.01	100.00	0.26	2.82
+Bible, Kabyle-NT	real language	letters	e a i u	38.69	23.71	12.93	100.00	0.15	3.32
+Bible, Kannada	real language	letters	ು ್ ಿ ವ ೆ ಾ ಂ ೇ ಆ ೊ ೂ ೋ	45.72	23.36	0.70	99.96	0.30	3.32
+Bible, Korean	real language	letters	이 하 가 에 을 시 서 리 로 지 사 자 어 수 아 의 으 도 저 보 더 너 한 은 과 말 러	50.52	10.39	10.62	81.23	0.33	3.64
+Bible, Latin	real language	letters	e i u a o	45.20	21.49	0	100.00	0.10	3.22
+Bible, Latvian-NT	real language	letters	a i e u ā o ē ī š ū	46.16	22.77	0.18	98.70	0.23	3.29
+Bible, Lithuanian	real language	letters	i a e o u ė y ų į ą ę	48.08	22.38	0	100.00	0.19	3.40
+Bible, Lukpa-NT	real language	letters	a ɩ ɛ ʋ ɔ ə e i u o á	52.47	21.64	0.66	99.93	0.20	2.77
+Bible, Malagasy	real language	letters	a y i o e	52.41	25.64	0.24	99.99	0.27	2.65
+Bible, Malayalam	real language	letters	് ു ി വ ാ െ ോ എ േ	46.62	31.09	0.39	99.92	0.24	3.22
+Bible, Mam-NT	real language	letters	t ˈ a i e y o u c	55.83	12.34	0.57	87.60	0.29	3.04
+Bible, Manx-PART	real language	letters	e a y h o i k	53.68	4.70	3.75	100.00	0.22	3.17
+Bible, Maori	real language	letters	a i e o u	57.87	18.12	0	98.35	0.07	2.48
+Bible, Marathi	real language	letters	ा े ् ी ो ि ं आ ू ु अ	44.18	27.81	5.08	99.36	0.30	3.24
+Bible, Nahuatl-NT	real language	letters	a i o e h q	45.97	27.26	0	100.00	0.29	2.76
+Bible, Nepali	real language	letters	ा ् े ि ो स ू ु ी भ उ ै अ आ	46.20	25.14	5.00	96.27	0.29	3.29
+Bible, Norwegian	real language	letters	e a o i å u ø y	37.94	20.48	0	99.99	0.18	3.05
+Bible, Ojibwa-NT	real language	letters	ᐃ ᓂ ᓐ ᑭ ᑕ ᐊ ᐅ ᒋ ᑲ ᐙ ᐁ ᒃ ᑯ ᐎ ᐱ ᐞ ᑎ ᓃ ᔅ ᑾ ᑌ	54.80	7.84	3.61	54.23	0.34	3.69
+Bible, Paite	real language	letters	a i u g e o c	51.70	16.93	0	100.00	0.18	2.90
+Bible, Polish	real language	letters	i e a o z y u ę ą h ó ś	52.13	15.74	1.75	100.00	0.22	3.31
+Bible, Portuguese	real language	letters	e o a i u é	47.79	19.16	0.06	100.00	0.12	3.11
+Bible, Potawatomi-PART	real language	letters	i e a o u h	46.15	24.69	4.35	100.00	0.28	2.86
+Bible, Q'eqchi'	real language	letters	a i c e q o â ú ô	46.13	21.90	7.38	99.91	0.31	2.97
+Bible, Quichua-NT	real language	letters	a i u e o	47.33	21.05	0	99.96	0.16	2.78
+Bible, Romani-NT	real language	letters	a e i o h u	50.88	18.19	0	99.97	0.24	2.98
+Bible, Romanian	real language	letters	i e a u ă o î	49.84	19.57	2.33	100.00	0.14	3.23
+Bible, Russian	real language	letters	о и е а у я ь ы	45.13	24.46	4.38	100.00	0.09	3.43
+Bible, Serbian	real language	letters	i e a o u	46.63	25.13	1.43	100.00	0.08	3.21
+Bible, Shona	real language	letters	a i u e o z c	50.54	29.44	0.03	100.00	0.17	2.91
+Bible, Shuar-NT	real language	letters	a i u e c á í ú	50.10	19.91	0	100.00	0.20	3.10
+Bible, Slovak	real language	letters	o a e i u á y í ý ú é	44.53	24.30	2.77	99.99	0.14	3.42
+Bible, Slovene	real language	letters	e i o a u	42.41	23.80	3.84	100.00	0.08	3.26
+Bible, Somali	real language	letters	a i o u e	51.31	17.55	0	100.00	0.32	3.08
+Bible, Spanish	real language	letters	e a o i u í é ó á	46.09	20.80	6.04	100.00	0.17	3.12
+Bible, Swahili-NT	real language	letters	a i u e o	49.86	26.12	0.09	100.00	0.08	2.96
+Bible, Swedish	real language	letters	e a o i å ä u ö	37.44	20.90	0	100.00	0.16	3.17
+Bible, Syriac-NT	real language	letters	ܐ ܘ ܝ ܡ ܒ ܟ ܦ ܛ ܙ	49.56	7.04	4.95	99.17	0.14	3.42
+Bible, Tachelhit-NT	real language	letters	a i t u š j ḥ ẓ	40.75	11.59	19.79	94.32	0.17	3.34
+Bible, Tagalog	real language	letters	a i g o u e	51.68	28.25	3.81	100.00	0.17	2.76
+Bible, Telugu	real language	letters	ు ి ్ ా ం ె ే ో అ ఆ ొ ీ ూ బ	45.57	27.23	1.71	99.95	0.21	3.47
+Bible, Thai-tok	real language	letters	า ร อ ้ เ ่ ั ล ค ี ไ ิ ใ ็ ู ึ ุ ำ	48.41	12.71	5.69	95.30	0.35	3.22
+Bible, Tuareg-PART	real language	letters	a ə i e u o	42.20	28.38	7.85	100.00	0.13	3.16
+Bible, Turkish	real language	letters	a e i ı u o ü ö	43.46	29.65	0	100.00	0.07	3.36
+Bible, Ukranian-NT	real language	letters	о и а е і у я ь ї ю	44.88	26.55	6.42	98.24	0.09	3.41
+Bible, Uma-NT	real language	letters	a o i u e g	54.75	21.19	0	100.00	0.12	2.85
+Bible, Uspanteco-NT	real language	letters	a i c e o u b ú z	43.51	23.20	2.81	99.93	0.33	2.98
+Bible, Vietnamese-tok	real language	letters	n h i c đ m ư r u y l v s b d	54.76	16.62	3.99	99.87	0.44	2.81
+Bible, Vietnamese	real language	letters	n h i c đ m ư r u y l v s b d	54.76	16.62	3.96	99.87	0.44	2.81
+Bible, Wolaytta-NT	real language	letters	a i e o u c	52.49	17.09	0	100.00	0.26	3.04
+Bible, Wolof-NT	real language	letters	a e i o u à é ë	45.81	15.30	0	100.00	0.27	3.15
+Bible, Xhosa	real language	letters	a e i u o t g p	51.74	27.19	0	97.93	0.22	2.95
+Bible, Zarma	real language	letters	a o i e u	48.12	20.92	2.44	99.98	0.15	2.80
+Bible, Zulu-NT	real language	letters	a e i u o t p	49.15	27.92	0	100.00	0.17	2.93
+German, Straßburger Alexander (M008-G1)	German manuscript	letters	e i a u o c v ˢ	44.08	19.97	0.14	99.99	0.18	3.12
+German, Balaam, Vorauer (Bücher Mosis 5) (M028-N1)	German manuscript	letters	e i a u o c	43.25	21.28	0.14	99.45	0.18	3.03
+German, Linzer Entechrist (M065-G1)	German manuscript	letters	i e a o c u ˢ	40.47	17.43	3.91	99.54	0.20	3.15
+German, Wien-Münchner Evangelienübersetzung (M067-G1)	German manuscript	letters	e i t a u c o v p	51.52	18.79	0.19	98.34	0.21	3.07
+German, Gebete u. Benediktionen von Muri (M077-G1)	German manuscript	letters	i e u a o c ᵉ f	45.10	20.21	1.16	98.79	0.24	3.02
+German, Gebetsanweisungen zum Psalter Augsburg (M084A-N1)	German manuscript	letters	e i a o v u ᵉ c p	42.55	21.18	0.19	99.13	0.23	2.84
+German, Wiener Genesis (M088-N1)	German manuscript	letters	e i a u o c p	45.09	19.99	0.26	99.99	0.21	3.07
+German, Graf Rudolf (M100-G1)	German manuscript	letters	e i a c o v u ˢ p	46.75	18.73	0.01	99.99	0.27	2.98
+German, Der arme Hartmann: Rede vom Glauben (M103-G1)	German manuscript	letters	e i a u o c v	44.25	20.55	0.07	99.63	0.18	3.08
+German, Heinrich: 'Litanei' (G) (M107G-G1)	German manuscript	letters	e i u a c o f æ p	45.34	18.05	0	98.85	0.25	3.07
+German, Die Hochzeit (M112-G1)	German manuscript	letters	e i a u o c	42.99	19.69	0.11	99.72	0.24	2.96
+German, Vorauer Joseph (Bücher Mosis 2) (M116-N1)	German manuscript	letters	e i a u o c p f	45.52	21.28	0.04	99.91	0.19	3.04
+German, Die Jüngere Judith (M119-N1)	German manuscript	letters	e i a u o c	44.19	18.99	0.12	99.94	0.22	3.01
+German, Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	German manuscript	letters	e i a u o c p	43.83	20.02	0.05	99.92	0.19	3.12
+German, Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	German manuscript	letters	e i a u o c p f	43.99	19.84	0.38	99.45	0.18	3.13
+German, Kaiserchronik A (V) (M121y2-N)	German manuscript	letters	e i a u o c p	43.67	19.91	0.09	99.42	0.21	3.07
+German, Vorauer Moses  (Bücher Mosis 3) (M149-N1)	German manuscript	letters	e i a u o c p	43.38	20.58	0.27	99.81	0.17	3.03
+German, Wiener Physiologus (Jüngerer Physiologus) (M157-G1)	German manuscript	letters	e i u a o c p	45.23	18.13	0.05	99.97	0.22	3.10
+German, Hoffmannsche Predigtsammlung (M165-G1)	German manuscript	letters	e i a u o c p	44.14	19.22	0.20	100.00	0.19	3.17
+German, Leysersche Predigten (M/G T 15) (M168-N1)	German manuscript	letters	e i a h v o ˢ u	45.60	15.76	0.44	98.69	0.17	3.10
+German, Wessobrunner (Ahd.) Predigtsammlung B (M182B-N1)	German manuscript	letters	e i u a o c p	48.89	14.71	0.28	99.17	0.22	3.10
+German, Trierer Interlinearversion zum Psalter (M188-G1)	German manuscript	letters	e i u a o c ᵉ ˢ	44.65	20.60	0.71	97.58	0.19	3.01
+German, Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	German manuscript	letters	e i u a o c	43.15	19.30	0.12	99.99	0.25	2.92
+German, Windberger Psalter (M195-G1)	German manuscript	letters	e i u a o c	45.06	19.86	0.14	100.00	0.22	3.01
+German, Mittelfränkische Reimbibel (A) (M199A-G1)	German manuscript	letters	e t a i o u	50.41	20.76	0.08	94.90	0.27	3.00
+German, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German manuscript	letters	e t i a u o c	52.17	19.22	0.03	99.99	0.24	3.01
+German, König Rother (H) (M206-N1)	German manuscript	letters	e i a o c u	43.51	19.75	1.41	97.84	0.28	3.00
+German, Vorauer Sündenklage (M223-N1)	German manuscript	letters	e i u a c o	45.37	18.65	0.05	90.83	0.24	2.97
+German, Wiener Notker (M242-G1)	German manuscript	letters	e i u a o	46.24	17.44	0.06	99.97	0.12	3.30
+German, Der Wilde Mann: Dichtungen (M243-N1)	German manuscript	letters	i e a u o c p	42.31	19.10	1.01	100.00	0.20	3.07
+German, Bartholomäus (M1) (M302-G1)	German manuscript	letters	e i v a o c ˢ	44.24	17.40	0.89	99.92	0.21	3.10
+German, Leben der heiligen Elisabeth (A) (M305-G1)	German manuscript	letters	e i a c u v o	44.86	18.35	0	100.00	0.24	3.04
+German, Frauenfelder Flore (Bruchstücke) (M307-G1)	German manuscript	letters	i e a o v c u	43.47	18.92	0	99.95	0.19	3.08
+German, Marien Himmelfahrt (M310-G1)	German manuscript	letters	e i a v o c p	44.62	18.69	0.03	99.98	0.23	3.03
+German, Hartmann von Aue: Iwein (B) (M312-G1)	German manuscript	letters	e i a v c o p	44.24	16.44	0	99.97	0.25	3.04
+German, Landgraf Ludwigs Kreuzfahrt (M315-G1)	German manuscript	letters	e i a h v o u ˢ p	45.41	16.64	0.03	91.74	0.22	3.07
+German, Hugo von Langenstein: Martina (M317-G1)	German manuscript	letters	e i a c v o u ˢ p	44.30	17.32	0.01	100.00	0.20	3.13
+German, Mühlhäuser Rechtsbuch (N) (M320-G1)	German manuscript	letters	i e a h u v o	48.92	18.36	0.05	92.15	0.23	2.90
+German, Nikolaus von Straßburg: Predigten (C) (M322-G1)	German manuscript	letters	e i a v u o c ˢ	44.43	16.76	0	100.00	0.24	3.08
+German, Wolfram von Eschenbach: Parzival (D) (M325-G1)	German manuscript	letters	e i a v c o p	43.16	17.50	0.12	99.92	0.24	3.09
+German, Mitteldeutsche Predigten (K) (M330-G1)	German manuscript	letters	e i a v c o u ˢ p	46.22	17.81	1.82	99.85	0.23	3.11
+German, Schwarzwälder Predigten (Gr) (M332-G1)	German manuscript	letters	e i a c u o ˢ v p	47.87	15.72	0.18	99.99	0.23	3.14
+German, Rheinisches Marienlob (M335-G1)	German manuscript	letters	e i u a c o	46.61	18.00	0.55	99.99	0.28	2.94
+German, Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	German manuscript	letters	e i v a o c p f	45.54	17.60	0	97.12	0.26	2.95
+German, Johannes Tauler: Predigten (W2) (M340-G1)	German manuscript	letters	e i a c o v y u ˢ	46.76	12.64	0.36	99.96	0.29	3.02
+German, Gottfried von Straßburg: Tristan (M342-G1)	German manuscript	letters	e i a o v c u	43.90	19.88	0.03	99.28	0.26	2.98
+German, Winsbeke und Winsbekin (I[J]) (M355-G1)	German manuscript	letters	e i a v o c u	41.93	17.89	0.01	100.00	0.23	3.05
+German, Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	German manuscript	letters	e a i y u o c	41.44	19.28	1.76	97.63	0.25	3.02
+German, Baumgarten geistlicher Herzen (L) (M401-G1)	German manuscript	letters	e i a v c o u ˢ	42.97	17.36	0	99.42	0.24	3.04
+German, Berliner Evangelistar (M402y-N1)	German manuscript	letters	e i a c y u o v p	44.47	18.78	0.48	99.98	0.28	2.89
+German, Rede von den 15 Graden (P) (M404-G1)	German manuscript	letters	e i u a c o	46.06	19.16	0.41	99.98	0.24	2.91
+German, David von Augsburg: Traktate (M405y-N1)	German manuscript	letters	e i v a o c ˢ	43.54	16.72	0.05	99.21	0.24	3.03
+German, Hermann von Fritzlar: Heiligenleben (M407-G1)	German manuscript	letters	e i a o v c u p	45.63	18.73	0	100.00	0.26	3.00
+German, Jenaer Martyrologium (M408-G1)	German manuscript	letters	e i a v o c u ˢ	45.63	17.10	1.09	100.00	0.24	3.15
+German, Augsburger Stadtbuch (M411-G1)	German manuscript	letters	e i a v o u c p æ	42.71	17.95	0.15	100.00	0.27	3.03
+German, Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	German manuscript	letters	e i a o c u p	41.97	20.18	2.21	97.78	0.25	3.09
+German, Admonter Benediktinerregel (M508-N0)	German manuscript	letters	e i a v o ˢ c u p	43.45	18.72	0.31	99.99	0.20	3.16
+German, Vorauer Novelle (M512-N0)	German manuscript	letters	e i a c u o v ˢ p	43.74	17.90	0	91.19	0.26	3.04
+German, Franziskanerregel (Augsburger Drittordensregel) (M521-N1)	German manuscript	letters	e i a v o c u ˢ p f	45.14	18.27	0.44	99.93	0.24	3.03
+German, Deutschordensregeln und -statuten (M527-N0)	German manuscript	letters	e i u a o c p	45.83	18.73	1.12	99.93	0.23	2.98
+German, St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	German manuscript	letters	e i a u o ˢ	40.80	19.09	7.62	95.62	0.12	3.32
+German,  Das Buch von guter Speise (A) (M539-N0)	German manuscript	letters	e i a v u o c p	44.08	17.01	0.10	99.99	0.28	2.96
+German, Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)	German manuscript	letters	e i a u o c v	45.97	17.71	0.24	100.00	0.27	2.99
+German, Kölner Klosterpredigten (M547-N)	German manuscript	letters	e i a u c o p	44.73	18.27	0.01	99.96	0.28	2.94

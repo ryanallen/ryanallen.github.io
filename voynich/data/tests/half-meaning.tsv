@@ -1,0 +1,163 @@
+Text	Kind	Pairs of letters	Close to a coin toss, %	What word order is worth, bits	How much the next letter gives a vowel away	Bits to guess the next letter	Different words in 1,000	Same word twice in a row, in 1,000
+Sworn Book of Honorius, holy names	made up by a person	237	0.00	7.17	0.12	3.34	763	1.23
+Voynich, first way	Voynich	114	3.51	0.39	0.54	2.33	560.80	7.89
+Voynich, second way	Voynich	116	3.52	0.66	0.66	2.03	508.80	8.68
+Voynich, second typed copy, first way	Voynich	115	7.83	0.14	0.53	2.28	515.40	9.82
+Voynich, second typed copy, second way	Voynich	121	2.29	0.45	0.65	2.06	487.60	9.06
+Bible, Achuar-NT	real language	241.75	0.00	3.23	0.24	2.98	511.30	1.53
+Bible, Afrikaans	real language	275.25	0.00	1.78	0.28	3.03	298.20	1.75
+Bible, Aguaruna-NT	real language	275.50	0.00	2.70	0.14	3.06	615.95	0.31
+Bible, Akawaio-NT	real language	239.50	0.00	2.29	0.11	2.67	290.65	2.19
+Bible, Albanian	real language	296.25	0.00	1.71	0.19	3.17	406.55	1.40
+Bible, Amharic	real language	243	0.00	1.38	0.26	3.82	650.10	1.18
+Bible, Amuzgo-NT	real language	244.75	0.00	2.63	0.43	2.80	407.50	6.53
+Bible, Arabic	real language	334.50	0.00	1.32	0.15	3.61	599.35	0.92
+Bible, Armenian-PART	real language	307.25	0.00	1.79	0.29	3.35	485.70	0.83
+Bible, Ashaninka-NT	real language	197.75	0.00	2.03	0.23	2.61	536.85	1.49
+Bible, Aukan-NT	creole	282.50	0.00	2.05	0.13	2.69	208.00	4.03
+Bible, Barasana-NT	real language	250.75	0.00	3.91	0.26	2.75	393.25	4.65
+Bible, Basque-NT	real language	253.50	0.00	2.05	0.13	3.14	550.30	0.35
+Bible, Bulgarian	real language	319	0.00	1.86	0.08	3.26	439.25	0.35
+Bible, Burmese	real language	192.25	0.00	3.73	0.37	3.13	814.70	0.48
+Bible, Cabecar-NT	real language	252.75	0.00	2.22	0.16	2.91	347.05	2.06
+Bible, Cakchiquel-NT	real language	291.50	0.00	2.62	0.32	2.81	280.90	0.26
+Bible, Camsa-NT	real language	242.50	0.00	3.35	0.32	2.91	458.40	0.26
+Bible, Cebuano	real language	260	0.00	2.63	0.15	2.84	331.30	0.31
+Bible, Chamorro-PART	real language	276.25	0.00	2.03	0.13	2.99	355.55	0.75
+Bible, Cherokee-NT	real language	224.25	0.00	1.75	0.28	3.71	568.90	0.83
+Bible, Chinantec-NT	real language	194.50	0.00	3.04	0.40	2.78	324.30	3.29
+Bible, Chinese-tok	real language	8.50	0.00		0.12	3.69	457.50	1.53
+Bible, Coptic-NT	real language	265.50	0.00	2.29	0.22	3.38	550.05	0.44
+Bible, Creole	real language	309.50	0.00	1.87	0.22	2.86	257.00	8.20
+Bible, Croatian	real language	338.75	0.00	1.21	0.07	3.27	519.50	0.57
+Bible, Czech	real language	310	0.00	1.58	0.11	3.48	525.40	0.39
+Bible, Danish	real language	310.25	0.00	1.94	0.21	3.08	351.80	0.48
+Bible, Dinka-NT	real language	289.50	0.00	1.84	0.18	3.03	335.90	8.16
+Bible, Dutch	real language	326	0.00	1.36	0.29	3.09	379.60	0.75
+Bible, English-WEB	real language	330.50	0.00	1.95	0.25	3.13	339.30	0.48
+Bible, English	real language	326	0.00	2.04	0.28	3.07	325.30	0.31
+Bible, Esperanto	real language	310	0.00	1.86	0.17	3.06	379.95	0.53
+Bible, Estonian-PART	real language	255	0.00	1.46	0.14	3.13	438.85	1.32
+Bible, Ewe-NT	real language	260	0.00	1.66	0.11	2.86	384.30	4.47
+Bible, Farsi	real language	327.50	0.00	2.46	0.16	3.39	429.45	0.75
+Bible, Finnish	real language	215.25	0.00	1.94	0.11	3.19	524.50	0.31
+Bible, French	real language	306.50	0.00	1.97	0.20	3.16	378.60	1.01
+Bible, Gaelic-PART	real language	336.50	0.00	1.95	0.25	2.95	367.30	0.79
+Bible, Galela-NT	real language	289.75	0.00	2.19	0.06	2.86	319.50	7.54
+Bible, German	real language	272.25	0.00	1.84	0.25	3.06	376.55	0.53
+Bible, Greek	real language	256.50	0.00	2.14	0.13	3.09	436.55	0.48
+Bible, Gujarati-NT	real language	239.25	0.00	2.08	0.32	3.22	459.90	0.92
+Bible, Hebrew	real language	260	0.00	1.19	0.14	3.44	579.05	1.27
+Bible, Hindi	real language	278	0.00	2.05	0.27	3.19	362.60	3.11
+Bible, Hungarian	real language	305	0.00	1.88	0.14	3.46	486.15	1.01
+Bible, Icelandic	real language	275.75	0.00	1.25	0.17	3.26	440.95	0.57
+Bible, Indonesian	real language	331	0.00	2.65	0.19	2.95	357.65	25.91
+Bible, Italian	real language	293.50	0.00	1.60	0.12	3.13	444.05	0.39
+Bible, Jakalteko-NT	real language	368.25	0.00	2.90	0.24	3.04	341.45	1.67
+Bible, Japanese-tok	real language	15.50	0.00		0.20	3.24	259.45	0.26
+Bible, K'iche'-NT-SIL	real language	333.25	0.00	2.55	0.31	2.89	293.75	0.70
+Bible, K'iche'-NT	real language	295.50	0.00	2.06	0.26	2.84	329.05	0.83
+Bible, Kabyle-NT	real language	326	0.00	2.36	0.15	3.32	411.60	0.70
+Bible, Kannada	real language	197.75	0.00	5.65	0.29	3.33	616.25	0.53
+Bible, Korean	real language	154.50	0.00	1.76	0.30	3.58	654.00	0.48
+Bible, Latin	real language	278	0.00	1.47	0.10	3.23	513.90	0.35
+Bible, Latvian-NT	real language	323.25	0.00	1.79	0.22	3.31	481.40	0.26
+Bible, Lithuanian	real language	300.75	0.00	1.46	0.18	3.41	562.70	0.35
+Bible, Lukpa-NT	real language	231.75	0.00	1.77	0.19	2.78	318.15	1.45
+Bible, Malagasy	real language	235.50	0.00	3.91	0.26	2.66	342.60	0.22
+Bible, Malayalam	real language	154	0.00	2.77	0.24	3.22	612.90	0.66
+Bible, Mam-NT	real language	343	0.00	2.32	0.28	3.07	406.65	0.44
+Bible, Manx-PART	real language	313	0.00	2.15	0.22	3.19	336.45	1.75
+Bible, Maori	real language	137.75	0.00	1.54	0.09	2.49	235.55	0.70
+Bible, Marathi	real language	248.25	0.00	1.86	0.29	3.26	524.25	0.57
+Bible, Nahuatl-NT	real language	274	0.00	2.60	0.29	2.78	382.90	0.79
+Bible, Nepali	real language	238.50	0.00	2.07	0.28	3.32	551.10	1.23
+Bible, Norwegian	real language	329.50	0.00	1.70	0.17	3.07	342.45	0.39
+Bible, Ojibwa-NT	real language	232.25	0.00	1.79	0.32	3.69	542.80	0.48
+Bible, Paite	real language	280	0.00	3.14	0.18	2.90	372.90	5.13
+Bible, Polish	real language	342.25	0.00	1.68	0.25	3.31	504.45	0.35
+Bible, Portuguese	real language	288.75	0.00	1.44	0.12	3.12	420.35	3.77
+Bible, Potawatomi-PART	real language	174	0.00	2.22	0.27	2.85	455.60	3.20
+Bible, Q'eqchi'	real language	376.25	0.00	4.30	0.30	2.99	301.50	0.92
+Bible, Quichua-NT	real language	248.50	0.00	2.04	0.16	2.80	543.60	1.01
+Bible, Romani-NT	real language	290.50	0.00	2.27	0.23	2.99	358.80	0.61
+Bible, Romanian	real language	321.50	0.00	1.87	0.14	3.23	405.70	0.57
+Bible, Russian	real language	320.75	0.00	1.53	0.08	3.43	513.85	0.39
+Bible, Serbian	real language	327	0.00	1.49	0.08	3.20	474.75	0.44
+Bible, Shona	real language	229.75	0.00	2.19	0.17	2.92	611.05	1.36
+Bible, Shuar-NT	real language	292.50	0.00	2.35	0.19	3.12	562.10	1.49
+Bible, Slovak	real language	330.50	0.00	1.69	0.13	3.42	503.40	0.44
+Bible, Slovene	real language	334.50	0.00	2.34	0.08	3.26	475.30	0.57
+Bible, Somali	real language	314.50	0.00	3.40	0.32	3.08	477.70	0.75
+Bible, Spanish	real language	254.50	0.10	1.74	0.17	3.13	390.80	0.48
+Bible, Swahili-NT	real language	258.25	0.00	2.19	0.08	2.97	491.85	0.61
+Bible, Swedish	real language	333.50	0.00	1.83	0.16	3.18	379.05	0.57
+Bible, Syriac-NT	real language	315.50	0.00	1.18	0.14	3.41	562.20	1.93
+Bible, Tachelhit-NT	real language	360.50	0.00	1.88	0.17	3.34	399.90	0.22
+Bible, Tagalog	real language	254.25	0.00	2.27	0.17	2.78	324.40	0.66
+Bible, Telugu	real language	217.25	0.00	1.85	0.21	3.46	705.25	0.48
+Bible, Thai-tok	real language	282.50	0.00	2.94	0.37	3.20	328.10	1.27
+Bible, Tuareg-PART	real language	317.75	0.00	2.54	0.13	3.16	373.35	2.85
+Bible, Turkish	real language	307.50	0.00	2.13	0.07	3.36	631.45	1.36
+Bible, Ukranian-NT	real language	310.75	0.00	1.38	0.09	3.41	499.45	0.61
+Bible, Uma-NT	real language	297.25	0.00	2.31	0.11	2.88	322.05	7.37
+Bible, Uspanteco-NT	real language	318	0.00	4.17	0.33	3.00	337.35	4.43
+Bible, Vietnamese-tok	real language	196.25	0.00	2.26	0.43	2.80	341.70	1.71
+Bible, Vietnamese	real language	196.25	0.00	2.25	0.43	2.80	341.65	1.71
+Bible, Wolaytta-NT	real language	280	0.00	2.81	0.26	3.04	541.30	3.16
+Bible, Wolof-NT	real language	345	0.00	1.63	0.26	3.15	381.60	3.20
+Bible, Xhosa	real language	244	0.21	1.94	0.21	2.95	664.50	0.66
+Bible, Zarma	real language	238.25	0.00	1.68	0.14	2.79	273.30	3.90
+Bible, Zulu-NT	real language	237.50	0.00	2.23	0.17	2.92	654.80	1.01
+German, Straßburger Alexander (M008-G1)	German manuscript	312.75	0.00	0.67	0.17	3.08	477.30	0.70
+German, Linzer Entechrist (M065-G1)	German manuscript	290	0.00	0.65	0.20	3.15	512.20	0.35
+German, Wien-Münchner Evangelienübersetzung (M067-G1)	German manuscript	307	0.00	1.25	0.22	3.06	445.60	1.58
+German, Wiener Genesis (M088-N1)	German manuscript	313	0.00	0.65	0.22	3.06	491.40	0.83
+German, Graf Rudolf (M100-G1)	German manuscript	298	0.00	0.75	0.27	2.98	464.20	0.88
+German, Der arme Hartmann: Rede vom Glauben (M103-G1)	German manuscript	327.50	0.00	1.26	0.17	3.08	476.20	0.96
+German, Vorauer Joseph (Bücher Mosis 2) (M116-N1)	German manuscript	296	0.00	0.61	0.19	3.03	474.50	1.23
+German, Die Jüngere Judith (M119-N1)	German manuscript	324	0.00	1.06	0.23	3.02	432.80	2.81
+German, Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	German manuscript	328.50	0.00	0.79	0.19	3.11	491.40	1.14
+German, Kaiserchronik A (V) (M121y2-N)	German manuscript	325	0.00	0.97	0.22	3.07	480.50	1.36
+German, Vorauer Moses  (Bücher Mosis 3) (M149-N1)	German manuscript	301	0.00	0.92	0.17	3.04	467.60	3.51
+German, Wiener Physiologus (Jüngerer Physiologus) (M157-G1)	German manuscript	302	0.00	1.01	0.22	3.10	474.20	0.53
+German, Hoffmannsche Predigtsammlung (M165-G1)	German manuscript	306	0.00	1.86	0.19	3.17	470.90	1.58
+German, Leysersche Predigten (M/G T 15) (M168-N1)	German manuscript	307	0.00	1.36	0.18	3.08	437	0.88
+German, Trierer Interlinearversion zum Psalter (M188-G1)	German manuscript	274	0.00	1.04	0.19	3.00	491.70	3.16
+German, Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	German manuscript	272	0.00	1.08	0.25	2.92	424.40	2.37
+German, Windberger Psalter (M195-G1)	German manuscript	300	0.00	1.23	0.22	2.99	463.80	1.67
+German, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German manuscript	260.67	0.00	0.88	0.25	3.01	497.87	0.99
+German, König Rother (H) (M206-N1)	German manuscript	294.75	0.00	0.81	0.28	3.00	500.60	0.18
+German, Wiener Notker (M242-G1)	German manuscript	286	0.00	0.99	0.12	3.29	543.70	1.23
+German, Der Wilde Mann: Dichtungen (M243-N1)	German manuscript	294	0.00	0.56	0.20	3.07	521.20	0.53
+German, Bartholomäus (M1) (M302-G1)	German manuscript	329	0.00	1.33	0.21	3.11	436.10	1.05
+German, Leben der heiligen Elisabeth (A) (M305-G1)	German manuscript	297	0.00	0.93	0.25	3.02	487.40	0.22
+German, Marien Himmelfahrt (M310-G1)	German manuscript	284	0.00	0.47	0.23	3.02	467.80	0.70
+German, Hartmann von Aue: Iwein (B) (M312-G1)	German manuscript	331	0.00	0.61	0.25	3.02	440.90	1.40
+German, Landgraf Ludwigs Kreuzfahrt (M315-G1)	German manuscript	319.50	0.16	0.85	0.23	3.04	429.60	0.44
+German, Hugo von Langenstein: Martina (M317-G1)	German manuscript	304	0.00	0.72	0.20	3.14	500.70	0.26
+German, Mühlhäuser Rechtsbuch (N) (M320-G1)	German manuscript	296.50	0.00	1.46	0.25	2.89	352.70	1.58
+German, Nikolaus von Straßburg: Predigten (C) (M322-G1)	German manuscript	292.67	0.00	1.60	0.24	3.09	405.13	0.99
+German, Wolfram von Eschenbach: Parzival (D) (M325-G1)	German manuscript	333	0.00	0.63	0.23	3.12	492.50	0.09
+German, Mitteldeutsche Predigten (K) (M330-G1)	German manuscript	305	0.00	0.99	0.23	3.10	445.20	2.28
+German, Schwarzwälder Predigten (Gr) (M332-G1)	German manuscript	302	0.00	2.42	0.23	3.15	383.50	2.10
+German, Rheinisches Marienlob (M335-G1)	German manuscript	278	0.00	0.98	0.28	2.92	440.00	2.98
+German, Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	German manuscript	281.50	0.00	1.57	0.26	2.97	426.50	2.37
+German, Johannes Tauler: Predigten (W2) (M340-G1)	German manuscript	240	0.00	0.92	0.30	3.00	450.33	2.05
+German, Gottfried von Straßburg: Tristan (M342-G1)	German manuscript	330.50	0.00	0.64	0.25	2.97	455.20	1.84
+German, Winsbeke und Winsbekin (I[J]) (M355-G1)	German manuscript	340	0.00	0.74	0.22	3.05	452.20	0.35
+German, Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	German manuscript	318.50	0.00	1.04	0.25	3.03	420.20	0.61
+German, Baumgarten geistlicher Herzen (L) (M401-G1)	German manuscript	309.50	0.00	0.99	0.24	3.02	434.40	1.23
+German, Berliner Evangelistar (M402y-N1)	German manuscript	272	0.00	1.88	0.28	2.89	370.20	6.84
+German, Rede von den 15 Graden (P) (M404-G1)	German manuscript	259.50	0.00	1.03	0.25	2.90	429.30	1.58
+German, Hermann von Fritzlar: Heiligenleben (M407-G1)	German manuscript	270	0.00	1.21	0.26	2.99	424.90	1.75
+German, Jenaer Martyrologium (M408-G1)	German manuscript	296	0.00	1.80	0.24	3.13	435.20	1.05
+German, Augsburger Stadtbuch (M411-G1)	German manuscript	311	0.00	2.25	0.26	2.97	315.60	1.64
+German, Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	German manuscript	305	0.00	0.53	0.25	3.09	499.20	0.88
+German, Admonter Benediktinerregel (M508-N0)	German manuscript	324.50	0.00	0.98	0.21	3.14	459.50	0.44
+German, Deutschordensregeln und -statuten (M527-N0)	German manuscript	257	0.00	1.78	0.23	2.99	445	2.46
+German, St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	German manuscript	321	0.00	1.78	0.11	3.32	523.80	2.28
+German,  Das Buch von guter Speise (A) (M539-N0)	German manuscript	302	0.00	1.90	0.28	2.97	359.60	1.23
+German, Kölner Klosterpredigten (M547-N)	German manuscript	262.50	0.00	3.03	0.28	2.93	418.30	1.23
+Sworn Book, repeated prayers left out	made up by a person	32	0.00	0.98	0.13	3.34	926.50	0.22
+Liber Loagaeth, 1583	made up by a person	174	5.75	4.23	0.17	3.35	799.60	1.31

@@ -4,7 +4,8 @@
 
 WHAT is a number of groups, or a language (Latin, Italian, German) whose letters the groups must follow each other like. A language can have
 -back after it (its letters in reverse order, a language nobody writes), -some (only some words carry a letter; the others are filler, all from one
-group, and the next letter follows the last real one however much filler stands between; how often filler starts and goes on is learned) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
+group, and the next letter follows the last real one however much filler stands between; how often filler starts and goes on is learned), -some-told (the same, but books with a message start from the right answer: if the message shows
+then, and scores higher than what the search found by itself on the learning pages, a better search could find it) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
 coded books have a separate key for each way.
 
 If about one letter hides in each word, many words mean the same letter, and the letters follow each other the way they do in a language. A hidden
@@ -49,7 +50,7 @@ def learn(seqs, V, K, seed, pull=.5, known=None):
     return S, A, B, like
 
 
-def learn_some(seqs, V, K, seed, pull, known):
+def learn_some(seqs, V, K, seed, pull, known, right=None):
     """Like learn with known moves, for a message in only some of the words. States: K letters, then K times filler, one for each letter it waits on."""
     r = np.random.default_rng(seed)
     n, T = len(seqs), max(map(len, seqs))
@@ -58,6 +59,10 @@ def learn_some(seqs, V, K, seed, pull, known):
         X[i, :len(s)], M[i, :len(s)] = s, True
     count = np.bincount(X[M], minlength=V).astype(float)
     B = r.dirichlet(np.ones(K + 1) * .5, V).T * (count + .1)
+    if right is not None:  # the true letter behind each word, K for filler
+        B = np.zeros((V, K + 1))
+        np.add.at(B, (X[M], right), 1)
+        B = B.T + .01 * (count / count.sum())[None]
     B /= B.sum(1, keepdims=True)
     (S, A), q = known, np.array([.5, .5, .5])  # filler at the start of a line, after a letter, after filler
     wide = lambda B: np.vstack([B[:K], np.repeat(B[K:], K, 0)])
@@ -110,31 +115,30 @@ def told(groups, pieces):
 def one(job):
     name, P, what, mixed, key, lang = job
     pull = float((what.split(":") + [".5"])[1])
-    K, known = (len(lang[0]), lang) if lang else (int(what.split(":")[0]), None)
+    K, known = (len(lang[0]), lang[:2]) if lang else (int(what.split(":")[0]), None)
     some = "-some" in what
     r = random.Random(7)
     flat, at = [], 0
     for p, page in enumerate(P):
         for l in page:
-            l = list(l)
-            k = key[at:at + len(l)] if key else [None] * len(l)
+            l = list(zip(l, key[at:at + len(l)] if key else [None] * len(l)))
             at += len(l)
             if mixed == 1:
                 r.shuffle(l)
-            flat.append((p, l, k))
+            flat.append((p, [w for w, _ in l], [k for _, k in l]))
     if mixed == 2:
         same = collections.defaultdict(list)
         for i, (p, l, _) in enumerate(flat):
             for j, w in enumerate(l):
                 same[p, w[0], w[-1], 0 if j == 0 else 2 if j == len(l) - 1 else 1].append((i, j))
         for spots in same.values():
-            ws = [flat[i][1][j] for i, j in spots]
+            ws = [(flat[i][1][j], flat[i][2][j]) for i, j in spots]
             r.shuffle(ws)
-            for (i, j), w in zip(spots, ws):
-                flat[i][1][j] = w
+            for (i, j), (w, k) in zip(spots, ws):
+                flat[i][1][j], flat[i][2][j] = w, k
     order = list(range(len(P)))
     random.Random(11).shuffle(order)
-    gain, match = [], []
+    gain, match, ahead = [], [], []
     for fold in range(FOLDS):
         out = set(order[fold::FOLDS])
         seen = collections.Counter(w for p, l, _ in flat if p not in out for w in l)
@@ -142,7 +146,13 @@ def one(job):
         num = lambda keep: [[ids.get(w, 0) for w in l] for p, l, _ in flat if (p in out) == keep]
         train, test = num(False), num(True)
         V = len(ids) + 1
-        S, A, B, _ = max(((learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)), key=lambda t: t[3])
+        tries = [(learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)]
+        if "-told" in what and key:
+            right = np.array([lang[2].index(x) if x in lang[2] else K for p, l, k in flat if p not in out for x in k])
+            blind = max(t[3] for t in tries)
+            tries = [learn_some(train, V, K, 0, pull, known, right)]
+            ahead.append((tries[0][3] - blind) / len(right))
+        S, A, B, _ = max(tries, key=lambda t: t[3])
         c = np.bincount([w for l in train for w in l], minlength=V) + .5
         base = np.log2(c / c.sum())
         X, M = np.zeros((len(test), max(map(len, test))), int), np.zeros((len(test), max(map(len, test))), bool)
@@ -152,6 +162,8 @@ def one(job):
         gain.append((like - base[X[M]].sum()) / M.sum())
         if key and not mixed:
             match.append(told(np.minimum(np.c_[g[M][:, :K], g[M][:, K:].sum(1)].argmax(1), K).tolist() if some else g[M].argmax(1).tolist(), [x for p, l, k in flat if p in out for x in k]))
+    if ahead and not mixed:
+        print(f"{name}: on the learning pages the right answer scores {np.mean(ahead):+.4f} bits a word against the search", flush=True)
     return name, what, mixed, float(np.mean(gain)), float(np.std(gain)), float(np.mean(match)) if match else None
 
 
@@ -161,7 +173,7 @@ def letters(stream):
     x = np.array([names.index(c) for c in stream])
     A = np.full((len(names), len(names)), .5)
     np.add.at(A, (x[:-1], x[1:]), 1)
-    return A.sum(1) / A.sum(), A / A.sum(1, keepdims=True)
+    return A.sum(1) / A.sum(), A / A.sum(1, keepdims=True), names
 
 
 def book(path, dev, key=None):
