@@ -87,6 +87,10 @@
   <p>If the writer looked up every word in a list, the list had at least every different word on the pages. The guess at the whole list adds words the writer never needed, using how many turn up only once or twice. Every text is cut to the same length.</p>
   <div class="data" data-src="data/tests/list-size.tsv">Loading…</div>
   <p class="get"><a href="data/tests/list-size.tsv" download>Download this table</a> <a href="data/tests/code/list-size.py" download>The program that made it (list-size.py)</a></p>
+  <h2 id="part-codes">Codes that build words from parts</h2>
+  <p>Each made-up word hides two letters of a Latin, Italian or German Bible, one in its beginning and one in its end. The pieces come from real Voynich words. I set how often the writer picks the best fit so the touching letters and the letters inside words match the Voynich. The last three columns are the test, because I didn’t set anything for them. Each row for a code is the average of six books.</p>
+  <div class="data" data-src="data/tests/part-codes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/part-codes.tsv" download>Download this table</a> <a href="data/tests/code/part-codes.py" download>The program that made it (part-codes.py)</a></p>
   <h2 id="line-scramble">Mixing up the letters</h2>
   <p>I took real Bibles and mixed up the letters in several ways, keeping every word the same length. Then I measured how much each letter tells you about the next one. The last two columns only look at words with three letters or more. If a word’s letters are in alphabetical order, a letter can’t come back after a different one. I treated Voynich shapes like <i>ch</i> and <i>sh</i> as one letter each.</p>
   <div class="data" data-src="data/tests/line-scramble.tsv">Loading…</div>

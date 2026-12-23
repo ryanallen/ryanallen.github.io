@@ -1,0 +1,23 @@
+Way of writing copied	Text	Beginnings and endings for each letter	Link between the touching letters	How much a letter gives away the next one in the word (%)	Link between the far letters	Different words in 12,000	Used once (%)
+first way	the Voynich		0.082	32	0.006	3124	73
+first way	a start and an end for each two letters	2	0.079	33	0.005	540	14
+first way	a start and an end for each two letters	3	0.081	35	0.003	845	20
+first way	a start and an end for each two letters	5	0.084	32	0.001	1492	28
+first way	a start and an end for each two letters	10	0.079	32	-0.000	2569	40
+first way	a start and an end for each two letters	20	0.087	32	-0.000	4116	57
+first way	a start and an end for each two letters	40	0.086	32	0.002	5208	67
+second way	the Voynich		0.208	40	0.004	3524	72
+second way	a start and an end for each two letters	2	0.208	41	0.004	550	15
+second way	a start and an end for each two letters	3	0.208	40	0.003	863	20
+second way	a start and an end for each two letters	5	0.219	40	0.001	1327	29
+second way	a start and an end for each two letters	10	0.203	39	0.001	2142	42
+second way	a start and an end for each two letters	20	0.214	39	-0.001	3139	56
+second way	a start and an end for each two letters	40	0.193	40	0.001	3892	65
+	the Naibbe code, real Latin		0.007	39	0.001	3321	55
+	the Naibbe code, some spaces moved		0.005	38	0.002	3602	59
+first way	fake 1, says nothing		0.087	32	0.003	2776	68
+second way	fake 1, says nothing		0.184	40	0.000	3101	65
+first way	fake 2, says nothing		0.089	32	-0.000	2778	68
+second way	fake 2, says nothing		0.180	39	0.001	3256	66
+first way	fake 3, says nothing		0.095	33	0.004	2819	69
+second way	fake 3, says nothing		0.202	39	0.002	3219	66
