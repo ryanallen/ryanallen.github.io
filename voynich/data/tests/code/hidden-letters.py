@@ -2,10 +2,13 @@
 
     python voynich/tools/hidden-letters.py FOLDER TEXTS OUT.tsv WHAT ...     FOLDER as in texts_all.py; TEXTS: a folder of books from piece-codes.py
 
+A last argument --only=PATTERN keeps the books whose names match.
+
 WHAT is a number of groups, or a language (Latin, Italian, German) whose letters the groups must follow each other like. A language can have
 -back after it (its letters in reverse order, a language nobody writes), -some (only some words carry a letter; the others are filler, all from one
 group, and the next letter follows the last real one however much filler stands between; how often filler starts and goes on is learned), -some-told (the same, but books with a message start from the right answer: if the message shows
-then, and scores higher than what the search found by itself on the learning pages, a better search could find it) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
+then, and scores higher than what the search found by itself on the learning pages, a better search could find it), -some-hard (the same, but the hold on the common words
+starts at one word and tightens 3% a round, and the best of 8 starts is kept: slower, and it gets stuck far less) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
 coded books have a separate key for each way.
 
 If about one letter hides in each word, many words mean the same letter, and the letters follow each other the way they do in a language. A hidden
@@ -50,7 +53,7 @@ def learn(seqs, V, K, seed, pull=.5, known=None):
     return S, A, B, like
 
 
-def learn_some(seqs, V, K, seed, pull, known, right=None):
+def learn_some(seqs, V, K, seed, pull, known, right=None, hard=False):
     """Like learn with known moves, for a message in only some of the words. States: K letters, then K times filler, one for each letter it waits on."""
     r = np.random.default_rng(seed)
     n, T = len(seqs), max(map(len, seqs))
@@ -70,12 +73,12 @@ def learn_some(seqs, V, K, seed, pull, known, right=None):
     def moves():
         I = np.eye(K)
         return np.r_[(1 - q[0]) * S, q[0] * S], np.block([[(1 - q[1]) * A, q[1] * I], [(1 - q[2]) * A, q[2] * I]])
-    for _ in range(ROUNDS):
+    for i in range(160 if hard else ROUNDS):
         S2, A2 = moves()
         like, g, a, s = pass_(X, M, S2, A2, wide(B))
         B = np.zeros((V, K + 1))
         np.add.at(B, X[M], np.c_[g[M][:, :K], g[M][:, K:].sum(1)])
-        B = B.T + pull * (count / count.sum())[None]
+        B = B.T + (min(pull, 1.03 ** i) if hard else pull) * (count / count.sum())[None]
         B /= B.sum(1, keepdims=True)
         q = np.array([(s[K:].sum() + 1) / (s.sum() + 2), (a[:K, K:].sum() + 1) / (a[:K].sum() + 2), (a[K:, K:].sum() + 1) / (a[K:].sum() + 2)])
     return *moves(), wide(B), like
@@ -146,7 +149,7 @@ def one(job):
         num = lambda keep: [[ids.get(w, 0) for w in l] for p, l, _ in flat if (p in out) == keep]
         train, test = num(False), num(True)
         V = len(ids) + 1
-        tries = [(learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)]
+        tries = [learn_some(train, V, K, s, pull, known, hard=True) for s in range(8)] if "-hard" in what else [(learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)]
         if "-told" in what and key:
             right = np.array([lang[2].index(x) if x in lang[2] else K for p, l, k in flat if p not in out for x in k])
             blind = max(t[3] for t in tries)
@@ -193,7 +196,8 @@ def book(path, dev, key=None):
 
 def main():
     folder, texts, out = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
-    sizes = sys.argv[4:]
+    sizes = [a for a in sys.argv[4:] if a[:2] != "--"]
+    only = next((a[7:] for a in sys.argv if a.startswith("--only=")), "")
     T = importlib.import_module("texts_all")
     dev = {p for p in T.DEV if T.CUR[p] == "B"}
     langs = {}
@@ -207,6 +211,7 @@ def main():
     books = [("Voynich", T.pages([l for l in T.copy("ZL") if l["page"] in dev]), None), ("Voynich, second typed copy", T.pages([l for l in T.copy("IT") if l["page"] in dev]), None)]
     books += [(n, *book(texts / f"{n}.txt", dev, k)) for n, k in keys.items()]
     books += [("fake " + f.stem[-1], *book(f, dev)) for f in sorted((ROOT / "sources/controls/quimqu-skribe/repo/scribe/manuscript_out").glob("scribe_seed*.txt"))]
+    books = [b for b in books if re.search(only, b[0])]
     jobs = [(n, P, K, m, k, langs.get(K)) for n, P, k in books for K in sizes for m in (0, 1, 2)]
     with cf.ProcessPoolExecutor(10) as ex:
         R = list(ex.map(one, jobs))
