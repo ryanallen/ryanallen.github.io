@@ -170,6 +170,10 @@
   <p>C, S, T, K, P and F stand for <i>ch, sh, cth, ckh, cph</i> and <i>cfh</i>, which I count as one letter each. An empty box means the writer didn’t write enough to tell.</p>
   <div class="data" data-src="data/tests/joins-avoid-list.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-avoid-list.tsv" download>Download this table</a> <a href="data/tests/code/joins-avoid.py" download>The program that made it (joins-avoid.py)</a></p>
+  <h2 id="steady-swaps-short">Coin-toss letters in every text</h2>
+  <p>I counted how many pairs of letters score under 0.05, which is close to a coin toss. Long texts have more words to go on, so I used the same number from each one, 5,334. That’s how many words John Dee’s angel book has. For longer texts I took up to four pieces and averaged them.</p>
+  <div class="data" data-src="data/tests/steady-swaps-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/steady-swaps-short.tsv" download>Download this table</a> <a href="data/tests/code/steady-swaps.py" download>The program that made it (steady-swaps.py)</a></p>
   <h2 id="steady-swaps">Does the word decide the letter?</h2>
   <p>I took words that are the same except for one letter, like <i>bat</i> and <i>cat</i>. If the word decides which letter goes there, the score is about 1. If you could pick by tossing a coin, it’s 0. The coin doesn’t have to be fair. This table has every pair of letters that scored under 0.25.</p>
   <div class="data" data-src="data/tests/steady-swaps.tsv">Loading…</div>
@@ -185,6 +189,10 @@
   <h3>Every label</h3>
   <div class="data" data-src="data/tests/label-words-list.tsv">Loading…</div>
   <p class="get"><a href="data/tests/label-words-list.tsv" download>Download this table</a></p>
+  <h2 id="word-order">Does the order of the words matter?</h2>
+  <p>I measured how hard each word is to guess from what came before, in bits. Then I mixed up the words and measured again. If the order matters, mixing makes it a lot harder. Only compare texts with the same number of letters, because longer texts are easier to guess.</p>
+  <div class="data" data-src="data/tests/word-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/word-order.tsv" download>Download this table</a> <a href="data/tests/code/word-order.py" download>The program that made it (word-order.py)</a></p>
   <h2 id="reading-paths">Every way to read the page</h2>
   <p>How a Voynich word ends affects how the next one starts. So if the book were read in some other direction, that link would be stronger going that way. Higher means a stronger link, and about zero means none. I used the same number of word pairs for every direction.</p>
   <div class="data" data-src="data/tests/reading-paths.tsv">Loading…</div>

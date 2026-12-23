@@ -1,0 +1,316 @@
+Text	Kind	Letters used	How hard each word is to guess	Harder by this much with the whole book mixed up	With only each page mixed up
+three-ring wheels, random (G2)	other people’s fakes and codes	120000	13.39	-0.012	-0.016
+Lorem ipsum	other people’s fakes and codes	120000	7.86	0.004	-0.009
+cipher-naibbe-pliny	other people’s fakes and codes	120000	10.70	0.136	0.137
+the Naibbe cipher (C1)	other people’s fakes and codes	120000	10.70	0.136	0.137
+Latin in a code, version 2	real words in a code I made	120000	11.59	0.196	0.132
+Italian in a code, version 2	real words in a code I made	120000	11.59	0.196	0.130
+German in a code, version 3	real words in a code I made	120000	11.53	0.199	0.120
+quimqu's fake 4	fake	120000	11.05	0.245	0.167
+quimqu's fake 2	fake	120000	11.10	0.256	0.164
+German in a code, version 2	real words in a code I made	120000	11.44	0.261	0.186
+German in a code, version 1	real words in a code I made	120000	11.57	0.261	0.188
+quimqu's fake 3	fake	120000	11.03	0.273	0.188
+quimqu's fake 5	fake	120000	11.11	0.274	0.167
+quimqu's fake 1	fake	120000	10.98	0.275	0.173
+my fake 1	fake	120000	11.35	0.328	0.242
+my fake 4	fake	120000	11.18	0.360	0.246
+Voynich, second typed copy	Voynich	120000	10.53	0.385	0.286
+my fake 2	fake	120000	10.93	0.391	0.247
+my fake 3	fake	120000	11.03	0.441	0.267
+my fake 5	fake	120000	10.96	0.448	0.294
+Voynich	Voynich	120000	11.20	0.459	0.330
+German, Wiener Genesis (M088-N1)	German manuscript	120000	10.91	0.737	0.707
+German, Straßburger Alexander (M008-G1)	German manuscript	120000	10.45	0.901	0.884
+German, König Rother (H) (M206-N1)	German manuscript	120000	10.63	1.051	1.049
+German, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German manuscript	120000	10.70	1.065	1.056
+German, Rheinisches Marienlob (M335-G1)	German manuscript	120000	10.11	1.083	1.058
+German, Leben der heiligen Elisabeth (A) (M305-G1)	German manuscript	120000	10.51	1.143	1.148
+three-ring wheels, a vocabulary (G5)	other people’s fakes and codes	120000	10.51	1.170	1.153
+German, Kaiserchronik A (V) (M121y2-N)	German manuscript	120000	10.34	1.270	1.244
+french-menagier	old book	120000	9.87	1.399	1.361
+Bible, Dutch	real language	120000	9.29	1.618	1.572
+Bible, Ashaninka-NT	real language	120000	15.03	1.870	1.816
+Latin, letter substitution (F1)	other people’s fakes and codes	120000	12.39	1.889	1.853
+Bible, Latin	real language	120000	11.04	1.910	1.860
+Bible, Ojibwa-NT	real language	120000	12.06	1.956	1.878
+Bible, Croatian	real language	120000	10.55	1.963	1.927
+latin-macer	old book	120000	11.66	1.970	1.913
+Bible, Ewe-NT	real language	120000	8.11	1.978	1.956
+Bible, Ukranian-NT	real language	120000	10.74	2.010	1.972
+Bible, Estonian-PART	real language	120000	9.43	2.136	2.092
+Bible, Armenian-PART	real language	120000	10.21	2.170	2.129
+Bible, Albanian	real language	120000	8.71	2.199	2.170
+Bible, Latvian-NT	real language	120000	10.31	2.214	2.183
+Bible, Czech	real language	120000	10.65	2.221	2.169
+Bible, K'iche'-NT	real language	120000	8.11	2.241	2.184
+Bible, Hebrew	real language	120000	9.80	2.245	2.225
+Bible, Chamorro-PART	real language	120000	8.69	2.263	2.208
+Bible, Serbian	real language	120000	9.30	2.270	2.214
+Bible, Italian	real language	120000	9.55	2.272	2.221
+Bible, Nepali	real language	120000	11.57	2.293	2.213
+Bible, Gujarati-NT	real language	120000	9.86	2.293	2.205
+Bible, Lukpa-NT	real language	120000	7.09	2.296	2.260
+Bible, Marathi	real language	120000	10.91	2.303	2.241
+Bible, Quichua-NT	real language	120000	11.68	2.309	2.243
+Bible, Syriac-NT	real language	120000	9.83	2.313	2.279
+Bible, Lithuanian	real language	120000	11.88	2.314	2.270
+Bible, Afrikaans	real language	120000	7.31	2.329	2.294
+Bible, Hungarian	real language	120000	10.90	2.331	2.283
+Bible, Portuguese	real language	120000	8.89	2.354	2.326
+Bible, Icelandic	real language	120000	9.29	2.375	2.350
+Bible, Russian	real language	120000	10.69	2.387	2.365
+Bible, Galela-NT	real language	120000	7.82	2.400	2.376
+Bible, Potawatomi-PART	real language	120000	9.31	2.429	2.371
+Bible, Tagalog	real language	120000	7.79	2.441	2.417
+Bible, Shuar-NT	real language	120000	12.51	2.474	2.383
+Bible, Mam-NT	real language	120000	8.89	2.476	2.435
+Bible, German	real language	120000	8.45	2.479	2.423
+Bible, Bulgarian	real language	120000	9.12	2.480	2.447
+Bible, Romani-NT	real language	120000	8.05	2.503	2.469
+Bible, Cherokee-NT	real language	120000	11.27	2.507	2.437
+Bible, Nahuatl-NT	real language	120000	10.25	2.507	2.464
+Bible, Amuzgo-NT	real language	120000	9.56	2.517	2.477
+Bible, English-WEB	real language	120000	7.75	2.531	2.496
+Bible, Basque-NT	real language	120000	11.37	2.569	2.516
+Bible, Spanish	real language	120000	8.55	2.581	2.543
+Bible, Amharic	real language	120000	11.88	2.602	2.574
+Bible, Slovak	real language	120000	9.93	2.623	2.559
+Bible, Polish	real language	120000	10.30	2.626	2.603
+Bible, Tuareg-PART	real language	120000	8.78	2.647	2.574
+Bible, Cebuano	real language	120000	7.71	2.662	2.622
+Bible, Finnish	real language	120000	11.08	2.673	2.640
+Bible, Norwegian	real language	120000	7.31	2.691	2.652
+Bible, Swedish	real language	120000	8.26	2.704	2.645
+Bible, English	real language	120000	7.36	2.710	2.668
+Bible, Manx-PART	real language	120000	7.33	2.723	2.694
+Bible, Esperanto	real language	120000	7.97	2.768	2.739
+Bible, Danish	real language	120000	7.49	2.788	2.758
+Bible, Coptic-NT	real language	120000	10.80	2.792	2.757
+Bible, Indonesian	real language	120000	8.92	2.794	2.744
+Bible, Greek	real language	120000	9.15	2.800	2.743
+Bible, Uma-NT	real language	120000	6.97	2.814	2.780
+Bible, Cakchiquel-NT	real language	120000	6.91	2.848	2.831
+Bible, Romanian	real language	120000	8.11	2.872	2.837
+Bible, Kabyle-NT	real language	120000	8.41	2.887	2.854
+Bible, Swahili-NT	real language	120000	10.21	2.893	2.841
+Bible, Telugu	real language	120000	14.65	2.903	2.816
+Bible, Arabic	real language	120000	10.22	2.904	2.878
+Bible, Wolof-NT	real language	120000	7.51	2.910	2.895
+Bible, French	real language	120000	7.95	2.942	2.913
+Bible, K'iche'-NT-SIL	real language	120000	6.83	2.957	2.926
+Bible, Cabecar-NT	real language	120000	7.45	3.015	2.973
+Bible, Jakalteko-NT	real language	120000	8.13	3.026	2.989
+Bible, Camsa-NT	real language	120000	11.45	3.035	2.999
+Bible, Burmese	real language	120000	22.08	3.094	2.984
+Bible, Paite	real language	120000	6.56	3.120	3.094
+Bible, Xhosa	real language	120000	12.95	3.147	3.124
+Bible, Thai-tok	real language	120000	7.27	3.185	3.141
+Bible, Chinantec-NT	real language	120000	7.35	3.220	3.184
+greek-nt	old book	120000	9.02	3.246	3.176
+Bible, Slovene	real language	120000	8.58	3.246	3.218
+Bible, Achuar-NT	real language	120000	10.81	3.295	3.250
+Bible, Shona	real language	120000	12.16	3.346	3.242
+arabic-quran	old book	120000	9.24	3.469	3.434
+Bible, Wolaytta-NT	real language	120000	10.47	3.500	3.445
+Bible, Tachelhit-NT	real language	120000	7.06	3.532	3.500
+hebrew-tanakh	old book	120000	15.33	3.547	3.316
+Bible, Malayalam	real language	120000	13.15	3.551	3.491
+Bible, Turkish	real language	120000	11.73	3.600	3.530
+Bible, Zulu-NT	real language	120000	13.04	3.638	3.583
+Bible, Malagasy	real language	120000	6.64	3.734	3.697
+Bible, Barasana-NT	real language	120000	8.28	3.799	3.769
+Bible, Aguaruna-NT	real language	120000	11.51	3.994	3.949
+Bible, Uspanteco-NT	real language	120000	7.07	4.044	4.001
+Bible, Somali	real language	120000	8.54	4.102	4.042
+Bible, Q'eqchi'	real language	120000	5.26	4.210	4.180
+Bible, Kannada	real language	120000	11.08	4.957	4.877
+Rugg's grille (G1)	other people’s fakes and codes	120000	1.38	10.755	10.746
+three-ring wheels, random (G2)	other people’s fakes and codes	40000	13.54	-0.019	-0.018
+Lorem ipsum	other people’s fakes and codes	40000	8.27	-0.015	-0.015
+cipher-naibbe-pliny	other people’s fakes and codes	40000	10.91	0.081	0.075
+the Naibbe cipher (C1)	other people’s fakes and codes	40000	10.91	0.081	0.075
+Italian in a code, version 2	real words in a code I made	40000	11.65	0.091	0.057
+Latin in a code, version 2	real words in a code I made	40000	11.70	0.116	0.075
+German in a code, version 2	real words in a code I made	40000	11.62	0.121	0.095
+German in a code, version 3	real words in a code I made	40000	11.59	0.133	0.066
+German in a code, version 1	real words in a code I made	40000	11.77	0.152	0.119
+quimqu's fake 1	fake	40000	11.26	0.171	0.110
+quimqu's fake 5	fake	40000	11.17	0.190	0.133
+quimqu's fake 2	fake	40000	11.09	0.200	0.128
+quimqu's fake 4	fake	40000	11.07	0.202	0.105
+quimqu's fake 3	fake	40000	11.18	0.222	0.146
+my fake 5	fake	40000	11.18	0.232	0.166
+my fake 3	fake	40000	11.57	0.259	0.185
+Voynich, second typed copy, first way	Voynich	40000	10.51	0.262	0.197
+Voynich, first way	Voynich	40000	11.25	0.263	0.178
+my fake 1	fake	40000	11.72	0.267	0.202
+my fake 2	fake	40000	11.10	0.272	0.192
+Voynich, second typed copy	Voynich	40000	10.46	0.278	0.183
+my fake 4	fake	40000	11.40	0.286	0.233
+self-citation (Timm and Schinner) (C2)	other people’s fakes and codes	40000	9.64	0.298	0.136
+latin-naibbe-plain	old book	40000	15.55	0.369	0.286
+Voynich	Voynich	40000	10.96	0.415	0.399
+Voynich, second typed copy, second way	Voynich	40000	9.65	0.421	0.395
+Voynich, second way	Voynich	40000	10.84	0.497	0.434
+German, Der Wilde Mann: Dichtungen (M243-N1)	German manuscript	40000	11.26	0.545	0.535
+German, Wolfram von Eschenbach: Parzival (D) (M325-G1)	German manuscript	40000	11.03	0.563	0.539
+German, Gottfried von Straßburg: Tristan (M342-G1)	German manuscript	40000	10.75	0.570	0.523
+German, Wiener Genesis (M088-N1)	German manuscript	40000	11.31	0.609	0.564
+German, Hartmann von Aue: Iwein (B) (M312-G1)	German manuscript	40000	10.32	0.617	0.632
+German, Hugo von Langenstein: Martina (M317-G1)	German manuscript	40000	11.28	0.621	0.601
+German, Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	German manuscript	40000	11.01	0.640	0.636
+German, Marien Himmelfahrt (M310-G1)	German manuscript	40000	10.53	0.674	0.650
+German, Vorauer Joseph (Bücher Mosis 2) (M116-N1)	German manuscript	40000	10.46	0.702	0.693
+German, Straßburger Alexander (M008-G1)	German manuscript	40000	10.80	0.713	0.688
+German, Landgraf Ludwigs Kreuzfahrt (M315-G1)	German manuscript	40000	10.59	0.740	0.734
+German, König Rother (H) (M206-N1)	German manuscript	40000	10.89	0.760	0.737
+German, Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	German manuscript	40000	11.21	0.770	0.767
+three-ring wheels, a vocabulary (G5)	other people’s fakes and codes	40000	10.97	0.820	0.821
+German, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German manuscript	40000	10.84	0.831	0.835
+German, Rede von den 15 Graden (P) (M404-G1)	German manuscript	40000	10.20	0.840	0.792
+German, Leben der heiligen Elisabeth (A) (M305-G1)	German manuscript	40000	11.11	0.844	0.835
+German, Johannes Tauler: Predigten (W2) (M340-G1)	German manuscript	40000	10.86	0.882	0.837
+German, Die Jüngere Judith (M119-N1)	German manuscript	40000	10.08	0.893	0.891
+German, Trierer Interlinearversion zum Psalter (M188-G1)	German manuscript	40000	10.58	0.961	0.941
+German, Baumgarten geistlicher Herzen (L) (M401-G1)	German manuscript	40000	10.50	0.976	0.914
+German, Mitteldeutsche Predigten (K) (M330-G1)	German manuscript	40000	10.48	1.036	0.989
+Bible, Croatian	real language	40000	11.33	1.093	1.051
+German, Admonter Benediktinerregel (M508-N0)	German manuscript	40000	10.89	1.094	1.063
+German, Rheinisches Marienlob (M335-G1)	German manuscript	40000	10.23	1.116	1.045
+German, Der arme Hartmann: Rede vom Glauben (M103-G1)	German manuscript	40000	10.64	1.160	1.128
+German, Wiener Notker (M242-G1)	German manuscript	40000	12.34	1.164	1.110
+German, Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	German manuscript	40000	9.88	1.189	1.165
+German, Hermann von Fritzlar: Heiligenleben (M407-G1)	German manuscript	40000	9.98	1.195	1.153
+German, Leysersche Predigten (M/G T 15) (M168-N1)	German manuscript	40000	10.39	1.246	1.223
+German, Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	German manuscript	40000	9.51	1.247	1.202
+German, Kaiserchronik A (V) (M121y2-N)	German manuscript	40000	10.29	1.248	1.263
+German, Wien-Münchner Evangelienübersetzung (M067-G1)	German manuscript	40000	10.07	1.279	1.206
+Bible, Dutch	real language	40000	9.57	1.335	1.300
+German, Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	German manuscript	40000	9.58	1.359	1.333
+Latin, letter substitution (F1)	other people’s fakes and codes	40000	13.24	1.373	1.368
+German, St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	German manuscript	40000	10.46	1.412	1.412
+German, Nikolaus von Straßburg: Predigten (C) (M322-G1)	German manuscript	40000	9.48	1.413	1.392
+latin-macer	old book	40000	12.41	1.421	1.368
+Bible, Latin	real language	40000	11.56	1.462	1.427
+french-menagier	old book	40000	10.22	1.466	1.400
+Bible, Icelandic	real language	40000	10.45	1.468	1.414
+German, Windberger Psalter (M195-G1)	German manuscript	40000	10.49	1.475	1.442
+Bible, Syriac-NT	real language	40000	10.61	1.487	1.449
+German, Mühlhäuser Rechtsbuch (N) (M320-G1)	German manuscript	40000	8.90	1.493	1.457
+German, Bartholomäus (M1) (M302-G1)	German manuscript	40000	9.64	1.532	1.481
+Bible, Lithuanian	real language	40000	12.62	1.543	1.528
+Bible, Serbian	real language	40000	9.94	1.550	1.523
+Bible, Amharic	real language	40000	13.15	1.550	1.494
+Bible, Hebrew	real language	40000	10.45	1.554	1.542
+Bible, Estonian-PART	real language	40000	10.06	1.554	1.513
+German, Deutschordensregeln und -statuten (M527-N0)	German manuscript	40000	10.04	1.555	1.531
+Bible, Portuguese	real language	40000	9.69	1.578	1.550
+Bible, Czech	real language	40000	11.25	1.584	1.550
+Bible, Italian	real language	40000	10.32	1.599	1.573
+Bible, Maori	real language	40000	6.20	1.619	1.630
+Bible, Arabic	real language	40000	11.47	1.630	1.593
+Bible, Ashaninka-NT	real language	40000	16.03	1.632	1.516
+Bible, Bulgarian	real language	40000	9.85	1.641	1.597
+Bible, Russian	real language	40000	11.35	1.680	1.667
+Bible, Ukranian-NT	real language	40000	10.86	1.716	1.680
+Bible, Polish	real language	40000	11.17	1.716	1.680
+Bible, Ewe-NT	real language	40000	8.27	1.719	1.703
+Bible, Ojibwa-NT	real language	40000	11.96	1.737	1.718
+Bible, Cherokee-NT	real language	40000	12.08	1.748	1.686
+Bible, Finnish	real language	40000	11.86	1.779	1.701
+German, Jenaer Martyrologium (M408-G1)	German manuscript	40000	9.69	1.797	1.778
+Bible, Armenian-PART	real language	40000	10.63	1.797	1.793
+Bible, Afrikaans	real language	40000	7.79	1.805	1.797
+Bible, Albanian	real language	40000	9.18	1.813	1.787
+Bible, Marathi	real language	40000	11.32	1.814	1.795
+Bible, German	real language	40000	9.02	1.817	1.808
+Bible, Latvian-NT	real language	40000	10.59	1.820	1.763
+Bible, Spanish	real language	40000	9.34	1.835	1.810
+Bible, Zarma	real language	40000	6.93	1.838	1.839
+Bible, Lukpa-NT	real language	40000	7.55	1.842	1.836
+Bible, Chinese-tok	real language	40000	7.48	1.863	1.813
+Bible, Korean	real language	40000	11.09	1.869	1.831
+Bible, Swedish	real language	40000	9.03	1.907	1.918
+Bible, Creole	real language	40000	6.81	1.910	1.885
+Bible, Wolof-NT	real language	40000	8.38	1.928	1.929
+Bible, Basque-NT	real language	40000	11.92	1.944	1.902
+Bible, French	real language	40000	8.96	1.949	1.916
+Bible, Norwegian	real language	40000	7.94	1.951	1.941
+Bible, Dinka-NT	real language	40000	7.44	1.953	1.933
+Bible, Slovak	real language	40000	10.47	1.957	1.961
+Bible, Aukan-NT	real language	40000	5.98	1.979	1.939
+Bible, Nepali	real language	40000	11.68	2.010	1.956
+Bible, Gaelic-PART	real language	40000	8.26	2.025	1.987
+Bible, Romanian	real language	40000	8.91	2.028	2.005
+Bible, Hungarian	real language	40000	11.23	2.040	1.980
+Bible, Esperanto	real language	40000	8.72	2.052	2.022
+Bible, English	real language	40000	8.01	2.055	2.035
+Bible, Potawatomi-PART	real language	40000	9.74	2.073	1.946
+Bible, Quichua-NT	real language	40000	12.00	2.074	2.028
+Bible, Mam-NT	real language	40000	9.22	2.103	2.072
+Bible, Danish	real language	40000	8.02	2.108	2.092
+Bible, Gujarati-NT	real language	40000	9.69	2.117	2.074
+German, Hoffmannsche Predigtsammlung (M165-G1)	German manuscript	40000	10.16	2.118	2.043
+Bible, K'iche'-NT	real language	40000	8.16	2.135	2.138
+Bible, Greek	real language	40000	9.77	2.136	2.133
+German,  Das Buch von guter Speise (A) (M539-N0)	German manuscript	40000	7.99	2.147	2.123
+Bible, Telugu	real language	40000	15.66	2.184	2.110
+Bible, English-WEB	real language	40000	8.18	2.187	2.146
+Bible, Chamorro-PART	real language	40000	8.72	2.195	2.175
+Bible, Tagalog	real language	40000	8.08	2.199	2.201
+Bible, Amuzgo-NT	real language	40000	10.08	2.201	2.161
+Bible, Galela-NT	real language	40000	8.12	2.202	2.169
+Bible, Shuar-NT	real language	40000	12.94	2.205	2.171
+Bible, Cabecar-NT	real language	40000	8.28	2.248	2.237
+Bible, Uma-NT	real language	40000	7.44	2.265	2.250
+Bible, Coptic-NT	real language	40000	11.12	2.290	2.237
+Bible, Turkish	real language	40000	13.15	2.293	2.287
+Bible, Manx-PART	real language	40000	7.72	2.300	2.298
+Bible, Nahuatl-NT	real language	40000	10.52	2.305	2.273
+Bible, Tachelhit-NT	real language	40000	8.26	2.310	2.266
+Bible, Xhosa	real language	40000	13.98	2.314	2.268
+Bible, Hindi	real language	40000	7.77	2.322	2.310
+Bible, Cebuano	real language	40000	8.07	2.349	2.336
+Bible, Romani-NT	real language	40000	8.16	2.363	2.338
+Bible, Vietnamese-tok	real language	40000	7.17	2.384	2.366
+German, Augsburger Stadtbuch (M411-G1)	German manuscript	40000	8.22	2.391	2.264
+Bible, Zulu-NT	real language	40000	14.37	2.393	2.350
+Bible, Japanese-tok	real language	40000	4.68	2.396	2.396
+Bible, Burmese	real language	40000	21.98	2.397	2.338
+Bible, Vietnamese	real language	40000	7.17	2.403	2.371
+german-guter-spise	old book	40000	7.75	2.446	2.426
+Bible, Akawaio-NT	real language	40000	6.25	2.473	2.481
+Bible, Swahili-NT	real language	40000	10.61	2.523	2.477
+Bible, Camsa-NT	real language	40000	12.17	2.545	2.504
+Bible, Cakchiquel-NT	real language	40000	7.20	2.578	2.556
+Bible, Indonesian	real language	40000	9.12	2.584	2.569
+Bible, Kabyle-NT	real language	40000	8.81	2.588	2.595
+German, Schwarzwälder Predigten (Gr) (M332-G1)	German manuscript	40000	8.25	2.598	2.542
+Bible, Shona	real language	40000	13.09	2.599	2.499
+Bible, Aguaruna-NT	real language	40000	13.13	2.638	2.613
+Bible, K'iche'-NT-SIL	real language	40000	7.16	2.668	2.633
+Bible, Jakalteko-NT	real language	40000	8.38	2.724	2.686
+Bible, Wolaytta-NT	real language	40000	11.09	2.884	2.840
+Bible, Achuar-NT	real language	40000	11.18	2.915	2.875
+Bible, Thai-tok	real language	40000	7.55	2.931	2.923
+Bible, Chinantec-NT	real language	40000	7.63	3.028	2.977
+greek-nt	old book	40000	9.52	3.042	2.877
+Bible, Malayalam	real language	40000	13.69	3.090	3.019
+arabic-quran	old book	40000	9.43	3.228	3.208
+Bible, Barasana-NT	real language	40000	9.17	3.242	3.231
+Bible, Farsi	real language	40000	7.37	3.261	3.245
+Bible, Paite	real language	40000	6.34	3.300	3.289
+Bible, Slovene	real language	40000	8.23	3.524	3.526
+Bible, Tuareg-PART	real language	40000	7.69	3.582	3.427
+Bible, Uspanteco-NT	real language	40000	7.55	3.626	3.581
+Bible, Malagasy	real language	40000	6.63	3.663	3.622
+Bible, Somali	real language	40000	8.59	4.095	4.072
+italian-ricette	old book	40000	5.08	4.421	4.401
+Bible, Q'eqchi'	real language	40000	4.91	4.433	4.421
+latin-alchemical-herbal	old book	40000	6.91	4.506	4.391
+German, Kölner Klosterpredigten (M547-N)	German manuscript	40000	6.76	4.547	4.510
+hebrew-tanakh	old book	40000	13.69	4.739	4.390
+Bible, Kannada	real language	40000	10.37	5.666	5.639
+Rugg's grille (G1)	other people’s fakes and codes	40000	2.96	9.307	9.326
+czech-dalimil	old book	40000	5.16	9.315	9.269
