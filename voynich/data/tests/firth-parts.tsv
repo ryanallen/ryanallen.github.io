@@ -1,0 +1,18 @@
+Text	Words	Share of words that fit the list	Spaces with a fitting word on both sides	Link inside a word	Link across a space
+Voynich, first way	8446	0.443	1690	0.545	0.120
+Voynich, second way	16686	0.326	1799	0.499	0.154
+Voynich, second typed copy, first way	8923	0.469	1985	0.523	0.127
+Voynich, second typed copy, second way	17674	0.344	2125	0.500	0.172
+fake 1, first way	8320	0.446	1586	0.550	0.081
+fake 1, second way	16550	0.331	1781	0.442	0.112
+fake 2, first way	8320	0.449	1579	0.533	0.056
+fake 2, second way	16550	0.322	1663	0.474	0.141
+fake 3, first way	8320	0.440	1543	0.546	0.061
+fake 3, second way	16550	0.349	1878	0.441	0.160
+fake 4, first way	8320	0.456	1647	0.564	0.083
+fake 4, second way	16550	0.344	1897	0.472	0.112
+fake 5, first way	8320	0.446	1559	0.566	0.067
+fake 5, second way	16550	0.326	1658	0.492	0.108
+Bible, German, two letters to a word	7999		7999	0.761	0.745
+Bible, Italian, two letters to a word	7999		7999	0.611	0.603
+Bible, Latin, two letters to a word	7999		7999	0.506	0.482

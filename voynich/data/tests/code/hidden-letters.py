@@ -8,7 +8,8 @@ WHAT is a number of groups, or a language (Latin, Italian, German) whose letters
 -back after it (its letters in reverse order, a language nobody writes), -some (only some words carry a letter; the others are filler, all from one
 group, and the next letter follows the last real one however much filler stands between; how often filler starts and goes on is learned), -some-told (the same, but books with a message start from the right answer: if the message shows
 then, and scores higher than what the search found by itself on the learning pages, a better search could find it), -some-hard (the same, but the hold on the common words
-starts at one word and tightens 3% a round, and the best of 8 starts is kept: slower, and it gets stuck far less) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
+starts at one word and tightens 3% a round, and the best of 8 starts is kept: slower, and it gets stuck far less), -some-many (the hard search from MANY starts at once on the graphics card,
+then MIX rounds that take the best answers, give a third of their words new random groups and search again) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
 coded books have a separate key for each way.
 
 If about one letter hides in each word, many words mean the same letter, and the letters follow each other the way they do in a language. A hidden
@@ -28,6 +29,7 @@ import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FOLDS, STARTS, ROUNDS = 5, 3, 60
+MANY, MIX = 384, 6
 
 
 def learn(seqs, V, K, seed, pull=.5, known=None):
@@ -82,6 +84,83 @@ def learn_some(seqs, V, K, seed, pull, known, right=None, hard=False):
         B /= B.sum(1, keepdims=True)
         q = np.array([(s[K:].sum() + 1) / (s.sum() + 2), (a[:K, K:].sum() + 1) / (a[:K].sum() + 2), (a[K:, K:].sum() + 1) / (a[K:].sum() + 2)])
     return *moves(), wide(B), like
+
+
+def learn_many(seqs, V, K, pull, known, starts=MANY, mix=MIX, seed=0, tell=None):
+    """learn_some with hard, from many starts at once on the graphics card. Returns the best by the learning pages."""
+    import torch
+    dev, F = "cuda", torch.float32
+    n, T = len(seqs), max(map(len, seqs))
+    X, M = torch.zeros((n, T), dtype=torch.long, device=dev), torch.zeros((n, T), dtype=torch.bool, device=dev)
+    for i, s in enumerate(seqs):
+        X[i, :len(s)], M[i, :len(s)] = torch.tensor(s, device=dev), True
+    count = torch.bincount(X[M], minlength=V).to(F)
+    common, G = count / count.sum(), torch.Generator(dev).manual_seed(seed)
+    S0, A0 = (torch.tensor(k, dtype=F, device=dev) for k in known)
+    I, at = torch.eye(K, device=dev), X[M]
+
+    def fresh(R):
+        z = torch._standard_gamma(torch.full((R, V, K + 1), .5, device=dev), generator=G) + 1e-9
+        B = (z / z.sum(2, keepdim=True)).transpose(1, 2) * (count + .1)
+        return B / B.sum(2, keepdim=True)
+
+    def moves(q):
+        R = len(q)
+        s = torch.cat([(1 - q[:, :1]) * S0, q[:, :1] * S0], 1)
+        a = torch.cat([torch.cat([(1 - q[:, 1, None, None]) * A0, q[:, 1, None, None] * I.expand(R, K, K)], 2),
+                       torch.cat([(1 - q[:, 2, None, None]) * A0, q[:, 2, None, None] * I.expand(R, K, K)], 2)], 1)
+        return s, a
+
+    def run(B, q, rounds, slow):
+        R = len(B)
+        for i in range(rounds):
+            s, A = moves(q)
+            W = torch.cat([B[:, :K], B[:, K:].expand(R, K, V)], 1)
+            E = W.transpose(1, 2)[:, X]  # start, line, place, state
+            f, c = [], []
+            for j in range(T):
+                x = (s[:, None] if j == 0 else f[-1] @ A) * E[:, :, j]
+                k = torch.where(M[None, :, j], x.sum(2), 1.).clamp_min(1e-30)
+                f.append(torch.where(M[None, :, j, None], x / k[..., None], 0.)); c.append(k)
+            b, a, g = torch.ones_like(f[0]), torch.zeros_like(A), [None] * T
+            g[T - 1] = f[T - 1]
+            for j in range(T - 2, -1, -1):
+                on = M[None, :, j + 1, None]
+                z = torch.where(on, E[:, :, j + 1] * b / c[j + 1][..., None], 0.)
+                a = a + (f[j].transpose(1, 2) @ z) * A
+                b = torch.where(on, z @ A.transpose(1, 2), 1.)
+                g[j] = f[j] * b
+            like = torch.stack(c, 2).log2().double().sum((1, 2))
+            g = torch.stack(g, 2)
+            g = g / g.sum(3, keepdim=True).clamp_min(1e-30)
+            first = g[:, :, 0].sum(1)
+            h = g[:, M]
+            h = torch.cat([h[..., :K], h[..., K:].sum(2, keepdim=True)], 2)
+            B = torch.zeros((R, V, K + 1), device=dev).index_add_(1, at, h).transpose(1, 2)
+            B = B + (min(pull, 1.03 ** i) if slow else pull) * common
+            B = B / B.sum(2, keepdim=True)
+            q = torch.stack([(first[:, K:].sum(1) + 1) / (first.sum(1) + 2), (a[:, :K, K:].sum((1, 2)) + 1) / (a[:, :K].sum((1, 2)) + 2), (a[:, K:, K:].sum((1, 2)) + 1) / (a[:, K:].sum((1, 2)) + 2)], 1)
+        return B, q, like
+
+    def all_of(B, rounds, slow):
+        got = [run(x, torch.full((len(x), 3), .5, device=dev), rounds, slow) for x in B.split(48)]
+        return [torch.cat(v) for v in zip(*got)]
+    B, q, like = all_of(fresh(starts), 160, True)
+    for m in range(mix + 1):
+        o = like.argsort(descending=True)[:16]
+        B, q, like = B[o], q[o], like[o]
+        if tell:
+            tell(m, B, q, like)
+        if m == mix:
+            break
+        N = B.repeat(6, 1, 1)
+        new = torch.rand((len(N), 1, V), device=dev, generator=G) < 1 / 3
+        N = torch.where(new, fresh(len(N)), N)
+        N, q2, l2 = all_of(N / N.sum(2, keepdim=True), 100, False)
+        B, q, like = torch.cat([B, N]), torch.cat([q, q2]), torch.cat([like, l2])
+    s, A = moves(q[:1])
+    W = torch.cat([B[0, :K], B[0, K:].expand(K, V)]).double()
+    return *(np.array(x.double().tolist()) for x in (s[0], A[0], W)), float(like[0])
 
 
 def pass_(X, M, S, A, B):
@@ -149,7 +228,7 @@ def one(job):
         num = lambda keep: [[ids.get(w, 0) for w in l] for p, l, _ in flat if (p in out) == keep]
         train, test = num(False), num(True)
         V = len(ids) + 1
-        tries = [learn_some(train, V, K, s, pull, known, hard=True) for s in range(8)] if "-hard" in what else [(learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)]
+        tries = [learn_many(train, V, K, pull, known)] if "-many" in what else [learn_some(train, V, K, s, pull, known, hard=True) for s in range(8)] if "-hard" in what else [(learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)]
         if "-told" in what and key:
             right = np.array([lang[2].index(x) if x in lang[2] else K for p, l, k in flat if p not in out for x in k])
             blind = max(t[3] for t in tries)
@@ -213,7 +292,7 @@ def main():
     books += [("fake " + f.stem[-1], *book(f, dev)) for f in sorted((ROOT / "sources/controls/quimqu-skribe/repo/scribe/manuscript_out").glob("scribe_seed*.txt"))]
     books = [b for b in books if re.search(only, b[0])]
     jobs = [(n, P, K, m, k, langs.get(K)) for n, P, k in books for K in sizes for m in (0, 1, 2)]
-    with cf.ProcessPoolExecutor(10) as ex:
+    with cf.ProcessPoolExecutor(2 if any("-many" in k for k in sizes) else 10) as ex:
         R = list(ex.map(one, jobs))
     got = {(n, K, m): (g, s, t) for n, K, m, g, s, t in R}
     rows = [dict(text=n, groups=K, gain=f"{got[n, K, 0][0]:.4f}", spread=f"{got[n, K, 0][1]:.4f}", mixed=f"{got[n, K, 1][0]:.4f}", order=f"{got[n, K, 0][0] - got[n, K, 1][0]:.4f}", same_ends=f"{got[n, K, 2][0]:.4f}", beyond_spelling=f"{got[n, K, 0][0] - got[n, K, 2][0]:.4f}",
