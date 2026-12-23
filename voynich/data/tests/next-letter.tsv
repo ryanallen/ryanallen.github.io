@@ -1,0 +1,19 @@
+Text	Words at a time	Next letter guessed right (%)	Share of words that are different	Letters in a word	Look-alikes side by side (%)	The same by luck (%)
+Made-up holy names, both books	1500	28.81	0.96	7.50	0.66	0.05
+Voynich	1500	48.11	0.55	5.29	3.90	1.98
+Voynich, first way	1500	48.48	0.54	5.18	4.58	2.22
+Voynich, second way	1500	52.95	0.47	5.38	4.44	2.72
+latin-alchemical-herbal	1500	26.75	0.34	5.03	0.14	1.19
+latin-macer	1500	23.79	0.54	5.07	0.70	0.21
+latin-trotula	1500	23.76	0.55	5.73	0.07	0.20
+latin-naibbe-plain	1500	24.27	0.65	5.85	0.00	0.15
+italian-ricette	1500	34.37	0.26	4.10	0.00	1.26
+italian-erbario	1500	29.16	0.44	4.24	1.18	0.47
+german-guter-spise	1500	31.66	0.33	4.35	0.63	0.75
+french-menagier	1500	30.86	0.37	4.31	0.10	0.54
+czech-dalimil	1500	26.22	0.52	4.77	0.02	0.27
+hebrew-tanakh	1500	26.98	0.58	8.46	0.10	0.33
+greek-nt	1500	31.47	0.42	4.94	0.28	0.75
+arabic-quran	1500	29.42	0.56	4.30	0.27	0.67
+self-citation (Timm and Schinner) (C2)	1500	51.43	0.37	4.70	6.11	3.94
+Made up by hand, all volunteers	1500	21.85	0.74	4.96	1.03	0.12

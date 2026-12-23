@@ -45,6 +45,14 @@
   <p>These are the old spells I compared with the last page of the Voynich, and who found each one. The words are how I read them. An empty date means I don’t have a good one.</p>
   <div class="data" data-src="data/tests/spells.tsv">Loading…</div>
   <p class="get"><a href="data/tests/spells.tsv" download>Download this table</a></p>
+  <h2 id="books-searched">Every old book I searched</h2>
+  <p>I looked in these for the prison line and for <i>marix</i> and <i>morix</i>. I still haven’t found <i>marix</i> or <i>morix</i> anywhere. When it says “small,” I looked at the pages shrunk down, so I could have missed something. If there’s no date, I don’t have one written down.</p>
+  <div class="data" data-src="data/tests/books-searched.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/books-searched.tsv" download>Download this table</a></p>
+  <h2 id="next-letter">Guessing the next letter</h2>
+  <p>I look at one letter and always guess the one that usually comes after it. This is how often I’d be right. The made-up names come from two old books of prayers and spells.</p>
+  <div class="data" data-src="data/tests/next-letter.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/next-letter.tsv" download>Download this table</a> <a href="data/tests/code/magic-words.py" download>The program that made it (magic-words.py)</a></p>
   <h2 id="lines">Every way to pair the line counts</h2>
   <p>Each sheet of the Voynich is folded in half. I counted the lines of writing on both halves of 22 sheets. Then I kept the first halves where they are and moved the second halves around, inside the same bundle of sheets, until I’d tried every way there is.</p>
   <p>Number 1 is the real book. In each pair, the first number is a page. The number in parentheses is how many lines it has, front and back together. Halves that got moved are in red.</p>
@@ -162,6 +170,14 @@
   <p>C, S, T, K, P and F stand for <i>ch, sh, cth, ckh, cph</i> and <i>cfh</i>, which I count as one letter each. An empty box means the writer didn’t write enough to tell.</p>
   <div class="data" data-src="data/tests/joins-avoid-list.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-avoid-list.tsv" download>Download this table</a> <a href="data/tests/code/joins-avoid.py" download>The program that made it (joins-avoid.py)</a></p>
+  <h2 id="reading-paths">Every way to read the page</h2>
+  <p>How a Voynich word ends affects how the next one starts. So if the book were read in some other direction, that link would be stronger going that way. Higher means a stronger link, and about zero means none. I used the same number of word pairs for every direction.</p>
+  <div class="data" data-src="data/tests/reading-paths.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/reading-paths.tsv" download>Download this table</a> <a href="data/tests/code/word-order.py" download>The program that made it (word-order.py)</a></p>
+  <h2 id="long-lines">The page with lines twice as long</h2>
+  <p>These are all the lines on page 101 that aren’t labels. Look at which words end in <i>m</i>.</p>
+  <div class="data" data-src="data/tests/long-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/long-lines.tsv" download>Download this table</a> <a href="data/tests/code/long-lines.py" download>The program that made it (long-lines.py)</a></p>
   <h2 id="plant-order">Plant pages beside three old plant books</h2>
   <p>If the plant pages were one of these books in a code, with one plant to a page and in the same order, long entries would land on long pages. I also made up 40 cases where that’s true, to make sure the test could see it.</p>
   <div class="data" data-src="data/tests/plant-order.tsv">Loading…</div>
