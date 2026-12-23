@@ -12,6 +12,7 @@ The ways to pair sheets aren't saved: evidence.js works each one out from data/p
   q-texts       the first letter that comes and goes most, in every text
   repeats       the phrases that come back with a small change
   repeats-random  the same search in each of the 20 random orders, with every phrase it found
+  sheet-words   how many words each half of a plant sheet shares with each other half it could go with
   positions     where the green sits on the front and back of every leaf
   strokes       letters by the pen stroke they start with
   the rest      results already saved in meaning/, with columns renamed (SAVED)
@@ -158,6 +159,28 @@ def positions():
     print("   ", collections.Counter(q["Result"] for q in R))
 
 
+def sheet_words():
+    """Every first half of a plant sheet with every second half it could be paired with: the same writer, in the same bundle."""
+    M = importlib.import_module("meaning")
+    words = {p: [w for l in ls for w in l] for p, _, _, ls in M.voynich_pages()}
+    sheets, groups = collections.defaultdict(list), collections.defaultdict(list)
+    for q in rows(ROOT / "pages/holdout.tsv"):
+        if q["set"] == "development" and q["section"] == "H":
+            sheets[q["sheet"]].append(q)
+    for v in sheets.values():
+        if len(v) == 4 and len({q["hand"] for q in v}) == 1:
+            groups[v[0]["sheet"][0], v[0]["hand"]].append(v)
+    R = []
+    for (bundle, hand), g in groups.items():
+        for i, a in enumerate(g if len(g) > 1 else []):
+            for j, b in enumerate(g):
+                x, y = (words[s[0]["page"]] + words[s[1]["page"]] for s in (a, b[2:]))
+                e = [sum("e" in w for w in z) / len(z) for z in (x, y)]
+                R.append({"Bundle and writer": f"{ord(bundle) - 64}, writer {hand}", "First half": a[0]["page"][1:-1], "Second half": b[2]["page"][1:-1], "Really one sheet": "yes" if i == j else "no",
+                          "Words they share (%)": f"{100 * len(set(x) & set(y)) / len(set(x) | set(y)):.4f}", "Words with e, first half (%)": pct(e[0]), "Words with e, second half (%)": pct(e[1])})
+    save("sheet-words", R)
+
+
 def strokes():
     save("strokes", [{"Text": WAYS.get(q["text"], q["text"]), "Letters counted": q["letters"], "Start with a curve (%)": pct(q["c-curve"]), "Start with a straight line (%)": pct(q["i-stroke"]),
                       "Tall (%)": pct(q["tall"]), "Other (%)": pct(q["other"])} for q in rows(ROOT / "strokes/letters.tsv")])
@@ -239,7 +262,7 @@ def code():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    make = {"line-texts": line_texts, "all-texts": all_texts, "first-words": first_words, "q-words": q_words, "q-texts": q_texts, "repeats": repeats, "positions": positions, "strokes": strokes,
+    make = {"line-texts": line_texts, "all-texts": all_texts, "first-words": first_words, "q-words": q_words, "q-texts": q_texts, "repeats": repeats, "positions": positions, "strokes": strokes, "sheet-words": sheet_words,
             **{n: lambda n=n: saved(n) for n in SAVED}}
     for n in sys.argv[2:] or make:
         make[n]()

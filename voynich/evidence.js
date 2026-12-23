@@ -74,7 +74,7 @@ function everyWay(groups) {
   return { parts, totals, way };
 }
 
-function pairs(box, groups, say) {
+function pairs(box, groups, say, measure = 'Off by') {
   const { parts, totals, way } = everyWay(groups), n = totals.length, real = totals[0];
   let close = 0, better = 0, sum = 0, low = Infinity, high = -Infinity;
   for (const t of totals) { sum += t; if (t <= real + 1e-8) close++; if (t < real - 1e-8) better++; if (t < low) low = t; if (t > high) high = t; }
@@ -85,7 +85,7 @@ function pairs(box, groups, say) {
     <div class="bars" role="img" aria-label="How many ways give each score. The book is near the closest end.">${bins.map((b, i) => `<i style="height:${Math.max(b ? 1 : 0, 100 * b / tall)}%"${i === bin(real) ? ' class="book"' : ''}></i>`).join('')}</div>
     <p class="axis"><span>Closest: ${say(low)}</span><span class="mark">The book: ${say(real)}</span><span>Average: ${say(sum / n)}</span><span>Worst: ${say(high)}</span></p>
     <div class="tools"><label>Show <select><option value="number">every way, in order</option><option value="close">every way, closest first</option><option value="tie">only the ones as close as the book</option></select></label><label>Go to number <input type="number" min="1" max="${n}" value="1"></label></div>
-    <div class="wide"><table><thead><tr><th>Number</th><th>Off by</th>${parts.map(p => `<th>Bundle ${esc(p.name)}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
+    <div class="wide"><table><thead><tr><th>Number</th><th>${measure}</th>${parts.map(p => `<th>Bundle ${esc(p.name)}</th>`).join('')}</tr></thead><tbody></tbody></table></div>`;
   const body = box.querySelector('tbody'), pick = box.querySelector('select'), go = box.querySelector('input');
   let list = null, sorted = null;
   const p = pager(box, () => list ? list.length : n, (a, b) => {
@@ -127,9 +127,19 @@ async function greens(box) {
   })), t => t.toFixed(2));
 }
 
+async function words(box) {
+  const { rows } = await read('data/tests/sheet-words.tsv'), g = new Map();
+  for (const r of rows) (g.get(r[0]) || g.set(r[0], []).get(r[0])).push(r);
+  const n = [...g.values()].reduce((s, q) => s + Math.sqrt(q.length), 0);
+  pairs(box, [...g].map(([name, q]) => {
+    const first = [...new Set(q.map(r => r[1]))], second = [...new Set(q.map(r => r[2]))], at = Object.fromEntries(q.map(r => [r[1] + ' ' + r[2], Number(r[4])]));
+    return { name, first, second, cost: first.map(a => second.map(b => -at[a + ' ' + b] / n)) };
+  }), t => (-t).toFixed(2) + '%', 'Words shared');
+}
+
 if (typeof document === 'undefined') module.exports = { everyWay };
 else {
-  const start = box => ({ lines, greens }[box.dataset.pairs] || table)(box).catch(() => { box.textContent = 'This didn’t load. Reload the page to try again.'; });
+  const start = box => ({ lines, greens, words }[box.dataset.pairs] || table)(box).catch(() => { box.textContent = 'This didn’t load. Reload the page to try again.'; });
   const seen = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) { seen.unobserve(e.target); start(e.target); } }, { rootMargin: '600px' });
   document.querySelectorAll('[data-src],[data-pairs]').forEach(b => seen.observe(b));
 }
