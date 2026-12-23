@@ -17,6 +17,7 @@ html{overflow-x:clip}
 .find{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility 0s .7s}
 .find.on{opacity:1;visibility:visible;transition:opacity .7s}
 .find .page{position:absolute;right:0;top:0;width:60%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 24%);mask:linear-gradient(90deg,transparent,#000 24%);transform-origin:40% 45%}
+.find .page.whole{right:max(5vw,calc(50vw - 635px));top:50px;width:48%;height:calc(100% - 100px);-webkit-mask:none;mask:none}
 .find .page path{fill:none;stroke:#c8321a;stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;mix-blend-mode:multiply}
 .find .say{position:absolute;z-index:2;left:max(5vw,calc(50vw - 635px));top:50%;transform:translateY(-48%);width:min(35vw,500px)}
 #rs .find h2{font:normal clamp(44px,5.2vw,84px)/.98 var(--book);letter-spacing:-.028em;margin:0 0 22px;color:#faf6ec;text-wrap:balance}
@@ -90,6 +91,7 @@ html{overflow-x:clip}
  #rs .finds h1{top:14px;left:5vw;background:#171711d9;padding:4px 9px;border-radius:3px}
  .find{position:relative;inset:auto;grid-area:1/1;padding-bottom:78px}
  .find .page{position:static;display:block;width:100%;height:270px;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+ .find .page.whole{width:90%;margin:58px 5vw 22px;height:auto;max-height:330px}
  .find .say{position:static;transform:none;width:auto;padding:4px 5vw 0}
  #rs .find h2{font-size:clamp(40px,12vw,64px);margin:0 0 14px}
  .find small{top:226px;bottom:auto;right:5vw;font-size:12px}
@@ -119,6 +121,54 @@ html{overflow-x:clip}
       </div>
       <small>Munich, Clm 671, f. 180v</small>
     </div>
+    <div class="find" id="find-line-ends">
+      <svg class="page whole" viewBox="0 0 1200 700" role="img" aria-label="How much of the pattern is left across a line break: the Voynich 8%, German poems 12%, other German texts 60%"><image data-href="data/found-line-ends.png" width="1200" height="700"/></svg>
+      <div class="say">
+        <h2>Every line starts fresh</h2>
+        <p>In the Voynich, how one word ends affects how the next one starts. At the end of a line, that nearly stops. Old German poems do the same thing.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="meaning.html#line-ends">Compare this one</a></div>
+      </div>
+    </div>
+    <div class="find" id="find-q">
+      <svg class="page whole" viewBox="0 0 1200 850" role="img" aria-label="A word gets a q in front 66% of the time after y, 38% after l, 22% after n and 19% after r"><image data-href="data/found-q.png" width="1200" height="850"/></svg>
+      <div class="say">
+        <h2>The q that comes and goes</h2>
+        <p>Some Voynich words are written with a <i>q</i> in front or without it. It depends on the word before. The <i>q</i> might be its own little word, like “the.”</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="meaning.html#starting-q">Compare this one</a></div>
+      </div>
+    </div>
+    <div class="find" id="find-lines">
+      <svg class="page whole" viewBox="0 0 1200 1180" role="img" aria-label="The first sheet has 35 lines on one half and 36 on the other. The next sheet has 24 and 23."><image data-href="data/plant-lines.png" width="1200" height="1180"/></svg>
+      <div class="say">
+        <h2>35 lines, then 36</h2>
+        <p>Fold a sheet in half and count the lines of writing on each half. In the plant pages, the two halves come out closer than you’d expect from luck.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="plants.html#lines">Compare this one</a></div>
+      </div>
+    </div>
+    <div class="find" id="find-position">
+      <svg class="page whole" viewBox="0 0 1200 1898" role="img" aria-label="Four plant pages with a dot marking the middle of the green paint on each"><image data-href="data/plant-position.png" width="1200" height="1898"/></svg>
+      <div class="say">
+        <h2>Turn the page</h2>
+        <p>The green paint often sits farther right on the back of a leaf than on the front. That happened on 24 leaves. On 6 it went the other way.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="plants.html#position">Compare this one</a></div>
+      </div>
+    </div>
+    <div class="find" id="find-greens">
+      <svg class="page whole" viewBox="0 0 1200 925" role="img" aria-label="Two plants on one sheet have blue-green leaves. Two on another sheet have olive-green leaves."><image data-href="data/plant-greens.png" width="1200" height="925"/></svg>
+      <div class="say">
+        <h2>Matching greens</h2>
+        <p>These plants are pages apart, but each pair is on one folded sheet. The greens match so well that they can help show which halves go together.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="plants.html#greens">Compare this one</a></div>
+      </div>
+    </div>
+    <div class="find" id="find-magic">
+      <svg class="page whole" viewBox="0 0 1600 1145" role="img" aria-label="How often you can guess the next letter: the Voynich 48%, made-up holy names 29%, German 32%, Latin 24%"><image data-href="data/found-magic.jpg" width="1600" height="1145"/></svg>
+      <div class="say">
+        <h2>Not a list of holy names</h2>
+        <p>Could the Voynich be made-up names for God and angels? Probably not. Its letters are much easier to guess than the letters in those names.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#magic-words">Compare this one</a></div>
+      </div>
+    </div>
     <div class="find" id="find-veronix">
       <svg class="page" viewBox="0 0 1300 930" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Amberg, Ms. 77, f. 229r"><image data-href="data/found-veronix.jpg" width="1300" height="930"/><path pathLength="1" d="M315 307C510 275 664 316 633 371C602 434 284 440 223 374C192 318 366 287 520 301"/></svg>
       <div class="say">
@@ -138,6 +188,15 @@ html{overflow-x:clip}
         <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="known-languages.html#marix">Compare this one</a></div>
       </div>
       <small>Heidelberg, Cod. Pal. germ. 229, f. 66r</small>
+    </div>
+    <div class="find" id="find-worms">
+      <svg class="page" viewBox="0 0 880 630" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Kassel, 4° Ms. med. 10, f. 12v"><image data-href="data/found-worms.jpg" width="880" height="630"/></svg>
+      <div class="say">
+        <h2>Words on bread and butter</h2>
+        <p>To get rid of worms, you wrote a row of odd words on bread and butter and ate it. The last page of the Voynich has a row like that too.</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="discoveries.html#worms">Compare this one</a></div>
+      </div>
+      <small>Kassel, 4° Ms. med. 10, f. 12v</small>
     </div>
     <div class="find" id="find-arkx">
       <svg class="page" viewBox="0 0 900 644" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heidelberg, Cod. Pal. germ. 264, f. 9r"><image data-href="data/found-arkx.jpg" width="900" height="644"/><path pathLength="1" d="M258 309C443 288 589 315 560 351C531 392 228 396 170 353C141 316 306 296 453 305"/></svg>
@@ -169,6 +228,14 @@ html{overflow-x:clip}
       </div>
       <small>Munich, Cgm 399, f. 13v</small>
     </div>
+    <div class="find" id="find-repeats">
+      <svg class="page whole" viewBox="0 0 1600 1024" role="img" aria-label="Two pairs of Voynich passages, each repeated on another page with one word changed"><image data-href="data/found-repeats.jpg" width="1600" height="1024"/></svg>
+      <div class="say">
+        <h2>Written twice, with a change</h2>
+        <p>The same few words show up on two different pages, with one small change. I found 19 pairs like this. Were the writers copying from something?</p>
+        <div class="go"><a class="cta" href="discoveries.html">See all the new discoveries <span aria-hidden="true">→</span></a><a class="second" href="grid.html#near">Compare this one</a></div>
+      </div>
+    </div>
     <div class="find" id="find-strokes">
       <svg class="page" viewBox="0 0 1300 930" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Voynich, f. 103v"><image data-href="data/found-strokes.jpg" width="1300" height="930"/></svg>
       <div class="say">
@@ -179,7 +246,7 @@ html{overflow-x:clip}
       </div>
       <small>Voynich, f. 103v</small>
     </div>
-    <div class="controls" hidden><button type="button" id="prev" aria-label="Previous discovery">←</button><span id="position" aria-live="polite">1 / 7</span><button type="button" id="next" aria-label="Next discovery">→</button></div>
+    <div class="controls" hidden><button type="button" id="prev" aria-label="Previous discovery">←</button><span id="position" aria-live="polite">1 / 15</span><button type="button" id="next" aria-label="Next discovery">→</button></div>
   </section>
   <div id="index">
     <div class="cards">
