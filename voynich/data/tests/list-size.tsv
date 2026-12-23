@@ -1,0 +1,121 @@
+Kind	Text	Words counted	Different words	Used once	Used once (%)	Guess at the whole list, or more	Words in one half of the pages that aren’t in the other (%)
+Voynich	Voynich	25577	6719	4790	71	22076	23.4
+Voynich	Voynich, second typed copy	25577	5611	3762	67	15896	17.9
+fake	fake 1	25397	6073	4056	67	16939	22.2
+fake	fake 2	25397	6208	4116	66	15956	22.8
+fake	fake 3	25397	6199	4129	67	16335	22.6
+fake	fake 4	25397	6102	4044	66	16532	22.2
+fake	fake 5	25397	6183	4108	66	16361	23.0
+Bible	Bible, Achuar-NT	25577	5629	3293	59	11111	19.8
+Bible	Bible, Afrikaans	25577	2143	956	45	3519	6.8
+Bible	Bible, Aguaruna-NT	25577	7368	4678	63	16396	25.8
+Bible	Bible, Akawaio-NT	25577	1909	810	42	2912	5.8
+Bible	Bible, Albanian	25577	3707	1944	52	6721	12.0
+Bible	Bible, Amharic	25577	8500	5617	66	20415	31.4
+Bible	Bible, Amuzgo-NT	25577	3840	2099	55	7188	13.3
+Bible	Bible, Arabic	25577	6825	4175	61	14843	23.3
+Bible	Bible, Armenian-PART	25577	4834	2714	56	9490	16.1
+Bible	Bible, Ashaninka-NT	25577	7384	5142	70	19903	27.8
+Bible	Bible, Aukan-NT	25577	833	202	24	1009	2.0
+Bible	Bible, Barasana-NT	25577	4184	2445	58	8312	15.7
+Bible	Bible, Basque-NT	25577	5408	2996	55	10520	18.1
+Bible	Bible, Bulgarian	25577	4375	2462	56	8532	15.2
+Bible	Bible, Burmese	25577	14563	11727	81	59069	54.9
+Bible	Bible, Cabecar-NT	25577	2790	1390	50	4837	9.1
+Bible	Bible, Cakchiquel-NT	25577	2263	1116	49	3983	7.1
+Bible	Bible, Camsa-NT	25577	5117	3077	60	10667	17.3
+Bible	Bible, Cebuano	25577	3052	1700	56	6050	10.6
+Bible	Bible, Chamorro-PART	25577	3668	2185	60	8189	12.4
+Bible	Bible, Cherokee-NT	25577	7921	5557	70	21957	29.7
+Bible	Bible, Chinantec-NT	25577	2866	1577	55	5806	9.8
+Bible	Bible, Chinese-tok	25577	5185	3209	62	11678	18.1
+Bible	Bible, Coptic-NT	25577	6843	4464	65	16451	24.6
+Bible	Bible, Creole	25577	1289	377	29	1586	3.3
+Bible	Bible, Croatian	25577	5424	3093	57	10545	19.5
+Bible	Bible, Czech	25577	5200	2928	56	10267	17.5
+Bible	Bible, Danish	25577	2759	1341	49	4652	8.8
+Bible	Bible, Dinka-NT	25577	2203	883	40	3240	7.3
+Bible	Bible, Dutch	25577	2692	1215	45	4220	8.1
+Bible	Bible, English-WEB	25577	2238	952	43	3533	6.6
+Bible	Bible, English	25577	2156	916	42	3299	6.5
+Bible	Bible, Esperanto	25577	3572	1949	55	6732	12.3
+Bible	Bible, Estonian-PART	25577	4124	2318	56	8152	13.6
+Bible	Bible, Ewe-NT	25577	3149	1561	50	5448	9.7
+Bible	Bible, Farsi	25577	3861	2082	54	7738	12.7
+Bible	Bible, Finnish	25577	5780	3445	60	12251	19.7
+Bible	Bible, French	25577	3064	1522	50	5349	10.2
+Bible	Bible, Galela-NT	25577	3078	1705	55	6087	10.6
+Bible	Bible, German	25577	2959	1361	46	4703	9.4
+Bible	Bible, Greek	25577	4590	2662	58	9180	15.8
+Bible	Bible, Gujarati-NT	25577	4250	2223	52	7800	14.7
+Bible	Bible, Hebrew	25577	6212	3669	59	12943	21.4
+Bible	Bible, Hindi	25577	2589	1216	47	4540	8.1
+Bible	Bible, Hungarian	25577	6024	3875	64	14293	21.8
+Bible	Bible, Icelandic	25577	4049	2151	53	7307	13.4
+Bible	Bible, Indonesian	25577	2487	1039	42	3800	8.0
+Bible	Bible, Italian	25577	4016	2204	55	7853	13.5
+Bible	Bible, Jakalteko-NT	25577	3128	1724	55	6198	10.7
+Bible	Bible, Japanese-tok	25577	1903	878	46	3138	6.4
+Bible	Bible, K'iche'-NT-SIL	25577	2148	1033	48	3681	6.8
+Bible	Bible, K'iche'-NT	25577	2888	1569	54	5648	9.5
+Bible	Bible, Kabyle-NT	25577	3552	1845	52	6398	10.8
+Bible	Bible, Kannada	25577	8112	5384	66	19606	30.5
+Bible	Bible, Korean	25577	7691	4703	61	16237	27.0
+Bible	Bible, Latin	25577	5384	3082	57	10714	17.7
+Bible	Bible, Latvian-NT	25577	5050	2902	57	10063	17.7
+Bible	Bible, Lithuanian	25577	6166	3629	59	12437	21.8
+Bible	Bible, Lukpa-NT	25577	2035	801	39	2931	6.1
+Bible	Bible, Malagasy	25577	2844	1383	49	4964	9.2
+Bible	Bible, Malayalam	25577	7938	5321	67	19996	28.9
+Bible	Bible, Mam-NT	25577	3312	1759	53	6476	10.3
+Bible	Bible, Manx-PART	25577	2251	937	42	3403	6.6
+Bible	Bible, Maori	25577	1308	523	40	2152	3.4
+Bible	Bible, Marathi	25577	5450	3233	59	11649	18.3
+Bible	Bible, Nahuatl-NT	25577	4043	2378	59	8071	14.2
+Bible	Bible, Nepali	25577	5891	3607	61	13403	20.7
+Bible	Bible, Norwegian	25577	2548	1191	47	4153	7.6
+Bible	Bible, Ojibwa-NT	25577	7558	5500	73	23412	27.8
+Bible	Bible, Paite	25577	3213	1663	52	5872	10.3
+Bible	Bible, Polish	25577	5139	2933	57	10199	17.7
+Bible	Bible, Portuguese	25577	3751	1953	52	6606	13.1
+Bible	Bible, Potawatomi-PART	25577	5982	4309	72	19818	21.0
+Bible	Bible, Q'eqchi'	25577	2103	934	44	3445	5.9
+Bible	Bible, Quichua-NT	25577	5524	3131	57	11164	18.3
+Bible	Bible, Romani-NT	25577	2533	1122	44	4025	7.6
+Bible	Bible, Romanian	25577	3217	1496	47	5263	10.0
+Bible	Bible, Russian	25577	5508	3195	58	11068	20.3
+Bible	Bible, Serbian	25577	4512	2420	54	8523	14.4
+Bible	Bible, Shona	25577	7260	4536	62	16356	25.5
+Bible	Bible, Shuar-NT	25577	6891	4416	64	16276	25.1
+Bible	Bible, Slovak	25577	5132	2917	57	10039	17.2
+Bible	Bible, Slovene	25577	4721	2593	55	8882	15.7
+Bible	Bible, Somali	25577	4496	2401	53	8309	15.1
+Bible	Bible, Spanish	25577	3483	1842	53	6496	11.2
+Bible	Bible, Swahili-NT	25577	5068	3035	60	10935	18.0
+Bible	Bible, Swedish	25577	2985	1454	49	4998	9.7
+Bible	Bible, Syriac-NT	25577	5800	3264	56	11192	19.6
+Bible	Bible, Tachelhit-NT	25577	2778	1171	42	4212	8.2
+Bible	Bible, Tagalog	25577	3002	1648	55	5745	9.8
+Bible	Bible, Telugu	25577	10038	7031	70	26968	37.3
+Bible	Bible, Thai-tok	25577	1974	753	38	2972	5.7
+Bible	Bible, Tuareg-PART	25577	3779	2097	55	7531	11.7
+Bible	Bible, Turkish	25577	6897	3960	57	13393	23.7
+Bible	Bible, Ukranian-NT	25577	5462	3219	59	11277	18.8
+Bible	Bible, Uma-NT	25577	2194	913	42	3246	6.5
+Bible	Bible, Uspanteco-NT	25577	2636	1244	47	4399	8.9
+Bible	Bible, Vietnamese-tok	25577	1560	395	25	1864	3.6
+Bible	Bible, Vietnamese	25577	1558	393	25	1858	3.6
+Bible	Bible, Wolaytta-NT	25577	5560	3116	56	10686	18.2
+Bible	Bible, Wolof-NT	25577	2452	1004	41	3684	7.6
+Bible	Bible, Xhosa	25577	8584	5753	67	21676	30.2
+Bible	Bible, Zarma	25577	1562	582	37	2199	4.2
+Bible	Bible, Zulu-NT	25577	8542	5640	66	20465	30.0
+old German book	V Straßburger Alexander (M008-G1)	25577	4441	2541	57	9310	14.5
+old German book	V Wiener Genesis (M088-N1)	25577	5342	3342	63	12194	18.0
+old German book	V Kaiserchronik A (V) (M121y2-N)	25577	4632	2803	61	10293	15.0
+old German book	V Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	21719	4473	2774	62	10791	17.7
+old German book	V König Rother (H) (M206-N1)	24519	5095	3340	66	14019	17.7
+old German book	V Leben der heiligen Elisabeth (A) (M305-G1)	24255	4252	2431	57	9227	14.4
+old German book	P Nikolaus von Straßburg: Predigten (C) (M322-G1)	21159	3018	1522	50	5330	11.5
+old German book	V Rheinisches Marienlob (M335-G1)	25577	3703	1976	53	7352	11.8
+old German book	P Augsburger Stadtbuch (M411-G1)	19775	2256	1064	47	3782	9.0
