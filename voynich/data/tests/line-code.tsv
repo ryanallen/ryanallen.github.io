@@ -1,0 +1,89 @@
+Text	What picks the secret alphabet	How much simpler the text gets when I undo the code	The same from habits alone, with no code	Letters it put back right (0 to 1)
+Voynich, second way	the last letter of the word before (first letters only)	-0.015	0.095	
+Voynich, second way	the word's number in the line (first letters only)	-0.003	0.059	
+Voynich, second way	the word's number in the line (every letter)	-0.010		
+Voynich, second way	the letter's number in the line	-0.035		
+Voynich, second typed copy, second way	the last letter of the word before (first letters only)	-0.021	0.095	
+Voynich, second typed copy, second way	the word's number in the line (first letters only)	-0.006	0.055	
+Voynich, second typed copy, second way	the word's number in the line (every letter)	-0.002		
+Voynich, second typed copy, second way	the letter's number in the line	-0.004		
+quimqu's fake 1, second way	the last letter of the word before (first letters only)	-0.013	0.107	
+quimqu's fake 1, second way	the word's number in the line (first letters only)	-0.001	0.056	
+quimqu's fake 1, second way	the word's number in the line (every letter)	-0.000		
+quimqu's fake 1, second way	the letter's number in the line	0.010		
+quimqu's fake 2, second way	the last letter of the word before (first letters only)	-0.008	0.113	
+quimqu's fake 2, second way	the word's number in the line (first letters only)	-0.009	0.061	
+quimqu's fake 2, second way	the word's number in the line (every letter)	0.000		
+quimqu's fake 2, second way	the letter's number in the line	0.011		
+quimqu's fake 3, second way	the last letter of the word before (first letters only)	-0.011	0.120	
+quimqu's fake 3, second way	the word's number in the line (first letters only)	-0.002	0.067	
+quimqu's fake 3, second way	the word's number in the line (every letter)	-0.000		
+quimqu's fake 3, second way	the letter's number in the line	0.020		
+Latin, not in a code, laid out like the second way	the last letter of the word before (first letters only)	-0.001	-0.014	
+Latin, not in a code, laid out like the second way	the word's number in the line (first letters only)	0.000	-0.004	
+Latin, not in a code, laid out like the second way	the word's number in the line (every letter)	0.000		
+Latin, not in a code, laid out like the second way	the letter's number in the line	-0.003		
+Latin in this code, laid out like the second way	the last letter of the word before (first letters only)	1.339	0.546	0.65
+Latin in this code, laid out like the second way	the word's number in the line (first letters only)	1.966	0.546	0.86
+Latin in this code, laid out like the second way	the word's number in the line (every letter)	4.852		0.91
+Latin in this code, laid out like the second way	the letter's number in the line	6.327		0.98
+Italian, not in a code, laid out like the second way	the last letter of the word before (first letters only)	-0.006	0.001	
+Italian, not in a code, laid out like the second way	the word's number in the line (first letters only)	0.000	-0.005	
+Italian, not in a code, laid out like the second way	the word's number in the line (every letter)	0.000		
+Italian, not in a code, laid out like the second way	the letter's number in the line	-0.004		
+Italian in this code, laid out like the second way	the last letter of the word before (first letters only)	1.450	0.653	0.68
+Italian in this code, laid out like the second way	the word's number in the line (first letters only)	2.453	0.707	0.99
+Italian in this code, laid out like the second way	the word's number in the line (every letter)	4.984		0.82
+Italian in this code, laid out like the second way	the letter's number in the line	7.147		0.97
+German, not in a code, laid out like the second way	the last letter of the word before (first letters only)	-0.014	-0.013	
+German, not in a code, laid out like the second way	the word's number in the line (first letters only)	0.000	-0.005	
+German, not in a code, laid out like the second way	the word's number in the line (every letter)	-0.000		
+German, not in a code, laid out like the second way	the letter's number in the line	-0.008		
+German in this code, laid out like the second way	the last letter of the word before (first letters only)	2.204	0.758	0.86
+German in this code, laid out like the second way	the word's number in the line (first letters only)	2.498	0.756	0.95
+German in this code, laid out like the second way	the word's number in the line (every letter)	5.299		0.96
+German in this code, laid out like the second way	the letter's number in the line	7.212		0.95
+Voynich, first way	the last letter of the word before (first letters only)	-0.033	0.063	
+Voynich, first way	the word's number in the line (first letters only)	-0.017	0.033	
+Voynich, first way	the word's number in the line (every letter)	-0.021		
+Voynich, first way	the letter's number in the line	-0.153		
+Voynich, second typed copy, first way	the last letter of the word before (first letters only)	-0.033	0.064	
+Voynich, second typed copy, first way	the word's number in the line (first letters only)	-0.019	0.030	
+Voynich, second typed copy, first way	the word's number in the line (every letter)	-0.001		
+Voynich, second typed copy, first way	the letter's number in the line	-0.115		
+quimqu's fake 1, first way	the last letter of the word before (first letters only)	-0.024	0.084	
+quimqu's fake 1, first way	the word's number in the line (first letters only)	-0.006	0.043	
+quimqu's fake 1, first way	the word's number in the line (every letter)	-0.001		
+quimqu's fake 1, first way	the letter's number in the line	-0.078		
+quimqu's fake 2, first way	the last letter of the word before (first letters only)	-0.023	0.093	
+quimqu's fake 2, first way	the word's number in the line (first letters only)	-0.018	0.045	
+quimqu's fake 2, first way	the word's number in the line (every letter)	-0.002		
+quimqu's fake 2, first way	the letter's number in the line	-0.055		
+quimqu's fake 3, first way	the last letter of the word before (first letters only)	-0.020	0.095	
+quimqu's fake 3, first way	the word's number in the line (first letters only)	-0.012	0.037	
+quimqu's fake 3, first way	the word's number in the line (every letter)	-0.001		
+quimqu's fake 3, first way	the letter's number in the line	-0.075		
+Latin, not in a code, laid out like the first way	the last letter of the word before (first letters only)	0.001	-0.021	
+Latin, not in a code, laid out like the first way	the word's number in the line (first letters only)	0.000	-0.009	
+Latin, not in a code, laid out like the first way	the word's number in the line (every letter)	0.000		
+Latin, not in a code, laid out like the first way	the letter's number in the line	-0.001		
+Latin in this code, laid out like the first way	the last letter of the word before (first letters only)	1.092	0.555	0.60
+Latin in this code, laid out like the first way	the word's number in the line (first letters only)	1.434	0.565	0.64
+Latin in this code, laid out like the first way	the word's number in the line (every letter)	5.295		0.96
+Latin in this code, laid out like the first way	the letter's number in the line	6.641		0.98
+Italian, not in a code, laid out like the first way	the last letter of the word before (first letters only)	-0.023	-0.008	
+Italian, not in a code, laid out like the first way	the word's number in the line (first letters only)	0.000	-0.011	
+Italian, not in a code, laid out like the first way	the word's number in the line (every letter)	0.000		
+Italian, not in a code, laid out like the first way	the letter's number in the line	-0.028		
+Italian in this code, laid out like the first way	the last letter of the word before (first letters only)	1.090	0.643	0.60
+Italian in this code, laid out like the first way	the word's number in the line (first letters only)	2.184	0.699	0.89
+Italian in this code, laid out like the first way	the word's number in the line (every letter)	5.020		0.77
+Italian in this code, laid out like the first way	the letter's number in the line	7.129		0.96
+German, not in a code, laid out like the first way	the last letter of the word before (first letters only)	-0.011	-0.023	
+German, not in a code, laid out like the first way	the word's number in the line (first letters only)	0.000	-0.008	
+German, not in a code, laid out like the first way	the word's number in the line (every letter)	0.000		
+German, not in a code, laid out like the first way	the letter's number in the line	-0.038		
+German in this code, laid out like the first way	the last letter of the word before (first letters only)	1.753	0.674	0.74
+German in this code, laid out like the first way	the word's number in the line (first letters only)	2.099	0.732	0.83
+German in this code, laid out like the first way	the word's number in the line (every letter)	4.894		0.92
+German in this code, laid out like the first way	the letter's number in the line	6.725		0.90
