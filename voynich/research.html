@@ -7,49 +7,159 @@
 <meta name="description" content="Explore the Voynich manuscript through its pictures, letters, scribes, language comparisons, and tests of proposed solutions.">
 <link rel="stylesheet" href="style.css?v=06117626dd">
 <style>
-body.research{width:min(90%,1270px);margin:auto;display:block;font-size:16px;line-height:1.55}
-.research header{border-bottom-color:var(--text);padding:0;min-height:82px}
+body.research{--bg:#f8f5eb;width:min(88%,1350px);margin:auto;display:block;font-size:16px;line-height:1.55}
+.research header{border-bottom-color:var(--line);padding:0;min-height:80px}
 .research header nav{gap:38px}
 .research header .search{display:flex;align-items:center;gap:7px}
 html{overflow-x:clip}
-#rs .finds{position:relative;margin:0 calc(50% - 50vw);height:clamp(600px,calc(100vh - 150px),820px);background:#171711;color:#faf6ec;overflow:hidden}
-#rs .finds h1{position:absolute;z-index:3;top:44px;left:max(5vw,calc(50vw - 635px));font:600 13px/1.4 var(--sans);letter-spacing:.2px;color:#f5ac70;margin:0}
-.find{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility 0s .7s}
-.find.on{opacity:1;visibility:visible;transition:opacity .7s}
-.find .page{position:absolute;right:0;top:0;width:60%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 24%);mask:linear-gradient(90deg,transparent,#000 24%);transform-origin:40% 45%}
-.find .page.whole{right:max(5vw,calc(50vw - 635px));top:50px;width:48%;height:calc(100% - 100px);-webkit-mask:none;mask:none}
-.find .page path{fill:none;stroke:#c8321a;stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;mix-blend-mode:multiply}
-.find .say{position:absolute;z-index:2;left:max(5vw,calc(50vw - 635px));top:50%;transform:translateY(-48%);width:min(35vw,500px)}
-#rs .find h2{font:normal clamp(44px,5.2vw,84px)/.98 var(--book);letter-spacing:-.028em;margin:0 0 22px;color:#faf6ec;text-wrap:balance}
-.find p{font:clamp(17px,1.4vw,20px)/1.48 Georgia,serif;max-width:27em;margin:0;color:#ddd8ca}
-#rs .find figure{margin:24px 0 0}
-#rs .find figure img{display:block;width:100%;height:auto;border-radius:2px}
-#rs .find figcaption{display:block;padding:7px 0 0;font:13px/1.4 var(--sans);color:#bdb8aa}
-.find small{position:absolute;z-index:2;right:max(5vw,calc(50vw - 635px));bottom:28px;background:#171711d9;color:#faf6ec;padding:5px 10px;font:13px var(--sans);border-radius:3px}
-.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:26px}
-#rs .go .cta{margin:0}
-#rs .go .second{color:#faf6ec;font-weight:600;font-size:14px;padding:10px 0;text-underline-offset:4px}
-#rs .finds .controls{position:absolute;z-index:3;left:max(5vw,calc(50vw - 635px));bottom:22px}
-#rs .finds .controls span{display:block;margin:0 6px;min-width:36px;text-align:center}
-#rs .finds .controls button{color:#faf6ec;border-color:#8d897c}
-#rs .finds :focus-visible{outline:2px solid #f5ac70;outline-offset:3px}
-@media(prefers-reduced-motion:no-preference){
- .find.on .page{animation:settle 9s cubic-bezier(.2,.7,.2,1) both}
- .find.on .page path{animation:ink 1.1s .7s cubic-bezier(.5,0,.3,1) both}
- .find.on h2,.find.on p,.find.on figure{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
- .find.on p{animation-delay:.1s}.find.on figure{animation-delay:.2s}
+#rs .finds{
+  display:grid;
+  grid-template-columns:40% 55%;
+  grid-template-rows:1fr auto auto auto 1fr;
+  align-items:center;
+  justify-content:space-between;
+  min-height:clamp(650px,80vh,820px);
+  padding:32px 0;
+  color:#1e2922;
+  text-align:center;
 }
-@keyframes settle{from{transform:scale(1.14)}}
-@keyframes ink{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.find{display:none}
+.find.on,.find .say{display:contents}
+#rs .finds h1{
+  grid-area:1/1;
+  align-self:end;
+  margin:0;
+  font:600 11px/1.4 var(--sans);
+  letter-spacing:2.1px;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.finds h1 svg{display:block;margin:0 auto 12px}
+#rs .find h2{
+  grid-area:2/1;
+  margin:26px 0 22px;
+  font:400 clamp(48px,5.75vw,88px)/.98 var(--book);
+  letter-spacing:-.046em;
+  text-wrap:balance;
+}
+.find h2 em{display:block;font:italic 1.05em/.93 Garamond,Georgia,serif;letter-spacing:-.045em;color:#39654f}
+.find .detail{grid-area:3/1}
+.find p{font:clamp(18px,1.43vw,22px)/1.55 Georgia,serif;max-width:22em;text-wrap:pretty;margin:auto}
+.find a{text-underline-offset:4px}
+.find figure{margin:0}
+.find .detail figure{margin:18px auto 0;max-width:95%}
+.find .detail img{display:block;width:100%;height:auto}
+.find figcaption,.find .credit{display:block;padding-top:10px;font:13px/1.4 var(--sans);color:var(--muted)}
+.find .art{grid-area:1/2/-1/3;min-width:0}
+.find .art a{display:block}
+.find .page{display:block;width:100%;height:auto;box-shadow:0 16px 38px #35290926}
+.find .page path{fill:none;stroke:#a63721;stroke-width:4;stroke-linecap:round;stroke-dasharray:1}
+.find .art figcaption{padding-top:22px}
+.go{grid-area:4/1;display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:26px}
+#rs .go .cta{margin:0;background:#204837;border-radius:40px;padding:15px 24px;gap:20px;line-height:1.5}
+#rs .go .cta:hover{background:#132f24}
+#rs .go .second{color:inherit;font-weight:500;font-size:14px}
+#rs .finds .controls{grid-area:5/1;align-self:end;justify-self:center;gap:15px;margin-top:36px}
+#rs .controls button{border:1px solid #c6beac;display:grid;place-items:center;border-radius:50%;width:46px;height:46px;background:none;padding:0;color:inherit;cursor:pointer}
+#rs .controls button:hover{background:#204837;color:white}
+#prev svg{transform:rotate(180deg)}
+#rs .controls span{display:flex;align-items:center;gap:14px;font:500 13px var(--sans);font-variant-numeric:tabular-nums}
+#rs #position{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#rs .controls b{display:block;width:105px;height:2px;background:linear-gradient(to right,currentColor var(--progress),#cdc5b3 var(--progress))}
+#rs .finds :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#rs .finds:has(.on .pair){
+  margin-inline:calc(50% - min(50vw,1050px));
+  padding:0;
+  grid-template-columns:1fr clamp(438px,42%,760px) 1fr;
+  grid-template-rows:1fr auto auto auto 1fr auto;
+}
+#rs .find:has(.pair) .say>*{grid-column:2}
+#rs .finds:has(.on .pair)>h1{grid-column:2;margin-top:40px}
+#rs .finds:has(.on .pair)>.controls{grid-column:2}
+#rs .find:has(.pair) h2{margin:35px 0 38px;font-size:clamp(62px,7vw,110px);line-height:.91}
+.find:has(.pair) em{font-size:1.22em;line-height:.79;margin-top:-.07em}
+.find:has(.pair) .detail{padding:0 6%}
+.find .credit{grid-area:6/2;padding:25px 12px 27px;font-size:12px}
+.pair{display:contents}
+.pair span{grid-row:1/-1;align-self:stretch;overflow:hidden;position:relative;border-bottom:10px solid var(--paint)}
+.pair span:first-child{grid-column:1}
+.pair span:last-child{grid-column:3}
+.pair img{
+  position:absolute;
+  left:var(--x);
+  top:var(--y);
+  transform:translate(calc(0% - var(--x)),calc(0% - var(--y)));
+  height:var(--zoom,126%);
+  min-width:112%;max-width:none;
+  object-fit:cover;
+}
+#find-greens .pair{--zoom:max(150%,min(63vw,1300px))}
+@media(prefers-reduced-motion:no-preference){
+  .find.on .page path{animation:ink 1.1s .3s ease-out both}
+  .find.on .art,.find.on h2,.find.on .detail,.find.on .pair img{animation:reveal .35s ease-out}
+}
+@keyframes ink{from{stroke-dashoffset:1}}
+@keyframes reveal{from{opacity:0}}
+@media(min-width:761px) and (max-height:860px){
+  #rs .finds{min-height:clamp(580px,calc(100svh - 90px),770px);padding-block:20px}
+  #rs .finds:has(.on .pair){padding:0}
+  #rs .finds:has(.on .pair)>h1{margin-top:24px}
+  .finds h1 svg{width:92px;height:34px;margin-bottom:9px}
+  #rs .find h2{font-size:clamp(44px,min(5.75vw,8.5vh),76px);margin:18px 0}
+  #rs .find:has(.pair) h2{font-size:clamp(56px,min(7vw,10vh),92px);margin:24px 0 30px}
+  .find p{font-size:clamp(17px,1.35vw,19px);line-height:1.48}
+  .find .detail figure{margin-top:12px}
+  .go{margin-top:20px;gap:10px}
+  #rs .finds .controls{margin-top:23px}
+  .find .credit{padding:16px 8px 20px}
+}
+@media(max-width:1000px){
+  #rs .finds:not(:has(.on .pair)){grid-template-columns:45% 51%}
+  #rs .find h2{font-size:clamp(40px,5.75vw,58px)}
+}
+@media(max-width:760px){
+  body.research{width:91%}
+  .research header{min-height:61px;gap:8px;justify-content:space-between;flex-wrap:nowrap}
+  .research header .brand{font-size:21px;gap:6px}
+  .research header .brand:before{width:23px;height:23px}
+  .research header nav{margin:0;width:auto;display:block;font-size:12px}
+  .research header nav .trace,.research header nav .search{display:none}
+  #rs .finds:has(.on .pair),#rs .finds:not(:has(.on .pair)){
+    min-height:0;
+    margin-inline:calc(50% - 50vw);
+    padding:26px 0;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:auto;
+  }
+  #rs .finds h1,#rs .finds:has(.on .pair)>h1{grid-area:1/1/2/-1;margin:0;font-size:9.5px;letter-spacing:1.6px}
+  .finds h1 svg{display:none}
+  #rs .find .say>*,#rs .find:has(.pair) .say>*{grid-column:1/-1}
+  #rs .find h2,#rs .find:has(.pair) h2{grid-row:2;margin:12px 4vw 20px;font-size:clamp(36px,11vw,64px);line-height:1.1}
+  #rs #find-greens h2{font-size:clamp(38px,12.5vw,68px)}
+  #rs .find h2 em{display:inline;margin:0;font-size:1.12em}
+  .find .art{grid-area:3/1/4/-1;width:min(91%,460px);justify-self:center}
+  .find .art figcaption,.find .credit{font-size:11px;padding:9px 0 0}
+  .pair span{grid-row:3;height:clamp(190px,62vw,350px);border-bottom-width:6px}
+  .pair span:last-child{grid-column:2;border-left:2px solid var(--bg)}
+  .pair img{height:auto;width:var(--mobile-zoom,159%);min-height:110%}
+  #find-greens .pair{--mobile-zoom:193%}
+  .find .credit{grid-area:4/1/5/-1}
+  .find .detail,.find:has(.pair) .detail{grid-row:5;margin-top:20px;padding:0 5vw}
+  .find p{font-size:17px;line-height:1.46;text-wrap:balance}
+  .find .detail figcaption{font-size:12px}
+  .go{grid-row:6;gap:12px;margin-top:23px}
+  #rs .go .cta{font-size:13px;gap:18px;padding:13px 18px}
+  #rs .go .second{font-size:13px}
+  #rs .finds .controls,#rs .finds:has(.on .pair)>.controls{grid-area:7/1/8/-1;gap:14px;margin-top:24px}
+  #rs .controls button{width:41px;height:41px}
+}
+
 #rs .num{font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:1.9px;color:var(--accent)}
 #rs .cta{margin-top:32px;background:var(--accent);color:white;padding:15px 22px;gap:32px;border-radius:3px;font-size:14px;display:inline-flex;align-items:center;font-weight:600;text-decoration:none}
 #rs .cta:hover{background:#762b1c}
 #rs .cta span{font-size:21px;line-height:1}
 #rs .controls{display:flex;align-items:center;gap:8px}
-#rs .controls[hidden]{display:none}#rs .controls button{font:21px/1 "Segoe UI Symbol",sans-serif;border:1px solid #adae9e;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;background:none;padding:0}
-#rs .controls button:hover{background:var(--accent);color:var(--bg)}
-#rs .controls span{font-size:13px;margin-right:10px;font-variant-numeric:tabular-nums}
+#rs .controls[hidden]{display:none}
 #index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6%;padding:28px 0 20px;border-top:1px solid var(--text)}
 #rs h2{font:normal 34px/1.15 var(--book);letter-spacing:-.03em;margin:0 0 20px}
 #rs .num{float:left;margin:7px 16px 0 0}
@@ -74,10 +184,6 @@ html{overflow-x:clip}
 #rs .help{border-top:1px solid var(--line);color:var(--muted);padding:20px 0 54px;font-size:14px}
 @media(max-width:900px){.research header nav{gap:16px}#rs h2{font-size:29px}}
 @media(max-width:740px){
- .research header{min-height:65px;gap:8px;justify-content:space-between}
- .research header nav{margin:0;width:auto;display:block}
- .research header nav .trace,.research header nav .search{display:none}
- #rs .cta{margin-top:19px;padding:12px 15px;font-size:13px;gap:25px}
  #index{grid-template-columns:1fr;gap:30px;padding-top:18px}
  #rs h2{margin:5px 0 12px}#rs .card{padding:10px 0}
  #english table,#english tbody{display:block}#english thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
@@ -87,15 +193,6 @@ html{overflow-x:clip}
  #english td small{display:inline;margin-left:8px}
  #english td:nth-child(2):before,#english td:nth-child(3):before{display:block;font-size:12px;color:var(--accent);font-weight:600}
  #english td:nth-child(2):before{content:"Reading"}#english td:nth-child(3):before{content:"English"}
- #rs .finds{height:auto;display:grid}
- #rs .finds h1{top:14px;left:5vw;background:#171711d9;padding:4px 9px;border-radius:3px}
- .find{position:relative;inset:auto;grid-area:1/1;padding-bottom:78px}
- .find .page{position:static;display:block;width:100%;height:270px;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
- .find .page.whole{width:90%;margin:58px 5vw 22px;height:auto;max-height:330px}
- .find .say{position:static;transform:none;width:auto;padding:4px 5vw 0}
- #rs .find h2{font-size:clamp(40px,12vw,64px);margin:0 0 14px}
- .find small{top:226px;bottom:auto;right:5vw;font-size:12px}
- #rs .finds .controls{left:5vw;bottom:18px}
 }
 </style>
 <script>
@@ -110,84 +207,132 @@ html{overflow-x:clip}
 </header>
 <main id="rs">
   <section class="finds" aria-label="New discoveries">
-    <h1>What I found in the Voynich</h1>
+    <h1><svg aria-hidden="true" width="120" height="48" viewBox="-60 -22 120 48" fill="none" stroke="currentColor" stroke-width="1.2"><defs><path id="arrow" d="M1 8H21M14 1L21 8 14 15" fill="none" stroke="currentColor" stroke-width="1.5"/></defs><g id="branch"><path d="M-4 4Q-27 -3 -57 6M-9 2C-10 -9 -20 -14 -28 -14Q-25 -3 -9 2ZM-21 1Q-34 -9 -43 -5Q-35 3 -21 1ZM-14 1Q-28 2 -32 13Q-19 11 -14 1ZM-33 2Q-43 2 -49 11Q-39 11 -33 2Z" fill="currentColor"/></g><use href="#branch" transform="scale(-1,1)"/><path d="M0 -19Q-9 -10 0 1Q9 -10 0 -19ZM0 7L4 12 0 17 -4 12Z" fill="currentColor"/></svg>
+      What I found in the Voynich</h1>
     <div class="find on" id="find-spells">
-      <svg class="page" viewBox="0 0 900 644" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Heidelberg, Cod. Pal. germ. 264, f. 9r"><image href="data/found-arkx.jpg" width="900" height="644"/><path pathLength="1" d="M258 309C443 288 589 315 560 351C531 392 228 396 170 353C141 316 306 296 453 305"/></svg>
+      <figure class="art">
+        <a href="data/found-arkx.jpg"><svg class="page" viewBox="0 90 900 462" role="img" aria-label="Heidelberg, Cod. Pal. germ. 264, f. 9r"><image href="data/found-arkx.jpg" width="900" height="644"/><path pathLength="1" d="M258 309C443 288 589 315 560 351C531 392 228 396 170 353C141 316 306 296 453 305"/></svg></a>
+        <figcaption>Heidelberg, Cod. Pal. germ. 264, f. 9r</figcaption>
+      </figure>
       <div class="say">
-        <h2>arkx + olkx + molkx</h2>
-        <p>A spell to stop bleeding. The words are made up, and the crosses may be where you crossed yourself. The last page of the Voynich has a line that looks like it.</p>
-        <figure><img src="data/found-line3.jpg" width="1600" height="138" alt=""><figcaption>On the last page of the Voynich: six + marix + morix + vix</figcaption></figure>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="discoveries.html#spells">See more spells</a></div>
+        <h2>arkx + olkx <em>+ molkx</em></h2>
+        <div class="detail">
+          <p>A spell to stop bleeding. The words are made up, and the crosses may be where you crossed yourself. The last page of the Voynich has a line that looks like it.</p>
+          <figure><img src="data/found-line3.jpg" width="1600" height="138" alt=""><figcaption>On the last page of the Voynich: six + marix + morix + vix</figcaption></figure>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="discoveries.html#spells">See more spells</a></div>
       </div>
-      <small>Heidelberg, Cod. Pal. germ. 264, f. 9r</small>
     </div>
     <div class="find" id="find-swaps">
-      <svg class="page whole" viewBox="0 0 1200 850" role="img" aria-label="Pairs of letters a coin toss could pick: 4.5% and 2.6% in the Voynich, 5.7% in John Dee’s angel book, and 0.2% at most in 170 real texts"><image data-href="data/found-swaps.png" width="1200" height="850"/></svg>
+      <figure class="art">
+        <a href="data/found-swaps.png"><img class="page whole" loading="lazy" src="data/found-swaps.png" width="1200" height="850" alt="Pairs of letters a coin toss could pick: 4.5% and 2.6% in the Voynich, 5.7% in John Dee’s angel book, and 0.2% at most in 170 real texts"></a>
+      </figure>
       <div class="say">
-        <h2>Swapped by coin toss</h2>
-        <p>Swap a letter in a real word and you get a different word. In the Voynich, some letters can be swapped and it doesn’t seem to matter. A book of made-up words from 1583 works the same way.</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="meaning.html#made-up-letters">Compare this one</a></div>
+        <h2>Swapped by <em>coin toss</em></h2>
+        <div class="detail">
+          <p>Swap a letter in a real word and you get a different word. In the Voynich, some letters can be swapped and it doesn’t seem to matter. A book of made-up words from 1583 works the same way.</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="meaning.html#made-up-letters">Compare this one</a></div>
       </div>
     </div>
     <div class="find" id="find-line-ends">
-      <svg class="page whole" viewBox="0 0 1200 850" role="img" aria-label="How much of the pattern is left across a line break: the Voynich 8%, old Tibetan verse 7%, German poems 15%, other German texts 53%"><image data-href="data/found-line-ends.png" width="1200" height="850"/></svg>
+      <figure class="art">
+        <a href="data/found-line-ends.png"><img class="page whole" loading="lazy" src="data/found-line-ends.png" width="1200" height="850" alt="How much of the pattern is left across a line break: the Voynich 8%, old Tibetan verse 7%, German poems 15%, other German texts 53%"></a>
+      </figure>
       <div class="say">
-        <h2>Every line starts fresh</h2>
-        <p>In the Voynich, how one word ends affects how the next one starts. At the end of a line, that nearly stops. Old German poems and Tibetan verse do the same thing.</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="meaning.html#line-ends">Compare this one</a></div>
+        <h2>Every line <em>starts fresh</em></h2>
+        <div class="detail">
+          <p>In the Voynich, how one word ends affects how the next one starts. At the end of a line, that nearly stops. Old German poems and Tibetan verse do the same thing.</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="meaning.html#line-ends">Compare this one</a></div>
       </div>
     </div>
     <div class="find" id="find-q">
-      <svg class="page whole" viewBox="0 0 1200 850" role="img" aria-label="A word gets a q in front 66% of the time after y, 38% after l, 22% after n and 19% after r"><image data-href="data/found-q.png" width="1200" height="850"/></svg>
+      <figure class="art">
+        <a href="data/found-q.png"><img class="page whole" loading="lazy" src="data/found-q.png" width="1200" height="850" alt="A word gets a q in front 66% of the time after y, 38% after l, 22% after n and 19% after r"></a>
+      </figure>
       <div class="say">
-        <h2>The q that comes and goes</h2>
-        <p>Some Voynich words are written with a <i>q</i> in front or without it. It depends on the word before. The <i>q</i> might be its own little word, like “the.”</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="meaning.html#starting-q">Compare this one</a></div>
+        <h2>The q that <em>comes and goes</em></h2>
+        <div class="detail">
+          <p>Some Voynich words are written with a <i>q</i> in front or without it. It depends on the word before. The <i>q</i> might be its own little word, like “the.”</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="meaning.html#starting-q">Compare this one</a></div>
       </div>
     </div>
     <div class="find" id="find-lines">
-      <svg class="page whole" viewBox="0 0 1200 1180" role="img" aria-label="The first sheet has 35 lines on one half and 36 on the other. The next sheet has 24 and 23."><image data-href="data/plant-lines.png" width="1200" height="1180"/></svg>
-      <div class="say">
-        <h2>35 lines, then 36</h2>
-        <p>Fold a sheet in half and count the lines of writing on each half. In the plant pages, the two halves come out closer than you’d expect from luck.</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="plants.html#lines">Compare this one</a></div>
+      <div class="pair">
+        <span style="--x:68%;--y:35%;--paint:#6d8f79"><img loading="lazy" src="data/plant-f17r.webp" alt="f17r. Front of the first half, with 12 lines here and 23 on the back."></span>
+        <span style="--x:73%;--y:35%;--paint:#76927e"><img loading="lazy" src="data/plant-f24r.webp" alt="f24r. Front of the second half, with 20 lines here and 16 on the back."></span>
       </div>
+      <div class="say">
+        <h2>35 lines, <em>then 36</em></h2>
+        <div class="detail">
+          <p>Fold a sheet in half and count the lines of writing on each half. In the plant pages, the two halves come out closer than you’d expect from luck.</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="plants.html#lines">Compare this one</a></div>
+      </div>
+      <a class="credit" href="data/plant-lines.png">Yale University, Beinecke Library, MS 408 · f17r &amp; f24r</a>
     </div>
     <div class="find" id="find-position">
-      <svg class="page whole" viewBox="0 0 1200 1898" role="img" aria-label="Four plant pages with a dot marking the middle of the green paint on each"><image data-href="data/plant-position.png" width="1200" height="1898"/></svg>
-      <div class="say">
-        <h2>Turn the page</h2>
-        <p>The green paint often sits farther right on the back of a leaf than on the front. That happened on 24 leaves. On 6 it went the other way. <a href="evidence.html#position">See every page</a>.</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="plants.html#position">Compare this one</a></div>
+      <div class="pair">
+        <span style="--x:59%;--y:40%;--paint:#6f8262"><img loading="lazy" src="data/plant-f19r.webp" alt="f19r. Front of the page. The green paint is centered 50% of the way across."></span>
+        <span style="--x:85%;--y:32%;--paint:#687d5e"><img loading="lazy" src="data/plant-f19v.webp" alt="f19v. Back of the page. The green paint is centered 79% of the way across."></span>
       </div>
+      <div class="say">
+        <h2>Turn <em>the page</em></h2>
+        <div class="detail">
+          <p>The green paint often sits farther right on the back of a leaf than on the front. That happened on 24 leaves. On 6 it went the other way. <a href="evidence.html#position">See every page</a>.</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="plants.html#position">Compare this one</a></div>
+      </div>
+      <a class="credit" href="data/plant-position.png">Yale University, Beinecke Library, MS 408 · f19r &amp; f19v</a>
     </div>
     <div class="find" id="find-greens">
-      <svg class="page whole" viewBox="0 0 1200 925" role="img" aria-label="Two plants on one sheet have blue-green leaves. Two on another sheet have olive-green leaves."><image data-href="data/plant-greens.png" width="1200" height="925"/></svg>
-      <div class="say">
-        <h2>Matching greens</h2>
-        <p>These plants are pages apart, but each pair is on one folded sheet. The greens match so well that they can help show which halves go together.</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="plants.html#greens">Compare this one</a></div>
+      <div class="pair">
+        <span style="--x:89%;--y:22%;--paint:#779784"><img loading="lazy" src="data/plant-f17v.webp" alt="f17v. Rows of blue-green leaves on one half of the sheet."></span>
+        <span style="--x:74%;--y:50%;--paint:#648f7d"><img loading="lazy" src="data/plant-f24v.webp" alt="f24v. Heart-shaped leaves in a similar green on the other half."></span>
       </div>
+      <div class="say">
+        <h2>Matching <em>greens</em></h2>
+        <div class="detail">
+          <p>These plants are pages apart, but each pair is on one folded sheet. The greens match so well that they can help show which halves go together.</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="plants.html#greens">Compare this one</a></div>
+      </div>
+      <a class="credit" href="data/plant-greens.png">Yale University, Beinecke Library, MS 408 · f17v &amp; f24v</a>
     </div>
     <div class="find" id="find-repeats">
-      <svg class="page whole" viewBox="0 0 1600 1024" role="img" aria-label="Two pairs of Voynich passages, each repeated on another page with one word changed"><image data-href="data/found-repeats.jpg" width="1600" height="1024"/></svg>
+      <figure class="art">
+        <a href="data/found-repeats.jpg"><img class="page whole" loading="lazy" src="data/found-repeats.jpg" width="1600" height="1024" alt="Two pairs of Voynich passages, each repeated on another page with one word changed"></a>
+      </figure>
       <div class="say">
-        <h2>Written twice, with a change</h2>
-        <p>The same few words show up on two different pages, with one small change. I found <a href="evidence.html#repeats">19 pairs like this</a>. Were the writers copying from something?</p>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="grid.html#near">Compare this one</a></div>
+        <h2>Written twice, <em>with a change</em></h2>
+        <div class="detail">
+          <p>The same few words show up on two different pages, with one small change. I found <a href="evidence.html#repeats">19 pairs like this</a>. Were the writers copying from something?</p>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="grid.html#near">Compare this one</a></div>
       </div>
     </div>
     <div class="find" id="find-strokes">
-      <svg class="page" viewBox="0 0 1300 930" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Voynich, f. 103v"><image data-href="data/found-strokes.jpg" width="1300" height="930"/></svg>
+      <figure class="art">
+        <a href="data/found-strokes.jpg"><img class="page whole" loading="lazy" src="data/found-strokes.jpg" width="1300" height="930" alt="Voynich, f. 103v"></a>
+        <figcaption>Voynich, f. 103v</figcaption>
+      </figure>
       <div class="say">
-        <h2>Mostly curves</h2>
-        <p>Voynich letters start with a curve about three times as often as a straight line. In the Latin and Italian I counted, it’s about even. <a href="evidence.html#pen-strokes">See the counts</a>.</p>
-        <figure><img src="data/found-colored.jpg" width="980" height="110" alt="" loading="lazy"><figcaption>The same page with each stroke colored by its shape</figcaption></figure>
-        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <span aria-hidden="true">→</span></a><a class="second" href="strokes.html">Compare this one</a></div>
+        <h2>Mostly <em>curves</em></h2>
+        <div class="detail">
+          <p>Voynich letters start with a curve about three times as often as a straight line. In the Latin and Italian I counted, it’s about even. <a href="evidence.html#pen-strokes">See the counts</a>.</p>
+          <figure><img src="data/found-colored.jpg" width="980" height="110" alt="" loading="lazy"><figcaption>The same page with each stroke colored by its shape</figcaption></figure>
+        </div>
+        <div class="go"><a class="cta" href="discoveries.html">See what’s new and what isn’t <svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></a><a class="second" href="strokes.html">Compare this one</a></div>
       </div>
-      <small>Voynich, f. 103v</small>
     </div>
-    <div class="controls" hidden><button type="button" id="prev" aria-label="Previous discovery">←</button><span id="position" aria-live="polite">1 / 9</span><button type="button" id="next" aria-label="Next discovery">→</button></div>
+    <div class="controls" hidden>
+      <button type="button" id="prev" aria-label="Previous discovery"><svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></button>
+      <span id="position" aria-live="polite">1 / 9</span>
+      <span aria-hidden="true" id="progress"><span></span><b></b><span></span></span>
+      <button type="button" id="next" aria-label="Next discovery"><svg aria-hidden="true" width="23" height="16" viewBox="0 0 23 16"><use href="#arrow"/></svg></button>
+    </div>
   </section>
   <div id="index">
     <div class="cards">
@@ -276,19 +421,23 @@ html{overflow-x:clip}
 })().catch(() => {});
 {
   const finds = [...document.querySelectorAll('.find')];
+  const progress = document.getElementById('progress');
+  const number = value => String(value).padStart(2, '0');
+  progress.lastElementChild.textContent = number(finds.length);
   let now = 0;
-  const load = i => { const image = finds[i].querySelector('image'); if (image.dataset.href) { image.setAttribute('href', image.dataset.href); delete image.dataset.href; } };
-  const go = step => {
+  function show(step) {
     finds[now].classList.remove('on');
     now = (now + step + finds.length) % finds.length;
-    load(now); load((now + 1) % finds.length);
     finds[now].classList.add('on');
+    progress.firstElementChild.textContent = number(now + 1);
+    progress.style.setProperty('--progress', (now + 1) / finds.length * 100 + '%');
     document.getElementById('position').textContent = (now + 1) + ' / ' + finds.length;
-  };
-  document.getElementById('prev').onclick = () => go(-1);
-  document.getElementById('next').onclick = () => go(1);
+    for (const img of finds[(now + 1) % finds.length].querySelectorAll('img')) img.loading = 'eager';
+  }
+  document.getElementById('prev').onclick = () => show(-1);
+  document.getElementById('next').onclick = () => show(1);
   document.querySelector('.controls').hidden = false;
-  addEventListener('load', () => load(1));
+  show(0);
 }
 </script>
 </body>
