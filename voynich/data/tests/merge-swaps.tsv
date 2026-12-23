@@ -1,0 +1,56 @@
+Text	Kind	Letters used	Signs at the start	Signs it joined	How much word order matters, before	After joining	After joining signs at random	The highest of 5 random tries
+Voynich, first way	Voynich	40003	43	cth=cph k=t cth=ckh l=r	0.221	0.237	0.203	0.220
+Voynich, second way	Voynich	40004	37	r=m ch=sh	0.447	0.432	0.433	0.440
+Voynich, second typed copy, first way	Voynich	40002	27	cth=cph t=p k=t r=m l=r cth=ckh	0.205	0.198	0.174	0.187
+Voynich, second typed copy, second way	Voynich	40003	27	ch=sh r=m	0.414	0.419	0.399	0.410
+Latin	real language	40000	23		1.431	1.431	1.431	1.431
+Latin in a code, two signs a letter	real words in a two-sign code	40000	33	e=E i=I U=u t=T s=S a=A r=R M=m O=o c=C	0.338	1.431	0.252	0.284
+Latin in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	40000	33	u=U a=A s=S r=R c=C i=I o=O t=T e=E m=M	0.400	1.431	0.335	0.356
+French	real language	40001	37		1.464	1.464	1.464	1.464
+French in a code, two signs a letter	real words in a two-sign code	40001	47	E=e T=t r=R o=O i=I A=a U=u S=s l=L N=n	0.346	1.464	0.313	0.468
+French in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	40001	47	e=E t=T s=S u=U n=N o=O a=A r=R l=L i=I	0.430	1.464	0.382	0.453
+Greek	real language	40001	24		3.036	3.036	3.036	3.036
+Greek in a code, two signs a letter	real words in a two-sign code	40001	34	E=e A=a i=I o=O n=N T=t Ë=ë U=u K=k S=s	0.479	3.036	0.403	0.491
+Greek in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	40001	34	o=O s=S u=U e=E i=I t=T n=N a=A k=K ë=Ë	0.648	3.036	0.490	0.519
+quimqu's fake 1	fake	40005	24	ckh=cth r=m ch=sh k=t	0.268	0.252	0.256	0.263
+quimqu's fake 2	fake	40005	24	ch=sh r=m	0.214	0.187	0.207	0.214
+quimqu's fake 3	fake	40007	24	r=m ch=sh ckh=cth t=p	0.233	0.219	0.217	0.220
+German in a code, version 3	real words in a harder code I made	40000	27	ch=sh	0.183	0.183	0.181	0.183
+German in a code, version 2	real words in a harder code I made	40005	25	ch=sh r=m	0.217	0.212	0.207	0.217
+German in a code, version 1	real words in a harder code I made	40002	26	ch=sh	0.237	0.230	0.232	0.237
+Italian in a code, version 2	real words in a harder code I made	40000	26	ch=sh	0.126	0.140	0.122	0.128
+Latin in a code, version 2	real words in a harder code I made	40001	27	r=m ch=sh k=t	0.159	0.138	0.156	0.158
+my fake 1	fake	40000	24	ch=sh k=t	0.336	0.321	0.323	0.333
+my fake 2	fake	40006	24	ch=sh r=m k=t	0.409	0.363	0.397	0.404
+my fake 3	fake	40006	24	r=m k=t ch=sh	0.390	0.380	0.368	0.378
+my fake 4	fake	40000	24	ch=sh	0.346	0.337	0.334	0.346
+my fake 5	fake	40000	24	ch=sh r=m	0.525	0.490	0.505	0.521
+Timm and Schinner's copying program	fake	40003	20	k=f k=t k=p	0.260	0.282	0.254	0.264
+Liber Loagaeth, 1583	made up by a person	33604	25	l=z l=b l=f n=c h=x l=d g=i	2.718	2.287	2.349	2.470
+Voynich, first way	Voynich	33605	43	k=t cth=cph cth=ckh r=m l=r	0.201	0.214	0.187	0.204
+Voynich, second way	Voynich	33608	37	ch=sh r=m	0.430	0.421	0.409	0.426
+Voynich, second typed copy, first way	Voynich	33607	27	cth=cph k=t r=m r=l cth=ckh	0.207	0.207	0.190	0.195
+Voynich, second typed copy, second way	Voynich	33606	27	r=m ch=sh	0.414	0.406	0.398	0.411
+Latin	real language	33608	23		1.333	1.333	1.333	1.333
+Latin in a code, two signs a letter	real words in a two-sign code	33608	33	e=E i=I U=u t=T s=S M=m a=A r=R c=C O=o	0.286	1.333	0.221	0.293
+Latin in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	33608	33	e=E i=I u=U s=S r=R o=O m=M c=C t=T a=A	0.346	1.333	0.281	0.331
+French	real language	33604	37		1.525	1.525	1.525	1.525
+French in a code, two signs a letter	real words in a two-sign code	33604	47	S=s r=R o=O T=t E=e I=i A=a u=U l=L n=N	0.337	1.525	0.272	0.302
+French in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	33604	47	t=T e=E n=N s=S o=O u=U l=L r=R a=A i=I	0.429	1.525	0.373	0.458
+Greek	real language	33613	24		3.151	3.151	3.151	3.151
+Greek in a code, two signs a letter	real words in a two-sign code	33613	34	E=e A=a i=I n=N Ë=ë U=u T=t o=O S=s	0.482	2.759	0.382	0.391
+Greek in a code, two signs a letter, one used 7 times in 10	real words in a two-sign code	33613	34	o=O e=E i=I s=S t=T n=N u=U a=A ë=Ë	0.662	2.844	0.551	0.627
+quimqu's fake 1	fake	33607	24	r=m ch=sh k=t	0.258	0.245	0.244	0.257
+quimqu's fake 2	fake	33610	24	ch=sh r=m	0.218	0.193	0.210	0.218
+quimqu's fake 3	fake	33604	24	r=m ch=sh ckh=cth	0.226	0.204	0.213	0.223
+German in a code, version 3	real words in a harder code I made	33608	27	ch=sh r=m	0.183	0.177	0.176	0.188
+German in a code, version 2	real words in a harder code I made	33604	25	ch=sh r=m	0.240	0.231	0.233	0.239
+German in a code, version 1	real words in a harder code I made	33610	26	ch=sh	0.225	0.220	0.219	0.225
+Italian in a code, version 2	real words in a harder code I made	33606	26	ch=sh k=t	0.152	0.148	0.152	0.161
+Latin in a code, version 2	real words in a harder code I made	33609	27	r=m ch=sh k=t	0.172	0.160	0.168	0.175
+my fake 1	fake	33604	24	ch=sh k=t	0.343	0.314	0.323	0.339
+my fake 2	fake	33605	24	ch=sh r=m	0.436	0.411	0.425	0.435
+my fake 3	fake	33610	24	r=m k=t ch=sh	0.409	0.378	0.388	0.401
+my fake 4	fake	33606	24	ch=sh k=t r=m	0.345	0.317	0.326	0.332
+my fake 5	fake	33604	24	ch=sh r=m	0.536	0.491	0.516	0.535
+Timm and Schinner's copying program	fake	33607	20	k=t k=p	0.229	0.242	0.223	0.226

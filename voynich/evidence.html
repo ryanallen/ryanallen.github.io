@@ -174,6 +174,10 @@
   <p>I counted how many pairs of letters score under 0.05, which is close to a coin toss. Long texts have more words to go on, so I used the same number from each one, 5,334. That’s how many words John Dee’s angel book has. For longer texts I took up to four pieces and averaged them.</p>
   <div class="data" data-src="data/tests/steady-swaps-short.tsv">Loading…</div>
   <p class="get"><a href="data/tests/steady-swaps-short.tsv" download>Download this table</a> <a href="data/tests/code/steady-swaps.py" download>The program that made it (steady-swaps.py)</a></p>
+  <h2 id="merge-swaps">Undoing a code with two signs for a letter</h2>
+  <p>If two signs stand for the same letter, joining them should bring the language back, and the order of the words should matter again. The program finds the signs to join by itself, without knowing the language. It starts with the pair closest to a coin toss.</p>
+  <div class="data" data-src="data/tests/merge-swaps.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/merge-swaps.tsv" download>Download this table</a> <a href="data/tests/code/merge-swaps.py" download>The program that made it (merge-swaps.py)</a></p>
   <h2 id="steady-swaps">Does the word decide the letter?</h2>
   <p>I took words that are the same except for one letter, like <i>bat</i> and <i>cat</i>. If the word decides which letter goes there, the score is about 1. If you could pick by tossing a coin, it’s 0. The coin doesn’t have to be fair. This table has every pair of letters that scored under 0.25.</p>
   <div class="data" data-src="data/tests/steady-swaps.tsv">Loading…</div>

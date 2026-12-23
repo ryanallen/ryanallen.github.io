@@ -1,5 +1,5 @@
 {
- "answer": "I can’t tell yet. Some words in the Voynich stick to certain pages, the way words do in a real book. Most of the fakes I tried don’t do that. But one does, and all it does is copy its own words and change them a little. When a computer looks at the letters and words, it finds the Voynich slightly more like made-up writing than like a real language.",
+ "answer": "I can’t tell yet. Some words in the Voynich stick to certain pages, the way words do in a real book. Most of the fakes I tried don’t do that. But one does, and all it does is copy its own words and change them a little. When a computer looks at the letters and words, it finds the Voynich slightly more like made-up writing than like a real language. Its letters also get swapped the way they do in made-up words, and I haven’t found a normal book that does that. A code could do it too.",
  "measures": [
   {
    "text": "Voynich (development pages)",
