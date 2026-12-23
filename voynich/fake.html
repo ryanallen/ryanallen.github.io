@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Voynich maker</title>
+<meta name="description" content="Press a button and get a page of fake Voynich writing. Then see if you can tell a fake from the real book.">
+<link rel="stylesheet" href="style.css?v=06117626dd">
+<style>
+  #fk{max-width:960px;margin:0 auto;padding:8px 16px 40px;color:var(--muted);font-size:14px;line-height:1.5}
+  #fk p{max-width:760px}#fk b,#fk h2{color:var(--text)}#fk h2{font-size:17px;margin:32px 0 6px}
+  #fk canvas{display:block;width:100%;border-radius:8px}
+  #fk button{min-height:40px;padding:8px 16px}
+  #fk .go{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+  #controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px;margin:14px 0}
+  #controls label{display:block;color:var(--text)}#controls small{display:block;color:var(--muted);font-size:13px}
+  #controls input,#controls select{width:100%;margin-top:4px;min-height:32px}
+  #typed{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace;color:var(--muted)}
+  .side{margin:14px 0;border:3px solid transparent;border-radius:12px;padding:4px}.side .pick{margin-top:8px}
+  .side.real{border-color:var(--accent)}.side.real::after{content:"Real";color:var(--accent);font-weight:600;margin-left:10px}.side.fake::after{content:"Fake";margin-left:10px}
+  #result{min-height:1.5em;color:var(--text);font-size:15px}
+</style>
+<script src="outline.js?v=ca2a2aa9a1" defer></script>
+</head>
+<body>
+<header>
+  <h1><a href="fake.html">Fake Voynich maker</a></h1>
+  <nav><a href="trace.html">Trace the Voynich</a><a href="search.html">Search</a><details class="menu"><summary>Research</summary><div><a class="all" href="research.html">All the research</a><b>The pictures</b><a href="plants.html">Plants</a><a href="herbals.html">Plant comparisons</a><a href="drawings.html?section=zodiac-signs">Zodiac signs</a><a href="drawings.html?section=creatures">Creatures</a><a href="drawings.html?section=buildings">Buildings</a><a href="drawings.html?section=rosettes">The Rosettes</a><a href="drawings.html?section=suns-moons-and-stars">Suns, moons and stars</a><a href="drawings.html?section=wheels-and-diagrams">Wheels and diagrams</a><a href="drawings.html?section=figures">Figures</a><a href="drawings.html?section=clothing">Clothing</a><a href="drawings.html?section=jars-and-objects">Jars and objects</a><a href="drawings.html?section=pools-and-pipes">Pools and pipes</a><a href="calendar.html">Zodiac and bathing pages</a><b>The words</b><a href="anchors.html">Labels</a><a href="grid.html">Letter patterns</a><a href="strokes.html">Pen strokes</a><a href="known-languages.html">Notes in known languages</a><a href="hands.html">Scribes</a><a href="reader.html">Text reader</a><a href="glyph-map.html">Glyph map</a><b>Readings tested</b><a href="fingerprints.html">Language comparisons</a><a href="candidates.html">Proposed solutions</a><a href="meaning.html">Made up or meaningful?</a><a href="fake.html">Fake Voynich maker</a><a href="misreads.html">Misread letters</a></div></details><a href="trace.html?credit">Get credited</a></nav>
+</header>
+<main id="fk">
+  <p><b>This page writes fake Voynich.</b> The program follows a few habits a person might have, like copying a word from the page and changing a letter. The words don’t mean anything. The letters are real, though. They were traced by hand from photos of the book.</p>
+  <p id="status">Loading…</p>
+  <div class="go"><button id="write" type="button" disabled>Write a new page</button></div>
+  <div><canvas id="page" role="img" aria-label="A made-up page of Voynich writing"></canvas></div>
+  <h2>Change the writer’s habits</h2>
+  <p>Each slider starts where it matches the real book best. Push one all the way up and the page gets less like the book.</p>
+  <div id="controls">
+    <label>Kind of page<select id="kind"></select><small>Each part of the book is written a little differently.</small></label>
+    <label>Copying<input id="copy" type="range" min="0" max="3" step="1" value="1"><small>How often the writer copies a word from higher up the page.</small></label>
+    <label>Memory<input id="memory" type="range" min="0" max="3" step="1" value="1"><small>How often a word brings back the one that came after it before.</small></label>
+    <label>Look-alikes<input id="alike" type="range" min="0" max="3" step="1" value="1"><small>How much a word looks like the ones around it.</small></label>
+  </div>
+  <div class="go"><button id="usual" type="button">Put them back</button></div>
+  <details><summary>Show the page as typed letters</summary><div id="typed"></div></details>
+  <h2>Can you tell which one is real?</h2>
+  <p>One of these is from the Voynich and the other is made up. I wrote both with the same cut-out letters, so the handwriting won’t help you.</p>
+  <div id="game" hidden>
+    <div class="side"><div><canvas id="side0" role="img" aria-label="First passage"></canvas></div><button class="pick" type="button">This one’s real</button></div>
+    <div class="side"><div><canvas id="side1" role="img" aria-label="Second passage"></canvas></div><button class="pick" type="button">This one’s real</button></div>
+  </div>
+  <p id="result" aria-live="polite"></p>
+  <div class="go"><button id="deal" type="button" disabled>Show me two</button></div>
+  <h2>Does this mean the Voynich is nonsense?</h2>
+  <p>No. It shows that a few habits can make a page that looks a lot like it. The fakes still get some things wrong, and <a href="meaning.html#better-fake">I measured how far off they are</a>.</p>
+  <h2>Who made what</h2>
+  <p>I built this on <a href="https://github.com/quimqu/voynich-scribe">a program by Quim Quadrada</a>, who goes by quimqu on the Voynich Ninja forum. It’s free to use under the MIT license. I added the look-alike words, the favorite pairs and a few other habits, and rewrote it to run in your browser. It learned its spelling from the typed copy of the book by René Zandbergen and Gabriel Landini at <a href="https://www.voynich.nu/transcr.html">voynich.nu</a>.</p>
+</main>
+<script type="module" src="fake-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+/* Writes fake Voynich pages. The words come from habits and counted letters, and mean nothing.
+
+   Built on quimqu's scribe, https://github.com/quimqu/voynich-scribe
+   MIT License. Copyright (c) 2026 Quim Quadrada
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the
+   "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to
+   the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions
+   of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+   BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+   The letter counts in data/fake-tables.json come from Zandbergen and Landini's typed copy (CC0, https://www.voynich.nu/).
+   The same writer in Python is tools/drift-write.py; tools/fake-web-check.py compares the two. */
+
+const cut = new Map();
+export function letters(w) {
+  let g = cut.get(w);
+  if (!g) cut.set(w, g = w.match(/cth|ckh|cph|cfh|ch|sh|[a-z]/g) || []);
+  return g;
+}
+const last = (a) => a[a.length - 1];
+const TALL = new Set(['k', 't', 'p', 'f', 'cth', 'ckh', 'cph', 'cfh']);
+const CORE = new Set(['ch', 'sh', ...TALL]);
+const STYLE = ['t', 'sh', 'q', 'dy'];
+
+function family(w) {
+  if (/^(ch|sh|cth|ckh|cph|cfh)o(l|r)$/.test(w)) return 'banc+o+l/r';
+  const bench = /(ch|sh)e+(dy|y)$/.test(w);
+  if (/[ktpf]e+(dy|y)$/.test(w) && !bench) return 'gallows+e+dy/y';
+  if (bench) return 'banc+e+y/dy';
+  if (/a?i+n$/.test(w)) return '-aiin/-ain';
+  return 'altres';
+}
+
+function splitFront(w) {
+  if (w[0] === 'a' || w[0] === 'o') return ['nu', w];
+  const two = w.slice(0, 2);
+  if (two === 'da' || two === 'do') return ['d', w.slice(1)];
+  if (two === 'sa' || two === 'so') return ['s', w.slice(1)];
+  if (two === 'qo') return ['q', w.slice(1)];
+  return [null, null];
+}
+const FRONT = { nu: '', d: 'd', s: 's', q: 'q' };
+
+export class Writer {
+  /** T is data/fake-tables.json, seed a whole number, change any settings to use in place of the usual ones. */
+  constructor(T, seed, change = {}) {
+    this.T = T;
+    const p = this.p = { fast: 0, slow: 0, patch: 0, across: 1, down: 1, wide: 0, tall: 8, side: 0, tired: 0, skip: '', longer: 0, line: 1, requ: 0, recall: 0, stay: 0, fade: 10, seen: 0, slip: 0, ...T.settings, ...change };
+    this.sigLine = p.sigma_line * p.line;
+    this.sigTallLine = p.sigma_g0_line * p.line;
+    this.sigLen = p.sigma_len * p.line;
+    this.state = seed >>> 0;
+    this.spare = null;
+    this.sums = new Map();
+    this.marked = new Map();
+    this.sheets = new Map();
+    this.after = new Map();
+    this.pageNo = 0;
+    this.dims = T.letters.length + (p.longer ? 1 : 0);
+    this.total = Object.values(T.words).reduce((a, b) => a + b, 0);
+    this.top = new Set(T.top);
+    this.slots = T.slots.map((s) => new Set(s));
+  }
+
+  random() {
+    let t = this.state = (this.state + 0x6D2B79F5) >>> 0;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+
+  normal(size = 1) {
+    if (this.spare !== null) { const v = this.spare; this.spare = null; return v * size; }
+    const r = Math.sqrt(-2 * Math.log(1 - this.random())), a = 2 * Math.PI * this.random();
+    this.spare = r * Math.sin(a);
+    return r * Math.cos(a) * size;
+  }
+
+  below(n) { return Math.floor(this.random() * n); }
+
+  pick(list, weights) {
+    let sum = 0;
+    for (const x of weights) sum += x;
+    let r = this.random() * sum;
+    for (let i = 0; i < list.length; i++) if ((r -= weights[i]) < 0) return list[i];
+    return last(list);
+  }
+
+  /** A counted table as names, weights and their sum. */
+  counts(c) {
+    let e = this.sums.get(c);
+    if (!e) {
+      const k = Object.keys(c), w = Object.values(c);
+      this.sums.set(c, e = { k, w, sum: w.reduce((a, b) => a + b, 0) });
+    }
+    return e;
+  }
+
+  table(l, end) {
+    const T = this.T, e = end ? '_end' : '';
+    return T['part' + e][l.hand + ' ' + l.section] || T['hand' + e][l.hand] || T['lang' + e][l.lang] || T['lang' + e]['*'];
+  }
+
+  nextLetter(tab, a, b, g, style) {
+    let c = tab[a + ' ' + b];
+    if (!c || this.counts(c).sum < 5) c = this.T.back[(a[0] === '<' ? '*' : a) + ' ' + b] || c;
+    if (!c) return '$';
+    const { k, w } = this.counts(c), p = this.p, first = g.length === 0, before = last(g), drift = style.drift || 0, out = new Array(k.length);
+    for (let i = 0; i < k.length; i++) {
+      const x = k[i];
+      let v = w[i];
+      if (x === 't' && c.k) v *= Math.exp(style.t);
+      else if (x === 'sh' && c.ch) v *= Math.exp(style.sh);
+      else if (x === 'q' && first) v *= Math.exp(style.q);
+      else if (x === 'd' && before === 'e') v *= Math.exp(style.dy);
+      else if (x === 'e' && CORE.has(before)) v *= Math.exp(style.e);
+      else if (first && (x === 't' || x === 'k' || x === 'p' || x === 'f') && style.tall) v *= Math.exp(style.tall);
+      else if (x === 'ch' && first && style.lastCh) v *= Math.exp(style.lastCh);
+      if (drift) {
+        if (first && (x === 'ch' || x === 'sh')) v *= Math.exp(-p.ld_bench * drift);
+        else if (first && x === 'o') v *= Math.exp(p.ld_o * drift);
+        else if (first && x === 'd') v *= Math.exp(p.ld_d * drift);
+        else if (x === 'e' && CORE.has(before)) v *= Math.exp(-p.ld_e * drift);
+      }
+      out[i] = v;
+    }
+    return this.pick(k, out);
+  }
+
+  slotOk(w) {
+    let at = -1;
+    for (const x of w.match(/cth|ckh|cph|cfh|ch|sh|e+|i+|[a-z]/g)) {
+      do at++; while (at < this.slots.length && !this.slots[at].has(x));
+      if (at >= this.slots.length) return false;
+    }
+    return true;
+  }
+
+  drawWord(tab, A, style) {
+    let w = '';
+    for (let t = 0; t < 15; t++) {
+      const g = [];
+      for (let j = 0; j < 13; j++) {
+        const x = j === 0 ? this.nextLetter(tab, A, '_', g, style) : j === 1 ? this.nextLetter(tab, A, g[0], g, style) : this.nextLetter(tab, g[j - 2], g[j - 1], g, style);
+        if (x === '$') break;
+        g.push(x);
+      }
+      w = g.join('');
+      if (!w || !this.slotOk(w)) continue;
+      if (g.filter((x) => TALL.has(x)).length >= 2 && this.random() < this.p.rej_2gall) continue;
+      if (g.includes('e') && g.includes('i') && this.random() < this.p.rej_ei) continue;
+      return w;
+    }
+    return w || 'o';
+  }
+
+  moodWord(tab, A, style) {
+    const p = this.p, T = this.T, c = [], wt = [];
+    for (let i = 0; i < p.n_tau; i++) {
+      const w = this.drawWord(tab, A, style);
+      let v = Math.exp(this.mood * ((-Math.log((T.words[w] || 0) + 1) - T.rare[0]) / T.rare[1]));
+      if (p.ff_beta > 0 && A[0] === '<' && A.length > 1) v *= Math.exp(p.ff_beta * (this.top.has(w) ? 1 : -p.ff_gamma) * (T.pull[A.slice(1) + ' ' + letters(w)[0]] ?? -3));
+      c.push(w);
+      wt.push(v);
+    }
+    return this.pick(c, wt);
+  }
+
+  newWord(tab, A, style) {
+    if (!this.p.patch && !this.p.wide && !this.p.tired) return this.moodWord(tab, A, style);
+    const c = [];
+    for (let i = 0; i < 5; i++) c.push(this.moodWord(tab, A, style));
+    return this.pick(c, c.map((w) => this.like(w)));
+  }
+
+  /* The habits: liking some letters for a while, and going easy on the ones a line has used. */
+
+  marks(w) {
+    let z = this.marked.get(w);
+    if (!z) {
+      const T = this.T, m = w.slice(1, -1);
+      z = T.letters.map((c, i) => this.p.skip.includes(c) ? 0 : (m.split(c).length - 1 - T.mean[i]) / T.spread[i]);
+      if (this.p.longer) z.push(this.p.longer * (w.length - T.size[0]) / T.size[1]);
+      this.marked.set(w, z);
+    }
+    return z;
+  }
+
+  like(w) {
+    const z = this.marks(w), p = this.p, n = this.dims;
+    let v = 0;
+    if (p.patch) { const f = this.patches[this.row][this.at]; let s = 0; for (let i = 0; i < n; i++) s += f[i] * z[i]; v += p.patch * s; }
+    if (p.wide) { const f = this.long[this.row]; let s = 0; for (let i = 0; i < n; i++) s += f[i] * z[i]; v += p.wide * s; }
+    const far = this.used.length - 3;
+    if (p.tired && far > 0) {
+      let s = 0;
+      for (let j = 0; j < far; j++) for (let i = 0; i < n; i++) s += this.used[j][i] * z[i];
+      v -= p.tired * s / far;
+    }
+    return Math.exp(Math.max(-6, Math.min(6, v)));
+  }
+
+  /** Random numbers blurred so that two places a distance d apart are alike by exp(-(d / reach) squared). */
+  blurred(n, reach, half, make) {
+    const k = [];
+    for (let i = -half; i <= half; i++) k.push(Math.exp(-((i / Math.max(.05, reach / 2)) ** 2) / 2));
+    const size = Math.sqrt(k.reduce((a, b) => a + b * b, 0)), rows = [];
+    for (let i = 0; i < n + 2 * half; i++) rows.push(make());
+    const out = [];
+    for (let i = 0; i < n; i++) {
+      const o = new Float64Array(rows[0].length);
+      for (let j = 0; j < k.length; j++) { const r = rows[i + j], f = k[j] / size; if (f > 1e-7) for (let q = 0; q < o.length; q++) o[q] += f * r[q]; }
+      out.push(o);
+    }
+    return out;
+  }
+
+  freshPage(l, count) {
+    const p = this.p, n = this.dims, noise = (size) => { const a = new Float64Array(size); for (let i = 0; i < size; i++) a[i] = this.normal(); return a; };
+    this.pageNo++;
+    this.hand = l.hand;
+    this.leaf = parseInt((l.page.match(/\d+/) || [0])[0], 10);
+    if (p.patch) {
+      const W = 60, rows = this.blurred(count, p.down, 15, () => noise(W * n));
+      this.patches = rows.map((r) => {
+        let i = -1;
+        const cols = [];
+        for (let c = 0; c < W; c++) cols.push(r.subarray(c * n, c * n + n));
+        return this.blurred(30, p.across, 15, () => cols[++i]);
+      });
+    }
+    if (p.wide) this.long = this.blurred(count, p.tall, 45, () => noise(n));
+  }
+
+  remember(ws) {
+    const p = this.p;
+    if (!ws.length || !p.recall) return null;
+    let t = this.trail;
+    this.trail = null;
+    if (t && t.i + 1 < t.ws.length && this.random() < p.stay) t = { ws: t.ws, i: t.i + 1 };
+    else if (this.random() < p.recall) {
+      const c = [], wt = [];
+      for (const x of this.after.get(last(ws)) || []) {
+        const v = x.hand === this.hand ? 2 ** (-(this.pageNo - x.n) / p.fade) : Math.abs(x.leaf - this.leaf) < 2 ? p.seen : 0;
+        if (v > 1e-6) { c.push(x); wt.push(v); }
+      }
+      if (!c.length) return null;
+      t = this.pick(c, wt);
+    } else return null;
+    const w = t.ws[t.i];
+    if (this.random() < p.slip) return this.modify(w);
+    this.trail = t;
+    return w;
+  }
+
+  /* Copying a word from the page. */
+
+  contactOk(w) {
+    const g = [...letters(w), '$'], T = this.T, min = this.p.mod_contact;
+    if (g.length >= 2 && ((T.back['* ' + g[0]] || {})[g[1]] || 0) < min) return false;
+    for (let j = 2; j < g.length; j++) if (((T.lang['*'][g[j - 2] + ' ' + g[j - 1]] || {})[g[j]] || 0) < min) return false;
+    return true;
+  }
+
+  modify(w) {
+    const T = this.T, g = letters(w), [ns, ni, nd] = T.edits, tall = (a) => a.filter((x) => TALL.has(x)).length;
+    for (let t = 0; t < this.p.mod_tries; t++) {
+      const r = this.random() * (ns + ni + nd), h = g.slice();
+      if (r < ns) {
+        const i = this.below(h.length), c = T.change[h[i]];
+        if (!c) continue;
+        const e = this.counts(c);
+        h[i] = this.pick(e.k, e.w);
+      } else if (r < ns + ni) {
+        const e = this.counts(T.add);
+        h.splice(this.below(h.length + 1), 0, this.pick(e.k, e.w));
+      } else {
+        if (h.length < 2) continue;
+        h.splice(this.below(h.length), 1);
+      }
+      const v = h.join('');
+      if (v === w || !this.slotOk(v) || !this.contactOk(v)) continue;
+      if (tall(h) >= 2 && tall(g) < 2 && this.random() < this.p.rej_2gall) continue;
+      return v;
+    }
+    return w;
+  }
+
+  /** The form a word has inside a line, for one that ends the way words do at the end of a line. */
+  open(w) {
+    if (w.endsWith('m')) {
+      const s = w.slice(0, -1), n = this.T.open;
+      return (n[s + 'iin'] || 0) >= (n[s + 'in'] || 0) ? s + 'iin' : s + 'in';
+    }
+    if (/[lrs]y$/.test(w)) return w.slice(0, -1);
+    if (w.endsWith('g')) return w.slice(0, -1) + 'y';
+    return w;
+  }
+
+  close(w, odds, scale = 1) {
+    for (const pair in odds) {
+      const [o, c] = pair.split(' ');
+      if (!w.endsWith(o) || w.endsWith(c)) continue;
+      let v = odds[pair] * scale;
+      if (c === 'g') {
+        const g = letters(w);
+        if (g.length > 1) v = Math.min(1, v * (this.T.yg[g[g.length - 2]] ?? 1));
+      } else if (o === 'iin') v = 1 - (1 - v) * (1 - (odds['in m'] || 0) * scale);
+      return this.random() < v ? w.slice(0, -o.length) + c : w;
+    }
+    return w;
+  }
+
+  copyWord(l, i, ws, seen, li, tab, A, style, firstLine) {
+    const p = this.p, T = this.T, c = tab[A + ' _'] || {}, sum = this.counts(c).sum || 1;
+    const wt = seen.map((s) => Math.exp(-(li - s.li) / p.tau) * (li - s.li === 1 && Math.abs(s.i - i) <= 1 ? p.vert_bonus : 1) * ((c[letters(s.w)[0]] || 0) / sum + 1e-4)
+      * (s.li === li && s.i === i - 1 ? (T.family[family(s.w)] ?? 1) * p.adj_boost : 1) * this.like(s.w) * (p.side ? Math.exp(-(((s.i - i) / p.side) ** 2)) : 1));
+    let w = this.pick(seen, wt).w, edited = false;
+    if (firstLine || this.random() < p.r_mod) { const v = this.modify(w); edited = v !== w; w = v; }
+    if (i < l.n - 1 && this.random() < p.declose_p) w = this.open(w);
+    if (l.gap.has(i) && w.startsWith('qo') && this.random() < p.gap_noq) w = w.slice(1);
+    if ((edited || this.random() < p.requ) && !l.gap.has(i)) {
+      const [k, core] = splitFront(w);
+      if (k) {
+        const a = last(letters(last(ws))), b = letters(core).slice(0, 2).join('');
+        let f = T.front[a + ' ' + b];
+        if (!f || this.counts(f).sum < 8) f = T.front_back[a + ' ' + b.slice(0, 1)];
+        if (f) {
+          const e = this.counts(f), x = this.pick(e.k, e.k.map((q, j) => e.w[j] * (q === 'q' ? Math.exp(style.q) : 1)));
+          if (!(x === 'q' && core[0] !== 'o')) w = FRONT[x] + core;
+        }
+      }
+    }
+    if (!firstLine && this.random() < p.pf_back) w = w.replaceAll('cph', 'ckh').replaceAll('cfh', 'cth').replaceAll('p', 'k').replaceAll('f', 't');
+    return w;
+  }
+
+  inventWord(l, i, tab, A, style, firstLine, lean) {
+    const p = this.p, T = this.T, end = i === l.n - 1, tb = end && l.n > 1 ? this.table(l, true) : tab, by = T.lengths[i === 0 ? 'first' : end ? 'last' : 'mid'] || {};
+    const c = [], wt = [];
+    for (let j = 0; j < p.len_cands; j++) {
+      const w = this.newWord(tb, A, style), n = letters(w).length;
+      c.push(w);
+      wt.push(Math.exp(lean * (n - 4.8)) * (by[Math.min(n, 10)] ?? 1) * (firstLine && i > 0 && (T.words[w] || 0) >= p.fl_rare_min * this.total ? Math.exp(-p.fl_rare) : 1));
+    }
+    let w = this.pick(c, wt);
+    if (i === 0 && !l.ps && this.above && letters(w)[0] === this.above && this.random() < Math.min(1, p.avoid_scale * (T.avoid[this.above] ?? .4))) {
+      for (let t = 0; t < 6; t++) {
+        const v = this.newWord(tab, A, style);
+        if (letters(v)[0] !== this.above) { w = v; break; }
+      }
+    }
+    return w;
+  }
+
+  /** Letters p and f, which the first line of a paragraph likes. */
+  flourish(w) {
+    if (w.includes('ckh') || w.includes('cth')) return w.replaceAll('ckh', 'cph').replaceAll('cth', 'cfh');
+    if (!(w.includes('k') || (w.includes('t') && this.random() < this.p.pf_f))) return w;
+    const j = w.includes('k') ? w.indexOf('k') : w.indexOf('t'), rest = w.slice(j + 1);
+    if (rest[0] === 'a' && this.random() > this.p.pf_a) return w;
+    return w.slice(0, j) + (w[j] === 'k' ? 'p' : 'f') + (rest[0] === 'e' ? 'ch' + rest.slice(1) : rest);
+  }
+
+  /** One page of the book's layout, by its place in T.pages. Pages written before it are remembered. */
+  page(at) {
+    const p = this.p, T = this.T, [page, sheet, lang, hand, section] = T.pages[at], info = { page, sheet, lang, hand, section };
+    if (!this.sheets.has(sheet)) {
+      const s = { mood: this.normal(p.sigma_tau), e: p.sheet_k * this.normal(p.sigma_e), tall: this.normal(p.sigma_g0_pg) };
+      for (const d of STYLE) s[d] = p.sheet_k * this.normal(p.sigma_style);
+      this.sheets.set(sheet, s);
+    }
+    const S = this.sheets.get(sheet), seen = [], out = [];
+    this.mood = S.mood;
+    this.above = null;
+    this.freshPage(info, T.lines[at].length);
+    let dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 };
+    const tab = this.table(info, false);
+    T.lines[at].forEach(([n, ps, pe, gaps, locus], li) => {
+      const l = { ...info, n, ps, pe, gap: new Set(gaps) }, style = {}, ws = [];
+      this.row = li;
+      this.at = 0;
+      this.used = [];
+      this.trail = null;
+      if (ps) { this.above = null; dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 }; }
+      for (const d of [...STYLE, 'e']) style[d] = S[d] + (dev[d] = p.rho_line * dev[d] + this.normal(this.sigLine));
+      const tall = S.tall + this.normal(this.sigTallLine) - (p.sigma_g0_pg ** 2 + this.sigTallLine ** 2) / 2 + p.g0_mu, lean = this.normal(this.sigLen), firstLine = ps === 1;
+      if (firstLine) { style.t += p.fl_t; style.sh += p.fl_sh; style.e += p.fl_e; }
+      if (pe === 1 && !firstLine) { style.q += p.ll_q; style.lastCh = p.ll_ch; }
+      for (let i = 0; i < n; i++) {
+        const A = i === 0 ? (firstLine ? '¶' : '^') : l.gap.has(i) ? '|' : '<' + last(letters(ws[i - 1]));
+        style.tall = i > 0 ? tall : 0;
+        style.drift = n >= 3 && i > 0 && i < n - 1 && !l.gap.has(i) && !l.gap.has(i + 1) ? i / (n - 1) - .5 : 0;
+        let w = this.remember(ws);
+        if (w === null && i > 0 && seen.length && this.random() < p.r_copy * (firstLine ? p.first_copy : 1)) w = this.copyWord(l, i, ws, seen, li, tab, A, style, firstLine);
+        if (w === null) w = this.inventWord(l, i, tab, A, style, firstLine, lean);
+        if (firstLine && i > 0 && this.random() < p.p_pf) w = this.flourish(w);
+        ws.push(w);
+        this.used.push(this.marks(w));
+        this.at = Math.min(this.at + 1, 29);
+        seen.push({ w, li, i });
+      }
+      if (pe === 1) ws[n - 1] = this.close(ws[n - 1], T.close.par, p.par_scale);
+      else {
+        const b = T.bins.find((x) => x[0] <= n && n <= x[1]);
+        ws[n - 1] = this.close(ws[n - 1], T.close.hand_n[hand + ' ' + b[0]] || T.close.hand[hand] || T.close.line);
+      }
+      for (let i = 2; i < n; i++) if (l.gap.has(i)) ws[i - 1] = this.close(ws[i - 1], T.close.gap, p.gap_scale);
+      this.above = letters(ws[0])[0];
+      ws.forEach((w, i) => { seen[seen.length - n + i].w = w; });
+      for (let i = 1; i < n; i++) {
+        if (!this.after.has(ws[i - 1])) this.after.set(ws[i - 1], []);
+        this.after.get(ws[i - 1]).push({ ws, i, n: this.pageNo, hand, leaf: this.leaf });
+      }
+      out.push({ ws, gaps: l.gap, start: firstLine, end: pe === 1, locus });
+    });
+    return out;
+  }
+}
