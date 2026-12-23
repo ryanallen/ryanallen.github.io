@@ -75,6 +75,10 @@
   <p>In 1995 Robert Firth listed 23 ways a Voynich word can start and 21 ways it can end, and guessed that each one stood for a letter. I counted how many words fit the list. Then I measured how much each part tells you about the next one, inside a word and across a space. For the Bibles, I cut the text into pairs of letters.</p>
   <div class="data" data-src="data/tests/firth-parts.tsv">Loading…</div>
   <p class="get"><a href="data/tests/firth-parts.tsv" download>Download this table</a> <a href="data/tests/code/firth-parts.py" download>The program that made it (firth-parts.py)</a></p>
+  <h2 id="line-scramble">Mixing up the letters</h2>
+  <p>I took real Bibles and mixed up the letters in several ways, keeping every word the same length. Then I measured how much each letter tells you about the next one. The last two columns only look at words with three letters or more. If a word’s letters are in alphabetical order, a letter can’t come back after a different one. I treated Voynich shapes like <i>ch</i> and <i>sh</i> as one letter each.</p>
+  <div class="data" data-src="data/tests/line-scramble.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/line-scramble.tsv" download>Download this table</a> <a href="data/tests/code/line-scramble.py" download>The program that made it (line-scramble.py)</a></p>
   <h2 id="code-race">A race between codes</h2>
   <p>A program wrote whole fake books with the Voynich’s own words. In some, each word stood for a piece of a real Bible. In others, the letters were jumbled first or the words stood for nothing, so those books say nothing. Each kind got 80 tries at tuning on half the pages. Then the three best of each kind wrote 12 new books, and I measured how far they were from the Voynich on both halves. Lower is closer.</p>
   <div class="data" data-src="data/tests/code-race.tsv">Loading…</div>

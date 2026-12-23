@@ -1,0 +1,28 @@
+Text	Order of the letters	How much a letter gives away the next one in the word (%)	The same across a space (%)	Longer words where a letter comes back (%)	Longer words that fit one alphabet order (%)
+Voynich, first way	as written	31.9	2.9	26	42
+Voynich, second way	as written	39.3	6.6	17	58
+Voynich, second typed copy, first way	as written	32.2	3.3	23	45
+Voynich, second typed copy, second way	as written	40.0	7.4	14	61
+fake 1	as written	35.2	4.5	20	53
+fake 2	as written	35.2	4.2	21	51
+fake 3	as written	35.2	5.1	20	53
+fake 4	as written	35.2	4.5	21	53
+fake 5	as written	35.3	4.4	21	52
+Bible, German	as written	26.4	1.9	27	31
+Bible, German	each line backwards	19.4	18.2	29	18
+Bible, German	every other letter first	6.8	7.0	31	14
+Bible, German	by columns, one key	0.2	0.1	30	10
+Bible, German	a new random order each line	0.1	0.1	30	9
+Bible, German	letters of each word in alphabetical order	33.5	1.8	0	100
+Bible, Italian	as written	20.6	1.9	44	17
+Bible, Italian	each line backwards	15.2	15.1	44	9
+Bible, Italian	every other letter first	4.1	3.7	40	9
+Bible, Italian	by columns, one key	0.0	0.2	41	6
+Bible, Italian	a new random order each line	0.0	0.2	41	6
+Bible, Italian	letters of each word in alphabetical order	33.6	1.7	0	100
+Bible, Latin	as written	17.8	0.6	46	15
+Bible, Latin	each line backwards	12.5	12.4	48	6
+Bible, Latin	every other letter first	4.5	4.4	45	8
+Bible, Latin	by columns, one key	0.1	-0.0	47	5
+Bible, Latin	a new random order each line	-0.0	0.1	46	5
+Bible, Latin	letters of each word in alphabetical order	33.9	0.5	0	100
