@@ -1,0 +1,205 @@
+Text	Words with at least this many letters	Lines apart, up to	Paragraphs	Score (1 means a new paragraph changes nothing)	Could be as low as	Could be as high as
+Voynich, pages written the first way	1	4	188	0.860	0.692	1.035
+Voynich, pages written the second way	1	4	348	0.995	0.835	1.192
+Voynich, starred pages	1	4	179	0.962	0.715	1.381
+Voynich, bathing pages	1	4	75	0.987	0.752	1.270
+Voynich, second typed copy, first way	1	4	200	0.841	0.699	1.038
+Voynich, second typed copy, second way	1	4	359	1.003	0.873	1.175
+Voynich, second typed copy, starred pages	1	4	183	0.980	0.824	1.260
+Voynich, second typed copy, bathing pages	1	4	75	1.031	0.822	1.292
+quimqu's fake 1	1	4	348	0.985	0.869	1.110
+quimqu's fake 2	1	4	348	1.064	0.903	1.222
+quimqu's fake 3	1	4	348	0.994	0.861	1.134
+quimqu's fake 4	1	4	348	1.031	0.862	1.194
+quimqu's fake 5	1	4	348	1.054	0.930	1.193
+Latin herbs (Alchemical Herbal)	1	4	97	0.975	0.837	1.140
+Italian recipes (LVII Ricette)	1	4	57	0.647	0.565	0.742
+German recipes (Guoter Spise)	1	4	51	0.926	0.796	1.082
+cookbook a1	1	4	208	0.791	0.660	0.966
+cookbook b1	1	4	65	1.029	0.908	1.174
+cookbook b4	1	4	448	0.965	0.879	1.061
+cookbook br1	1	4	41	0.850	0.756	0.940
+cookbook bs1	1	4	501	0.663	0.587	0.737
+cookbook bs2	1	4	61	0.513	0.418	0.620
+cookbook db1	1	4	98	0.303	0.156	0.489
+cookbook ds1	1	4	68	0.917	0.811	1.032
+cookbook er2	1	4	288	0.609	0.528	0.692
+cookbook gr1	1	4	202	0.652	0.588	0.712
+cookbook h2	1	4	164	0.798	0.696	0.909
+cookbook h3	1	4	85	0.897	0.775	1.020
+cookbook h4	1	4	85	0.898	0.760	1.087
+cookbook ha1	1	4	32	0.767	0.617	0.878
+cookbook k1	1	4	292	0.875	0.757	1.002
+cookbook ka1	1	4	102	1.054	0.908	1.212
+cookbook m10	1	4	35	0.892	0.729	1.069
+cookbook m11	1	4	122	0.713	0.576	0.857
+cookbook m2	1	4	79	0.916	0.785	1.057
+cookbook m9	1	4	164	0.823	0.704	0.954
+cookbook pa1	1	4	65	0.749	0.637	0.861
+cookbook pr1	1	4	80	0.758	0.657	0.872
+cookbook sb2	1	4	83	0.576	0.482	0.676
+cookbook so1	1	4	131	0.815	0.731	0.899
+cookbook w1	1	4	357	0.959	0.873	1.042
+cookbook w4	1	4	150	0.863	0.782	0.987
+cookbook wo1	1	4	214	0.964	0.822	1.133
+cookbook wo10	1	4	74	0.747	0.647	0.866
+cookbook wo11	1	4	9	0.771	0.499	1.056
+cookbook wo2	1	4	75	0.754	0.666	0.854
+cookbook wo3	1	4	172	0.629	0.563	0.701
+cookbook wo4	1	4	119	0.966	0.824	1.163
+cookbook wo7	1	4	357	0.905	0.837	0.976
+cookbook wo8	1	4	190	0.665	0.575	0.757
+cookbook wo9	1	4	196	0.850	0.786	0.911
+Voynich, pages written the first way	4	4	188	0.840	0.647	1.046
+Voynich, pages written the second way	4	4	348	0.953	0.785	1.152
+Voynich, starred pages	4	4	179	0.976	0.715	1.435
+Voynich, bathing pages	4	4	75	0.902	0.691	1.163
+Voynich, second typed copy, first way	4	4	200	0.785	0.632	1.031
+Voynich, second typed copy, second way	4	4	359	0.939	0.814	1.113
+Voynich, second typed copy, starred pages	4	4	183	0.993	0.837	1.271
+Voynich, second typed copy, bathing pages	4	4	75	0.877	0.680	1.128
+quimqu's fake 1	4	4	348	1.039	0.926	1.168
+quimqu's fake 2	4	4	348	1.020	0.879	1.179
+quimqu's fake 3	4	4	348	0.971	0.846	1.101
+quimqu's fake 4	4	4	348	1.050	0.858	1.256
+quimqu's fake 5	4	4	348	1.030	0.907	1.162
+Latin herbs (Alchemical Herbal)	4	4	97	0.574	0.418	0.744
+Italian recipes (LVII Ricette)	4	4	57	0.837	0.630	1.121
+German recipes (Guoter Spise)	4	4	51	0.316	0.067	0.601
+cookbook a1	4	4	208	0.725	0.525	0.964
+cookbook b1	4	4	65	1.085	0.717	1.687
+cookbook b4	4	4	448	0.877	0.676	1.145
+cookbook br1	4	4	41	0.756	0.402	1.276
+cookbook bs1	4	4	501	0.519	0.375	0.684
+cookbook bs2	4	4	61	0.347	0.000	0.958
+cookbook db1	4	4	98	0.508	0.000	1.571
+cookbook ds1	4	4	68	0.965	0.520	1.552
+cookbook er2	4	4	288	0.736	0.466	1.042
+cookbook gr1	4	4	202	0.513	0.383	0.662
+cookbook h2	4	4	164	0.479	0.262	0.753
+cookbook h3	4	4	85	0.942	0.620	1.311
+cookbook h4	4	4	85	0.655	0.257	1.276
+cookbook ha1	4	4	32	0.711	0.181	0.829
+cookbook k1	4	4	292	0.724	0.538	0.955
+cookbook ka1	4	4	102	0.962	0.721	1.249
+cookbook m10	4	4	35	0.839	0.526	1.392
+cookbook m11	4	4	122	0.671	0.338	1.149
+cookbook m2	4	4	79	0.834	0.516	1.302
+cookbook m9	4	4	164	0.586	0.393	0.805
+cookbook pa1	4	4	65	0.764	0.397	1.339
+cookbook pr1	4	4	80	0.630	0.390	0.958
+cookbook sb2	4	4	83	0.602	0.214	1.190
+cookbook so1	4	4	131	0.924	0.723	1.194
+cookbook w1	4	4	357	0.692	0.521	0.886
+cookbook w4	4	4	150	1.024	0.863	1.250
+cookbook wo1	4	4	214	0.556	0.377	0.794
+cookbook wo10	4	4	74	0.589	0.391	0.833
+cookbook wo11	4	4	9	0.740	0.337	1.263
+cookbook wo2	4	4	75	0.623	0.353	1.029
+cookbook wo3	4	4	172	0.511	0.380	0.665
+cookbook wo4	4	4	119	1.198	0.884	1.623
+cookbook wo7	4	4	357	0.726	0.623	0.831
+cookbook wo8	4	4	190	0.779	0.658	0.925
+cookbook wo9	4	4	196	0.830	0.687	0.982
+Voynich, pages written the first way	1	6	188	0.938	0.738	1.169
+Voynich, pages written the second way	1	6	348	0.984	0.835	1.164
+Voynich, starred pages	1	6	179	0.880	0.624	1.315
+Voynich, bathing pages	1	6	75	1.031	0.859	1.252
+Voynich, second typed copy, first way	1	6	200	0.850	0.705	1.061
+Voynich, second typed copy, second way	1	6	359	1.028	0.894	1.201
+Voynich, second typed copy, starred pages	1	6	183	0.947	0.785	1.219
+Voynich, second typed copy, bathing pages	1	6	75	1.088	0.893	1.329
+quimqu's fake 1	1	6	348	1.006	0.885	1.138
+quimqu's fake 2	1	6	348	1.048	0.923	1.176
+quimqu's fake 3	1	6	348	1.018	0.884	1.163
+quimqu's fake 4	1	6	348	1.062	0.921	1.199
+quimqu's fake 5	1	6	348	1.056	0.917	1.201
+Latin herbs (Alchemical Herbal)	1	6	97	0.933	0.828	1.061
+Italian recipes (LVII Ricette)	1	6	57	0.750	0.681	0.830
+German recipes (Guoter Spise)	1	6	51	0.948	0.809	1.088
+cookbook a1	1	6	208	0.828	0.701	0.990
+cookbook b1	1	6	65	1.072	0.974	1.183
+cookbook b4	1	6	448	0.981	0.909	1.056
+cookbook br1	1	6	41	0.944	0.835	1.036
+cookbook bs1	1	6	501	0.757	0.691	0.820
+cookbook bs2	1	6	61	0.647	0.541	0.750
+cookbook db1	1	6	98	0.453	0.348	0.575
+cookbook ds1	1	6	68	0.958	0.886	1.036
+cookbook er2	1	6	288	0.750	0.675	0.830
+cookbook gr1	1	6	202	0.793	0.737	0.852
+cookbook h2	1	6	164	0.906	0.822	0.991
+cookbook h3	1	6	85	0.980	0.878	1.081
+cookbook h4	1	6	85	0.958	0.806	1.147
+cookbook ha1	1	6	32	0.828	0.670	0.946
+cookbook k1	1	6	292	0.901	0.804	0.999
+cookbook ka1	1	6	102	1.087	0.934	1.251
+cookbook m10	1	6	35	1.005	0.841	1.185
+cookbook m11	1	6	122	0.906	0.793	1.011
+cookbook m2	1	6	79	1.116	0.968	1.270
+cookbook m9	1	6	164	0.907	0.800	1.048
+cookbook pa1	1	6	65	0.848	0.730	0.969
+cookbook pr1	1	6	80	0.812	0.729	0.894
+cookbook sb2	1	6	83	0.723	0.631	0.823
+cookbook so1	1	6	131	0.866	0.782	0.946
+cookbook w1	1	6	357	0.988	0.906	1.069
+cookbook w4	1	6	150	0.941	0.853	1.072
+cookbook wo1	1	6	214	0.965	0.860	1.077
+cookbook wo10	1	6	74	0.831	0.738	0.931
+cookbook wo11	1	6	9	0.722	0.551	0.908
+cookbook wo2	1	6	75	0.894	0.805	0.994
+cookbook wo3	1	6	172	0.744	0.689	0.804
+cookbook wo4	1	6	119	1.000	0.866	1.187
+cookbook wo7	1	6	357	0.896	0.840	0.957
+cookbook wo8	1	6	190	0.709	0.633	0.793
+cookbook wo9	1	6	196	0.898	0.837	0.960
+Voynich, pages written the first way	4	6	188	0.867	0.676	1.097
+Voynich, pages written the second way	4	6	348	0.920	0.760	1.103
+Voynich, starred pages	4	6	179	0.868	0.592	1.383
+Voynich, bathing pages	4	6	75	0.928	0.783	1.111
+Voynich, second typed copy, first way	4	6	200	0.751	0.625	0.968
+Voynich, second typed copy, second way	4	6	359	0.949	0.829	1.116
+Voynich, second typed copy, starred pages	4	6	183	0.920	0.759	1.202
+Voynich, second typed copy, bathing pages	4	6	75	0.961	0.805	1.174
+quimqu's fake 1	4	6	348	1.056	0.950	1.190
+quimqu's fake 2	4	6	348	1.020	0.907	1.151
+quimqu's fake 3	4	6	348	1.003	0.886	1.118
+quimqu's fake 4	4	6	348	1.090	0.918	1.265
+quimqu's fake 5	4	6	348	1.031	0.891	1.181
+Latin herbs (Alchemical Herbal)	4	6	97	0.664	0.525	0.820
+Italian recipes (LVII Ricette)	4	6	57	0.750	0.608	0.921
+German recipes (Guoter Spise)	4	6	51	0.565	0.331	0.847
+cookbook a1	4	6	208	0.854	0.658	1.103
+cookbook b1	4	6	65	1.028	0.704	1.621
+cookbook b4	4	6	448	0.864	0.681	1.092
+cookbook br1	4	6	41	0.717	0.432	1.176
+cookbook bs1	4	6	501	0.596	0.457	0.761
+cookbook bs2	4	6	61	0.573	0.247	1.015
+cookbook db1	4	6	98	0.677	0.198	1.315
+cookbook ds1	4	6	68	0.861	0.554	1.257
+cookbook er2	4	6	288	0.732	0.533	0.983
+cookbook gr1	4	6	202	0.625	0.513	0.744
+cookbook h2	4	6	164	0.611	0.386	0.888
+cookbook h3	4	6	85	0.979	0.697	1.355
+cookbook h4	4	6	85	0.585	0.254	1.002
+cookbook ha1	4	6	32	0.810	0.324	0.931
+cookbook k1	4	6	292	0.727	0.587	0.895
+cookbook ka1	4	6	102	1.021	0.780	1.449
+cookbook m10	4	6	35	0.914	0.541	1.582
+cookbook m11	4	6	122	0.744	0.478	1.079
+cookbook m2	4	6	79	0.956	0.657	1.337
+cookbook m9	4	6	164	0.681	0.488	0.924
+cookbook pa1	4	6	65	0.638	0.369	0.998
+cookbook pr1	4	6	80	0.677	0.517	0.867
+cookbook sb2	4	6	83	0.553	0.238	0.953
+cookbook so1	4	6	131	0.864	0.716	1.052
+cookbook w1	4	6	357	0.780	0.619	0.963
+cookbook w4	4	6	150	1.089	0.928	1.320
+cookbook wo1	4	6	214	0.590	0.460	0.751
+cookbook wo10	4	6	74	0.757	0.557	0.998
+cookbook wo11	4	6	9	0.608	0.310	1.000
+cookbook wo2	4	6	75	0.641	0.430	0.935
+cookbook wo3	4	6	172	0.579	0.454	0.724
+cookbook wo4	4	6	119	1.206	0.958	1.530
+cookbook wo7	4	6	357	0.742	0.658	0.827
+cookbook wo8	4	6	190	0.814	0.710	0.930
+cookbook wo9	4	6	196	0.813	0.690	0.950

@@ -40,7 +40,7 @@
 </header>
 <main id="ev">
   <p>When I say I tried something, this is where you can see all of it. Click the top of a column to sort. You can download every table, and the program that made it.</p>
-  <p>I’m still adding to this. So far it covers everything on <a href="discoveries.html">New discoveries</a>. I left out 40 pages of the Voynich that I’m saving for one last test.</p>
+  <p>I’m still adding to this. So far it covers <a href="discoveries.html">New discoveries</a> and most of <a href="meaning.html">Made up or meaningful?</a> I left out 40 pages of the Voynich that I’m saving for one last test.</p>
   <h2 id="spells">Every spell</h2>
   <p>These are the old spells I compared with the last page of the Voynich, and who found each one. The words are how I read them. An empty date means I don’t have a good one.</p>
   <div class="data" data-src="data/tests/spells.tsv">Loading…</div>
@@ -106,6 +106,62 @@
   <div class="data" data-src="data/tests/strokes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/strokes.tsv" download>Download this table</a> <a href="data/tests/code/strokes.py" download>The program that made it (strokes.py)</a></p>
 
+  <h2 id="made-up">How made up each text looks</h2>
+  <p>A computer learned from nonsense people wrote and from real writing. 1 means it’s sure the text is made up, and 0 means it’s sure it isn’t. It’s a score, not the odds.</p>
+  <div class="data" data-src="data/tests/made-up.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/made-up.tsv" download>Download this table</a> <a href="data/tests/code/meaning.py" download>The program that made it (meaning.py)</a></p>
+  <h2 id="languages">Every Bible text I compared</h2>
+  <p>This is the same set of tests on the Bible in about 100 languages.</p>
+  <div class="data" data-src="data/tests/languages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/languages.tsv" download>Download this table</a> <a href="data/tests/code/meaning-languages.py" download>The program that made it (meaning-languages.py)</a></p>
+  <h2 id="long-words">Long words near long words</h2>
+  <p>Above zero means long words tend to sit next to long words. Below zero means long and short take turns, like they do in English.</p>
+  <div class="data" data-src="data/tests/long-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/long-words.tsv" download>Download this table</a> <a href="data/tests/code/long-words.py" download>The program that made it (long-words.py)</a></p>
+  <h3>Six ways to measure it</h3>
+  <p>I didn’t want to pick the one way that made the Voynich look strange, so I tried six.</p>
+  <div class="data" data-src="data/tests/long-words-ways.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/long-words-ways.tsv" download>Download this table</a> <a href="data/tests/code/long-words-ways.py" download>The program that made it (long-words-ways.py)</a></p>
+  <h2 id="topics">Words that stick to certain pages</h2>
+  <p>A higher number means words bunch up on some pages, like “oven” in the baking chapter.</p>
+  <div class="data" data-src="data/tests/topics.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/topics.tsv" download>Download this table</a> <a href="data/tests/code/meaning.py" download>The program that made it (meaning.py)</a></p>
+  <h2 id="paragraphs">What a new paragraph changes</h2>
+  <p>I compared lines in the same paragraph with lines just as far apart in different ones. Below 1 means words come back less once a new paragraph starts. The cookbooks have the short names their museum project gave them.</p>
+  <div class="data" data-src="data/tests/paragraphs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/paragraphs.tsv" download>Download this table</a> <a href="data/tests/code/middles.py" download>The program that made it (middles.py)</a></p>
+  <h2 id="pictures">Words and pictures</h2>
+  <p>Do pages that share a word have the same things drawn on them? I mixed up the drawings inside each part of the book to see what luck gives.</p>
+  <div class="data" data-src="data/tests/pictures.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pictures.tsv" download>Download this table</a> <a href="data/tests/code/meaning.py" download>The program that made it (meaning.py)</a></p>
+  <h2 id="look-alikes">Words near a look-alike</h2>
+  <p>This is how many longer words have a word one letter different in the 15 before them.</p>
+  <div class="data" data-src="data/tests/look-alikes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/look-alikes.tsv" download>Download this table</a> <a href="data/tests/code/filler.py" download>The program that made it (filler.py)</a></p>
+  <h2 id="phrases">Three words in a row that come back</h2>
+  <p>This is every one I found, and where.</p>
+  <div class="data" data-src="data/tests/phrases.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/phrases.tsv" download>Download this table</a> <a href="data/tests/code/threes.py" download>The program that made it (threes.py)</a></p>
+  <h2 id="fakes">My fakes beside the real book</h2>
+  <p>I tuned my fakes on half the pages and checked them on the other half. These are the numbers for the other half.</p>
+  <div class="data" data-src="data/tests/fake-rules.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/fake-rules.tsv" download>Download this table</a> <a href="data/tests/code/drift-playoff.py" download>The program that made it (drift-playoff.py)</a></p>
+  <h2 id="word-pairs">Pairs of words that keep showing up together</h2>
+  <p>A higher score means the same two words share a line again and again, like “bake” and “bread.” I took the same number of words from each text.</p>
+  <div class="data" data-src="data/tests/word-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/word-pairs.tsv" download>Download this table</a> <a href="data/tests/code/best-fake.py" download>The program that made it (best-fake.py)</a></p>
+  <h3>Taking the spelling rules off</h3>
+  <p>I made spellings that seem to trade places the same, in all 256 mixes, to see if ordinary words were hiding under them. The score should go up toward the real texts if they were.</p>
+  <div class="data" data-src="data/tests/undo-rules.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/undo-rules.tsv" download>Download this table</a> <a href="data/tests/code/undo-rules.py" download>The program that made it (undo-rules.py)</a></p>
+  <h2 id="shortened">Shortened Latin and German</h2>
+  <p>These are old books typed with all their short forms left in, and some written out in full.</p>
+  <div class="data" data-src="data/tests/shortened.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/shortened.tsv" download>Download this table</a> <a href="data/tests/code/shortened.py" download>The program that made it (shortened.py)</a></p>
+  <h2 id="two-spellings">Turning one way of writing into the other</h2>
+  <p>The Voynich is written two ways. I let a computer find letter changes that turn one into the other, then did the same with pairs of real languages.</p>
+  <div class="data" data-src="data/tests/two-spellings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/two-spellings.tsv" download>Download this table</a> <a href="data/tests/code/a-into-b.py" download>The program that made it (a-into-b.py)</a></p>
 </main>
 </body>
 </html>

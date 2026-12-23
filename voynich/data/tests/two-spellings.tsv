@@ -1,0 +1,37 @@
+What I tried to turn into what	How far apart to start	After up to 20 changes	As close as it could get	How much of the way (%)
+Voynich: first way into second way	0.579	0.487	0.258	29
+Voynich: first way into second way, plant pages	0.644	0.536	0.445	54
+Voynich: bathing pages into star pages	0.415	0.408	0.348	10
+Voynich, second typed copy: first way into second way	0.534	0.445	0.217	28
+Voynich, second typed copy: first way into second way, plant pages	0.607	0.509	0.417	52
+Voynich, second typed copy: bathing pages into star pages	0.375	0.368	0.299	10
+quimqu's fake 1: first way into second way	0.536	0.455	0.261	29
+quimqu's fake 1: first way into second way, plant pages	0.610	0.527	0.450	52
+quimqu's fake 1: bathing pages into star pages	0.438	0.429	0.349	10
+quimqu's fake 2: first way into second way	0.543	0.469	0.269	27
+quimqu's fake 2: first way into second way, plant pages	0.622	0.540	0.457	49
+quimqu's fake 2: bathing pages into star pages	0.426	0.424	0.355	2
+quimqu's fake 3: first way into second way	0.523	0.461	0.269	24
+quimqu's fake 3: first way into second way, plant pages	0.603	0.536	0.427	38
+quimqu's fake 3: bathing pages into star pages	0.450	0.436	0.366	16
+Spanish into Portuguese	0.754	0.621	0.210	24
+Italian into Spanish	0.849	0.740	0.189	17
+Danish into Norwegian	0.365	0.365	0.147	0
+Czech into Slovak	0.660	0.658	0.277	0
+Swedish into Danish	0.683	0.539	0.159	28
+French into Italian	0.872	0.711	0.206	24
+Latin into Italian	0.910	0.730	0.206	26
+English into German	0.957	0.713	0.164	31
+English into Finnish	0.975	0.866	0.307	16
+Latin into Finnish	0.980	0.895	0.307	13
+Turkish into German	0.983	0.894	0.164	11
+Hungarian into Spanish	0.914	0.761	0.189	21
+Vietnamese into Latin	0.994	0.911	0.288	12
+German: Leben der heiligen E into Nikolaus von Straßbu	0.625	0.559	0.181	15
+German: Pfaffe Konrad: 'Rola into König Rother (H) (M2	0.660	0.477	0.235	43
+German: Admonter Benediktine into Schwarzwälder Predig	0.635	0.582	0.190	12
+German: Der arme Hartmann: R into Nikolaus von Straßbu	0.648	0.576	0.181	15
+German: Straßburger Alexande into Augsburger Stadtbuch	0.626	0.600	0.135	5
+German: Admonter Benediktine into Pfaffe Konrad: 'Rola	0.775	0.615	0.242	30
+German: Leben der heiligen E into Kaiserchronik A (V) 	0.582	0.554	0.212	8
+German: Admonter Benediktine into Hugo von Langenstein	0.597	0.576	0.250	6

@@ -1,0 +1,28 @@
+Text	Kind	Words	Pages	How much words stick to certain pages
+Voynich	Voynich	25662	170	0.300
+Voynich, pages written the first way	Voynich	8446	92	0.128
+Voynich, pages written the second way	Voynich	16686	68	0.231
+latin-alchemical-herbal	real language	6761	20	0.128
+latin-macer	real language	28721	180	0.140
+latin-trotula	real language	5595	17	0.158
+latin-naibbe-plain	real language	8998	39	0.087
+cipher-naibbe-pliny	code or computer fake	34764	211	-0.004
+italian-ricette	real language	9479	45	0.121
+italian-erbario	real language	4043	12	0.132
+german-guter-spise	real language	8713	36	0.324
+french-menagier	real language	40000	270	0.250
+czech-dalimil	real language	13867	94	0.126
+hebrew-tanakh	real language	40000	270	0.421
+greek-nt	real language	40000	270	0.198
+arabic-quran	real language	40000	270	0.169
+Rugg's grille (G1)	code or computer fake	25642	170	0.004
+three-ring wheels, random (G2)	code or computer fake	25662	170	-0.001
+three-ring wheels, a vocabulary (G5)	code or computer fake	25662	170	0.133
+the Naibbe cipher (C1)	code or computer fake	25662	170	-0.006
+self-citation (Timm and Schinner) (C2)	code or computer fake	10826	63	0.404
+Latin, letter substitution (F1)	code or computer fake	25662	170	0.136
+Voynich, words mixed up on each page	Voynich, mixed up	25662	170	0.302
+Voynich, words mixed up across the book	Voynich, mixed up	25662	170	0.002
+Lorem ipsum	code or computer fake	25662	170	-0.004
+Voynich, pages written the first way, mixed up within the same writer	Voynich	8446	92	0.128
+Voynich, pages written the second way, mixed up within the same writer	Voynich	16686	68	0.231

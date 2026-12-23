@@ -1,0 +1,169 @@
+Text	Kind	Words used	Long words near long words	Leaving out words one letter apart	Leaving out words two letters apart	Highest with the words mixed up
+Voynich	Voynich	12002	0.158	0.137	0.122	0.013
+Voynich, pages written the first way	Voynich	8446	0.091	0.075	0.066	0.014
+Voynich, pages written the second way	Voynich	12005	0.144	0.129	0.116	0.023
+latin-alchemical-herbal	real language	6761	-0.129	-0.110	-0.088	0.020
+latin-macer	real language	12006	0.095	0.048	-0.009	0.016
+latin-trotula	real language	5595	0.036	0.038	0.038	0.045
+latin-naibbe-plain	real language	8998	-0.018	-0.009	-0.003	0.012
+cipher-naibbe-pliny	code or computer fake	12006	-0.046	-0.041	-0.033	0.018
+italian-ricette	real language	9479	-0.294	-0.235	-0.188	0.020
+italian-erbario	real language	4043	-0.075	-0.054	0.001	0.031
+german-guter-spise	real language	8713	-0.001	0.002	0.014	0.036
+french-menagier	real language	12006	-0.149	-0.137	-0.105	0.023
+czech-dalimil	real language	12006	-0.008	0.004	0.002	0.019
+hebrew-tanakh	real language	12006	0.007	0.007	0.007	0.013
+greek-nt	real language	12006	-0.164	-0.151	-0.155	0.014
+arabic-quran	real language	12006	0.041	0.051	0.059	0.022
+Rugg's grille (G1)	code or computer fake	12002	0.012	0.012	-0.000	0.020
+three-ring wheels, random (G2)	code or computer fake	12002	0.004	0.004	0.000	0.018
+three-ring wheels, a vocabulary (G5)	code or computer fake	12002	0.006	0.002	0.004	0.022
+the Naibbe cipher (C1)	code or computer fake	12002	-0.040	-0.035	-0.025	0.018
+self-citation (Timm and Schinner) (C2)	code or computer fake	10826	-0.011	-0.026	-0.034	0.019
+Latin, letter substitution (F1)	code or computer fake	12002	0.070	0.044	0.006	0.013
+Voynich, words mixed up on each page	Voynich, mixed up	12002	0.047	0.038	0.034	0.022
+Voynich, words mixed up across the book	Voynich, mixed up	12002	0.015	0.015	0.014	0.016
+Made up by hand, DA_01	made up by a person	217	0.047	0.043	0.053	0.160
+Made up by hand, DA_02	made up by a person	358	-0.063	0.016	0.012	0.119
+Made up by hand, DC_01	made up by a person	365	0.051	0.065	0.050	0.124
+Made up by hand, DC_03	made up by a person	253	-0.171	-0.169	-0.124	0.144
+Made up by hand, DC_04	made up by a person	272	-0.103	-0.094	-0.081	0.145
+Made up by hand, DC_05	made up by a person	200	0.070	0.066	0.079	0.107
+Made up by hand, DC_06	made up by a person	348	0.163	0.159	0.106	0.140
+Made up by hand, DC_08	made up by a person	248	-0.148	-0.127	-0.113	0.151
+Made up by hand, DC_09	made up by a person	219	0.084	0.088	0.072	0.105
+Made up by hand, DC_10	made up by a person	222	-0.121	-0.107	-0.105	0.143
+Made up by hand, DC_11	made up by a person	225	-0.046	-0.049	-0.022	0.197
+Made up by hand, DC_12	made up by a person	209	-0.031	-0.023	-0.021	0.133
+Made up by hand, DC_15	made up by a person	482	0.097	0.087	0.058	0.138
+Made up by hand, DC_16	made up by a person	340	0.130	0.134	0.110	0.064
+Made up by hand, DC_18	made up by a person	422	-0.104	-0.109	-0.096	0.125
+Made up by hand, DC_20	made up by a person	276	-0.097	-0.089	-0.080	0.079
+Made up by hand, DC_21	made up by a person	313	-0.026	-0.017	-0.014	0.086
+Made up by hand, DC_22	made up by a person	153	0.506	0.306	0.327	0.332
+Made up by hand, DC_23	made up by a person	120	-0.317	-0.255	-0.296	0.118
+Made up by hand, DC_24	made up by a person	79	0.037	0.042	0.088	0.337
+Made up by hand, DC_25	made up by a person	163	-0.037	-0.017	0.003	0.209
+Made up by hand, DC_26	made up by a person	229	-0.038	-0.007	-0.010	0.105
+Made up by hand, DC_27	made up by a person	334	0.203	0.205	0.156	0.080
+Made up by hand, DC_28	made up by a person	216	-0.034	-0.015	-0.031	0.223
+Made up by hand, DC_29	made up by a person	184	-0.061	-0.064	-0.036	0.185
+Made up by hand, DC_30	made up by a person	323	-0.029	-0.025	-0.030	0.129
+Made up by hand, DC_31	made up by a person	356	0.176	0.180	0.181	0.106
+Made up by hand, DC_32	made up by a person	283	-0.149	-0.177	-0.155	0.085
+Made up by hand, DC_33	made up by a person	189	-0.045	0.045	0.046	0.142
+Made up by hand, DC_34	made up by a person	278	-0.064	-0.078	-0.108	0.083
+Made up by hand, DC_35	made up by a person	269	0.199	0.203	0.166	0.102
+Made up by hand, DC_36	made up by a person	202	-0.025	-0.040	-0.054	0.213
+Made up by hand, DC_37	made up by a person	318	0.144	0.148	0.151	0.114
+Made up by hand, DC_38	made up by a person	293	-0.024	0.029	0.020	0.118
+Made up by hand, DC_39	made up by a person	313	0.014	0.038	-0.005	0.174
+Made up by hand, DC_40	made up by a person	330	-0.098	-0.113	-0.096	0.070
+Made up by hand, DC_41	made up by a person	151	0.023	0.043	0.049	0.160
+Made up by hand, DC_42	made up by a person	343	0.059	0.064	0.048	0.072
+Lorem ipsum	code or computer fake	12006	-0.001	0.001	-0.001	0.015
+Bible, Achuar-NT	real language	12000	-0.123	-0.115	-0.110	0.015
+Bible, Afrikaans	real language	12000	-0.099	-0.086	-0.093	0.019
+Bible, Aguaruna-NT	real language	12000	-0.035	-0.032	-0.029	0.016
+Bible, Akawaio-NT	real language	12000	-0.065	-0.053	-0.063	0.014
+Bible, Albanian	real language	12000	-0.198	-0.183	-0.151	0.017
+Bible, Amharic	real language	12000	0.001	0.004	0.014	0.013
+Bible, Amuzgo-NT	real language	12000	-0.150	-0.125	-0.123	0.024
+Bible, Arabic	real language	12000	-0.015	-0.006	0.010	0.024
+Bible, Armenian-PART	real language	12000	-0.046	-0.038	-0.033	0.021
+Bible, Ashaninka-NT	real language	12000	-0.111	-0.108	-0.107	0.022
+Bible, Aukan-NT	real language	12000	-0.022	-0.003	-0.007	0.016
+Bible, Barasana-NT	real language	12000	-0.130	-0.121	-0.112	0.010
+Bible, Basque-NT	real language	12000	-0.050	-0.035	-0.032	0.015
+Bible, Bulgarian	real language	12000	-0.222	-0.191	-0.136	0.020
+Bible, Burmese	real language	12000	0.026	0.026	0.025	0.018
+Bible, Cabecar-NT	real language	12000	-0.013	-0.004	-0.010	0.016
+Bible, Cakchiquel-NT	real language	12000	-0.229	-0.204	-0.187	0.022
+Bible, Camsa-NT	real language	12000	-0.119	-0.105	-0.109	0.025
+Bible, Cebuano	real language	12000	-0.198	-0.169	-0.141	0.015
+Bible, Chamorro-PART	real language	12000	-0.301	-0.252	-0.223	0.014
+Bible, Cherokee-NT	real language	12000	-0.088	-0.078	-0.070	0.014
+Bible, Chinantec-NT	real language	12000	-0.172	-0.149	-0.121	0.022
+Bible, Chinese-tok	real language	12000	-0.029	-0.022	-0.012	0.016
+Bible, Coptic-NT	real language	12000	-0.046	-0.038	-0.042	0.014
+Bible, Creole	real language	12000	-0.009	-0.009	-0.044	0.017
+Bible, Croatian	real language	12000	-0.100	-0.074	-0.040	0.015
+Bible, Czech	real language	12000	-0.175	-0.140	-0.105	0.016
+Bible, Danish	real language	12000	-0.113	-0.102	-0.097	0.019
+Bible, Dinka-NT	real language	12000	-0.180	-0.151	-0.116	0.014
+Bible, Dutch	real language	12000	-0.085	-0.074	-0.059	0.014
+Bible, English-WEB	real language	12000	-0.122	-0.112	-0.089	0.018
+Bible, English	real language	12000	-0.121	-0.113	-0.101	0.015
+Bible, Esperanto	real language	12000	-0.173	-0.149	-0.145	0.022
+Bible, Estonian-PART	real language	12000	-0.004	0.006	-0.008	0.015
+Bible, Ewe-NT	real language	12000	-0.085	-0.073	-0.069	0.015
+Bible, Farsi	real language	12000	-0.112	-0.097	-0.066	0.014
+Bible, Finnish	real language	12000	-0.076	-0.056	-0.051	0.023
+Bible, French	real language	12000	-0.188	-0.173	-0.151	0.016
+Bible, Gaelic-PART	real language	12000	-0.256	-0.223	-0.196	0.013
+Bible, Galela-NT	real language	12000	-0.164	-0.128	-0.096	0.021
+Bible, German	real language	12000	-0.111	-0.100	-0.093	0.033
+Bible, Greek	real language	12000	-0.220	-0.206	-0.211	0.013
+Bible, Gujarati-NT	real language	12000	0.033	0.035	0.027	0.012
+Bible, Hebrew	real language	12000	0.043	0.049	0.057	0.022
+Bible, Hindi	real language	12000	-0.113	-0.095	-0.092	0.015
+Bible, Hungarian	real language	12000	-0.145	-0.117	-0.124	0.016
+Bible, Icelandic	real language	12000	-0.105	-0.095	-0.066	0.018
+Bible, Indonesian	real language	12000	-0.052	-0.069	-0.058	0.023
+Bible, Italian	real language	12000	-0.223	-0.206	-0.161	0.022
+Bible, Jakalteko-NT	real language	12000	-0.073	-0.069	-0.062	0.015
+Bible, Japanese-tok	real language	12000	-0.091	-0.071	-0.040	0.024
+Bible, K'iche'-NT-SIL	real language	12000	-0.100	-0.073	-0.053	0.019
+Bible, K'iche'-NT	real language	12000	-0.114	-0.081	-0.076	0.026
+Bible, Kabyle-NT	real language	12000	-0.183	-0.166	-0.129	0.025
+Bible, Kannada	real language	12000	-0.032	-0.029	-0.028	0.012
+Bible, Korean	real language	12000	0.027	0.032	0.034	0.024
+Bible, Latin	real language	12000	-0.172	-0.149	-0.130	0.016
+Bible, Latvian-NT	real language	12000	-0.115	-0.096	-0.078	0.012
+Bible, Lithuanian	real language	12000	-0.115	-0.104	-0.088	0.013
+Bible, Lukpa-NT	real language	12000	-0.024	-0.002	-0.000	0.015
+Bible, Malagasy	real language	12000	-0.240	-0.228	-0.197	0.018
+Bible, Malayalam	real language	12000	-0.041	-0.037	-0.035	0.016
+Bible, Mam-NT	real language	12000	-0.100	-0.094	-0.099	0.026
+Bible, Manx-PART	real language	12000	-0.167	-0.143	-0.111	0.015
+Bible, Maori	real language	12000	-0.177	-0.154	-0.129	0.018
+Bible, Marathi	real language	12000	0.024	0.029	0.025	0.015
+Bible, Nahuatl-NT	real language	12000	-0.160	-0.151	-0.133	0.031
+Bible, Nepali	real language	12000	-0.020	-0.017	-0.018	0.017
+Bible, Norwegian	real language	12000	-0.100	-0.089	-0.077	0.012
+Bible, Ojibwa-NT	real language	12000	-0.092	-0.088	-0.081	0.014
+Bible, Paite	real language	12000	-0.117	-0.054	-0.046	0.015
+Bible, Polish	real language	12000	-0.165	-0.132	-0.096	0.015
+Bible, Portuguese	real language	12000	-0.211	-0.179	-0.140	0.013
+Bible, Potawatomi-PART	real language	12000	-0.118	-0.096	-0.093	0.015
+Bible, Q'eqchi'	real language	12000	-0.029	-0.032	-0.019	0.024
+Bible, Quichua-NT	real language	12000	-0.009	-0.006	-0.003	0.015
+Bible, Romani-NT	real language	12000	-0.206	-0.178	-0.157	0.023
+Bible, Romanian	real language	12000	-0.068	-0.072	-0.049	0.014
+Bible, Russian	real language	12000	-0.175	-0.136	-0.105	0.014
+Bible, Serbian	real language	12000	-0.202	-0.159	-0.115	0.012
+Bible, Shona	real language	12000	-0.014	-0.013	-0.012	0.013
+Bible, Shuar-NT	real language	12000	-0.099	-0.091	-0.085	0.020
+Bible, Slovak	real language	12000	-0.213	-0.171	-0.126	0.019
+Bible, Slovene	real language	12000	-0.161	-0.152	-0.108	0.016
+Bible, Somali	real language	12000	-0.089	-0.070	-0.058	0.013
+Bible, Spanish	real language	12000	-0.201	-0.188	-0.154	0.023
+Bible, Swahili-NT	real language	12000	-0.070	-0.051	-0.044	0.025
+Bible, Swedish	real language	12000	-0.081	-0.077	-0.072	0.022
+Bible, Syriac-NT	real language	12000	0.071	0.079	0.088	0.025
+Bible, Tachelhit-NT	real language	12000	-0.245	-0.190	-0.152	0.015
+Bible, Tagalog	real language	12000	-0.307	-0.272	-0.195	0.021
+Bible, Telugu	real language	12000	-0.071	-0.067	-0.063	0.017
+Bible, Thai-tok	real language	12000	-0.039	-0.039	-0.048	0.029
+Bible, Tuareg-PART	real language	12000	-0.127	-0.106	-0.090	0.021
+Bible, Turkish	real language	12000	0.010	0.010	0.011	0.019
+Bible, Ukranian-NT	real language	12000	-0.193	-0.158	-0.113	0.025
+Bible, Uma-NT	real language	12000	-0.066	-0.064	-0.040	0.017
+Bible, Uspanteco-NT	real language	12000	-0.086	-0.074	-0.065	0.013
+Bible, Vietnamese-tok	real language	12000	0.027	0.032	0.008	0.020
+Bible, Vietnamese	real language	12000	0.024	0.028	0.007	0.018
+Bible, Wolaytta-NT	real language	12000	0.054	0.050	0.041	0.022
+Bible, Wolof-NT	real language	12000	-0.093	-0.082	-0.034	0.025
+Bible, Xhosa	real language	12000	0.027	0.030	0.029	0.019
+Bible, Zarma	real language	12000	0.083	0.073	0.036	0.027
+Bible, Zulu-NT	real language	12000	0.007	0.008	0.009	0.018

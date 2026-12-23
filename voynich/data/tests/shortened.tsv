@@ -1,0 +1,27 @@
+Text	Words	Look-alike words nearby (%)	Next letter guessed (%)	Long words near long words	Pairs that keep sharing a line	Link between words	Link across lines
+The Voynich	25662	28.1	52.9	0.086	0.059	0.153	0.010
+The Voynich, Takahashi	27132	31.1	52.5	0.116	0.077	0.172	0.010
+Latin BIS-193, short forms	15816	5.3	33.5	0.002	0.126	0.432	0.416
+Latin BIS-193, marks off	12444	10.1	33.1	-0.014	0.256	0.061	0.236
+Latin CLM13027, short forms	13513	2.8	28.6	-0.068	nan	0.197	0.449
+Latin CLM13027, marks off	11898	4.5	27.7	-0.011	nan	0.059	0.312
+Latin H318, short forms	9470	3.1	30.5	-0.093	nan	0.182	0.411
+Latin H318, marks off	8452	6.0	27.6	-0.022		0.079	0.231
+Latin Latin16195, short forms	8483	7.7	31.0	-0.023		0.441	0.430
+Latin Latin16195, marks off	7117	10.7	29.0	-0.035		0.088	0.216
+Latin Mazarine915, short forms	11358	6.1	37.1	0.016	nan	0.566	0.519
+Latin Mazarine915, marks off	8248	6.7	35.1	-0.016		0.063	0.279
+Latin UBL758, short forms	8686	3.0	27.0	-0.079		0.106	0.475
+Latin UBL758, marks off	8260	3.5	26.2	-0.032		0.060	0.325
+Latin, all, short forms	119610	3.4	30.6	-0.042	0.117	0.171	0.146
+Latin, all, marks off	105935	5.7	29.4	-0.009	0.093	0.017	0.063
+German wo7, short forms	56922	5.6	32.8	-0.030	0.399	0.079	0.062
+German wo7, written out	57073	5.6	33.2	-0.024	0.401	0.076	0.067
+German wo8, short forms	37379	5.6	34.1	0.004	0.635	0.092	0.134
+German wo8, written out	38156	5.6	33.9	-0.011	0.637	0.089	0.199
+German bs1, short forms	26530	5.9	34.6	-0.075	0.503	0.135	0.134
+German bs1, written out	26499	5.6	34.9	-0.072	0.502	0.126	0.131
+German gr1, short forms	28556	5.3	33.5	-0.039	0.489	0.161	0.118
+German gr1, written out	28639	5.0	33.4	-0.047	0.492	0.146	0.183
+German wo9, short forms	30012	4.9	32.4	-0.014	0.448	0.115	0.104
+German wo9, written out	30293	5.0	32.4	-0.019	0.457	0.110	0.166

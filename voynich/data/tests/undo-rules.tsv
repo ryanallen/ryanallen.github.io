@@ -1,0 +1,257 @@
+What I changed	Different words left	Voynich	Voynich, second typed copy	quimqu's fakes, average	Fakes, lowest	Fakes, highest
+no q, no first o, sh is ch, one tall letter, one i, m is in	4287	0.101	0.099	0.061	0.031	0.075
+no q, no first o, sh is ch, one tall letter	4547	0.103	0.097	0.069	0.055	0.086
+no q, no first o, one tall letter, one i, m is in	4731	0.101	0.090	0.065	0.037	0.082
+no q, no first o, one tall letter	5006	0.096	0.088	0.068	0.045	0.086
+no q, no first o, one tall letter, one i, m is in, dy is y	4484	0.082	0.110	0.072	0.058	0.082
+no q, no first o, sh is ch, one tall letter, one i, m is in, dy is y	4064	0.077	0.096	0.072	0.062	0.078
+no q, no first o, sh is ch, one i, m is in	5079	0.087	0.074	0.067	0.058	0.076
+no q, no first o, sh is ch, one tall letter, one e, one i, m is in	3973	0.103	0.075	0.070	0.054	0.081
+no q, no first o, one i, m is in	5559	0.080	0.076	0.071	0.058	0.083
+no q, no first o, sh is ch	5365	0.097	0.071	0.070	0.061	0.081
+no q, no first o, sh is ch, one tall letter, one e	4232	0.094	0.076	0.070	0.057	0.087
+no q, no first o, sh is ch, one e	5019	0.087	0.060	0.064	0.053	0.075
+no q, no first o, one tall letter, one e, one i, m is in, dy is y	4151	0.077	0.099	0.082	0.069	0.092
+no q, no first o, one tall letter, one e, one i, m is in	4389	0.082	0.079	0.077	0.057	0.095
+no q, no first o	5856	0.097	0.065	0.070	0.051	0.082
+no q, no first o, sh is ch, one e, one i, m is in	4734	0.080	0.059	0.064	0.056	0.078
+no first o, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in	3677	0.066	0.066	0.072	0.055	0.086
+no q, no first o, one tall letter, dy is y	4762	0.072	0.099	0.078	0.067	0.093
+no first o, no first d s l y r, sh is ch, one tall letter, one e	3920	0.075	0.067	0.075	0.055	0.088
+no first o, no first d s l y r, one e	4980	0.077	0.081	0.069	0.028	0.098
+no q, no first o, sh is ch, one tall letter, one e, one i, m is in, dy is y	3758	0.081	0.082	0.084	0.071	0.104
+no q, no first o, no first d s l y r, sh is ch, one e, dy is y	4136	0.066	0.056	0.057	0.011	0.079
+no first d s l y r, one tall letter, one e	4622	0.064	0.059	0.072	0.059	0.083
+no q, no first o, one tall letter, one e	4663	0.074	0.072	0.074	0.057	0.096
+no first o, sh is ch, one e	5387	0.087	0.060	0.077	0.072	0.084
+no first o, no first d s l y r, sh is ch, one e, dy is y	4511	0.068	0.075	0.069	0.033	0.092
+no first d s l y r, sh is ch, one tall letter, one e	4385	0.058	0.068	0.072	0.057	0.083
+no q, no first o, sh is ch, one tall letter, one e, dy is y	4020	0.075	0.073	0.084	0.069	0.098
+no first o, sh is ch, one tall letter	4885	0.073	0.067	0.082	0.067	0.092
+no first o, one e	5872	0.068	0.065	0.085	0.066	0.093
+no q, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in, dy is y	3642	0.077	0.068	0.085	0.055	0.096
+no first o, sh is ch, one tall letter, one e, one i, m is in	4268	0.100	0.065	0.081	0.068	0.092
+no q, no first o, no first d s l y r, one e, dy is y	4347	0.064	0.051	0.061	0.015	0.080
+no first o, no first d s l y r, one e, one i, m is in	4717	0.063	0.087	0.071	0.043	0.092
+no first o, one i, m is in	5973	0.070	0.086	0.093	0.083	0.099
+no q, one tall letter, dy is y	5245	0.076	0.076	0.091	0.075	0.105
+no q, no first d s l y r, one tall letter, one e, one i, m is in	4081	0.069	0.076	0.078	0.050	0.099
+no q, no first o, no first d s l y r, sh is ch, one tall letter, dy is y	3665	0.055	0.054	0.071	0.059	0.084
+no first o, sh is ch, one tall letter, one e	4540	0.101	0.063	0.078	0.064	0.093
+no q, no first o, no first d s l y r	4862	0.056	0.064	0.068	0.026	0.086
+no q, one tall letter, one i, m is in, dy is y	4944	0.076	0.089	0.087	0.049	0.107
+no first o, no first d s l y r, dy is y	5045	0.058	0.067	0.068	0.037	0.089
+no first o, no first d s l y r, one tall letter, one e, one i, m is in	3890	0.076	0.064	0.079	0.063	0.095
+no first o	6279	0.077	0.070	0.090	0.080	0.101
+no q	6426	0.069	0.073	0.092	0.083	0.100
+no q, no first d s l y r, sh is ch, one tall letter, one i, m is in, dy is y	3945	0.059	0.076	0.078	0.053	0.090
+no q, no first o, sh is ch, dy is y	5098	0.076	0.062	0.072	0.054	0.094
+no q, no first o, sh is ch, one i, m is in, dy is y	4810	0.067	0.066	0.074	0.060	0.098
+no q, sh is ch	5926	0.073	0.083	0.092	0.071	0.105
+no first o, no first d s l y r, sh is ch, one e	4754	0.062	0.075	0.066	0.028	0.094
+no q, no first o, no first d s l y r, dy is y	4622	0.070	0.053	0.065	0.029	0.086
+no q, no first o, no first d s l y r, one tall letter, dy is y	3861	0.055	0.052	0.070	0.058	0.085
+no first o, sh is ch, one tall letter, one i, m is in	4612	0.069	0.069	0.080	0.066	0.102
+no first o, no first d s l y r, one e, dy is y	4732	0.069	0.070	0.069	0.033	0.103
+no q, sh is ch, one tall letter, one i, m is in	4765	0.099	0.081	0.088	0.069	0.115
+no q, no first o, one i, m is in, dy is y	5261	0.069	0.077	0.076	0.063	0.103
+no q, no first o, sh is ch, one tall letter, dy is y	4327	0.068	0.090	0.077	0.066	0.102
+no q, no first o, one tall letter, one e, dy is y	4428	0.065	0.085	0.084	0.072	0.099
+no q, no first o, no first d s l y r, sh is ch, one i, m is in, dy is y	4160	0.051	0.053	0.064	0.040	0.085
+no q, no first d s l y r, one tall letter, one i, m is in, dy is y	4164	0.062	0.074	0.082	0.052	0.097
+no q, sh is ch, one tall letter, one i, m is in, dy is y	4517	0.063	0.083	0.088	0.068	0.099
+no q, no first o, no first d s l y r, sh is ch, dy is y	4417	0.070	0.054	0.064	0.025	0.090
+no q, sh is ch, one e	5549	0.080	0.063	0.086	0.073	0.099
+no q, no first d s l y r, one tall letter, one e, one i, m is in, dy is y	3856	0.081	0.065	0.086	0.051	0.101
+no q, sh is ch, one i, m is in	5625	0.087	0.083	0.095	0.076	0.119
+no q, no first o, one e, one i, m is in	5194	0.053	0.058	0.077	0.050	0.089
+no first o, no first d s l y r, sh is ch, one e, one i, m is in	4489	0.047	0.078	0.064	0.039	0.083
+no first o, no first d s l y r, one tall letter, one e	4132	0.083	0.064	0.079	0.059	0.101
+no first o, one tall letter, dy is y	5088	0.069	0.075	0.088	0.050	0.105
+no first o, no first d s l y r, sh is ch, one tall letter, one i, m is in, dy is y	3765	0.066	0.063	0.083	0.062	0.100
+no first o, one tall letter, one e	4983	0.076	0.057	0.084	0.078	0.094
+no first o, no first d s l y r, sh is ch, one tall letter, one i, m is in	3984	0.049	0.061	0.072	0.061	0.086
+no q, no first o, dy is y	5560	0.083	0.062	0.075	0.057	0.100
+no first o, no first d s l y r, one tall letter, one i, m is in, dy is y	3973	0.064	0.070	0.084	0.059	0.102
+no first d s l y r, one tall letter, one e, one i, m is in	4358	0.060	0.072	0.077	0.046	0.098
+no q, no first o, one e	5491	0.063	0.049	0.072	0.037	0.086
+no q, no first d s l y r, one tall letter, one i, m is in	4403	0.063	0.070	0.080	0.044	0.102
+no first d s l y r, sh is ch, one tall letter, one e, dy is y	4162	0.067	0.048	0.073	0.058	0.087
+no q, no first o, no first d s l y r, one tall letter	4063	0.063	0.051	0.071	0.057	0.090
+no first o, no first d s l y r, sh is ch, one e, one i, m is in, dy is y	4244	0.050	0.079	0.068	0.038	0.089
+no q, no first o, no first d s l y r, sh is ch, one e, one i, m is in, dy is y	3881	0.048	0.052	0.064	0.028	0.088
+no q, no first o, one e, dy is y	5217	0.061	0.054	0.076	0.057	0.095
+no q, sh is ch, dy is y	5622	0.054	0.063	0.088	0.081	0.094
+no q, no first o, no first d s l y r, sh is ch, one tall letter	3862	0.054	0.052	0.068	0.050	0.092
+one i, m is in	6477	0.070	0.098	0.105	0.096	0.110
+no q, sh is ch, one tall letter	5052	0.100	0.077	0.101	0.079	0.117
+no first o, one tall letter, one e, one i, m is in	4697	0.064	0.057	0.089	0.078	0.097
+no q, no first o, sh is ch, one e, dy is y	4769	0.071	0.050	0.070	0.050	0.090
+no first d s l y r, sh is ch, one tall letter, one e, one i, m is in, dy is y	3895	0.064	0.069	0.080	0.049	0.105
+no q, no first o, no first d s l y r, one i, m is in	4609	0.052	0.064	0.071	0.041	0.094
+no q, sh is ch, one e, one i, m is in	5243	0.092	0.066	0.090	0.071	0.107
+no first o, no first d s l y r	5320	0.053	0.053	0.072	0.042	0.094
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one i, m is in	3631	0.056	0.046	0.065	0.040	0.088
+no first o, no first d s l y r, one i, m is in	5056	0.045	0.061	0.075	0.054	0.086
+no first o, no first d s l y r, one tall letter, one i, m is in	4202	0.061	0.056	0.078	0.059	0.097
+no first o, sh is ch, one i, m is in	5480	0.060	0.077	0.094	0.090	0.101
+no first o, no first d s l y r, one tall letter, dy is y	4218	0.074	0.063	0.087	0.054	0.104
+no q, no first d s l y r, one tall letter, dy is y	4419	0.055	0.057	0.081	0.068	0.097
+no first o, no first d s l y r, one i, m is in, dy is y	4779	0.049	0.072	0.072	0.058	0.091
+no q, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in	3851	0.053	0.078	0.077	0.054	0.095
+no q, no first o, no first d s l y r, one i, m is in, dy is y	4367	0.047	0.051	0.067	0.041	0.089
+no first o, sh is ch	5776	0.062	0.068	0.095	0.084	0.105
+no q, no first o, no first d s l y r, one tall letter, one i, m is in	3832	0.069	0.048	0.072	0.060	0.090
+no first o, one tall letter	5356	0.070	0.054	0.080	0.069	0.097
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one i, m is in, dy is y	3432	0.059	0.045	0.071	0.064	0.089
+no q, no first d s l y r, one tall letter, one e	4331	0.057	0.060	0.082	0.060	0.100
+no q, one i, m is in	6115	0.072	0.080	0.095	0.080	0.116
+no q, no first o, no first d s l y r, one e	4569	0.031	0.060	0.064	0.031	0.075
+no first o, no first d s l y r, sh is ch, one i, m is in, dy is y	4559	0.048	0.069	0.072	0.057	0.092
+no q, one tall letter, one e, one i, m is in	4849	0.086	0.071	0.100	0.081	0.116
+no q, no first d s l y r, one tall letter	4657	0.054	0.057	0.082	0.055	0.099
+no q, no first d s l y r, sh is ch, one tall letter, one i, m is in	4171	0.050	0.072	0.076	0.049	0.095
+no first o, sh is ch, one tall letter, one e, one i, m is in, dy is y	4047	0.067	0.064	0.091	0.075	0.109
+no q, no first d s l y r, sh is ch, one tall letter, dy is y	4202	0.049	0.057	0.079	0.067	0.096
+no first o, sh is ch, one e, one i, m is in	5091	0.083	0.066	0.084	0.063	0.113
+no q, one tall letter, one i, m is in	5222	0.097	0.078	0.088	0.059	0.125
+no q, no first o, no first d s l y r, sh is ch, one e	4358	0.025	0.054	0.061	0.029	0.072
+no first o, no first d s l y r, sh is ch, dy is y	4828	0.050	0.065	0.072	0.038	0.097
+sh is ch, one e	5869	0.057	0.076	0.088	0.070	0.104
+no q, no first d s l y r, sh is ch, one tall letter	4427	0.045	0.060	0.078	0.059	0.092
+no q, no first o, no first d s l y r, sh is ch	4650	0.040	0.059	0.071	0.044	0.088
+no q, dy is y	6090	0.051	0.052	0.084	0.076	0.099
+no first d s l y r, one tall letter, one e, one i, m is in, dy is y	4115	0.060	0.068	0.086	0.048	0.108
+no q, no first o, no first d s l y r, one tall letter, one i, m is in, dy is y	3628	0.054	0.043	0.071	0.061	0.091
+no first o, one tall letter, one e, dy is y	4734	0.065	0.068	0.094	0.079	0.113
+no first o, sh is ch, one tall letter, one e, dy is y	4321	0.070	0.058	0.089	0.074	0.106
+no q, no first d s l y r	5544	0.040	0.055	0.076	0.043	0.088
+no first o, sh is ch, one tall letter, one i, m is in, dy is y	4371	0.053	0.075	0.085	0.064	0.102
+no q, sh is ch, one tall letter, dy is y	4805	0.062	0.077	0.096	0.079	0.111
+no q, no first d s l y r, dy is y	5253	0.047	0.037	0.073	0.043	0.086
+no first o, no first d s l y r, sh is ch	5092	0.042	0.050	0.077	0.056	0.091
+no q, sh is ch, one tall letter, one e, one i, m is in	4417	0.099	0.065	0.095	0.082	0.115
+no first d s l y r, one tall letter, one e, dy is y	4380	0.069	0.044	0.077	0.062	0.095
+one tall letter, one e	5438	0.071	0.064	0.098	0.074	0.115
+no first o, one tall letter, one e, one i, m is in, dy is y	4446	0.054	0.081	0.093	0.080	0.105
+no q, no first d s l y r, one i, m is in	5269	0.048	0.074	0.083	0.054	0.098
+no q, one tall letter, one e, one i, m is in, dy is y	4584	0.067	0.077	0.095	0.074	0.117
+sh is ch, one tall letter, one e	4985	0.080	0.072	0.099	0.076	0.122
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one e, dy is y	3398	0.048	0.043	0.078	0.060	0.094
+no q, no first o, no first d s l y r, one tall letter, one e	3786	0.043	0.052	0.074	0.056	0.094
+one tall letter, one i, m is in, dy is y	5217	0.061	0.083	0.093	0.082	0.112
+no q, sh is ch, one tall letter, one e, one i, m is in, dy is y	4185	0.069	0.072	0.097	0.071	0.120
+no first o, no first d s l y r, sh is ch, one tall letter	4228	0.054	0.061	0.077	0.054	0.106
+no q, no first d s l y r, one tall letter, one e, dy is y	4107	0.071	0.051	0.085	0.063	0.102
+no q, sh is ch, one i, m is in, dy is y	5320	0.062	0.060	0.096	0.080	0.112
+no first o, sh is ch, one e, dy is y	5119	0.067	0.051	0.085	0.072	0.102
+one tall letter, dy is y	5529	0.055	0.071	0.095	0.081	0.107
+no first o, one tall letter, one i, m is in, dy is y	4799	0.057	0.090	0.084	0.050	0.109
+no first o, no first d s l y r, sh is ch, one i, m is in	4825	0.033	0.056	0.076	0.067	0.085
+sh is ch, one tall letter, one i, m is in	5055	0.068	0.074	0.099	0.083	0.120
+one tall letter	5832	0.065	0.069	0.095	0.075	0.117
+sh is ch, one e, one i, m is in	5552	0.059	0.090	0.096	0.069	0.111
+no first o, no first d s l y r, one tall letter, one e, one i, m is in, dy is y	3680	0.057	0.054	0.083	0.049	0.107
+no first o, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in, dy is y	3476	0.062	0.054	0.085	0.061	0.107
+no first d s l y r, sh is ch, one tall letter, one e, one i, m is in	4119	0.049	0.077	0.076	0.039	0.102
+one tall letter, one i, m is in	5521	0.068	0.070	0.096	0.084	0.121
+no q, no first d s l y r, sh is ch, one tall letter, one e	4103	0.046	0.063	0.081	0.065	0.099
+sh is ch, one tall letter, one i, m is in, dy is y	4785	0.061	0.073	0.101	0.092	0.115
+no q, no first d s l y r, sh is ch, one tall letter, one e, dy is y	3895	0.069	0.049	0.087	0.068	0.103
+no first d s l y r, sh is ch, one tall letter, dy is y	4486	0.051	0.050	0.073	0.051	0.103
+sh is ch, one tall letter, one e, one i, m is in	4684	0.089	0.072	0.098	0.077	0.126
+no q, no first o, sh is ch, one e, one i, m is in, dy is y	4482	0.060	0.055	0.079	0.065	0.109
+no first d s l y r, sh is ch, one tall letter	4734	0.040	0.060	0.075	0.066	0.094
+no first o, no first d s l y r, one tall letter	4445	0.062	0.055	0.078	0.053	0.109
+no q, one i, m is in, dy is y	5778	0.057	0.061	0.091	0.071	0.111
+no q, no first d s l y r, sh is ch, dy is y	5023	0.045	0.032	0.072	0.041	0.086
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in	3356	0.042	0.043	0.071	0.051	0.097
+no q, no first d s l y r, sh is ch	5303	0.043	0.066	0.078	0.058	0.098
+no q, no first o, no first d s l y r, sh is ch, one i, m is in	4395	0.031	0.060	0.071	0.057	0.086
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one e	3587	0.042	0.049	0.071	0.053	0.097
+no first o, one tall letter, one i, m is in	5069	0.062	0.059	0.083	0.065	0.114
+no first d s l y r, one e	5535	0.039	0.048	0.076	0.038	0.095
+no first o, no first d s l y r, one e, one i, m is in, dy is y	4467	0.050	0.076	0.070	0.039	0.106
+one i, m is in, dy is y	6104	0.058	0.085	0.097	0.079	0.114
+no q, no first d s l y r, one e, one i, m is in	4920	0.043	0.067	0.084	0.052	0.099
+sh is ch, one tall letter, one e, one i, m is in, dy is y	4437	0.065	0.069	0.102	0.080	0.122
+no q, one tall letter, one e, dy is y	4886	0.058	0.061	0.097	0.083	0.115
+one tall letter, one e, one i, m is in, dy is y	4842	0.056	0.075	0.101	0.091	0.113
+no q, no first d s l y r, sh is ch, one e, one i, m is in	4676	0.036	0.069	0.081	0.055	0.094
+none	6798	0.059	0.077	0.103	0.096	0.117
+no q, no first o, one e, one i, m is in, dy is y	4918	0.044	0.069	0.081	0.069	0.102
+no q, no first o, no first d s l y r, one e, one i, m is in, dy is y	4094	0.040	0.040	0.069	0.034	0.098
+no first d s l y r, one tall letter	4974	0.044	0.051	0.076	0.061	0.102
+no q, sh is ch, one e, one i, m is in, dy is y	4963	0.056	0.056	0.099	0.083	0.114
+no q, no first d s l y r, sh is ch, one i, m is in	5025	0.045	0.081	0.081	0.067	0.103
+no first d s l y r, sh is ch, one tall letter, one i, m is in, dy is y	4217	0.044	0.065	0.082	0.067	0.103
+no q, no first o, no first d s l y r, one tall letter, one e, dy is y	3594	0.049	0.033	0.076	0.057	0.092
+no q, one tall letter	5522	0.096	0.068	0.099	0.072	0.127
+no first o, one e, one i, m is in	5564	0.051	0.080	0.090	0.062	0.110
+sh is ch, one tall letter, dy is y	5084	0.050	0.077	0.104	0.091	0.110
+no q, one tall letter, one e	5150	0.080	0.060	0.102	0.084	0.119
+no q, no first o, no first d s l y r, sh is ch, one tall letter, one e, one i, m is in, dy is y	3165	0.060	0.039	0.079	0.068	0.099
+no q, no first o, no first d s l y r, one tall letter, one e, one i, m is in	3555	0.048	0.042	0.079	0.063	0.102
+no first d s l y r, sh is ch, one e	5278	0.032	0.051	0.073	0.038	0.092
+no q, no first d s l y r, one e	5198	0.035	0.042	0.080	0.037	0.095
+no q, no first d s l y r, sh is ch, one e	4956	0.035	0.046	0.078	0.046	0.096
+no first o, sh is ch, dy is y	5479	0.044	0.051	0.096	0.084	0.105
+no first d s l y r, one tall letter, one i, m is in, dy is y	4441	0.048	0.068	0.086	0.068	0.109
+no q, no first o, no first d s l y r, one e, one i, m is in	4318	0.022	0.057	0.064	0.045	0.084
+no first d s l y r, sh is ch, one tall letter, one i, m is in	4466	0.031	0.069	0.078	0.056	0.092
+no first o, no first d s l y r, one tall letter, one e, dy is y	3924	0.062	0.049	0.085	0.054	0.110
+one tall letter, one e, one i, m is in	5124	0.071	0.063	0.101	0.083	0.124
+no first o, one i, m is in, dy is y	5642	0.053	0.080	0.085	0.066	0.115
+no first d s l y r, one i, m is in	5636	0.035	0.065	0.084	0.073	0.096
+no first d s l y r, one tall letter, dy is y	4708	0.056	0.047	0.075	0.056	0.109
+no q, one e, one i, m is in	5717	0.065	0.065	0.097	0.060	0.127
+sh is ch, one tall letter	5353	0.059	0.078	0.100	0.082	0.121
+no first o, no first d s l y r, sh is ch, one tall letter, dy is y	4011	0.069	0.054	0.087	0.055	0.116
+no q, no first d s l y r, sh is ch, one e, dy is y	4698	0.045	0.035	0.075	0.046	0.097
+no q, one e	6035	0.049	0.052	0.088	0.060	0.111
+no q, sh is ch, one e, dy is y	5270	0.046	0.050	0.090	0.074	0.109
+no first d s l y r, one e, one i, m is in	5246	0.040	0.067	0.078	0.044	0.102
+no first o, sh is ch, one tall letter, dy is y	4646	0.054	0.066	0.089	0.066	0.117
+no first o, sh is ch, one e, one i, m is in, dy is y	4821	0.052	0.064	0.089	0.067	0.116
+no first o, no first d s l y r, sh is ch, one tall letter, one e, dy is y	3721	0.062	0.048	0.087	0.057	0.111
+no first d s l y r, one tall letter, one i, m is in	4708	0.037	0.059	0.081	0.055	0.101
+no q, no first d s l y r, sh is ch, one i, m is in, dy is y	4744	0.045	0.051	0.082	0.050	0.109
+no first d s l y r	5921	0.030	0.054	0.083	0.059	0.094
+one e	6369	0.043	0.081	0.092	0.068	0.107
+no q, sh is ch, one tall letter, one e, dy is y	4474	0.065	0.057	0.099	0.069	0.121
+no first d s l y r, dy is y	5592	0.048	0.053	0.079	0.039	0.112
+no first o, one e, dy is y	5576	0.057	0.063	0.092	0.077	0.123
+sh is ch, one i, m is in	5971	0.055	0.087	0.106	0.089	0.120
+no first d s l y r, sh is ch, one e, one i, m is in	4987	0.028	0.062	0.074	0.045	0.094
+no q, no first d s l y r, one i, m is in, dy is y	4977	0.043	0.061	0.082	0.050	0.110
+no first d s l y r, sh is ch, one e, one i, m is in, dy is y	4705	0.034	0.043	0.078	0.042	0.101
+no q, no first d s l y r, one e, dy is y	4930	0.046	0.028	0.075	0.044	0.095
+no first o, dy is y	5950	0.060	0.064	0.092	0.079	0.128
+no q, sh is ch, one tall letter, one e	4705	0.098	0.059	0.102	0.077	0.127
+no first d s l y r, sh is ch	5663	0.029	0.061	0.084	0.069	0.097
+no first d s l y r, one e, one i, m is in, dy is y	4950	0.040	0.048	0.081	0.041	0.109
+no first d s l y r, one i, m is in, dy is y	5306	0.049	0.077	0.082	0.043	0.117
+no q, no first d s l y r, one e, one i, m is in, dy is y	4651	0.044	0.057	0.083	0.059	0.113
+no first d s l y r, sh is ch, one i, m is in	5375	0.026	0.071	0.084	0.067	0.096
+one tall letter, one e, dy is y	5157	0.049	0.062	0.099	0.077	0.119
+no q, one e, one i, m is in, dy is y	5405	0.049	0.061	0.097	0.078	0.120
+no q, one e, dy is y	5724	0.033	0.039	0.092	0.075	0.104
+sh is ch, one tall letter, one e, dy is y	4739	0.051	0.068	0.102	0.068	0.123
+no first o, sh is ch, one i, m is in, dy is y	5181	0.038	0.056	0.091	0.081	0.110
+no q, no first o, no first d s l y r, sh is ch, one e, one i, m is in	4105	0.012	0.054	0.062	0.041	0.085
+no q, no first d s l y r, sh is ch, one e, one i, m is in, dy is y	4417	0.042	0.061	0.080	0.054	0.115
+no first d s l y r, sh is ch, one e, dy is y	4997	0.037	0.022	0.074	0.042	0.095
+one e, one i, m is in, dy is y	5702	0.039	0.066	0.101	0.071	0.113
+no first d s l y r, one e, dy is y	5240	0.048	0.024	0.074	0.038	0.098
+no first o, one e, one i, m is in, dy is y	5266	0.047	0.081	0.090	0.070	0.121
+no q, no first o, no first d s l y r, one tall letter, one e, one i, m is in, dy is y	3361	0.058	0.029	0.080	0.063	0.103
+sh is ch	6282	0.043	0.069	0.107	0.094	0.119
+no first d s l y r, sh is ch, dy is y	5352	0.037	0.042	0.078	0.037	0.113
+no first d s l y r, sh is ch, one i, m is in, dy is y	5063	0.038	0.059	0.083	0.042	0.115
+sh is ch, one i, m is in, dy is y	5636	0.034	0.058	0.102	0.086	0.112
+one e, one i, m is in	6040	0.040	0.099	0.100	0.067	0.120
+sh is ch, one e, one i, m is in, dy is y	5249	0.035	0.052	0.104	0.080	0.116
+sh is ch, one e, dy is y	5567	0.028	0.034	0.099	0.077	0.116
+dy is y	6426	0.044	0.064	0.097	0.073	0.133
+one e, dy is y	6032	0.027	0.042	0.095	0.076	0.117
+sh is ch, dy is y	5948	0.028	0.050	0.108	0.094	0.127

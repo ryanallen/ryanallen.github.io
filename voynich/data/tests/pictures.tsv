@@ -1,0 +1,4 @@
+Text	Words tested	How alike the drawings are	With the drawings mixed up	How often mixing did as well (%)
+Voynich	1067	0.238	0.237	39.0
+Voynich, words mixed up on each page	1067	0.238	0.237	39.0
+Voynich, words mixed up across the book	1065	0.166	0.168	70.5

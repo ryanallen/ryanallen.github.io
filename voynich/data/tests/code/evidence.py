@@ -14,6 +14,7 @@ The ways to pair sheets aren't saved: evidence.js works each one out from data/p
   repeats-random  the same search in each of the 20 random orders, with every phrase it found
   positions     where the green sits on the front and back of every leaf
   strokes       letters by the pen stroke they start with
+  the rest      results already saved in meaning/, with columns renamed (SAVED)
 """
 import collections, csv, importlib, pathlib, random, re, statistics as st, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -158,15 +159,64 @@ def positions():
 
 
 def strokes():
-    pct = lambda v: f"{100 * float(v):.1f}"
     save("strokes", [{"Text": WAYS.get(q["text"], q["text"]), "Letters counted": q["letters"], "Start with a curve (%)": pct(q["c-curve"]), "Start with a straight line (%)": pct(q["i-stroke"]),
                       "Tall (%)": pct(q["tall"]), "Other (%)": pct(q["other"])} for q in rows(ROOT / "strokes/letters.tsv")])
+
+
+RULE = {"joining": "How much the end of a word tells you about the next word", "over_line": "The same, across the end of a line", "q_partner": "Words with and without q stay on the same pages",
+        "two": "Two words in a row that come back", "three": "Three words in a row that come back", "three_far": "Three words that come back ten or more pages away", "different": "Different words",
+        "long": "Long words near long words", "look": "Longer words near a look-alike", "guess": "How often you can guess the next letter", "front": "Words found with and without a first letter",
+        **{f"near{i}": "Letters shared in the middle of words, " + s for i, s in enumerate(("next word", "2 to 3 words on", "4 or more words on", "straight below", "line below, 1 or 2 across", "line below, 3 or more across",
+                                                                                         "2 lines down", "3 lines down", "4 to 6 lines down", "7 to 10 lines down"))}}
+
+
+def plain(s):
+    s = WAYS.get(s, s)
+    for a, b in (("made: ", ""), ("Currier A", "pages written the first way"), ("Currier B", "pages written the second way"), (" (within the hand)", ", mixed up within the same writer"), ("shuffled", "mixed up"), ("Voynich ZL, A", "Voynich, pages written the first way"), ("Voynich ZL, B", "Voynich, pages written the second way"), ("Voynich ZL", "Voynich"),
+                 ("Voynich IT, A", "Voynich, second typed copy, first way"), ("Voynich IT, B", "Voynich, second typed copy, second way"), ("Voynich IT", "Voynich, second typed copy"), ("Voynich RF", "Voynich, third typed copy"),
+                 ("ZL: ", "Voynich: "), ("IT: ", "Voynich, second typed copy: "), ("fake scribe_seed", "quimqu's fake "), ("A into B", "first way into second way"), ("B bathing into B stars", "bathing pages into star pages")):
+        s = s.replace(a, b)
+    return re.sub(r"^fake (\d), B$", r"quimqu's fake \1", re.sub(r"^fake (\d)$", r"quimqu's fake \1", s))
+
+
+pct = lambda v: f"{100 * float(v):.1f}"
+dec = lambda v: f"{float(v):.3f}" if v else ""
+kind = lambda v: KIND.get(v, v)
+copy = lambda v: {"ZL": "Voynich", "IT": "Voynich, second typed copy"}.get(v, plain(v))
+# table: (file in meaning/, its program, [(column there, name a stranger can read, how to write it)], which rows)
+SAVED = {
+    "made-up": ("measures", "meaning.py", [("text", "Text", plain), ("kind", "Kind", kind), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct)], None),
+    "languages": ("languages", "meaning-languages.py", [("text", "Bible text", str), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct),
+                  ("wordlen_autocorr_whole", "Long words near long words", dec), ("repeated_word_pairs", "Word pairs that come back (%)", pct), ("information_bits_per_word", "Words that stick to certain pages", dec), ("near_copies", "Look-alike words nearby (%)", pct)], None),
+    "long-words": ("long-words", "long-words.py", [("text", "Text", plain), ("kind", "Kind", kind), ("words", "Words used", str), ("all", "Long words near long words", dec), ("not_one_off", "Leaving out words one letter apart", dec),
+                   ("not_two_off", "Leaving out words two letters apart", dec), ("highest_shuffle_not_one_off", "Highest with the words mixed up", dec)], None),
+    "long-words-ways": ("long-words-ways", "long-words-ways.py", [("text", "Text", plain), ("length", "By length", dec), ("rank", "By rank", dec), ("capped", "Lengths over 9 count as 9", dec), ("half", "Longest half", dec), ("third", "Longest third", dec), ("tenth", "Longest tenth", dec)], None),
+    "topics": ("topics", "meaning.py", [("text", "Text", plain), ("kind", "Kind", kind), ("words", "Words", str), ("pages", "Pages", str), ("information_bits_per_word", "How much words stick to certain pages", dec)], None),
+    "paragraphs": ("middles-topic", "middles.py", [("text", "Text", plain), ("letters", "Words with at least this many letters", str), ("lines_apart_up_to", "Lines apart, up to", str), ("paragraphs", "Paragraphs", str),
+                   ("next_over_same", "Score (1 means a new paragraph changes nothing)", dec), ("low95", "Could be as low as", dec), ("high95", "Could be as high as", dec)], None),
+    "pictures": ("pictures", "meaning.py", [("text", "Text", plain), ("words", "Words tested", str), ("likeness", "How alike the drawings are", dec), ("shuffled_pictures", "With the drawings mixed up", dec), ("p", "How often mixing did as well (%)", pct)], None),
+    "look-alikes": ("filler", "filler.py", [("text", "Text", plain), ("kind", "Kind", kind), ("long_words", "Longer words used", str), ("near_copies", "Near a look-alike (%)", pct), ("shuffled", "With the words mixed up (%)", pct),
+                    ("top", "Top half of pages", dec), ("bottom", "Bottom half of pages", dec), ("p", "How often luck gives that gap", dec)], None),
+    "phrases": ("threes", "threes.py", [("three", "The three words", str), ("times", "Times", str), ("pages", "Pages", str), ("places", "Where (page/line:word of how many)", lambda v: v.replace("of", " of "))], None),
+    "fake-rules": ("drift-playoff-3", "drift-playoff.py", [("round_or_rule", "What I measured", lambda v: RULE.get(v, v)), ("who", "The real pages", lambda v: v.replace("Voynich ", "")), ("average", "My fakes, average", str), ("spread", "My fakes, lowest to highest", str),
+                   ("in_the_search", "quimqu's fakes, average", lambda v: v.replace("plain ", ""))], lambda q: q["leaves"] == "even" and q["round_or_rule"] in RULE),
+    "word-pairs": ("best-fake-pairs", "best-fake.py", [("text", "Text", plain), ("replication", "Score", dec), ("pairs", "Pairs of words", str), ("words", "Words", str)], None),
+    "undo-rules": ("undo-rules", "undo-rules.py", [("changes", "What I changed", str), ("words", "Different words left", str), ("ZL", "Voynich", dec), ("IT", "Voynich, second typed copy", dec), ("fakes", "quimqu's fakes, average", dec), ("fake_lowest", "Fakes, lowest", dec), ("fake_highest", "Fakes, highest", dec)], None),
+    "shortened": ("shortened", "shortened.py", [("text", "Text", plain), ("words", "Words", str), ("look_alike", "Look-alike words nearby (%)", pct), ("guess_next", "Next letter guessed (%)", pct), ("long_near_long", "Long words near long words", dec),
+                  ("pairs_share_line", "Pairs that keep sharing a line", dec), ("link", "Link between words", dec), ("over_line", "Link across lines", dec)], None),
+    "two-spellings": ("a-into-b", "a-into-b.py", [("pair", "What I tried to turn into what", plain), ("apart", "How far apart to start", dec), ("after_20", "After up to 20 changes", dec), ("floor", "As close as it could get", dec), ("closed_20", "How much of the way (%)", lambda v: f"{100 * float(v):.0f}")], None),
+}
+
+
+def saved(name):
+    f, _, cols, keep = SAVED[name]
+    save(name, [{label: say(q[c]) if q[c] not in ("", None) else "" for c, label, say in cols} for q in rows(ROOT / f"meaning/{f}.tsv") if keep is None or keep(q)])
 
 
 def code():
     to = OUT / "code"
     to.mkdir(parents=True, exist_ok=True)
-    need, todo = set(), [*CODE.values(), "evidence.py", "plant-greens.py", "more-texts.py", "meaning.py"]
+    need, todo = set(), [*CODE.values(), *(v[1] for v in SAVED.values()), "evidence.py", "plant-greens.py", "more-texts.py", "meaning.py"]
     while todo:  # a program and the programs it uses
         n = todo.pop()
         if n in need or not (ROOT / "tools" / n).exists():
@@ -183,7 +233,8 @@ def code():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    make = {"line-texts": line_texts, "all-texts": all_texts, "first-words": first_words, "q-words": q_words, "q-texts": q_texts, "repeats": repeats, "positions": positions, "strokes": strokes}
+    make = {"line-texts": line_texts, "all-texts": all_texts, "first-words": first_words, "q-words": q_words, "q-texts": q_texts, "repeats": repeats, "positions": positions, "strokes": strokes,
+            **{n: lambda n=n: saved(n) for n in SAVED}}
     for n in sys.argv[2:] or make:
         make[n]()
     code()

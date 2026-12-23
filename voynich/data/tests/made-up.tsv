@@ -1,0 +1,64 @@
+Text	Kind	How made up it looks (0 to 1)	How repetitive (lower is more)	Same word twice in a row (%)
+Voynich	Voynich	0.586	0.382	0.8
+Voynich, pages written the first way	Voynich	0.582	0.395	0.8
+Voynich, pages written the second way	Voynich	0.572	0.370	0.8
+latin-alchemical-herbal	real language	0.054	0.433	0.0
+latin-macer	real language	0.324	0.499	0.2
+latin-trotula	real language	0.126	0.487	0.0
+latin-naibbe-plain	real language	0.146	0.507	0.0
+cipher-naibbe-pliny	code or computer fake	0.494	0.407	0.1
+italian-ricette	real language	0.202	0.431	0.0
+italian-erbario	real language	0.036	0.489	0.3
+german-guter-spise	real language	0.070	0.455	0.1
+french-menagier	real language	0.030	0.474	0.1
+czech-dalimil	real language	0.348	0.513	0.1
+hebrew-tanakh	real language	0.232	0.390	0.0
+greek-nt	real language	0.006	0.447	0.1
+arabic-quran	real language	0.234	0.485	0.0
+Rugg's grille (G1)	code or computer fake	0.484	0.438	0.1
+three-ring wheels, random (G2)	code or computer fake	0.518	0.442	0.0
+three-ring wheels, a vocabulary (G5)	code or computer fake	0.496	0.410	0.3
+the Naibbe cipher (C1)	code or computer fake	0.482	0.408	0.2
+self-citation (Timm and Schinner) (C2)	code or computer fake	0.560	0.366	1.1
+Latin, letter substitution (F1)	code or computer fake	0.214	0.449	0.2
+Voynich, words mixed up on each page	Voynich, mixed up	0.484	0.389	0.7
+Voynich, words mixed up across the book	Voynich, mixed up	0.448	0.411	0.2
+Made up by hand, DA_01	made up by a person	0.852	0.373	0.7
+Made up by hand, DA_02	made up by a person	0.744	0.403	0.0
+Made up by hand, DC_01	made up by a person	0.860	0.485	0.0
+Made up by hand, DC_03	made up by a person	0.708	0.421	0.4
+Made up by hand, DC_04	made up by a person	0.664	0.454	0.0
+Made up by hand, DC_05	made up by a person	0.930	0.419	1.6
+Made up by hand, DC_06	made up by a person	0.676	0.469	0.5
+Made up by hand, DC_08	made up by a person	0.804	0.402	0.6
+Made up by hand, DC_09	made up by a person	0.920	0.447	0.7
+Made up by hand, DC_10	made up by a person	0.848	0.407	0.0
+Made up by hand, DC_11	made up by a person	0.792	0.426	1.3
+Made up by hand, DC_12	made up by a person	0.940	0.420	0.0
+Made up by hand, DC_15	made up by a person	0.818	0.499	0.6
+Made up by hand, DC_16	made up by a person	0.940	0.535	0.3
+Made up by hand, DC_18	made up by a person	0.548	0.477	0.2
+Made up by hand, DC_20	made up by a person	0.786	0.366	3.6
+Made up by hand, DC_21	made up by a person	0.706	0.361	0.0
+Made up by hand, DC_22	made up by a person	0.948	0.352	1.2
+Made up by hand, DC_23	made up by a person	0.790	0.283	0.1
+Made up by hand, DC_24	made up by a person	0.890	0.225	0.0
+Made up by hand, DC_25	made up by a person	0.936	0.397	0.0
+Made up by hand, DC_26	made up by a person	0.924	0.489	0.0
+Made up by hand, DC_27	made up by a person	0.834	0.518	0.2
+Made up by hand, DC_28	made up by a person	0.894	0.404	0.0
+Made up by hand, DC_29	made up by a person	0.940	0.394	0.0
+Made up by hand, DC_30	made up by a person	0.916	0.476	0.0
+Made up by hand, DC_31	made up by a person	0.804	0.511	0.0
+Made up by hand, DC_32	made up by a person	0.780	0.419	2.2
+Made up by hand, DC_33	made up by a person	0.842	0.324	0.9
+Made up by hand, DC_34	made up by a person	0.724	0.465	0.5
+Made up by hand, DC_35	made up by a person	0.910	0.501	0.0
+Made up by hand, DC_36	made up by a person	0.856	0.469	0.0
+Made up by hand, DC_37	made up by a person	0.710	0.504	0.0
+Made up by hand, DC_38	made up by a person	0.618	0.429	0.8
+Made up by hand, DC_39	made up by a person	0.848	0.501	0.0
+Made up by hand, DC_40	made up by a person	0.778	0.508	1.6
+Made up by hand, DC_41	made up by a person	0.974	0.331	0.7
+Made up by hand, DC_42	made up by a person	0.734	0.399	0.3
+Lorem ipsum	code or computer fake	0.512	0.370	1.5
