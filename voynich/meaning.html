@@ -81,6 +81,20 @@
   <p>In a cookbook, “oven” shows up in the baking chapter and almost nowhere else. This test, from Marcelo Montemurro and Damián Zanette, checks whether words bunch up on certain pages like that. The nonsense people wrote for the study is too short for this one, so it isn’t in the chart.</p>
   <div class="chart" id="c-topics"></div>
 
+  <section id="new-paragraph">
+    <h2>Does a new paragraph change the subject?</h2>
+    <p>In a cookbook, each recipe has its own words. “Vinegar” comes up a few times, then the next recipe is about something else. If Voynich paragraphs are like recipes, the words should change when a new one starts.</p>
+    <p>I tried this on 28 German cookbooks, mostly from the 1400s, typed line by line. I took two lines from the same page and counted the words they share. Then I did it again with a new recipe starting somewhere between them, but the same number of lines apart. In most of the cookbooks, longer words came back about 25% less once a new recipe had started.</p>
+    <p>The Voynich has two ways of writing. On the pages written the second way, longer words come back only about 5% less, and short words don’t change at all. Those pages include the ones with stars in the margin, which many people think are recipes. About four out of five of the cookbooks change more than that. The computer fakes don’t change either, and they don’t mean anything.</p>
+    <p>That doesn’t rule out recipes. A few of the cookbooks don’t change much, and there isn’t enough Voynich text to be sure. A story that keeps going wouldn’t change either. On the pages written the first way, words come back 15% to 20% less, which is normal for a cookbook.</p>
+    <details><summary>The exact numbers</summary>
+      <p>I used lines two to four apart and left out the first line of every paragraph, because those lines have their own special words. A score of 1 means a new paragraph changes nothing. The Voynich has two scores because I used two typed copies.</p>
+      <table><thead><tr><th>Text</th><th>Words of four letters or more</th><th>All words</th></tr></thead><tbody><tr><td>Voynich, second way</td><td>0.95, 0.94</td><td>1.00, 1.00</td></tr><tr><td>Voynich, first way</td><td>0.84, 0.79</td><td>0.86, 0.84</td></tr><tr><td>Medieval cookbooks, the middle one</td><td>0.73</td><td>0.82</td></tr></tbody></table>
+      <p>The true score for the second way could be anywhere from about 0.8 to 1.15.</p>
+      <p>Per Kummervold <a href="https://arxiv.org/abs/2612.17262">found in December 2026</a> that words repeat about 1.5 times as often inside a paragraph as in other paragraphs on the page. But lines in the same paragraph are also closer together, and close lines share more words anyway. The cookbooks are from <a href="https://gams.uni-graz.at/context:corema">CoReMA</a>, at the University of Graz.</p>
+    </details>
+  </section>
+
   <section id="sheets">
     <h2>Do the two halves of a sheet share more words?</h2>
     <p>Fold a sheet of paper in half and you get two leaves. If someone wrote about one subject on each sheet, the two leaves should share more words than leaves from different sheets. I checked 17 sheets with plants on them. They share <b>10.5%</b> of their words. When I pair up leaves every way I can, keeping to the same person and the same part of the book, they share about <b>10%</b>. That’s hardly any difference.</p>
