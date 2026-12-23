@@ -4,14 +4,15 @@
     python voynich/tools/part-codes.py FOLDER          FOLDER as in texts_all.py
 
 Every Voynich word (Currier's letters) is cut into a start and an end, at the place where both pieces are commonest (20 rounds of counting and cutting
-again). A Bible (Latin, Italian, German) is taken two letters at a time. Each letter has N starts and N ends of its own, drawn by how common they are, and
+again). A Bible (Latin, Italian, German) is taken two letters at a time. Each letter has N starts and N ends of its own, drawn by how common they are and never shared
+with another letter, so a reader with the book can undo it, and
 a word is a start for the first letter and an end for the second. The writer sometimes picks the start that best fits the end of the word before, and
-sometimes the end that best fits the start just written; how often is set so that two numbers match the Voynich: the link between touching letters across a space,
+sometimes the end that best fits the start just written, and otherwise either any of the N alike or the ones common in the Voynich more often (favorites); how often is set so that two numbers match the Voynich: the link between touching letters across a space,
 and how much a letter gives away the next one inside a word. Nothing is set for the other three: the link between far letters, how many different words there are
 in 12,000, and how many are used once. The Naibbe code (Greshko 2025, real Latin, two or one letters a word) is measured the same way, as published.
 Links as in far-letters.py, sharing as in line-scramble.py. The mean of three Bibles and two code books. Writes meaning/part-codes.tsv.
 """
-import collections, importlib, math, pathlib, random, re, sys
+import collections, concurrent.futures as cf, importlib, math, pathlib, random, re, sys
 import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import grid
@@ -54,6 +55,58 @@ def pages(out):
     return [L[i:i + 23] for i in range(0, len(L), 23)]
 
 
+def kit(P):
+    """What the writer needs to copy the habits of the pages P: the numbers to match, the starts and ends with their counts, and what follows what."""
+    a, b = cut(collections.Counter(w for page in P for l in page for w in l if len(w) > 1))
+    over = likes([(v[-1], w[0]) for page in P for l in page for v, w in zip(l, l[1:])])
+    within = likes([(x, y) for page in P for l in page for w in l for x, y in zip(w, w[1:])])
+    return numbers(P, random.Random(1)), a, b, over, within
+
+
+def write(kit, text, n, seed, space, inside, lean=False):
+    """text: letters two at a time. A word for each two, in pages, with N starts and N ends for each letter."""
+    _, a, b, over, within = kit
+    g, r, names = np.random.default_rng(seed), random.Random(seed), sorted({c for q in text for c in q})
+    book = []
+    for c in (a, b):
+        X, p = list(c), np.array(list(c.values()), float)
+        drawn = g.choice(len(X), min(n * len(names), len(X)), replace=False, p=p / p.sum())  # one part, one letter, so the reader can undo it
+        book.append({x: [X[i] for i in drawn[j::len(names)]] for j, x in enumerate(names)})
+    pick = (lambda q, c: r.choices(q, [c[z] for z in q])[0]) if lean else (lambda q, c: r.choice(q))
+    out = []
+    for at, (x, y) in enumerate(text):
+        s, e = book[0][x], book[1][y]
+        if at % 8 and r.random() < space:
+            v = [over(out[-1][-1], q[0]) for q in s]
+            s = [q for q, z in zip(s, v) if z == max(v)]
+        s = pick(s, a)
+        if r.random() < inside:
+            v = [within(s[-1], q[0]) for q in e]
+            e = [q for q, z in zip(e, v) if z == max(v)]
+        out.append(s + pick(e, b))
+    return pages(out)
+
+
+def tuned(kit, text, n, seed, lean=False):
+    """The same, with the writer careful just often enough to match the touching link and the letters inside words."""
+    goal, space, inside = kit[0], .5, .5
+    for _ in range(3):  # each knob moves the other number a little, so go round
+        lo, hi = 0, 1
+        for _ in range(6):
+            space = (lo + hi) / 2
+            lo, hi = (space, hi) if C.link(write(kit, text, n, seed, space, inside, lean), random.Random(1), n=1) < goal[0] else (lo, space)
+        lo, hi = 0, 1
+        for _ in range(6):
+            inside = (lo + hi) / 2
+            lo, hi = (inside, hi) if S.share(write(kit, text, n, seed, space, inside, lean), random.Random(1))[0] < goal[1] else (lo, inside)
+    return write(kit, text, n, seed, space, inside, lean)
+
+
+def one(job):
+    P, text, n, seed, lean = job
+    return numbers(tuned(kit(P), text, n, seed, lean), random.Random(2))
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     T, rows = importlib.import_module("texts_all"), []
@@ -69,45 +122,14 @@ def main():
         plain.append([s[i:i + 2] for i in range(0, len(s), 2)])
     for way, said in (("A", "first way"), ("B", "second way")):
         P = code(T.pages([l for l in T.copy("ZL") if l["page"] in T.DEV and T.CUR[l["page"]] == way]))
-        goal = numbers(P, random.Random(1))
-        say(said, "the Voynich", "", goal)
-        a, b = cut(collections.Counter(w for page in P for l in page for w in l if len(w) > 1))
-        over = likes([(v[-1], w[0]) for page in P for l in page for v, w in zip(l, l[1:])])
-        within = likes([(x, y) for page in P for l in page for w in l for x, y in zip(w, w[1:])])
-        A, Z = list(a), list(b)
-        pa, pz = (np.array([c[x] for x in X], float) for c, X in ((a, A), (b, Z)))
-        for n in CHOICES:
-            got = []
-            for text in plain:
-                for seed in range(2):
-                    def write(space, inside, much=WORDS):
-                        g, r = np.random.default_rng(seed), random.Random(seed)
-                        names = sorted({c for q in text for c in q})
-                        starts, ends = ({c: [X[i] for i in g.choice(len(X), min(n, len(X)), replace=False, p=p / p.sum())] for c in names} for X, p in ((A, pa), (Z, pz)))
-                        out = []
-                        for at, (x, y) in enumerate(text[:much]):
-                            s, e = starts[x], ends[y]
-                            if at % 8 and r.random() < space:
-                                v = [over(out[-1][-1], q[0]) for q in s]
-                                s = [q for q, z in zip(s, v) if z == max(v)]
-                            s = r.choice(s)
-                            if r.random() < inside:
-                                v = [within(s[-1], q[0]) for q in e]
-                                e = [q for q, z in zip(e, v) if z == max(v)]
-                            out.append(s + r.choice(e))
-                        return pages(out)
-                    space = inside = .5
-                    for _ in range(3):  # each knob moves the other number a little, so go round
-                        lo, hi = 0, 1
-                        for _ in range(6):
-                            space = (lo + hi) / 2
-                            lo, hi = (space, hi) if C.link(write(space, inside), random.Random(1), n=1) < goal[0] else (lo, space)
-                        lo, hi = 0, 1
-                        for _ in range(6):
-                            inside = (lo + hi) / 2
-                            lo, hi = (inside, hi) if S.share(write(space, inside), random.Random(1))[0] < goal[1] else (lo, inside)
-                    got.append(numbers(write(space, inside), random.Random(2)))
-            say(said, "a start and an end for each two letters", n, np.mean(got, 0))
+        K = kit(P)
+        say(said, "the Voynich", "", K[0])
+        with cf.ProcessPoolExecutor(12) as ex:
+            for lean, what in ((False, "any of them alike"), (True, "favorites more often")):
+                todo = [(P, text, n, seed, lean) for n in CHOICES for text in plain for seed in range(2)]
+                got = list(ex.map(one, todo))
+                for i, n in enumerate(CHOICES):
+                    say(said, f"a start and an end for each two letters, {what}", n, np.mean(got[6 * i:6 * i + 6], 0))
     for name, f in (("the Naibbe code, real Latin", "naibbe/nathist_output_ciphertext.txt"), ("the Naibbe code, some spaces moved", "naibbe/nathist_output_ciphertext_respaced.txt")):
         w = [q for q in re.split(r"[.\s]+", (grid.ROOT / "sources/controls" / f).read_text(encoding="utf-8")) if q]
         say("", name, "", numbers(code(pages(w)), random.Random(1)))
