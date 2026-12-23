@@ -1,0 +1,37 @@
+Pages	How many pages	Plant book	Pages in a row	Best match (1 is perfect)	Best match with the pages in random order	How often luck does as well
+all plant pages	110	Macer, Latin verse	15	0.830	0.783	0.166
+plant pages by writer 1	80	Macer, Latin verse	15	0.736	0.764	0.707
+made up, lengths off by 0%	40	Macer, Latin verse	15			found 40 of 40
+made up, lengths off by 20%	40	Macer, Latin verse	15			found 40 of 40
+made up, lengths off by 40%	40	Macer, Latin verse	15			found 35 of 40
+made up, lengths off by 60%	40	Macer, Latin verse	15			found 21 of 40
+all plant pages	110	Macer, Latin verse	25	0.638	0.613	0.301
+plant pages by writer 1	80	Macer, Latin verse	25	0.541	0.593	0.820
+made up, lengths off by 0%	40	Macer, Latin verse	25			found 40 of 40
+made up, lengths off by 20%	40	Macer, Latin verse	25			found 40 of 40
+made up, lengths off by 40%	40	Macer, Latin verse	25			found 40 of 40
+made up, lengths off by 60%	40	Macer, Latin verse	25			found 30 of 40
+all plant pages	110	Alchemical Herbal, Latin	15	0.844	0.801	0.148
+plant pages by writer 1	80	Alchemical Herbal, Latin	15	0.827	0.784	0.168
+made up, lengths off by 0%	40	Alchemical Herbal, Latin	15			found 40 of 40
+made up, lengths off by 20%	40	Alchemical Herbal, Latin	15			found 40 of 40
+made up, lengths off by 40%	40	Alchemical Herbal, Latin	15			found 29 of 40
+made up, lengths off by 60%	40	Alchemical Herbal, Latin	15			found 15 of 40
+all plant pages	110	Alchemical Herbal, Latin	25	0.644	0.636	0.407
+plant pages by writer 1	80	Alchemical Herbal, Latin	25	0.643	0.613	0.257
+made up, lengths off by 0%	40	Alchemical Herbal, Latin	25			found 40 of 40
+made up, lengths off by 20%	40	Alchemical Herbal, Latin	25			found 40 of 40
+made up, lengths off by 40%	40	Alchemical Herbal, Latin	25			found 40 of 40
+made up, lengths off by 60%	40	Alchemical Herbal, Latin	25			found 29 of 40
+all plant pages	110	Erbario, Italian	15	0.822	0.741	0.080
+plant pages by writer 1	80	Erbario, Italian	15	0.729	0.727	0.481
+made up, lengths off by 0%	40	Erbario, Italian	15			found 40 of 40
+made up, lengths off by 20%	40	Erbario, Italian	15			found 40 of 40
+made up, lengths off by 40%	40	Erbario, Italian	15			found 40 of 40
+made up, lengths off by 60%	40	Erbario, Italian	15			found 38 of 40
+all plant pages	110	Erbario, Italian	25	0.600	0.566	0.246
+plant pages by writer 1	80	Erbario, Italian	25	0.563	0.545	0.363
+made up, lengths off by 0%	40	Erbario, Italian	25			found 40 of 40
+made up, lengths off by 20%	40	Erbario, Italian	25			found 40 of 40
+made up, lengths off by 40%	40	Erbario, Italian	25			found 40 of 40
+made up, lengths off by 60%	40	Erbario, Italian	25			found 40 of 40
