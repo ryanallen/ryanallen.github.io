@@ -3,12 +3,13 @@
     python voynich/tools/plant-order.py
 
 The Voynich: words on each development plant page, in the order of the book, and again with only the pages of the first writer. The books: letters
-in each entry of Macer (Latin verse), the Alchemical Herbal (Latin) and the Erbario (Italian, Penn LJS 419). For every stretch of 15 and of 25
+in each entry of Macer (Latin verse), the Alchemical Herbal (Latin), the Erbario (Italian, Penn LJS 419), the French
+Circa instans (Dorveaux 1913, archive.org BIUSante_131702B) and the plants in Konrad of Megenberg (German, Pfeiffer 1861, archive.org b24880681). For every stretch of 15 and of 25
 pages and every stretch of as many entries, how well the lengths rise and fall together; the best, against the pages in 500 random orders
 (as in tools/recipes.py). Then the same for 40 made-up cases where the pages really are 40 entries of the book, each page's length off by a
 random 0, 20, 40 or 60 percent, to see what the test can find. Writes meaning/plant-order.tsv.
 """
-import collections, csv, importlib, math, pathlib, random, sys
+import collections, csv, importlib, math, pathlib, random, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import numpy as np
 import grid, recipes
@@ -23,6 +24,21 @@ def erbario():
             if q["line"] != "label":
                 n[q["of"]] = n.get(q["of"], 0) + sum(c.isalpha() for c in q["expansion"])
     return [v for v in n.values() if v]
+
+
+def printed(name, first, last, heading):
+    """Letters in each entry of a scanned edition, from the heading FIRST up to the heading LAST. Headings are lines that match HEADING."""
+    n, on = [], False
+    for l in (ROOT / f"sources/latin-notes/herbals/{name}.txt").read_text(encoding="utf-8").splitlines():
+        l = " ".join(l.split())
+        if re.search(heading, l) and sum(c.isalpha() for c in l) >= 4:
+            on = l.startswith(first) or on
+            if on and l.startswith(last):
+                break
+            n += [0] if on else []
+        elif on:
+            n[-1] += sum(c.isalpha() for c in l)
+    return n
 
 
 def windows(v, win):
@@ -42,7 +58,10 @@ def align(v, b, shuffles, seed, win):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     letters = lambda e: sum(c.isalpha() for c in str(e))
-    books = {k: [letters(e) for e in v] for k, v in recipes.book_entries().items() if k != "ricette"} | {"erbario": erbario()}
+    books = {k: [letters(e) for e in v] for k, v in recipes.book_entries().items() if k != "ricette"} | {
+        "erbario": erbario(),
+        "circa instans, French": printed("BIUSante_131702B", "AMIDUM", "GLOSSAIRE", r"^[A-ZÀ-ÝŒ’' .-]{4,40}$"),
+        "Megenberg, German": printed("b24880681", "VON DER WERMUOT", "VON DEN EDELN", r"^\W*[0-9IVXLClOoiSs]{0,4}[., ]*V[O0]N (DEM|DER|DEN|DEK)? ?[A-ZÄÖÜ]")}
     books = {k: [x for x in v if x] for k, v in books.items()}
     plants, hand = {}, {}
     with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
