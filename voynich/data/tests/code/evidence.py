@@ -15,7 +15,7 @@ The ways to pair sheets aren't saved: evidence.js works each one out from data/p
   positions     where the green sits on the front and back of every leaf
   strokes       letters by the pen stroke they start with
 """
-import collections, csv, importlib, pathlib, random, re, shutil, statistics as st, sys
+import collections, csv, importlib, pathlib, random, re, statistics as st, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import grid, texts_all as T
 J = importlib.import_module("joins")
@@ -177,7 +177,7 @@ def code():
         for line in re.findall(r"(?m)^\s*import ([^#\n]+)", t):
             todo += [w.split()[0] + ".py" for w in re.split(r"[,;]", line) if w.split()]
     for n in need:
-        shutil.copyfile(ROOT / "tools" / n, to / n)
+        (to / n).write_bytes((ROOT / "tools" / n).read_bytes().replace(b"\r\n", b"\n"))
     print("code", len(need), "programs")
 
 
