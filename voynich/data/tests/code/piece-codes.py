@@ -14,10 +14,10 @@ tested. A piece gets as many words as it takes to cover it.
            and makes a word 2 times likelier again for each of the 15 words before that it is a letter away from
   text     Latin, Italian, German, or the same pieces in a jumbled order, which say nothing
 
-    python voynich/tools/piece-codes.py race FOLDER DIR PYTHON ROUNDS OUT.tsv
+    python voynich/tools/piece-codes.py race FOLDER DIR PYTHON ROUNDS OUT.tsv [TEXTS]
 
 tunes each kind of code in rounds, every kind with the same number of tries, then scores its three best settings on new books, on the odd and the
-even leaves. The settings: power (strength of the habits), rule (how closely the rules for neighbors and line ends are kept), echo (a word like
+even leaves. TEXTS (names in meaning.py, with commas) writes those last books from other texts than the Bibles. The settings: power (strength of the habits), rule (how closely the rules for neighbors and line ends are kept), echo (a word like
 one of the 15 before), again (the same word as one of those), recall (a word that followed the last word before), page (a word already on the page).
 
 Scored on the 27 rules of drift-tune.py over the odd leaves, and on whether pairs of words keep turning up together (best-fake.py). Writes
@@ -211,6 +211,9 @@ def score_odd(name):
 def bibles(D):
     D.B.T.cut.__defaults__ = (60000,)
     real, texts = D.B.T.bible(sys.argv[1]), {}
+    if set(SOURCES) - {"Latin", "Italian", "German"}:
+        import meaning
+        real = {"Bible, " + k: v[1] for k, v in meaning.texts().items()}
     for lang in SOURCES:
         ws = [w for w in (re.sub(r"[\W\d_]", "", w.lower()) for p in real["Bible, " + lang] for l in p for w in l) if w]
         texts[lang] = {c: pieces(ws, c) for c in ("k1", "letter", "pair", "syllable")}
@@ -220,6 +223,8 @@ def bibles(D):
 def race():
     import concurrent.futures as cf
     del sys.argv[1]
+    global SOURCES
+    SOURCES = {x: x for x in sys.argv.pop(6).split(",")} if len(sys.argv) > 6 else SOURCES
     D = tune()
     (D.DIR / "text").mkdir(parents=True, exist_ok=True)
     texts, log = bibles(D), D.DIR / "tried.jsonl"

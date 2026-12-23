@@ -4,16 +4,42 @@
     python voynich/tools/page-copies.py --check    every kept page still matches its checksum
 
 Heidelberg, Munich (digitale-sammlungen.de) and e-codices each publish a IIIF record for every book, with its license in it. Books under any other
-license are listed with the license and not copied. Photos are 1,800 pixels wide, or the full size when smaller. Writes web/site/data/copies/pages/*.jpg
-and evidence/page-copies.tsv.
+license are listed with the license and not copied. BY_HAND holds the books whose license was read on the library's own page in a browser. Photos are
+saved as WebP, 1,400 pixels wide at most, which is still easy to read and about a quarter of the size. Writes web/site/data/copies/pages/*.webp and
+evidence/page-copies.tsv.
 """
-import hashlib, importlib, json, pathlib, re, sys, time, urllib.error
+import hashlib, importlib, io, json, pathlib, re, sys, time, urllib.error
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 S = importlib.import_module("saved-copies")
 ROOT = S.ROOT
 TO, OUT = ROOT / "web/site/data/copies/pages", ROOT / "evidence/page-copies.tsv"
 HEAD = ("address", "copy", "book", "library", "license", "day", "sha256")
 FREE = ("publicdomain/mark/1.0", "publicdomain/zero/1.0")
+
+MARK = "https://creativecommons.org/publicdomain/mark/1.0/"
+KASSEL = "https://orka.bibliothek.uni-kassel.de/viewer/image/1719988100486/"
+# address: (book, library, [(name, file in sources/latin-notes, page of it if it is a PDF)])
+BY_HAND = {f"{KASSEL}{n}/": ("Kasseler Arzneibuch, 4° Ms. med. 10", "Kassel University Library", [(f"kassel-{n:03d}", f"k{n:03d}.jpg", 0)]) for n in (8, 15, 18, 28, 142)}
+BY_HAND["https://digital.blb-karlsruhe.de/urn/urn:nbn:de:bsz:31-417836"] = ("Cod. Donaueschingen 787", "Baden State Library, Karlsruhe", [("karlsruhe-787-102r", "charm-books/don787/don787.pdf", 208), ("karlsruhe-787-108v", "charm-books/don787/don787.pdf", 221)])
+BY_HAND["https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00014749/Chart-A-00980_00346.tif"] = ("Gothaer Arzneibuch, Chart. A 980", "Gotha Research Library", [("gotha-980-171v", "gotha-980-171v.jpg", 0)])
+
+
+def small(b):
+    from PIL import Image
+    a, out = Image.open(io.BytesIO(b)).convert("RGB"), io.BytesIO()
+    if a.width > 1400:
+        a = a.resize((1400, round(a.height * 1400 / a.width)), Image.LANCZOS)
+    a.save(out, "WEBP", quality=35, method=6)
+    return out.getvalue()
+
+
+def on_disk(name, page):
+    f = ROOT / "sources/latin-notes" / name
+    if not page:
+        return f.read_bytes()
+    import pymupdf
+    d = pymupdf.open(f)
+    return d.extract_image(max(d[page - 1].get_images(), key=lambda i: i[2] * i[3])[0])["image"]
 
 
 def where(u):
@@ -51,6 +77,15 @@ def main():
     L, books = S.links(), {}
     rows = [r for r in have if r["address"] in L and (r["copy"] or r["license"])]
     done = {r["address"] for r in rows}
+    def keep(row, name, b):
+        f, b = TO / f"{name}.webp", small(b)
+        f.write_bytes(b)
+        rows.append({**row, "copy": f.relative_to(ROOT / "web/site").as_posix(), "day": time.strftime("%Y%m%d"), "sha256": hashlib.sha256(b).hexdigest()})
+
+    for u, (book, library, files) in BY_HAND.items():
+        if u in L and u not in done:
+            for name, file, page in files:
+                keep(dict(address=u, book=book, library=library, license=MARK), name, on_disk(file, page))
     for u in sorted(L):
         w = where(u)
         if not w or u in done:
@@ -73,16 +108,14 @@ def main():
                 except urllib.error.HTTPError:
                     b = S.get(f"{svc}/full/full/0/default.jpg", 120).read()
                 assert b[:2] == b"\xff\xd8", (u, b[:40])
-                f = TO / f"{w[1]}-{name}.jpg"
-                f.write_bytes(b)
-                rows.append({**row, "copy": f.relative_to(ROOT / "web/site").as_posix(), "day": time.strftime("%Y%m%d"), "sha256": hashlib.sha256(b).hexdigest()})
+                keep(row, f"{w[1]}-{name}", b)
                 time.sleep(1)
             if not got:
                 rows.append(row)
         except Exception as e:
             print("failed", u, repr(e)[:120])
     OUT.write_text("# written by tools/page-copies.py\n" + "\t".join(HEAD) + "\n" + "".join("\t".join(r[h] for h in HEAD) + "\n" for r in sorted(rows, key=lambda r: (r["address"], r["copy"]))), encoding="utf-8", newline="\n")
-    print(sum(bool(r["copy"]) for r in rows), "pages kept,", sum(f.stat().st_size for f in TO.glob("*.jpg")) // 1000, "KB; not free to copy:", sorted({r["book"][:50] + " | " + r["license"] for r in rows if r["license"] and not any(f in r["license"] for f in FREE)}))
+    print(sum(bool(r["copy"]) for r in rows), "pages kept,", sum(f.stat().st_size for f in TO.glob("*.webp")) // 1000, "KB; not free to copy:", sorted({r["book"][:50] + " | " + r["license"] for r in rows if r["license"] and not any(f in r["license"] for f in FREE)}))
 
 
 if __name__ == "__main__":
