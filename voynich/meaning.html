@@ -138,15 +138,16 @@
     <h4 id="better-fake">I tried to make a better fake</h4>
     <p>I gave quimqu’s program a few habits a person might have:</p>
     <ul>
-      <li><b>Liking certain letters for a while.</b> Words look like the words right around them and the ones just below. Then that wears off. A weaker version lasts for many lines.</li>
+      <li><b>Liking certain letters for a while.</b> Words look like the words right around them and the ones just below. Then that wears off. A weaker version lasts for many lines. It leaves out <i>ch</i> and <i>i</i>, because neighbors in the real book don’t share those.</li>
+      <li><b>Liking long or short words for a while.</b> It works the same way.</li>
       <li><b>Not overdoing it.</b> Once a line has used some letters a lot, the writer goes easy on them.</li>
       <li><b>Having favorite pairs.</b> Now and then, the writer follows a word with one that came after it before.</li>
       <li><b>Fixing the <i>q</i>.</b> When the writer copies a word, they may change the <i>q</i> to fit the word before it.</li>
     </ul>
     <p>I picked the settings by trying hundreds of them on half the pages. Then I tested the best one on the other half. On a score that adds up 21 rules, zero would be a perfect match:</p>
-    <table><thead><tr><th>Compared with those pages</th><th>How far off</th></tr></thead><tbody><tr><td>quimqu’s program</td><td>20.0</td></tr><tr><td>My version of it</td><td>3.1</td></tr><tr><td>The other half of the real Voynich</td><td>1.4</td></tr></tbody></table>
+    <table><thead><tr><th>Compared with those pages</th><th>How far off</th></tr></thead><tbody><tr><td>quimqu’s program</td><td>20.0</td></tr><tr><td>My version of it</td><td>3.6</td></tr><tr><td>The other half of the real Voynich</td><td>1.4</td></tr></tbody></table>
     <p>I’d already looked at those pages to see what an earlier version got wrong, so this isn’t a completely fresh test. I’m saving 40 pages for that.</p>
-    <p>Then I tried 11 more tests that I hadn’t used to pick the settings. My fakes came out like the real book on 6 of them, and quimqu’s did on 5. So most of what I gained is on the rules I was aiming for.</p>
+    <p>I also kept five tests out of it completely. My fakes came out like the real book on 4 of them, and quimqu’s did on 3. So most of what I gained is on the rules I was aiming for.</p>
     <p>A few simple habits can explain some of what’s in the book, and none of them need the words to mean anything. But that doesn’t prove it’s meaningless, and my fake isn’t a match yet.</p>
     <p>Next I tried a test that looks for meaning. In a cookbook, “bake” and “bread” show up in the same line again and again, from the first pages to the last. Real books are full of pairs like that. Xin Zhang and Victor Sheng <a href="https://arxiv.org/abs/2610.34499">came up with a way to score it</a> in 2026, and they found that the Voynich scores lower than any real text they tried. I made my own version and got the same answer. A higher score means more pairs of words that keep showing up together:</p>
     <table><thead><tr><th>Text</th><th>Score</th></tr></thead><tbody><tr><td>121 real texts</td><td>0.36 (the middle one)</td></tr><tr><td>The lowest real text, in Uyghur</td><td>0.12</td></tr><tr><td>quimqu’s five fakes</td><td>0.09 to 0.11</td></tr><tr><td>Latin hidden in a code</td><td>0.08</td></tr><tr><td>The Voynich, in three typed copies</td><td>0.04 to 0.07</td></tr></tbody></table>
