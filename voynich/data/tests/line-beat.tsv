@@ -1,0 +1,77 @@
+Text	Lines	How uneven the lines are (lower is steadier)	Vowels picked from one half of the pages	Vowels picked from the other half
+Roman poem, manilius1	927	0.566	aeiou	aeiou
+Dante	5060	0.566	aeiou	aeiou
+Roman poem, ovid.met1	779	0.621	aeiou	aeiou
+German poem, Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	2248	0.640	aeiuy	aeiuy
+German poem, Wolfram von Eschenbach: Parzival (D) (M325-G1)	2400	0.670	aeiov	aeiov
+Roman poem, aen1	746	0.676	aeiou	aeiopu
+Roman poem, lucretius1	1110	0.697	aeiou	aceiou
+German poem, Landgraf Ludwigs Kreuzfahrt (M315-G1)	2636	0.710	aeiov	aeiov
+German poem, Leben der heiligen Elisabeth (A) (M305-G1)	5060	0.710	aeiu	aeiu
+German poem, Gottfried von Straßburg: Tristan (M342-G1)	2516	0.722	aeiov	aeiov
+German poem, Marien Himmelfahrt (M310-G1)	1846	0.746	aeiov	aeiov
+German poem, Hartmann von Aue: Iwein (B) (M312-G1)	2484	0.757	adeilv	adeimv
+German poem, Winsbeke und Winsbekin (I[J]) (M355-G1)	1286	0.769	aegirv	adegiv
+German, not a poem, Johannes Tauler: Predigten (W2) (M340-G1)	3139	0.770	adeilortvſ	acdehilortvſ
+German poem, Frauenfelder Flore (Bruchstücke) (M307-G1)	684	0.780	aeilotv	aeilov
+Latin Bible in the Voynich's lines, second way	1572	0.780	acdeilmnorstu	acdeilmnorstu
+Roman poem, 1	172	0.781	aeiou	acdilmnoru
+German poem, Straßburger Alexander (M008-G1)	5060	0.783	aeimou	adeilmou
+German poem, Rheinisches Marienlob (M335-G1)	5060	0.784	acehintuſ	acdehilmnrtuſ
+Latin Bible in the Voynich's lines, first way	1055	0.786	acdeilmnorstu	acdeilmnorstu
+German poem, Graf Rudolf (M100-G1)	1401	0.788	adeiov	adeiov
+German poem, Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	1605	0.792	adlor	adilor
+German poem, Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	4521	0.797	ailou	ailou
+German poem, Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)	696	0.802	aeiou	aeinou
+German poem, Der arme Hartmann: Rede vom Glauben (M103-G1)	3400	0.803	aegiou	aeghiou
+German poem, Vorauer Novelle (M512-N0)	467	0.806	adeginu	aceinu
+German, not a poem, Nikolaus von Straßburg: Predigten (C) (M322-G1)	4382	0.806	ademnrv	adeiltvſ
+German, not a poem, Franziskanerregel (Augsburger Drittordensregel) (M521-N1)	759	0.807	aehnort	adehilortv
+German, not a poem,  Das Buch von guter Speise (A) (M539-N0)	1261	0.810	hmnrtvz	dehmntvz
+German poem, Hugo von Langenstein: Martina (M317-G1)	3013	0.810	dei	adeiov
+German, not a poem, Wessobrunner (Ahd.) Predigtsammlung B (M182B-N1)	427	0.811	dnoruzſ	adou
+German, not a poem, Rede von den 15 Graden (P) (M404-G1)	1625	0.813	acehilrtuſ	acdehilrtuſ
+German, not a poem, Wiener Notker (M242-G1)	3733	0.814	aehlmnorſ	aehmrtuſ
+German poem, Kaiserchronik A (V) (M121y2-N)	5060	0.815	adilou	adilou
+German poem, Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	782	0.815	dilru	adilou
+German, not a poem, Hermann von Fritzlar: Heiligenleben (M407-G1)	2456	0.817	acdehilrtvſ	adeilotvſ
+German, not a poem, Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	2747	0.818	dmov	aeilortvſ
+German, not a poem, Leysersche Predigten (M/G T 15) (M168-N1)	1582	0.821	acdehilorv	acdehilortvſ
+German poem, Vorauer Moses  (Bücher Mosis 3) (M149-N1)	1374	0.823	ailouz	dio
+German poem, Wiener Genesis (M088-N1)	5060	0.824	adioru	aioru
+German, not a poem, Jenaer Martyrologium (M408-G1)	1288	0.825	dmv	dmv
+German poem, König Rother (H) (M206-N1)	5060	0.827	aeimo	aeino
+German, not a poem, David von Augsburg: Traktate (M405y-N1)	912	0.828	acdehilortv	acehilorv
+German poem, Linzer Entechrist (M065-G1)	1196	0.831	adegilorv	adegiov
+German poem, Vorauer Joseph (Bücher Mosis 2) (M116-N1)	2622	0.834	aimoru	dilmorſ
+German, not a poem, Bartholomäus (M1) (M302-G1)	1881	0.838	dmnrvzſ	deimntz
+German, not a poem, Gebetsanweisungen zum Psalter Augsburg (M084A-N1)	505	0.839	aegho	aer
+German poem, Mittelfränkische Reimbibel (A) (M199A-G1)	663	0.841	adiln	aeil
+German poem, Die Hochzeit (M112-G1)	1091	0.841	adilor	deilnruz
+German, not a poem, Schwarzwälder Predigten (Gr) (M332-G1)	1333	0.846	adlnor	deilnortſ
+German, not a poem, Hoffmannsche Predigtsammlung (M165-G1)	1136	0.848	adimnor	adhmnortu
+German, not a poem, Mitteldeutsche Predigten (K) (M330-G1)	701	0.849	acdehilnrtſ	acehilnrtſ
+German poem, Die Jüngere Judith (M119-N1)	1810	0.851	adilru	adio
+German poem, Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	2622	0.851	dio	ailou
+German poem, Der Wilde Mann: Dichtungen (M243-N1)	1587	0.854	aegintu	aegiru
+German, not a poem, Gebete u. Benediktionen von Muri (M077-G1)	1237	0.861	adhmou	aeilnu
+German, not a poem, Wiener Physiologus (Jüngerer Physiologus) (M157-G1)	1003	0.861	acdehinrtuſ	aehilnortuſ
+Voynich, second way	1572	0.866	adeikly	adeklnty
+German, not a poem, Deutschordensregeln und -statuten (M527-N0)	1215	0.868	ehmnortu	dnotu
+German, not a poem, Augsburger Stadtbuch (M411-G1)	3496	0.877	adeghirv	aehlrtvz
+German, not a poem, Berliner Evangelistar (M402y-N1)	872	0.885	acehiortyſ	adinoruy
+German poem, St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	2052	0.891	dir	adir
+German, not a poem, Trierer Interlinearversion zum Psalter (M188-G1)	1699	0.891	egiltu	gilrt
+German poem, Vorauer Sündenklage (M223-N1)	846	0.892	adelntſ	adiru
+German poem, Heinrich: 'Litanei' (G) (M107G-G1)	959	0.893	acghlu	acghilr
+Voynich, first way	1055	0.903	CSalnrty	CSaeity
+German, not a poem, Wien-Münchner Evangelienübersetzung (M067-G1)	1424	0.903	deimn	acdehilmrtuſ
+German, not a poem, Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	1276	0.903	adeglmnrtuſ	deghilmnrtſ
+German, not a poem, Baumgarten geistlicher Herzen (L) (M401-G1)	1330	0.905	acdeilrv	acdehilnrtvz
+Voynich, second typed copy, second way	1552	0.908	adeklnty	Caly
+German poem, Balaam, Vorauer (Bücher Mosis 5) (M028-N1)	451	0.909	dizſ	demnu
+Voynich, second typed copy, first way	1043	0.914	Sadeiklnort	Cdeloty
+German, not a poem, Admonter Benediktinerregel (M508-N0)	1932	0.925	dnr	dov
+German, not a poem, Windberger Psalter (M195-G1)	690	0.942	di	eghilnrtſ
+German, not a poem, Mühlhäuser Rechtsbuch (N) (M320-G1)	1323	0.954	cemtſ	demnruv
+German, not a poem, Kölner Klosterpredigten (M547-N)	1026	0.961	dm	mnrst
