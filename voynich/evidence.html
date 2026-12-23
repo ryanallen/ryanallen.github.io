@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>See every test I ran on the Voynich</title>
 <meta name="description" content="Everything I tried on the Voynich manuscript, in tables you can search, sort and download.">
-<link rel="stylesheet" href="style.css?v=06117626dd">
+<link rel="stylesheet" href="style.css?v=f491041b59">
 <style>
   #ev{width:100%;max-width:1060px;margin:0 auto;padding:8px 16px 40px;line-height:1.55}
   #ev p{max-width:77ch;margin:8px 0}
@@ -31,6 +31,7 @@
   #ev .get a{margin-right:18px}
 </style>
 <script src="outline.js?v=ca2a2aa9a1" defer></script>
+<script src="saved.js" defer></script>
 <script src="evidence.js" defer></script>
 </head>
 <body>
@@ -49,6 +50,13 @@
   <p>I looked in these for the prison line and for <i>marix</i> and <i>morix</i>. I still haven’t found <i>marix</i> or <i>morix</i> anywhere. When it says “small,” I looked at the pages shrunk down, so I could have missed something. If there’s no date, I don’t have one written down.</p>
   <div class="data" data-src="data/tests/books-searched.tsv">Loading…</div>
   <p class="get"><a href="data/tests/books-searched.tsv" download>Download this table</a></p>
+  <h2 id="our-copies">Copies we keep, in case the originals go away</h2>
+  <p>Websites disappear. So where the owner allows it, I keep a copy of what I used here. Each download has a note saying who made it and where it came from. Please use the original while it’s still up. You can also check that <a href="data/tests/our-copies-files.tsv" download>every file is unchanged</a>.</p>
+  <div class="data" data-src="data/tests/our-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/our-copies.tsv" download>Download this table</a> <a href="data/tests/code/host-copies.py" download>The program that made it (host-copies.py)</a></p>
+  <p>I can’t repost forum threads, blogs or most papers, because they belong to the people who wrote them. For those, the small “copy” next to a link goes to a saved version at the <a href="https://web.archive.org/">Internet Archive</a>.</p>
+  <div class="data" data-src="data/tests/saved-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/saved-copies.tsv" download>Download this table</a> <a href="data/tests/code/saved-copies.py" download>The program that made it (saved-copies.py)</a></p>
   <h2 id="half-meaning">Holy names, an angel book and a creole</h2>
   <p>In 1997, Dennis Stallings asked for the Voynich to be compared with writing that only half means something. This has the holy names in the medieval Sworn Book of Honorius, John Dee’s angel book, and Aukan, a language from Suriname that grew out of English. Each text is cut to the same number of words. The names come from <a href="https://www.esotericarchives.com/juratus/juratus.htm">Joseph Peterson’s copy</a>. A few real words may still be mixed in.</p>
   <div class="data" data-src="data/tests/half-meaning.tsv">Loading…</div>

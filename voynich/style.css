@@ -226,3 +226,4 @@ body:has(#search-bar,#letter-view) header nav details.menu>div{box-shadow:0 8px 
  body.outlined:not(.research):not(:has(#letter-view,#search-bar)){padding-bottom:64px}
 }
 @media print{.outline{display:none}}
+sup a.copy { font-size: .7em; margin-left: .2em; opacity: .75; }
