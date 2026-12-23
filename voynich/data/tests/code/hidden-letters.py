@@ -3,7 +3,8 @@
     python voynich/tools/hidden-letters.py FOLDER TEXTS OUT.tsv WHAT ...     FOLDER as in texts_all.py; TEXTS: a folder of books from piece-codes.py
 
 WHAT is a number of groups, or a language (Latin, Italian, German) whose letters the groups must follow each other like. A language can have
--back after it (its letters in reverse order, a language nobody writes) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
+-back after it (its letters in reverse order, a language nobody writes), -some (only some words carry a letter; the others are filler, all from one
+group, and the next letter follows the last real one however much filler stands between; how often filler starts and goes on is learned) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
 coded books have a separate key for each way.
 
 If about one letter hides in each word, many words mean the same letter, and the letters follow each other the way they do in a language. A hidden
@@ -48,6 +49,33 @@ def learn(seqs, V, K, seed, pull=.5, known=None):
     return S, A, B, like
 
 
+def learn_some(seqs, V, K, seed, pull, known):
+    """Like learn with known moves, for a message in only some of the words. States: K letters, then K times filler, one for each letter it waits on."""
+    r = np.random.default_rng(seed)
+    n, T = len(seqs), max(map(len, seqs))
+    X, M = np.zeros((n, T), int), np.zeros((n, T), bool)
+    for i, s in enumerate(seqs):
+        X[i, :len(s)], M[i, :len(s)] = s, True
+    count = np.bincount(X[M], minlength=V).astype(float)
+    B = r.dirichlet(np.ones(K + 1) * .5, V).T * (count + .1)
+    B /= B.sum(1, keepdims=True)
+    (S, A), q = known, np.array([.5, .5, .5])  # filler at the start of a line, after a letter, after filler
+    wide = lambda B: np.vstack([B[:K], np.repeat(B[K:], K, 0)])
+
+    def moves():
+        I = np.eye(K)
+        return np.r_[(1 - q[0]) * S, q[0] * S], np.block([[(1 - q[1]) * A, q[1] * I], [(1 - q[2]) * A, q[2] * I]])
+    for _ in range(ROUNDS):
+        S2, A2 = moves()
+        like, g, a, s = pass_(X, M, S2, A2, wide(B))
+        B = np.zeros((V, K + 1))
+        np.add.at(B, X[M], np.c_[g[M][:, :K], g[M][:, K:].sum(1)])
+        B = B.T + pull * (count / count.sum())[None]
+        B /= B.sum(1, keepdims=True)
+        q = np.array([(s[K:].sum() + 1) / (s.sum() + 2), (a[:K, K:].sum() + 1) / (a[:K].sum() + 2), (a[K:, K:].sum() + 1) / (a[K:].sum() + 2)])
+    return *moves(), wide(B), like
+
+
 def pass_(X, M, S, A, B):
     n, T = X.shape
     E = B.T[X]
@@ -83,6 +111,7 @@ def one(job):
     name, P, what, mixed, key, lang = job
     pull = float((what.split(":") + [".5"])[1])
     K, known = (len(lang[0]), lang) if lang else (int(what.split(":")[0]), None)
+    some = "-some" in what
     r = random.Random(7)
     flat, at = [], 0
     for p, page in enumerate(P):
@@ -113,7 +142,7 @@ def one(job):
         num = lambda keep: [[ids.get(w, 0) for w in l] for p, l, _ in flat if (p in out) == keep]
         train, test = num(False), num(True)
         V = len(ids) + 1
-        S, A, B, _ = max((learn(train, V, K, s, pull, known) for s in range(STARTS)), key=lambda t: t[3])
+        S, A, B, _ = max(((learn_some if some else learn)(train, V, K, s, pull, known) for s in range(STARTS)), key=lambda t: t[3])
         c = np.bincount([w for l in train for w in l], minlength=V) + .5
         base = np.log2(c / c.sum())
         X, M = np.zeros((len(test), max(map(len, test))), int), np.zeros((len(test), max(map(len, test))), bool)
@@ -122,7 +151,7 @@ def one(job):
         like, g, _, _ = pass_(X, M, S, A, B)
         gain.append((like - base[X[M]].sum()) / M.sum())
         if key and not mixed:
-            match.append(told(g[M].argmax(1).tolist(), [x for p, l, k in flat if p in out for x in k]))
+            match.append(told(np.minimum(np.c_[g[M][:, :K], g[M][:, K:].sum(1)].argmax(1), K).tolist() if some else g[M].argmax(1).tolist(), [x for p, l, k in flat if p in out for x in k]))
     return name, what, mixed, float(np.mean(gain)), float(np.std(gain)), float(np.mean(match)) if match else None
 
 
@@ -161,7 +190,7 @@ def main():
         if not name.isdigit():
             T.cut.__defaults__ = (60000,)
             s = [c for p in T.bible(folder)["Bible, " + name] for l in p for w in l for c in re.sub(r"[\W\d_]", "", w.lower())]
-            langs[what] = letters(s[::-1] if back else s)
+            langs[what] = letters(s[::-1] if "back" in back else s)
     keys = json.loads((texts / "keys.json").read_text(encoding="utf-8"))
     books = [("Voynich", T.pages([l for l in T.copy("ZL") if l["page"] in dev]), None), ("Voynich, second typed copy", T.pages([l for l in T.copy("IT") if l["page"] in dev]), None)]
     books += [(n, *book(texts / f"{n}.txt", dev, k)) for n, k in keys.items()]
