@@ -186,6 +186,10 @@
   <p>I hid a German message in some of the words of a fake, to see how small a message this test can find. It missed every one of them.</p>
   <div class="data" data-src="data/tests/hidden-part.tsv">Loading…</div>
   <p class="get"><a href="data/tests/hidden-part.tsv" download>Download this table</a> <a href="data/tests/code/hidden-part.py" download>The program that hid them (hidden-part.py)</a></p>
+  <h3 id="hidden-hard">A search that tries harder</h3>
+  <p>I gave the program a group for words that mean nothing, and a slower search that doesn’t settle on an answer so early. Then I tried it on messages I’d hidden myself. It still missed them. It got at most 11% of the letters right, so its score for the Voynich doesn’t tell us anything.</p>
+  <div class="data" data-src="data/tests/hidden-hard.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/hidden-hard.tsv" download>Download this table</a> <a href="data/tests/code/hidden-letters.py" download>The program that made it (hidden-letters.py)</a></p>
   <h2 id="line-beat">Do the lines have a steady number of syllables?</h2>
   <p>Nobody knows which Voynich letters are vowels, so I tried every set of the 13 most common letters, 8,191 sets in all. This table has the set that made the lines steadiest. I picked it on half the pages and scored it on the other half. At 1, the lines are no steadier than words poured in at random.</p>
   <div class="data" data-src="data/tests/line-beat.tsv">Loading…</div>

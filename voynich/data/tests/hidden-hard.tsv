@@ -1,0 +1,10 @@
+Text	How much word order helps	The same with look-alike words swapped	What is left (higher is more like hidden letters)	Share of the hidden letters it got right
+Voynich	0.092	0.081	0.011	
+Voynich, second typed copy	0.105	0.089	0.017	
+my fake 2, message in 75% of the words	-0.002	-0.018	0.015	0.110
+my fake 2, message in 50% of the pages	0.015	0.011	0.004	0.074
+my fake 3, message in 75% of the words	-0.009	-0.011	0.003	0.105
+my fake 3, message in 50% of the pages	-0.003	-0.010	0.007	0.071
+quimqu's fake 1	0.069	0.072	-0.003	
+quimqu's fake 2	0.080	0.077	0.003	
+quimqu's fake 3	0.079	0.080	-0.001	
