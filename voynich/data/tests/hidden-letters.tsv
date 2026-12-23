@@ -1,0 +1,69 @@
+Text	Letter habits from	How much word order helps	The same with look-alike words swapped	What is left (higher is more like hidden letters)	How much of the hidden letters it found (0 to 1)
+Voynich	German	0.022	0.005	0.017	
+Voynich	German backwards	0.033	0.015	0.018	
+Voynich	Latin	0.018	0.010	0.008	
+Voynich	Italian	0.020	0.008	0.012	
+Voynich, second typed copy	German	0.043	0.024	0.018	
+Voynich, second typed copy	German backwards	0.036	0.012	0.023	
+Voynich, second typed copy	Latin	0.017	0.014	0.003	
+Voynich, second typed copy	Italian	0.023	0.015	0.007	
+German I hid, second book	German	0.192	-0.003	0.195	0.424
+German I hid, second book	German backwards	0.112	-0.003	0.115	0.318
+German I hid, second book	Latin	0.091	0.002	0.089	0.298
+German I hid, second book	Italian	0.046	0.002	0.044	0.239
+Latin I hid	German	0.038	-0.010	0.048	0.192
+Latin I hid	German backwards	0.055	-0.007	0.062	0.212
+Latin I hid	Latin	0.081	-0.002	0.083	0.242
+Latin I hid	Italian	0.065	-0.003	0.068	0.207
+Italian I hid	German	0.064	-0.004	0.068	0.207
+Italian I hid	German backwards	0.064	-0.003	0.066	0.210
+Italian I hid	Latin	0.088	0.002	0.086	0.228
+Italian I hid	Italian	0.094	0.002	0.091	0.255
+The second German book, letters jumbled first	German	-0.007	-0.006	-0.001	0.047
+The second German book, letters jumbled first	German backwards	-0.002	-0.006	0.004	0.045
+The second German book, letters jumbled first	Latin	0.001	0.003	-0.002	0.081
+The second German book, letters jumbled first	Italian	0.003	0.003	0.001	0.069
+German I hid, first book	German	0.151	-0.005	0.157	0.344
+German I hid, first book	German backwards	0.098	-0.005	0.103	0.269
+German I hid, first book	Latin	0.075	-0.000	0.076	0.257
+German I hid, first book	Italian	0.051	-0.001	0.051	0.222
+my fake 1	German	0.017	0.003	0.014	
+my fake 1	German backwards	0.019	-0.004	0.023	
+my fake 1	Latin	0.010	0.004	0.006	
+my fake 1	Italian	0.011	0.001	0.010	
+my fake 2	German	0.005	-0.004	0.009	
+my fake 2	German backwards	-0.000	-0.003	0.002	
+my fake 2	Latin	0.005	0.005	0.001	
+my fake 2	Italian	0.004	0.004	-0.001	
+my fake 3	German	0.000	-0.002	0.002	
+my fake 3	German backwards	0.003	-0.004	0.007	
+my fake 3	Latin	0.005	0.003	0.003	
+my fake 3	Italian	0.003	0.004	-0.001	
+my fake 4	German	-0.001	0.002	-0.002	
+my fake 4	German backwards	0.009	-0.000	0.009	
+my fake 4	Latin	0.004	0.001	0.003	
+my fake 4	Italian	0.001	0.000	0.001	
+my fake 5	German	0.017	0.002	0.015	
+my fake 5	German backwards	0.014	0.004	0.010	
+my fake 5	Latin	0.009	0.003	0.005	
+my fake 5	Italian	0.011	0.012	-0.002	
+quimqu's fake 1	German	-0.000	0.004	-0.004	
+quimqu's fake 1	German backwards	0.001	-0.001	0.002	
+quimqu's fake 1	Latin	0.005	0.001	0.004	
+quimqu's fake 1	Italian	0.001	0.004	-0.003	
+quimqu's fake 2	German	0.001	-0.003	0.004	
+quimqu's fake 2	German backwards	-0.002	-0.004	0.002	
+quimqu's fake 2	Latin	0.005	0.002	0.003	
+quimqu's fake 2	Italian	0.004	0.006	-0.002	
+quimqu's fake 3	German	-0.001	0.002	-0.003	
+quimqu's fake 3	German backwards	0.002	0.000	0.002	
+quimqu's fake 3	Latin	0.005	0.005	-0.001	
+quimqu's fake 3	Italian	0.004	0.005	-0.001	
+quimqu's fake 4	German	0.000	-0.007	0.007	
+quimqu's fake 4	German backwards	-0.003	-0.002	-0.001	
+quimqu's fake 4	Latin	0.004	0.004	-0.000	
+quimqu's fake 4	Italian	0.002	0.003	-0.001	
+quimqu's fake 5	German	0.003	-0.002	0.006	
+quimqu's fake 5	German backwards	-0.001	-0.003	0.002	
+quimqu's fake 5	Latin	0.005	0.007	-0.002	
+quimqu's fake 5	Italian	0.001	0.006	-0.005	

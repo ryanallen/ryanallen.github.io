@@ -1,0 +1,186 @@
+"""Do Voynich words stand for hidden letters? Sort the words into groups by what comes before and after them, without knowing the language.
+
+    python voynich/tools/hidden-letters.py FOLDER TEXTS OUT.tsv WHAT ...     FOLDER as in texts_all.py; TEXTS: a folder of books from piece-codes.py
+
+WHAT is a number of groups, or a language (Latin, Italian, German) whose letters the groups must follow each other like. A language can have
+-back after it (its letters in reverse order, a language nobody writes) and :PULL, how hard each group is held to the common words (in words; 1 is hardly at all). Pages written the second way only, because the
+coded books have a separate key for each way.
+
+If about one letter hides in each word, many words mean the same letter, and the letters follow each other the way they do in a language. A hidden
+Markov model finds such groups: each group has its own words, and a chance of following each other group. It learns on four fifths of the pages
+and is scored on the rest, in bits a word, against a model with one group (which knows only how common each word is). The gain is how much the
+order of the groups helps. Each text is also run with its words mixed up inside lines, which keeps pages and lines and loses the order; the gain
+less that is what the order of words is worth. A second mix is harder: words only trade places with words on the same page that start and end
+with the same letters and stand in the same part of a line (first, last or between), so every spelling habit at the joins stays. The gain less
+that is what is left once spelling is taken out. Words seen fewer than 3 times in the learning pages count as one word. Five splits, best of 3
+starts by the learning pages only.
+
+Books with a message: names in TEXTS/keys.json, {name: [the hidden pieces in order]}, are also scored by how well the groups match the pieces
+hidden in them (the share of what a piece could tell that the group does tell).
+"""
+import collections, concurrent.futures as cf, csv, importlib, json, pathlib, random, re, sys
+import numpy as np
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+FOLDS, STARTS, ROUNDS = 5, 3, 60
+
+
+def learn(seqs, V, K, seed, pull=.5, known=None):
+    """Baum-Welch with every line padded into one array. known: start and move chances to keep. Returns start, move and word chances."""
+    r = np.random.default_rng(seed)
+    n, T = len(seqs), max(map(len, seqs))
+    X, M = np.zeros((n, T), int), np.zeros((n, T), bool)
+    for i, s in enumerate(seqs):
+        X[i, :len(s)], M[i, :len(s)] = s, True
+    count = np.bincount(X[M], minlength=V).astype(float)
+    B = r.dirichlet(np.ones(K) * .5, V).T * (count + .1)
+    B /= B.sum(1, keepdims=True)
+    S, A = known or (np.full(K, 1 / K), r.dirichlet(np.ones(K) * 5, K))
+    for _ in range(ROUNDS):
+        like, g, a, s = pass_(X, M, S, A, B)
+        B = np.zeros((V, K))
+        np.add.at(B, X[M], g[M])
+        B = (B.T + pull * (count / count.sum())[None])
+        B /= B.sum(1, keepdims=True)
+        if not known:
+            A = (a + .5) / (a + .5).sum(1, keepdims=True)
+            S = (s + .5) / (s + .5).sum()
+    return S, A, B, like
+
+
+def pass_(X, M, S, A, B):
+    n, T = X.shape
+    E = B.T[X]
+    f, c = np.zeros((n, T, len(S))), np.ones((n, T))
+    for t in range(T):
+        q = (S if t == 0 else f[:, t - 1] @ A) * E[:, t]
+        c[:, t] = np.where(M[:, t], q.sum(1), 1)
+        f[:, t] = np.where(M[:, t, None], q / np.maximum(c[:, t, None], 1e-300), 0)
+    b = np.ones((n, T, len(S)))
+    a = np.zeros_like(A)
+    for t in range(T - 2, -1, -1):
+        on = M[:, t + 1]
+        z = E[:, t + 1] * b[:, t + 1] / c[:, t + 1, None]
+        b[:, t] = np.where(on[:, None], z @ A.T, 1)
+        a += (f[on, t].T @ z[on]) * A
+    g = f * b
+    g /= np.maximum(g.sum(2, keepdims=True), 1e-300)
+    return np.log2(c[M]).sum(), g, a, g[:, 0].sum(0)
+
+
+def told(groups, pieces):
+    """Share of what a piece could tell (its entropy) that the group tells, less the same with the pieces mixed up."""
+    def mi(a, b):
+        n, ab, x, y = len(a), collections.Counter(zip(a, b)), collections.Counter(a), collections.Counter(b)
+        return sum(v / n * np.log2(v * n / x[i] / y[j]) for (i, j), v in ab.items())
+    H = -sum(v / len(pieces) * np.log2(v / len(pieces)) for v in collections.Counter(pieces).values())
+    mixed = pieces[:]
+    random.Random(1).shuffle(mixed)
+    return (mi(groups, pieces) - mi(groups, mixed)) / H
+
+
+def one(job):
+    name, P, what, mixed, key, lang = job
+    pull = float((what.split(":") + [".5"])[1])
+    K, known = (len(lang[0]), lang) if lang else (int(what.split(":")[0]), None)
+    r = random.Random(7)
+    flat, at = [], 0
+    for p, page in enumerate(P):
+        for l in page:
+            l = list(l)
+            k = key[at:at + len(l)] if key else [None] * len(l)
+            at += len(l)
+            if mixed == 1:
+                r.shuffle(l)
+            flat.append((p, l, k))
+    if mixed == 2:
+        same = collections.defaultdict(list)
+        for i, (p, l, _) in enumerate(flat):
+            for j, w in enumerate(l):
+                same[p, w[0], w[-1], 0 if j == 0 else 2 if j == len(l) - 1 else 1].append((i, j))
+        for spots in same.values():
+            ws = [flat[i][1][j] for i, j in spots]
+            r.shuffle(ws)
+            for (i, j), w in zip(spots, ws):
+                flat[i][1][j] = w
+    order = list(range(len(P)))
+    random.Random(11).shuffle(order)
+    gain, match = [], []
+    for fold in range(FOLDS):
+        out = set(order[fold::FOLDS])
+        seen = collections.Counter(w for p, l, _ in flat if p not in out for w in l)
+        ids = {w: i + 1 for i, w in enumerate(w for w, c in seen.items() if c >= 3)}
+        num = lambda keep: [[ids.get(w, 0) for w in l] for p, l, _ in flat if (p in out) == keep]
+        train, test = num(False), num(True)
+        V = len(ids) + 1
+        S, A, B, _ = max((learn(train, V, K, s, pull, known) for s in range(STARTS)), key=lambda t: t[3])
+        c = np.bincount([w for l in train for w in l], minlength=V) + .5
+        base = np.log2(c / c.sum())
+        X, M = np.zeros((len(test), max(map(len, test))), int), np.zeros((len(test), max(map(len, test))), bool)
+        for i, l in enumerate(test):
+            X[i, :len(l)], M[i, :len(l)] = l, True
+        like, g, _, _ = pass_(X, M, S, A, B)
+        gain.append((like - base[X[M]].sum()) / M.sum())
+        if key and not mixed:
+            match.append(told(g[M].argmax(1).tolist(), [x for p, l, k in flat if p in out for x in k]))
+    return name, what, mixed, float(np.mean(gain)), float(np.std(gain)), float(np.mean(match)) if match else None
+
+
+def letters(stream):
+    """How often each letter comes, and how often each follows each other one."""
+    names = sorted(set(stream))
+    x = np.array([names.index(c) for c in stream])
+    A = np.full((len(names), len(names)), .5)
+    np.add.at(A, (x[:-1], x[1:]), 1)
+    return A.sum(1) / A.sum(), A / A.sum(1, keepdims=True)
+
+
+def book(path, dev, key=None):
+    """The working pages of a book, and the hidden piece behind each word of them."""
+    g, mine, at = collections.OrderedDict(), [], 0
+    for t in pathlib.Path(path).read_text(encoding="utf-8").splitlines():
+        q = re.match(r"<([^.>]+)\.[^>]*>\s*(.*)", t)
+        if q:
+            ws = [w for w in re.split(r"[.]|<->", re.sub(r"<[%$]>", "", q[2])) if w]
+            if q[1] in dev:
+                g.setdefault(q[1], []).append(ws)
+                mine += key[at:at + len(ws)] if key else []
+            at += len(ws)
+    assert not key or at == len(key), (path, at, len(key))
+    return list(g.values()), mine or None
+
+
+def main():
+    folder, texts, out = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
+    sizes = sys.argv[4:]
+    T = importlib.import_module("texts_all")
+    dev = {p for p in T.DEV if T.CUR[p] == "B"}
+    langs = {}
+    for what in sizes:
+        name, _, back = what.split(":")[0].partition("-")
+        if not name.isdigit():
+            T.cut.__defaults__ = (60000,)
+            s = [c for p in T.bible(folder)["Bible, " + name] for l in p for w in l for c in re.sub(r"[\W\d_]", "", w.lower())]
+            langs[what] = letters(s[::-1] if back else s)
+    keys = json.loads((texts / "keys.json").read_text(encoding="utf-8"))
+    books = [("Voynich", T.pages([l for l in T.copy("ZL") if l["page"] in dev]), None), ("Voynich, second typed copy", T.pages([l for l in T.copy("IT") if l["page"] in dev]), None)]
+    books += [(n, *book(texts / f"{n}.txt", dev, k)) for n, k in keys.items()]
+    books += [("fake " + f.stem[-1], *book(f, dev)) for f in sorted((ROOT / "sources/controls/quimqu-skribe/repo/scribe/manuscript_out").glob("scribe_seed*.txt"))]
+    jobs = [(n, P, K, m, k, langs.get(K)) for n, P, k in books for K in sizes for m in (0, 1, 2)]
+    with cf.ProcessPoolExecutor(10) as ex:
+        R = list(ex.map(one, jobs))
+    got = {(n, K, m): (g, s, t) for n, K, m, g, s, t in R}
+    rows = [dict(text=n, groups=K, gain=f"{got[n, K, 0][0]:.4f}", spread=f"{got[n, K, 0][1]:.4f}", mixed=f"{got[n, K, 1][0]:.4f}", order=f"{got[n, K, 0][0] - got[n, K, 1][0]:.4f}", same_ends=f"{got[n, K, 2][0]:.4f}", beyond_spelling=f"{got[n, K, 0][0] - got[n, K, 2][0]:.4f}",
+                 letters_found="" if got[n, K, 0][2] is None else f"{got[n, K, 0][2]:.3f}") for n, _, _ in books for K in sizes]
+    with open(ROOT / out, "w", encoding="utf-8", newline="") as f:
+        f.write("# written by tools/hidden-letters.py\n")
+        w = csv.DictWriter(f, list(rows[0]), delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    for q in rows:
+        print(*q.values(), sep="\t")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()
