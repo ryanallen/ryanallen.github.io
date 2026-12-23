@@ -1,0 +1,55 @@
+Pages	Which half	Pair	Times the first came up	Times the second came up	How alike what follows is (1 is the same)
+all	both	k and t	8823	5658	0.951
+all	both	p and f	1260	386	0.960
+all	both	k and f	8823	386	0.320
+all	both	t and p	5658	1260	0.452
+all	both	k and p	8823	1260	0.220
+all	both	t and f	5658	386	0.535
+all	even	k and t	4636	3055	0.949
+all	even	p and f	695	220	0.972
+all	even	k and f	4636	220	0.249
+all	even	t and p	3055	695	0.406
+all	even	k and p	4636	695	0.169
+all	even	t and f	3055	220	0.476
+all	odd	k and t	4187	2603	0.948
+all	odd	p and f	565	166	0.937
+all	odd	k and f	4187	166	0.331
+all	odd	t and p	2603	565	0.442
+all	odd	k and p	4187	565	0.203
+all	odd	t and f	2603	166	0.544
+written the first way	both	k and t	2051	1833	0.787
+written the first way	both	p and f	351	124	0.965
+written the first way	both	k and f	2051	124	0.613
+written the first way	both	t and p	1833	351	0.913
+written the first way	both	k and p	2051	351	0.557
+written the first way	both	t and f	1833	124	0.928
+written the first way	even	k and t	1009	955	0.767
+written the first way	even	p and f	191	78	0.973
+written the first way	even	k and f	1009	78	0.552
+written the first way	even	t and p	955	191	0.864
+written the first way	even	k and p	1009	191	0.528
+written the first way	even	t and f	955	78	0.883
+written the first way	odd	k and t	1042	878	0.753
+written the first way	odd	p and f	160	46	0.766
+written the first way	odd	k and f	1042	46	0.425
+written the first way	odd	t and p	878	160	0.945
+written the first way	odd	k and p	1042	160	0.470
+written the first way	odd	t and f	878	46	0.858
+written the second way	both	k and t	5980	3090	0.985
+written the second way	both	p and f	811	222	0.960
+written the second way	both	k and f	5980	222	0.203
+written the second way	both	t and p	3090	811	0.219
+written the second way	both	k and p	5980	811	0.079
+written the second way	both	t and f	3090	222	0.329
+written the second way	even	k and t	3260	1749	0.982
+written the second way	even	p and f	462	128	0.960
+written the second way	even	k and f	3260	128	0.241
+written the second way	even	t and p	1749	462	0.232
+written the second way	even	k and p	3260	462	0.106
+written the second way	even	t and f	1749	128	0.359
+written the second way	odd	k and t	2720	1341	0.988
+written the second way	odd	p and f	349	94	0.929
+written the second way	odd	k and f	2720	94	0.100
+written the second way	odd	t and p	1341	349	0.141
+written the second way	odd	k and p	2720	349	-0.013
+written the second way	odd	t and f	1341	94	0.226

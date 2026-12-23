@@ -183,7 +183,7 @@ pct = lambda v: f"{100 * float(v):.1f}"
 dec = lambda v: f"{float(v):.3f}" if v else ""
 kind = lambda v: KIND.get(v, v)
 copy = lambda v: {"ZL": "Voynich", "IT": "Voynich, second typed copy"}.get(v, plain(v))
-# table: (file in meaning/, its program, [(column there, name a stranger can read, how to write it)], which rows)
+# table: (file in meaning/, or folder/file, its program, [(column there, name a stranger can read, how to write it)], which rows)
 SAVED = {
     "made-up": ("measures", "meaning.py", [("text", "Text", plain), ("kind", "Kind", kind), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct)], None),
     "languages": ("languages", "meaning-languages.py", [("text", "Bible text", str), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct),
@@ -205,12 +205,18 @@ SAVED = {
     "shortened": ("shortened", "shortened.py", [("text", "Text", plain), ("words", "Words", str), ("look_alike", "Look-alike words nearby (%)", pct), ("guess_next", "Next letter guessed (%)", pct), ("long_near_long", "Long words near long words", dec),
                   ("pairs_share_line", "Pairs that keep sharing a line", dec), ("link", "Link between words", dec), ("over_line", "Link across lines", dec)], None),
     "two-spellings": ("a-into-b", "a-into-b.py", [("pair", "What I tried to turn into what", plain), ("apart", "How far apart to start", dec), ("after_20", "After up to 20 changes", dec), ("floor", "As close as it could get", dec), ("closed_20", "How much of the way (%)", lambda v: f"{100 * float(v):.0f}")], None),
+    "note-dialect": ("anchors/note-dialect", "note-dialect.py", [("word", "Word and page", str), *((c, c.capitalize() if c != "Bohemia" and c != "Franconia" else c, lambda v: v.replace("/", " of ")) for c in ("southwest", "southeast", "Franconia", "west middle", "east middle", "Bohemia"))], None),
+    "native-language": ("scribes/native-language", "native-language.py", [("text", "Text", copy), ("scribe", "Writer", str), ("words", "Words", str), ("nearest", "Closest language: samples", lambda v: v.replace(":", ": ")), ("far", "How far off it still is", str), ("gap_to_second", "Second place is this many times farther", str)], None),
+    "hands": ("scribes/clusters", "scribes.py", [("page", "Page", str), ("k2", "Two groups", str), ("k5", "Five groups", str), ("k12", "Twelve groups", str), ("davis", "Davis's five", str), ("currier_hand", "Currier's hands", str)], None),
+    "ink-strokes": ("strokes/ink", "strokes.py", [("group", "Book", lambda v: v.replace("Currier A", "first way").replace("Currier B", "second way")), ("page", "Page", str), ("pitch_per_xh", "Letter size setting", str), ("strokes", "Strokes", str), *((c, c.capitalize() + " (%)", pct) for c in ("c-curve", "reversed curve", "arch", "cup", "loop", "minim", "flat straight"))], None),
+    "tall-letters": ("strokes/gallows", "strokes.py", [("currier", "Pages", lambda v: {"A": "written the first way", "B": "written the second way"}.get(v, v)), ("pages", "Which half", str), ("pair", "Pair", lambda v: v.replace("~", " and ")), ("n_a", "Times the first came up", str), ("n_b", "Times the second came up", str), ("r", "How alike what follows is (1 is the same)", str)], lambda q: "~" in q["pair"]),
+    "fingerprints": ("fingerprints/fingerprint-ranking", "fingerprint.py", [("voynich", "Part of the Voynich", lambda v: v.replace(" (EVA)", "").replace("currier A", "pages written the first way").replace("currier B", "pages written the second way").replace("all four blocks", "all of it").replace("hand ", "writer ").replace("Currier's units", "another way to type it")), ("rank", "Place", str), ("text", "Text", lambda v: v.replace("shuffled", "mixed up")), ("language", "Language", str), ("distance", "How far away (lower is closer)", str)], None),
 }
 
 
 def saved(name):
     f, _, cols, keep = SAVED[name]
-    save(name, [{label: say(q[c]) if q[c] not in ("", None) else "" for c, label, say in cols} for q in rows(ROOT / f"meaning/{f}.tsv") if keep is None or keep(q)])
+    save(name, [{label: say(q[c]) if q[c] not in ("", None) else "" for c, label, say in cols} for q in rows(ROOT / (f"{f}.tsv" if "/" in f else f"meaning/{f}.tsv")) if keep is None or keep(q)])
 
 
 def code():

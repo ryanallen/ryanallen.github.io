@@ -40,7 +40,7 @@
 </header>
 <main id="ev">
   <p>When I say I tried something, this is where you can see all of it. Click the top of a column to sort. You can download every table, and the program that made it.</p>
-  <p>I’m still adding to this. So far it covers <a href="discoveries.html">New discoveries</a> and most of <a href="meaning.html">Made up or meaningful?</a> I left out 40 pages of the Voynich that I’m saving for one last test.</p>
+  <p>I’m still adding to this. So far it covers <a href="discoveries.html">New discoveries</a>, most of <a href="meaning.html">Made up or meaningful?</a> and parts of the other pages I left out 40 pages of the Voynich that I’m saving for one last test.</p>
   <h2 id="spells">Every spell</h2>
   <p>These are the old spells I compared with the last page of the Voynich, and who found each one. The words are how I read them. An empty date means I don’t have a good one.</p>
   <div class="data" data-src="data/tests/spells.tsv">Loading…</div>
@@ -162,6 +162,30 @@
   <p>The Voynich is written two ways. I let a computer find letter changes that turn one into the other, then did the same with pairs of real languages.</p>
   <div class="data" data-src="data/tests/two-spellings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/two-spellings.tsv" download>Download this table</a> <a href="data/tests/code/a-into-b.py" download>The program that made it (a-into-b.py)</a></p>
+  <h2 id="native-language">What language the writers spoke</h2>
+  <p>I compared the habits of the three people who wrote the most with books in five languages. The fakes have no writer, and they came out closest to German too, so this test can’t tell us.</p>
+  <div class="data" data-src="data/tests/native-language.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/native-language.tsv" download>Download this table</a> <a href="data/tests/code/native-language.py" download>The program that made it (native-language.py)</a></p>
+  <h2 id="note-dialect">How old German books spelled the words in the notes</h2>
+  <p>“12 of 19” means 19 books from that area use the word, and 12 of them spell it the way the note does. The last row is books that often write <i>p</i> for <i>b</i>.</p>
+  <div class="data" data-src="data/tests/note-dialect.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/note-dialect.tsv" download>Download this table</a> <a href="data/tests/code/note-dialect.py" download>The program that made it (note-dialect.py)</a></p>
+  <h2 id="hands">Which group each page is in</h2>
+  <p>I let a computer sort the pages by their handwriting into two groups, then five, then twelve. The last two columns are how Lisa Fagin Davis and Prescott Currier sorted them. The group numbers don’t mean anything, only which pages share one.</p>
+  <div class="data" data-src="data/tests/hands.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/hands.tsv" download>Download this table</a> <a href="data/tests/code/scribes.py" download>The program that made it (scribes.py)</a></p>
+  <h2 id="ink-strokes">The strokes in the ink</h2>
+  <p>A program cut the ink of each page into strokes and sorted them by shape. I ran it at three letter sizes.</p>
+  <div class="data" data-src="data/tests/ink-strokes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/ink-strokes.tsv" download>Download this table</a> <a href="data/tests/code/strokes.py" download>The program that made it (strokes.py)</a></p>
+  <h2 id="tall-letters">What comes after the tall letters</h2>
+  <p>1 means two letters are always followed by the same things.</p>
+  <div class="data" data-src="data/tests/tall-letters.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/tall-letters.tsv" download>Download this table</a> <a href="data/tests/code/strokes.py" download>The program that made it (strokes.py)</a></p>
+  <h2 id="fingerprints">How far each language is from the Voynich</h2>
+  <p>I measured the same things in every text and in each part of the Voynich. The generated texts are fakes and mixed-up copies I put in to make sure the test works.</p>
+  <div class="data" data-src="data/tests/fingerprints.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/fingerprints.tsv" download>Download this table</a> <a href="data/tests/code/fingerprint.py" download>The program that made it (fingerprint.py)</a></p>
 </main>
 </body>
 </html>
