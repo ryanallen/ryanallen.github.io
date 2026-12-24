@@ -26,7 +26,7 @@ LANGS, WORDS, GROUPS, ROUNDS = ("Latin", "Italian", "German"), 9000, 24, 3
 
 
 def kmeans(X, k, seed, w, rounds=30):
-    r = np.random.default_rng(seed)
+    r, k = np.random.default_rng(seed), min(k, len(X))  # fewer parts than groups: a group each
     C = X[r.choice(len(X), k, replace=False, p=w / w.sum())].copy()
     for _ in range(rounds):
         g = ((X ** 2).sum(1)[:, None] - 2 * X @ C.T + (C ** 2).sum(1)[None]).argmin(1)
@@ -56,7 +56,9 @@ def counts(lines, ids):
 def expected(T, last):
     """What the fitting alone gives: each row's total, shared out as the parts come after that row's last sign. Also those shares, sign by part."""
     signs = sorted(set(last))
-    S = np.array([[x == s for s in signs] for x in last], float)  # rows by sign
+    S = np.zeros((len(last), len(signs)))  # rows by sign
+    at = {s: i for i, s in enumerate(signs)}
+    S[np.arange(len(last)), [at[x] for x in last]] = 1
     by = S.T @ T                                                    # sign by the part that follows
     share = (by + 2 * T.sum(0) / T.sum()) / (by.sum(1, keepdims=True) + 2)
     return T.sum(1, keepdims=True) * (S @ share), S, share
