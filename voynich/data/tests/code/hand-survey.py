@@ -11,7 +11,8 @@ closed double loop), h (tail below the line or not), and whether the letters sta
 The descriptions are Heidelberg University Library's catalogue PDFs as text, in sources/latin-notes/hands/kat; pages go to
 sources/latin-notes/hands/BOOK/ (git-ignored). Heidelberg's pictures: https://digi.ub.uni-heidelberg.de/diglit/iiif/BOOK/manifest.json
 """
-import csv, datetime, json, pathlib, re, subprocess, sys, urllib.request
+import csv, datetime, json, pathlib, re, socket, subprocess, sys, urllib.request
+socket.setdefaulttimeout(45)  # a download that hangs gives up, so one stuck page cannot stop a whole batch
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 KAT = ROOT / "sources/latin-notes/hands/kat"
