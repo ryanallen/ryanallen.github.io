@@ -249,7 +249,7 @@ ec:sag-B0001	area of the diocese of Constance	end of the 15th century		63v	loop	
 ec:fmb-cb-0036	Rheinfranken (Rhenish Franconia)	first quarter of the 15th century		38r	flag	flag	8	closed		yes	close: flag, 8 and spaced		24 December 2026, 2:13PM
 ec:fmb-cb-0091	South Tyrol (Carthusian monastery of Allerengelberg?)	1468		131r							screened only		24 December 2026, 2:13PM
 ec:fmb-cb-0117	Bavaria	second quarter of the 15th century		88v							screened only		24 December 2026, 2:13PM
-ec:fmb-cb-0145	Southwestern Germany	15th/16th century		50r	loop		8	open		yes	some: 8, spaced and the note’s d, no flag on l		24 December 2026, 2:13PM
+ec:fmb-cb-0145	Southwestern Germany	15th/16th century		50r	loop		8	closed		yes	some: 8, spaced, no flag on l		24 December 2026, 2:13PM
 ec:fmb-cb-0151	bavarian-franconian region	1402		65r							screened only		24 December 2026, 2:13PM
 ec:fmb-cb-0170	Austria	second third of the 15th century		121v							screened only		24 December 2026, 2:13PM
 ec:sbe-0214	Lake Constance area	[14]52/[14]54/[14]55		64v							screened only		24 December 2026, 2:13PM
@@ -321,7 +321,7 @@ ec:csg-0586	St. Gall	15th century		165	flag	flag	8	closed		yes	close: flag, 8 an
 ec:csg-0588		2nd half of the 15th century		129							screened only		24 December 2026, 2:13PM
 ec:csg-0591	Freiburg im Breisgau (?)	15th century		111							screened only		24 December 2026, 2:13PM
 ec:csg-0592	Southwestern Germany	second half of the 15th century		177	flag	flag		open		yes	some: flag, spaced, the note’s d; no last s on the strip		24 December 2026, 2:13PM
-ec:csg-0598	Säckingen, Johannes Gerster	1431/32		175	flag	flag		open		yes	some: flag, spaced, the note’s d; last s not clear. Scribe named: Johannes Gerster of Säckingen		24 December 2026, 2:13PM
+ec:csg-0598	Säckingen, Johannes Gerster	1431/32		175	flag	flag		closed		yes	some: flag, spaced; last s not clear. Scribe named: Johannes Gerster of Säckingen		24 December 2026, 2:13PM
 ec:csg-0599	area of the Abbey of Saint Gall	1467		158							screened only		24 December 2026, 2:13PM
 ec:csg-0602	St. Gall	1451-1460		173							screened only		24 December 2026, 2:13PM
 ec:csg-0603	St. Gall, Dominican convent of St. Katharina	1493 / second half of the 15th century		220	flag	flag	8	closed		yes	close: flag, 8 and spaced, but 1493		24 December 2026, 2:13PM
@@ -402,7 +402,7 @@ ec:csg-1396-32		15th c.		6							screened only		24 December 2026, 2:13PM
 ec:csg-1398b-18		9th c. and 15th/16th c.		6							screened only		24 December 2026, 2:13PM
 ec:csg-1878	St. Katharinental near Diessenhofen (?)	around 1400		160							screened only		24 December 2026, 2:13PM
 ec:csg-1916	St. Gall, Dominican Convent of St. Katharina	1483		255							screened only		24 December 2026, 2:13PM
-ec:csg-1917	presumably St. Gall, Dominican Convent of St. Katharina	15th century		117	flag			open		yes	some: flag, spaced, the note’s d; no last s on the strip		24 December 2026, 2:13PM
+ec:csg-1917	presumably St. Gall, Dominican Convent of St. Katharina	15th century		117	flag			closed		yes	some: flag, spaced; no last s on the strip		24 December 2026, 2:13PM
 ec:csg-1920	St. Katharinen Convent of Dominican nuns in St. Gall (?)	14th / 1st half of the 15th century		64							screened only		24 December 2026, 2:13PM
 ec:kaw-0001	St. Gall, Dominican Convent of St. Katharina	second half of the 15th century (about 1470)		61r							screened only		24 December 2026, 2:13PM
 ec:kaw-0041	St. Gall	1484		151v							screened only		24 December 2026, 2:13PM
