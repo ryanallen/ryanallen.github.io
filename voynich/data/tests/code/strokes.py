@@ -535,7 +535,7 @@ def js_distance(p, q):
 
 # what the page calls each text and each stroke shape
 PLAIN_TEXT = {
-    "Voynich, all working pages": "The Voynich", "Voynich, Currier A": "Voynich, A pages", "Voynich, Currier B": "Voynich, B pages",
+    "Voynich, all working pages": "The Voynich", "Voynich, Currier A": "The Voynich, pages written the first way", "Voynich, Currier B": "The Voynich, pages written the second way",
     "Erbario, as written (Italian and Latin, 1400s)": "Erbario, an Italian plant book",
     "Alchemical herbal (Latin)": "A plant book in Latin", "Macer, De viribus herbarum (Latin)": "Macer, a Latin poem about herbs",
     "LVII Ricette (Italian)": "57 recipes in Italian"}
@@ -553,12 +553,13 @@ def a_or_ee():
     pairs = next(r for r in q if r["what"].startswith("pairs"))["letter or stroke that comes next"]
     n, w1, c1, w2, c2 = re.match(r"(\d+) pairs; the commonest: (\w+) (\d+) and (\w+) (\d+)", pairs).groups()
     row = lambda name, k: f"<tr><td>{name}</td><td>{say(int(s[k]['after a']), ta)}</td><td>{say(int(s[k]['after ee']), te)}</td></tr>"
-    return f"""  <p id="a-or-ee">On the old mailing list in February 2003, Jacques Guy <a href="https://web.archive.org/web/20040319184648/http://www.voynich.net/Arch/2003/02/msg00278.html">stuck his neck out</a>: <i>a</i> and <i>ee</i> are one letter, written one way or the other to suit the stroke that comes next. I counted it, and the split is nearly perfect:</p>
+    return f"""  <p id="a-or-ee">On the old mailing list in February 2003, Jacques Guy <a href="https://web.archive.org/web/20040319184648/http://www.voynich.net/Arch/2003/02/msg00278.html">made a guess</a>. Jacques thought <i>a</i> and <i>ee</i> are the same letter, and the scribe wrote whichever shape fit the first stroke of the next letter. So I counted which letters come after each one:</p>
   <table>
-    <thead><tr><th>The next letter starts with</th><th>After <i>a</i></th><th>After <i>ee</i></th></tr></thead>
+    <thead><tr><th>The next letter starts with</th><th>How often after <i>a</i></th><th>How often after <i>ee</i></th></tr></thead>
     <tbody>{row("A short line like an i", "i-stroke")}{row("A curve like a c", "c-curve")}{row("A tall line", "tall")}</tbody>
   </table>
-  <p>That’s on the pages written the second way, and the pages written the first way are about the same. Only {n} pairs of words differ in just that one spot, and almost all of them have one side written a single time, like <i>{w1}</i> {c1} times and <i>{w2}</i> {"once" if c2 == "1" else c2 + " times"}. So the two never do different jobs in the same place, which is what you’d expect of one letter with two shapes. It doesn’t prove they are one, because two letters that each like different neighbors would look the same. <a href="evidence.html#a-or-ee">See every count</a>.</p>
+  <p>So <i>a</i> almost always comes before a letter that starts with a short line, and <i>ee</i> almost always comes before a letter that starts with a curve. That count is from the pages written the second way. The Voynich is spelled two ways, and the pages written the first way come out about the same.</p>
+  <p>I also looked for pairs of words that are the same except one has <i>a</i> where the other has <i>ee</i>. I found only {n}. In almost all of them, one of the two words is in the book a single time, like <i>{w1}</i> {c1} times and <i>{w2}</i> {"once" if c2 == "1" else c2 + " times"}. So I never see <i>a</i> and <i>ee</i> doing different jobs in the same spot. That’s what one letter with two shapes would look like. It doesn’t prove Jacques was right, because two different letters that each go with different neighbors would give the same counts. <a href="evidence.html#a-or-ee">See every count</a>.</p>
 """
 
 
@@ -622,7 +623,7 @@ def write_page():
                      f"<td>{pct1(v['c-curve'])} <span class=r>({rng(v, 'c-curve')})</span></td>"
                      f"<td>{pct1(v['minim'])} <span class=r>({rng(v, 'minim')})</span></td>"
                      f"<td>{dA[g]:.2f}</td><td>{dB[g]:.2f}</td></tr>")
-    for name, v in (("Voynich, A pages", A), ("Voynich, B pages", B)):
+    for name, v in (("The Voynich, pages written the first way", A), ("The Voynich, pages written the second way", B)):
         ink_rows += (f"<tr><td><b>{name}</b></td><td>{v['pages']}</td><td>{pct1(v['c-curve'])} <span class=r>({rng(v, 'c-curve')})</span></td>"
                      f"<td>{pct1(v['minim'])} <span class=r>({rng(v, 'minim')})</span></td><td></td><td></td></tr>")
     gc = [m4[g]["c-curve"] for g in others]
@@ -691,7 +692,7 @@ def write_page():
     <tbody>{letter_rows}</tbody>
   </table>
   <p>The Voynich has about {float(vall['c-curve']) / float(vall['i-stroke']):.0f} letters that start like a c for every one that starts like an i. In the other texts it’s closer to even. They also have more tall letters.</p>
-  <p>The Voynich has two kinds of pages, called A and B, that use different words. On this test they come out almost the same.</p>
+  <p>The Voynich is spelled two ways, and each page uses one or the other. I call them the first way and the second way. On this count they come out almost the same.</p>
 
   <h2>How the pen moves</h2>
   <p>Next I looked at the ink in the photos. A program traced every line, cut it where lines cross or join, and sorted the pieces by shape. I ran it on the Voynich and on six other handwritten books, from about 1350 to 1454. Each color below is a different shape.</p>
@@ -700,7 +701,7 @@ def write_page():
   <figure><img src="data/strokes-gothic.png" alt="Lines from a book of 1407 with each pen stroke colored by its shape" loading="lazy"><figcaption>A book from 1407, now in Frauenfeld, Switzerland (Y 12, page 84v). The pen was thick, so the program missed more of it.</figcaption></figure>
   <figure><img src="data/strokes-erbario.png" alt="Four lines of the Erbario with each pen stroke colored by its shape" loading="lazy"><figcaption>The <i>Erbario</i>, an Italian plant book from the 1400s (page 76v).</figcaption></figure>
   <table>
-    <thead><tr><th>Book</th><th>Pages I measured</th><th>Curves like a c</th><th>Upright lines</th><th>How far from Voynich A</th><th>How far from Voynich B</th></tr></thead>
+    <thead><tr><th>Book</th><th>Pages I measured</th><th>Curves like a c</th><th>Upright lines</th><th>How far from the Voynich pages written the first way</th><th>How far from the pages written the second way</th></tr></thead>
     <tbody>{ink_rows}</tbody>
   </table>
   <p>The small numbers are the lowest and highest page. In the last two columns, 0 means the same mix of shapes, so lower is closer.</p>
@@ -710,10 +711,10 @@ def write_page():
   <h2>The four tall letters</h2>
   <p>The Voynich has four tall letters. People type them as k, t, p and f. The person on Reddit thought k goes with f, and t goes with p, because they look alike. So I checked which letters come after each one. A 1 means two letters are always followed by the same things. <a href="evidence.html#tall-letters">See every pair</a>.</p>
   <table>
-    <thead><tr><th>Pair</th><th>Half the pages</th><th>The other half</th><th>A pages</th><th>B pages</th></tr></thead>
+    <thead><tr><th>Pair</th><th>Half the pages</th><th>The other half</th><th>Pages written the first way</th><th>Pages written the second way</th></tr></thead>
     <tbody>{gal_rows}</tbody>
   </table>
-  <p>It’s the other way around. k acts like t, and p acts like f. The letter typed as e comes after k {pct(e_after['k'])} of the time and after t {pct(e_after['t'])} of the time. It never comes after p or f, which Currier noticed too. The Reddit pairing only works for t and p on the A pages.</p>
+  <p>The numbers say the opposite. k is followed by the same letters as t, and p is followed by the same letters as f. The letter typed as e comes after k {pct(e_after['k'])} of the time and after t {pct(e_after['t'])} of the time. It never comes after p or f, which Currier noticed too. The pairing from Reddit only works for t and p, and only on the pages written the first way.</p>
 
   <h2>So what does that tell you?</h2>
   <ul>
@@ -721,7 +722,7 @@ def write_page():
     <li>The letters can’t be Latin or Italian with each letter swapped for a new one that starts the same way. The mix is too different.</li>
     <li>It doesn’t tell you what the Voynich says.</li>
   </ul>
-  <p class="r">I measured this on November 23, 2026, and left out the pages I’m saving for one last check. The numbers are in <code>strokes/letters.tsv</code>, <code>strokes/ink.tsv</code> and <code>strokes/gallows.tsv</code>, and the program is <code>tools/strokes.py</code>.</p>
+  <p class="r">I measured this on November 23, 2026. I left out the 40 pages I’m saving for one last check.</p>
 <p class="all-data">Download everything behind this page: <a href="data/tests/strokes.tsv" download>strokes.tsv</a>, <a href="data/tests/ink-strokes.tsv" download>ink-strokes.tsv</a>, <a href="data/tests/tall-letters.tsv" download>tall-letters.tsv</a>. Or <a href="evidence.html">see every test</a>.</p>
 </main>
 </body>

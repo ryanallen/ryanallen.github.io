@@ -29,6 +29,11 @@ def language(folder, lang):
     """Letters of the language and a table of how likely each is after the three before it."""
     T.cut.__defaults__ = (400000,)
     s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][60000:]
+    return tables(s)
+
+
+def tables(s):
+    """The same for any stream of symbols."""
     names = [c for c, n in collections.Counter(s).most_common() if n >= 20]
     K, ix = len(names), {c: i for i, c in enumerate(names)}
     x = np.array([ix[c] for c in s if c in ix])
@@ -79,19 +84,22 @@ def key_of(book, way):
     return out
 
 
-def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), hold=1.0, spread=0.0, heat=1.0, kind=None, blank=()):
+def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), hold=1.0, spread=0.0, heat=1.0, kind=None, blank=(), fixed=None):
     """A letter for each of V words, so the stream w reads as well as it can. The commonest words are worked out first with the rest left
     blank, then more are let in, step by step. Returns the letters and the score in bits a letter."""
     r = np.random.default_rng(seed)
     where = [np.flatnonzero(w == v) for v in range(V)]
-    order = sorted((v for v in range(V) if v not in blank and len(where[v])), key=lambda v: -len(where[v]))  # blank: words that never get a letter
+    fixed = fixed or {}  # words whose letter is known from the start (a space)
+    order = sorted((v for v in range(V) if v not in blank and v not in fixed and len(where[v])), key=lambda v: -len(where[v]))  # blank: words that never get a letter
     a = np.full(V, K)
+    for v, c in fixed.items():
+        a[v] = c
     x = a[w]
     off = np.arange(N)
     kind = np.zeros(V, int) if kind is None else kind  # starts and ends are each held to the language's letters, apart
     have = np.zeros((kind.max() + 1, K + 1))  # words of the stream that read as each letter so far
     for v in range(V):
-        have[kind[v], K] += len(where[v])
+        have[kind[v], a[v]] += len(where[v])
 
     def best(v, L, temp):
         P = where[v]
