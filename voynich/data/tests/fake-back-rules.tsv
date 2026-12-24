@@ -51,6 +51,11 @@ first	first 2	yes	odd	1.83
 first	first 3	yes	odd	3.46
 first	first 4	yes	odd	1.71
 first	first 5	yes	odd	2.57
+first2	first2 1	yes	odd	3.04
+first2	first2 2	yes	odd	2.47
+first2	first2 3	yes	odd	2.30
+first2	first2 4	yes	odd	2.65
+first2	first2 5	yes	odd	1.82
 back	back 1	yes	even	3.61
 back	back 2	yes	even	2.91
 back	back 3	yes	even	3.57
@@ -103,3 +108,8 @@ first	first 2	yes	even	3.03
 first	first 3	yes	even	3.73
 first	first 4	yes	even	2.58
 first	first 5	yes	even	3.41
+first2	first2 1	yes	even	2.61
+first2	first2 2	yes	even	2.53
+first2	first2 3	yes	even	2.32
+first2	first2 4	yes	even	3.07
+first2	first2 5	yes	even	4.76

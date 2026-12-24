@@ -1,0 +1,8 @@
+Page	Plant	How sure the name is	Range, in Kew’s words	Native in	Not native in	Where I read it
+f2v	water-lily (Nymphaea alba)	secure	Europe to W. Himalaya, NW. Africa	all 13		https://api.checklistbank.org/dataset/2232/taxon/2383355/distribution
+f2r	cornflower (Centaurea cyanus)	likely	C. & E. Medit.	Italy, Greece	introduced in the other 11	https://api.checklistbank.org/dataset/2232/taxon/2926089/distribution
+f6v	castor oil plant (Ricinus communis)	likely	NE. Trop. Africa	none: Eritrea, Ethiopia and Somalia only	introduced in Italy, Germany, France, Great Britain, Greece and Spain; not listed for the other 7	https://api.checklistbank.org/dataset/2232/taxon/178867/distribution
+f9v	wild pansy (Viola tricolor)	likely	Europe to SW. Siberia and NW. Iran	all 13		https://api.checklistbank.org/dataset/2232/taxon/2461201/distribution
+f15v	herb Paris (Paris quadrifolia)	likely	Europe to Mongolia	all 13		https://api.checklistbank.org/dataset/2232/taxon/283886/distribution
+f17v, f96v	black bryony (Dioscorea communis)	likely	Azores, W. Europe to Medit. and N. Iran	Italy, Germany, Austria, Switzerland, France, Great Britain, Greece, Spain	not listed for Denmark, Sweden, Norway, Poland or Czechia-Slovakia	https://api.checklistbank.org/dataset/2232/taxon/239990/distribution
+f94r	moonwort (Botrychium lunaria)	likely	Greenland, Subarctic & Temp. Old World	all 13		https://api.checklistbank.org/dataset/2232/taxon/3142254/distribution
