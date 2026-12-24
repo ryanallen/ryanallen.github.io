@@ -153,6 +153,12 @@
   <p>I also make the word starts use each letter about as often as the language does, and the word ends too. Without that, the program calls nearly every word end an <i>e</i> or an <i>n</i>. “10 choices” means each letter has 10 starts and 10 ends that can stand for it.</p>
   <div class="data" data-src="data/tests/read-hidden-two.tsv">Loading…</div>
   <p class="get"><a href="data/tests/read-hidden-two.tsv" download>Download this table</a> <a href="data/tests/code/read-hidden.py" download>The program that made it (read-hidden.py)</a></p>
+  <p id="read-words">The rule I tried here is that every word stands for one word, like a secret dictionary. The program knows how the 300 most common words of a language follow each other, two at a time. It works on four fifths of the pages and then reads every fifth page, which it hasn’t seen. A word it never met counts as “some other word,” shown as a blank. The books I hid are Bibles with every word swapped for a made-up word.</p>
+  <div class="data" data-src="data/tests/read-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/read-words.tsv" download>Download this table</a> <a href="data/tests/code/read-words.py" download>The program that made it (read-words.py)</a></p>
+  <p id="read-short">The rule I tried here is that each sign is a letter and the words are shortened. I shortened Bibles three ways and hid them with one or two signs for each letter. The program knows how the letters of the shortened language follow each other, four at a time, and it knows where the spaces are. It works on four fifths of the pages and reads the rest.</p>
+  <div class="data" data-src="data/tests/read-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/read-short.tsv" download>Download this table</a> <a href="data/tests/code/read-words.py" download>The program that made it (read-words.py)</a></p>
   <h4 id="hidden-parts">Two earlier tries that didn’t work</h4>
   <p>Before that I tried two other programs that search for the letters. The first one splits each word once and never changes the split. It found the letters in 2 of the 12 Bibles I hid, and it scored the Voynich the same as the fakes.</p>
   <div class="data" data-src="data/tests/hidden-parts.tsv">Loading…</div>
