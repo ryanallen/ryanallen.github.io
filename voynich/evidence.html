@@ -143,6 +143,9 @@
   <p>“How well it reads” is how much the three letters before help to guess each letter, in bits. The German I hid gives about 0.6 on the pages kept back, and nonsense gives zero or less. The books with a message are Bibles I hid in fake Voynich, so the last two columns show what the solver read beside what the pages really say.</p>
   <div class="data" data-src="data/tests/read-hidden.tsv">Loading…</div>
   <p class="get"><a href="data/tests/read-hidden.tsv" download>Download this table</a> <a href="data/tests/code/read-hidden.py" download>The program that made it (read-hidden.py)</a></p>
+  <p id="read-two">The next rule: two letters to a word, one in its start and one in its end. The solver finds where each word is cut while it reads. It starts from a rough cut, reads the letters, cuts each word again where the letters fit best, and goes round ten times. Starts and ends are each held to the language’s mix of letters, apart. “10 choices” means each letter has 10 starts and 10 ends that can stand for it.</p>
+  <div class="data" data-src="data/tests/read-hidden-two.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/read-hidden-two.tsv" download>Download this table</a> <a href="data/tests/code/read-hidden.py" download>The program that made it (read-hidden.py)</a></p>
   <h4 id="hidden-parts">Two earlier tries that didn’t work</h4>
   <p>Before that I tried two programs that search for the letters. The first cuts each word once. It found the letters in 2 of 12 hidden Bibles, and it scored the Voynich the same as the fakes.</p>
   <div class="data" data-src="data/tests/hidden-parts.tsv">Loading…</div>
@@ -356,6 +359,10 @@
   <h3>Each pair of halves</h3>
   <div class="data" data-src="data/tests/sheet-words.tsv">Loading…</div>
   <p class="get"><a href="data/tests/sheet-words.tsv" download>Download this table</a> <a href="data/tests/code/evidence.py" download>The program that made it (evidence.py)</a></p>
+  <h2 id="line-fill">Do the last words of a line look like halves of longer words?</h2>
+  <p>Lines of five words or more. For each place in the line, I write two words side by side as one. The table says how often that makes a word found at least three times elsewhere in the book. It also gives the length of the second word.</p>
+  <div class="data" data-src="data/tests/line-fill.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/line-fill.tsv" download>Download this table</a> <a href="data/tests/code/line-fill.py" download>The program that made it (line-fill.py)</a></p>
   <h2 id="a-or-ee">What comes after <i>a</i> and after <i>ee</i></h2>
   <p>Jacques Guy’s claim of 2003. For every <i>a</i> and every <i>ee</i> inside a word: the letter that comes next, and the stroke that letter starts with. Then every pair of words that differ only in having <i>a</i> or <i>ee</i> in one place.</p>
   <div class="data" data-src="data/tests/a-or-ee.tsv">Loading…</div>

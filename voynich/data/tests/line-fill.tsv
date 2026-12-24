@@ -1,0 +1,97 @@
+Book	Pages	Place in the line	Pairs of words	Pairs that join into a known word (%)	Mean length of the second word, in letters
+Voynich	second way	the first two words	1771	1.69	4.48
+Voynich	second way	in between	9105	2.71	4.56
+Voynich	second way	the two before them	1771	2.32	4.58
+Voynich	second way	the last two words	1771	0.62	4.62
+Voynich	first way	the first two words	977	0.82	3.99
+Voynich	first way	in between	3655	1.94	4.06
+Voynich	first way	the two before them	977	1.84	4.01
+Voynich	first way	the last two words	977	1.13	4.27
+Voynich, second typed copy	second way	the first two words	1796	2.34	4.21
+Voynich, second typed copy	second way	in between	10110	3.22	4.35
+Voynich, second typed copy	second way	the two before them	1796	3.06	4.29
+Voynich, second typed copy	second way	the last two words	1796	1.39	4.09
+Voynich, second typed copy	first way	the first two words	1007	1.19	3.78
+Voynich, second typed copy	first way	in between	4098	2.17	3.88
+Voynich, second typed copy	first way	the two before them	1007	1.79	3.79
+Voynich, second typed copy	first way	the last two words	1007	1.49	3.81
+quimqu's fake 1	second way	the first two words	1764	1.08	4.50
+quimqu's fake 1	second way	in between	8976	2.37	4.48
+quimqu's fake 1	second way	the two before them	1764	2.21	4.49
+quimqu's fake 1	second way	the last two words	1764	1.98	4.59
+quimqu's fake 1	first way	the first two words	966	0.41	4.07
+quimqu's fake 1	first way	in between	3536	1.61	4.04
+quimqu's fake 1	first way	the two before them	966	1.45	4.11
+quimqu's fake 1	first way	the last two words	966	1.04	4.25
+quimqu's fake 2	second way	the first two words	1764	1.47	4.46
+quimqu's fake 2	second way	in between	8976	2.45	4.47
+quimqu's fake 2	second way	the two before them	1764	2.66	4.52
+quimqu's fake 2	second way	the last two words	1764	2.21	4.52
+quimqu's fake 2	first way	the first two words	966	0.72	4.11
+quimqu's fake 2	first way	in between	3536	1.05	4.22
+quimqu's fake 2	first way	the two before them	966	1.24	4.05
+quimqu's fake 2	first way	the last two words	966	2.07	4.30
+quimqu's fake 3	second way	the first two words	1764	1.19	4.46
+quimqu's fake 3	second way	in between	8976	2.03	4.44
+quimqu's fake 3	second way	the two before them	1764	2.44	4.38
+quimqu's fake 3	second way	the last two words	1764	2.21	4.59
+quimqu's fake 3	first way	the first two words	966	0.62	4.10
+quimqu's fake 3	first way	in between	3536	1.53	4.15
+quimqu's fake 3	first way	the two before them	966	1.24	4.15
+quimqu's fake 3	first way	the last two words	966	1.04	4.32
+quimqu's fake 4	second way	the first two words	1764	0.96	4.43
+quimqu's fake 4	second way	in between	8976	1.96	4.46
+quimqu's fake 4	second way	the two before them	1764	2.15	4.49
+quimqu's fake 4	second way	the last two words	1764	1.47	4.52
+quimqu's fake 4	first way	the first two words	966	0.21	4.13
+quimqu's fake 4	first way	in between	3536	2.01	4.14
+quimqu's fake 4	first way	the two before them	966	1.45	4.17
+quimqu's fake 4	first way	the last two words	966	0.93	4.31
+quimqu's fake 5	second way	the first two words	1764	1.02	4.60
+quimqu's fake 5	second way	in between	8976	1.91	4.59
+quimqu's fake 5	second way	the two before them	1764	1.81	4.54
+quimqu's fake 5	second way	the last two words	1764	1.87	4.63
+quimqu's fake 5	first way	the first two words	966	0.93	4.10
+quimqu's fake 5	first way	in between	3536	1.64	4.22
+quimqu's fake 5	first way	the two before them	966	1.14	4.14
+quimqu's fake 5	first way	the last two words	966	1.14	4.23
+my fake 1	second way	the first two words	1764	0.85	4.57
+my fake 1	second way	in between	8976	1.56	4.55
+my fake 1	second way	the two before them	1764	2.04	4.52
+my fake 1	second way	the last two words	1764	1.02	4.67
+my fake 1	first way	the first two words	966	0.41	4.24
+my fake 1	first way	in between	3536	0.99	4.25
+my fake 1	first way	the two before them	966	0.93	4.24
+my fake 1	first way	the last two words	966	0.83	4.55
+my fake 2	second way	the first two words	1764	0.79	4.59
+my fake 2	second way	in between	8976	1.41	4.55
+my fake 2	second way	the two before them	1764	1.36	4.51
+my fake 2	second way	the last two words	1764	1.53	4.69
+my fake 2	first way	the first two words	966	0.21	4.07
+my fake 2	first way	in between	3536	1.10	4.09
+my fake 2	first way	the two before them	966	1.45	4.04
+my fake 2	first way	the last two words	966	1.35	4.26
+my fake 3	second way	the first two words	1764	0.57	4.65
+my fake 3	second way	in between	8976	0.95	4.62
+my fake 3	second way	the two before them	1764	1.08	4.54
+my fake 3	second way	the last two words	1764	1.19	4.70
+my fake 3	first way	the first two words	966	0.31	4.29
+my fake 3	first way	in between	3536	0.82	4.31
+my fake 3	first way	the two before them	966	1.14	4.10
+my fake 3	first way	the last two words	966	0.83	4.52
+my fake 4	second way	the first two words	1764	0.79	4.51
+my fake 4	second way	in between	8976	1.67	4.51
+my fake 4	second way	the two before them	1764	1.76	4.55
+my fake 4	second way	the last two words	1764	1.53	4.62
+my fake 4	first way	the first two words	966	0.83	4.17
+my fake 4	first way	in between	3536	0.99	4.19
+my fake 4	first way	the two before them	966	1.76	4.13
+my fake 4	first way	the last two words	966	1.04	4.52
+my fake 5	second way	the first two words	1764	0.62	4.61
+my fake 5	second way	in between	8976	1.48	4.58
+my fake 5	second way	the two before them	1764	1.81	4.49
+my fake 5	second way	the last two words	1764	1.25	4.63
+my fake 5	first way	the first two words	966	0.41	4.14
+my fake 5	first way	in between	3536	0.90	4.14
+my fake 5	first way	the two before them	966	0.83	4.06
+my fake 5	first way	the last two words	966	0.72	4.40
