@@ -63,15 +63,27 @@ def tables(s):
     return names, [full(.3, .7, 0, 0), full(.1, .3, .6, 0), full(.05, .15, .3, .5)], np.log2(tabs[0])
 
 
+def front_off(P):
+    """Take the first letter off every line-first word that is never seen inside a line but is a word seen inside a line without that
+    letter (line-openers.py, line-front-off.py): the letter the Voynich puts on the front of a line."""
+    inside = collections.Counter(tuple(w) for _, pg in P for l in pg for w in l[1:])
+    fix = lambda l: [l[0][1:]] + list(l[1:]) if l and inside[tuple(l[0])] == 0 and len(l[0]) > 1 and inside[tuple(l[0][1:])] > 0 else l
+    return [(p, [fix(l) for l in pg]) for p, pg in P]
+
+
 def pages(book, way):
+    """A book named ZL-off or IT-off is that typed copy with the letter on the front of a line taken off (front_off)."""
+    off = book.endswith("-off")
+    book = book[:-4] if off else book
     g = SC.voynich(book) if book in ("ZL", "IT") else SC.named(pathlib.Path(book))
-    return [(p, g[p]) for p in g if p in T.DEV and T.CUR[p] and T.CUR[p] in way]  # way: A, B or AB for both
+    P = [(p, g[p]) for p in g if p in T.DEV and T.CUR[p] and T.CUR[p] in way]  # way: A, B or AB for both
+    return front_off(P) if off else P
 
 
 def key_of(book, way):
     """The hidden letter behind each word of the working pages written this way, if the book has a key."""
     f = pathlib.Path(book)
-    if book in ("ZL", "IT") or not (f.parent / "keys.json").exists():
+    if book.replace("-off", "") in ("ZL", "IT") or not (f.parent / "keys.json").exists():
         return None
     key = json.loads((f.parent / "keys.json").read_text(encoding="utf-8")).get(f.stem)
     if not key:
@@ -302,7 +314,7 @@ def one(book, way, names, Ls, L1, starts, two, folder, tries=6):
             P, key = PC.tuned(PC.kit([g for _, g in pages("ZL", way)]), [key[i:i + 2] for i in range(0, len(key), 2)], int(n), 1, True), key
         name = f"{lang} hidden two letters to a word, {n} choices" + (", jumbled" if j else "")
     else:
-        P, key, name = [g for _, g in pages(book, way)], key_of(book, way), {"ZL": "Voynich", "IT": "Voynich, second typed copy"}.get(book, pathlib.Path(book).stem)
+        P, key, name = [g for _, g in pages(book, way)], key_of(book, way), {"ZL": "Voynich", "IT": "Voynich, second typed copy", "ZL-off": "Voynich, line-first letters off", "IT-off": "Voynich, second typed copy, line-first letters off"}.get(book, pathlib.Path(book).stem)
     cut = sum(len(l) for page in P[:len(P) * 4 // 5] for l in page)
     words = [tuple(w) for page in P for l in page for w in l]
     L = Ls[2]
