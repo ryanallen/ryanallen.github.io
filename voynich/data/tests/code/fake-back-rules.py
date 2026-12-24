@@ -15,7 +15,7 @@ D = importlib.import_module("drift-tune")
 
 
 def main():
-    books = [b for d in DIRS for b in sorted(d.glob("* ?.txt"))]
+    books = [b for d in DIRS for b in sorted([*d.glob("* ?.txt"), *d.glob("* ??.txt")])]
     with cf.ProcessPoolExecutor(10) as ex:
         real = {odd: ex.submit(D.measure, (D.QUIM / "real.txt", odd)).result() for odd in (1, 0)}
         jobs = [(b, odd) for b in books for odd in (1, 0)]

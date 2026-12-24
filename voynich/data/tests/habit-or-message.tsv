@@ -1,0 +1,54 @@
+Pages	Text	Pairs of words	First two letters about the next word’s first letter, last two letters known	About its first two letters	The whole word about the next word’s first letter	First two letters about the next word’s first letter, last three letters known	First letter about first letter, last two letters known	Of that, from pairs that start the same	From pairs that start differently	The pair of first letters that adds the most	What that pair adds	What is left without it
+second way	Voynich	14762	0.037	0.052	0.041	0.014	0.029	0.011	0.018	sh then q	0.019	0.010
+second way	Voynich, second typed copy	15761	0.045	0.055	0.044	0.015	0.031	0.011	0.020	sh then q	0.021	0.010
+second way	quimqu's fake 1	14627	0.004	0.003	-0.008	-0.002	0.005	0.002	0.003	o then q	0.006	-0.001
+second way	quimqu's fake 2	14627	0.004	0.015	0.004	0.003	0.008	0.004	0.004	q then q	0.004	0.004
+second way	quimqu's fake 3	14627	0.003	0.006	0.002	0.009	0.004	0.003	0.001	q then q	0.002	0.002
+second way	quimqu's fake 4	14627	0.001	0.001	-0.007	-0.001	-0.000	0.003	-0.003	q then q	0.005	-0.006
+second way	quimqu's fake 5	14627	0.001	0.002	-0.007	0.003	0.002	0.011	-0.008	q then q	0.010	-0.007
+second way	my fake 1	14627	0.008	0.013	0.010	0.005	0.004	0.012	-0.008	q then q	0.007	-0.003
+second way	my fake 2	14627	0.007	0.007	0.008	0.006	0.008	0.010	-0.002	q then q	0.007	0.001
+second way	my fake 3	14627	0.009	0.019	0.013	0.009	0.006	0.013	-0.007	o then o	0.008	-0.003
+second way	my fake 4	14627	0.002	0.017	0.006	0.002	0.006	0.013	-0.007	q then q	0.005	0.002
+second way	my fake 5	14627	0.009	0.028	0.011	0.004	0.007	0.017	-0.010	q then q	0.008	-0.001
+second way	my fake 1, taught the last two signs	14627	0.001	0.010	-0.003	-0.003	0.002	0.003	-0.002	o then o	0.002	-0.000
+second way	my fake 2, taught the last two signs	14627	0.003	0.018	-0.001	0.004	0.002	0.013	-0.011	q then q	0.008	-0.005
+second way	my fake 3, taught the last two signs	14627	0.013	0.027	0.017	0.008	0.005	0.011	-0.006	q then q	0.007	-0.003
+second way	my fake 4, taught the last two signs	14627	0.004	0.007	0.006	0.006	0.002	0.009	-0.006	q then q	0.007	-0.005
+second way	my fake 5, taught the last two signs	14627	0.003	0.016	-0.001	0.004	0.002	0.020	-0.017	q then q	0.009	-0.006
+first way	Voynich	7203	0.031	0.032	0.030	0.010	0.023	0.004	0.019	sh then q	0.011	0.012
+first way	Voynich, second typed copy	7680	0.036	0.034	0.031	0.009	0.029	0.007	0.022	sh then q	0.012	0.018
+first way	quimqu's fake 1	7077	0.009	0.010	0.006	0.002	0.001	0.005	-0.004	q then q	0.004	-0.003
+first way	quimqu's fake 2	7077	0.004	0.005	0.006	-0.000	-0.001	0.000	-0.001	q then q	0.004	-0.005
+first way	quimqu's fake 3	7077	-0.007	0.001	0.001	-0.003	-0.005	-0.008	0.002	ch then o	0.004	-0.009
+first way	quimqu's fake 4	7077	0.002	0.006	-0.002	-0.003	-0.004	-0.007	0.003	d then o	0.003	-0.007
+first way	quimqu's fake 5	7077	-0.004	0.001	-0.005	-0.001	0.007	0.002	0.005	q then q	0.005	0.003
+first way	my fake 1	7077	0.010	0.007	0.006	0.005	0.008	-0.001	0.010	q then q	0.005	0.003
+first way	my fake 2	7077	0.002	-0.006	0.015	0.004	0.001	-0.001	0.002	o then o	0.003	-0.002
+first way	my fake 3	7077	0.018	0.015	0.008	0.004	0.006	-0.004	0.010	p then p	0.003	0.004
+first way	my fake 4	7077	0.025	0.022	0.012	0.003	0.018	0.010	0.008	q then q	0.004	0.014
+first way	my fake 5	7077	-0.002	-0.001	-0.007	-0.003	0.002	0.006	-0.004	q then q	0.004	-0.002
+first way	my fake 1, taught the last two signs	7077	0.017	0.016	0.015	0.010	0.003	-0.007	0.010	o then q	0.003	-0.000
+first way	my fake 2, taught the last two signs	7077	0.006	0.010	-0.001	0.002	0.010	-0.000	0.010	q then q	0.004	0.006
+first way	my fake 3, taught the last two signs	7077	0.002	0.003	0.002	0.003	0.005	-0.004	0.009	sh then ch	0.003	0.002
+first way	my fake 4, taught the last two signs	7077	0.013	0.015	0.007	0.005	0.017	0.006	0.011	q then q	0.004	0.012
+first way	my fake 5, taught the last two signs	7077	0.003	-0.001	0.007	0.003	-0.002	-0.003	0.001	q then ch	0.003	-0.005
+a hidden book copying the second way	German, 20 choices	7875	0.040	0.064	0.084	0.041	0.030	-0.004	0.034	o then sh	0.008	0.022
+a hidden book copying the second way	German, 20 choices, jumbled	7875	-0.007	-0.011	-0.003	0.002	-0.009	-0.004	-0.005	o then q	0.003	-0.012
+a hidden book copying the second way	German, 40 choices	7875	0.046	0.070	0.080	0.028	0.037	-0.001	0.038	d then q	0.007	0.030
+a hidden book copying the second way	German, 40 choices, jumbled	7875	-0.008	0.001	0.007	-0.006	-0.003	-0.008	0.005	ch then d	0.003	-0.006
+a hidden book copying the first way	German, 20 choices	7875	0.041	0.032	0.067	0.026	0.030	-0.007	0.037	y then d	0.004	0.026
+a hidden book copying the first way	German, 20 choices, jumbled	7875	-0.014	-0.014	-0.011	-0.016	-0.007	-0.007	-0.000	ch then o	0.002	-0.009
+a hidden book copying the first way	German, 40 choices	7875	0.042	0.052	0.069	0.023	0.033	-0.005	0.038	ch then q	0.004	0.029
+a hidden book copying the first way	German, 40 choices, jumbled	7875	-0.004	-0.003	-0.007	-0.011	-0.002	-0.007	0.005	ch then o	0.003	-0.004
+a hidden book copying the second way	Latin, 20 choices	7875	0.025	0.035	0.042	0.020	0.015	-0.001	0.016	ch then ch	0.005	0.009
+a hidden book copying the second way	Latin, 20 choices, jumbled	7875	-0.005	-0.004	0.001	0.005	-0.009	-0.004	-0.004	q then p	0.004	-0.012
+a hidden book copying the second way	Latin, 40 choices	7875	0.031	0.038	0.034	0.027	0.020	-0.007	0.028	o then q	0.004	0.017
+a hidden book copying the second way	Latin, 40 choices, jumbled	7875	0.000	0.000	-0.002	-0.002	-0.004	-0.015	0.012	q then a	0.004	-0.007
+a hidden book copying the first way	Latin, 20 choices	7875	0.034	0.023	0.052	0.022	0.018	-0.009	0.026	d then ch	0.005	0.013
+a hidden book copying the first way	Latin, 20 choices, jumbled	7875	-0.003	-0.011	0.001	0.001	-0.005	-0.015	0.010	sh then ch	0.003	-0.008
+a hidden book copying the first way	Latin, 40 choices	7875	0.022	0.029	0.041	0.017	0.014	-0.007	0.021	sh then ch	0.004	0.010
+a hidden book copying the first way	Latin, 40 choices, jumbled	7875	0.015	0.000	0.009	0.014	0.001	-0.013	0.014	o then t	0.003	-0.002
+a real language as written	German Bible	14007	0.144	0.203	0.154	0.047	0.117	-0.007	0.124	s then z	0.010	0.106
+a real language as written	Latin Bible	14007	0.081	0.151	0.092	0.022	0.053	-0.002	0.055	d then s	0.004	0.049
+a real language as written	Italian Bible	14007	0.109	0.148	0.114	0.032	0.087	-0.003	0.090	q then c	0.006	0.081
