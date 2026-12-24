@@ -28,6 +28,9 @@ N = 4
 def language(folder, lang):
     """Letters of the language and a table of how likely each is after the three before it."""
     T.cut.__defaults__ = (400000,)
+    if lang == "German verse":  # the 34 medieval German poems with real lines (texts_all.rem), for the owner's question of 24 December 2026
+        s = [c for k, P in T.rem(folder).items() if k[0] == "V" for page in P for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)]
+        return tables(s)
     s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][60000:]
     return tables(s)
 
