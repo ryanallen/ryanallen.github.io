@@ -543,6 +543,25 @@ PLAIN_KIND = {"c-curve": "like a c", "reversed curve": "like a backward c", "min
 ERBARIO_GROUP = "Erbario (1400s humanistic cursive)"
 
 
+
+def a_or_ee():
+    """Jacques Guy's claim of 2003, from meaning/a-or-ee.tsv (tools/a-or-ee.py): what follows a and what follows ee."""
+    q = [r for r in csv.DictReader((l for l in open(ROOT / "meaning/a-or-ee.tsv", encoding="utf-8") if l[0] != "#"), delimiter="\t") if r["typed copy"] == "first" and r["pages"] == "second way"]
+    s = {r["letter or stroke that comes next"]: r for r in q if r["what"] == "stroke"}
+    ta, te = sum(int(r["after a"]) for r in s.values()), sum(int(r["after ee"]) for r in s.values())
+    say = lambda n, of: "fewer than 1 in 100" if n / of < .005 else f"{100 * n / of:.0f} in 100"
+    pairs = next(r for r in q if r["what"].startswith("pairs"))["letter or stroke that comes next"]
+    n, w1, c1, w2, c2 = re.match(r"(\d+) pairs; the commonest: (\w+) (\d+) and (\w+) (\d+)", pairs).groups()
+    row = lambda name, k: f"<tr><td>{name}</td><td>{say(int(s[k]['after a']), ta)}</td><td>{say(int(s[k]['after ee']), te)}</td></tr>"
+    return f"""  <p id="a-or-ee">On the old mailing list in February 2003, Jacques Guy <a href="https://web.archive.org/web/20040319184648/http://www.voynich.net/Arch/2003/02/msg00278.html">stuck his neck out</a>: <i>a</i> and <i>ee</i> are one letter, written one way or the other to suit the stroke that comes next. I counted it, and the split is nearly perfect:</p>
+  <table>
+    <thead><tr><th>The next letter starts with</th><th>After <i>a</i></th><th>After <i>ee</i></th></tr></thead>
+    <tbody>{row("A short line like an i", "i-stroke")}{row("A curve like a c", "c-curve")}{row("A tall line", "tall")}</tbody>
+  </table>
+  <p>That’s on the pages written the second way, and the pages written the first way are about the same. Only {n} pairs of words differ in just that one spot, and almost all of them have one side written a single time, like <i>{w1}</i> {c1} times and <i>{w2}</i> {"once" if c2 == "1" else c2 + " times"}. So the two never do different jobs in the same place, which is what you’d expect of one letter with two shapes. It doesn’t prove they are one, because two letters that each like different neighbors would look the same. <a href="evidence.html#a-or-ee">See every count</a>.</p>
+"""
+
+
 def write_page():
     """web/site/strokes.html from strokes/letters.tsv, strokes/ink.tsv, strokes/gallows.tsv and sources/hands/hands.tsv;
     every number on the page is read from those tables here."""
@@ -662,9 +681,9 @@ def write_page():
   {nav}
 </header>
 <main id="ps">
-  <p class="lead"><b>Are Voynich letters just c’s and i’s with extra bits?</b> Mostly, yes. About {pct(vall['c-curve'])} of the letters start with a curve like a c, and {pct(vall['i-stroke'])} start with a short line like an i. In Latin and Italian, only {pct(lo_c)} to {pct(hi_c)} start with a c. But the pen itself moves the way other people’s did in the 1300s and 1400s. It’s the choice of letters that’s odd, not the handwriting.</p>
-  <p>Someone asked this on Reddit in November 2026. Prescott Currier noticed it in 1976, and Brian Cham built a whole system on it in 2014. I wanted to know how it compares with real handwriting from the time.</p>
-
+  <p class="lead"><b>How would you start a Voynich letter?</b> Draw a little curve like a c and you’ve got the first stroke of about {pct(vall['c-curve'])} of the letters. A short line like an i gets you another {pct(vall['i-stroke'])}. In the Latin and Italian I checked, only {pct(lo_c)} to {pct(hi_c)} start with that curve. The pen moves much the way other pens did in the 1300s and 1400s. What’s odd is how often the scribes picked the same few strokes.</p>
+  <p>Someone on Reddit asked in November 2026 if the letters were mostly c’s and i’s with extra bits. Prescott Currier noticed the pattern in 1976. Brian Cham built a whole system around it in 2014. I wanted to see how often other scribes did the same thing.</p>
+{a_or_ee()}
   <h2>How each letter starts</h2>
   <p>I sorted every letter by the first line the pen makes. It’s a curve like a c, a short line like an i, or a tall line like an l. Then I did the same with four Latin and Italian texts about plants and recipes.</p>
   <table>
@@ -685,11 +704,11 @@ def write_page():
     <tbody>{ink_rows}</tbody>
   </table>
   <p>The small numbers are the lowest and highest page. In the last two columns, 0 means the same mix of shapes, so lower is closer.</p>
-  <p>The Voynich lands in the middle of the other books. {nearest_line}</p>
+  <p>The Voynich lands in the middle of the other books. {nearest_line} <a href="evidence.html#ink-strokes">See every page I measured</a>.</p>
   <p>The two closest books come from around Lake Constance, where Switzerland, Germany and Austria meet. They’re about as old as the Voynich’s pages, which were made between 1404 and 1438. That doesn’t mean the Voynich is from there. I only measured two pages from each of those books.</p>
 
   <h2>The four tall letters</h2>
-  <p>The Voynich has four tall letters. People type them as k, t, p and f. The person on Reddit thought k goes with f, and t goes with p, because they look alike. So I checked which letters come after each one. A 1 means two letters are always followed by the same things.</p>
+  <p>The Voynich has four tall letters. People type them as k, t, p and f. The person on Reddit thought k goes with f, and t goes with p, because they look alike. So I checked which letters come after each one. A 1 means two letters are always followed by the same things. <a href="evidence.html#tall-letters">See every pair</a>.</p>
   <table>
     <thead><tr><th>Pair</th><th>Half the pages</th><th>The other half</th><th>A pages</th><th>B pages</th></tr></thead>
     <tbody>{gal_rows}</tbody>
@@ -703,6 +722,7 @@ def write_page():
     <li>It doesn’t tell you what the Voynich says.</li>
   </ul>
   <p class="r">I measured this on November 23, 2026, and left out the pages I’m saving for one last check. The numbers are in <code>strokes/letters.tsv</code>, <code>strokes/ink.tsv</code> and <code>strokes/gallows.tsv</code>, and the program is <code>tools/strokes.py</code>.</p>
+<p class="all-data">Download everything behind this page: <a href="data/tests/strokes.tsv" download>strokes.tsv</a>, <a href="data/tests/ink-strokes.tsv" download>ink-strokes.tsv</a>, <a href="data/tests/tall-letters.tsv" download>tall-letters.tsv</a>. Or <a href="evidence.html">see every test</a>.</p>
 </main>
 </body>
 </html>
