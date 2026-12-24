@@ -26,6 +26,11 @@ second way, scribe 3	my fake 2, q picked again from the last two letters	6852	0.
 second way, scribe 3	my fake 3, q picked again from the last two letters	6852	0.003	0.001	0.013	0.005	0.003	0.003	0.016	0.002	-0.015	725
 second way, scribe 3	my fake 4, q picked again from the last two letters	6852	-0.001	-0.009	-0.004	-0.010	0.001	-0.002	0.005	-0.009	0.012	725
 second way, scribe 3	my fake 5, q picked again from the last two letters	6852	0.003	-0.006	-0.006	0.004	0.002	-0.000	0.005	0.006	-0.010	725
+second way, scribe 3	full 1, the habit at the real book's strength	6852	0.017	0.027	0.018	0.004	0.003	0.005	0.012	0.006	0.006	725
+second way, scribe 3	full 2, the habit at the real book's strength	6852	0.018	0.035	0.036	0.034	0.006	-0.001	0.007	0.011	-0.005	725
+second way, scribe 3	full 3, the habit at the real book's strength	6852	0.011	0.023	0.025	0.026	0.004	0.003	0.012	0.019	-0.011	725
+second way, scribe 3	full 4, the habit at the real book's strength	6852	0.011	0.025	0.021	0.017	0.005	0.004	0.011	0.014	-0.002	725
+second way, scribe 3	full 5, the habit at the real book's strength	6852	0.016	0.027	0.033	0.032	0.004	0.006	0.018	0.018	-0.001	725
 second way, scribe 2	Voynich	8950	0.017	0.022	0.035	0.047	0.005	0.004	0.016	0.040	0.015	1043
 second way, scribe 2	Voynich, second typed copy	9505	0.020	0.030	0.041	0.051	0.007	0.005	0.016	0.045	0.008	1043
 second way, scribe 2	quimqu's fake 1	8879	0.003	0.002	-0.002	-0.001	0.003	0.001	-0.004	-0.004	0.016	1042
@@ -53,6 +58,11 @@ second way, scribe 2	my fake 2, q picked again from the last two letters	8879	0.
 second way, scribe 2	my fake 3, q picked again from the last two letters	8879	-0.001	-0.004	0.004	0.007	0.003	0.001	0.002	0.015	-0.009	1042
 second way, scribe 2	my fake 4, q picked again from the last two letters	8879	0.002	-0.001	0.003	0.015	0.004	0.002	0.013	0.020	0.018	1042
 second way, scribe 2	my fake 5, q picked again from the last two letters	8879	0.003	-0.011	-0.004	0.007	0.003	0.004	0.010	0.024	0.006	1042
+second way, scribe 2	full 1, the habit at the real book's strength	8879	0.015	0.029	0.029	0.028	0.004	0.007	0.007	0.021	0.004	1042
+second way, scribe 2	full 2, the habit at the real book's strength	8879	0.011	0.020	0.021	0.017	0.004	0.004	0.002	0.015	-0.000	1042
+second way, scribe 2	full 3, the habit at the real book's strength	8879	0.011	0.027	0.025	0.029	0.003	0.001	0.009	0.029	0.004	1042
+second way, scribe 2	full 4, the habit at the real book's strength	8879	0.019	0.022	0.017	0.023	0.004	0.002	0.009	0.018	-0.004	1042
+second way, scribe 2	full 5, the habit at the real book's strength	8879	0.017	0.031	0.033	0.028	0.009	0.001	0.017	0.021	-0.001	1042
 second way, all	Voynich	16686	0.020	0.030	0.041	0.050	0.008	0.005	0.016	0.045	0.012	1856
 second way, all	Voynich, second typed copy	17674	0.021	0.033	0.043	0.052	0.008	0.006	0.020	0.050	0.009	1846
 second way, all	quimqu's fake 1	16550	0.001	-0.002	-0.005	-0.005	0.004	0.000	0.003	-0.008	0.006	1855
@@ -80,6 +90,11 @@ second way, all	my fake 2, q picked again from the last two letters	16550	0.006	
 second way, all	my fake 3, q picked again from the last two letters	16550	0.001	0.002	0.008	0.005	0.003	0.003	0.007	0.008	-0.014	1855
 second way, all	my fake 4, q picked again from the last two letters	16550	0.000	-0.001	0.002	0.006	0.003	0.001	0.008	0.007	0.007	1855
 second way, all	my fake 5, q picked again from the last two letters	16550	0.002	-0.004	-0.003	0.001	0.001	0.002	0.006	0.013	-0.001	1855
+second way, all	full 1, the habit at the real book's strength	16550	0.016	0.037	0.032	0.029	0.003	0.007	0.010	0.023	0.006	1855
+second way, all	full 2, the habit at the real book's strength	16550	0.017	0.033	0.030	0.022	0.003	0.003	0.006	0.013	-0.001	1855
+second way, all	full 3, the habit at the real book's strength	16550	0.010	0.026	0.027	0.028	0.003	0.002	0.010	0.025	-0.008	1855
+second way, all	full 4, the habit at the real book's strength	16550	0.015	0.031	0.025	0.026	0.003	0.004	0.009	0.022	0.005	1855
+second way, all	full 5, the habit at the real book's strength	16550	0.016	0.035	0.038	0.035	0.005	0.003	0.015	0.027	-0.007	1855
 first way	Voynich	8446	0.014	0.019	0.007	0.013	0.007	0.011	0.013	0.011	0.008	1151
 first way	Voynich, second typed copy	8923	0.014	0.015	0.006	0.008	0.011	0.007	0.004	0.007	-0.000	1151
 first way	quimqu's fake 1	8320	0.006	-0.000	-0.004	-0.010	-0.000	0.001	0.006	-0.008	-0.007	1151
@@ -107,6 +122,11 @@ first way	my fake 2, q picked again from the last two letters	8320	0.005	0.001	0
 first way	my fake 3, q picked again from the last two letters	8320	0.005	-0.002	0.006	0.014	0.003	0.002	-0.003	0.001	0.003	1151
 first way	my fake 4, q picked again from the last two letters	8320	0.004	0.006	0.004	0.003	0.003	0.002	0.002	0.002	-0.001	1151
 first way	my fake 5, q picked again from the last two letters	8320	0.006	-0.003	0.001	0.003	0.004	0.002	-0.006	-0.001	-0.012	1151
+first way	full 1, the habit at the real book's strength	8320	0.014	0.047	0.024	0.022	0.007	0.007	0.007	0.021	-0.002	1151
+first way	full 2, the habit at the real book's strength	8320	0.016	0.047	0.034	0.023	0.008	0.009	0.004	0.016	0.005	1151
+first way	full 3, the habit at the real book's strength	8320	0.014	0.043	0.019	0.010	0.003	0.003	0.007	0.002	0.005	1151
+first way	full 4, the habit at the real book's strength	8320	0.015	0.048	0.031	0.024	0.010	0.013	0.019	0.016	-0.002	1151
+first way	full 5, the habit at the real book's strength	8320	0.021	0.050	0.038	0.025	0.007	0.012	0.013	0.037	0.002	1151
 a hidden book copying the second way	German, 20 choices	9000	0.018	0.043	0.052	0.045	0.003	0.007	0.009	0.044	0.007	1076
 a hidden book copying the second way	German, 20 choices, jumbled	9000	-0.002	-0.004	-0.013	-0.014	-0.001	-0.003	0.003	-0.007	0.005	1076
 a hidden book copying the second way	German, 40 choices	9000	0.017	0.038	0.060	0.051	0.007	0.001	0.030	0.046	0.014	1076
