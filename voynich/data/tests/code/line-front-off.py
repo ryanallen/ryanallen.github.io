@@ -32,6 +32,15 @@ def measure(paras, r):
     return len(within), t(within), len(raw), t(raw), marked, t(off), len(plain), t(plain)
 
 
+def fewer(lines):
+    """Different words and words written once, as written and with the front letter off every opener that is a word plus a letter."""
+    inside = collections.Counter(w for l in lines for w in l[1:])
+    off = [([l[0][1:]] if inside[l[0]] == 0 and len(l[0]) > 1 and inside[l[0][1:]] > 0 else [l[0]]) + list(l[1:]) for l in lines]
+    a, b = collections.Counter(w for l in lines for w in l), collections.Counter(w for l in off for w in l)
+    once = lambda c: sum(v == 1 for v in c.values())
+    return sum(x[0] != y[0] for x, y in zip(lines, off)), len(a), len(b), once(a), once(b)
+
+
 def self_test():
     r = random.Random(2)
     pool = ["ab", "ba", "aa", "bb"]
@@ -54,7 +63,7 @@ def self_test():
             last = l[-1][-1]
         paras.append(p)
     m = measure(paras, r)
-    ok = m[3] < 0.02 and m[5] > 0.5
+    ok = m[3] < 0.02 and m[5] > 0.5 and fewer([["xab", "ab", "ba"], ["ba", "ab", "ab"]]) == (1, 3, 2, 1, 0)
     print("self-test", "pass" if ok else "FAIL", round(m[3], 3), round(m[5], 3))
     return ok
 
@@ -75,13 +84,14 @@ def main():
                     cur, page = [], l["page"]
                     paras.append(cur)
                 cur.append(l["w"])
-            m = measure([p for p in paras if len(p) >= 2], r)
+            m = measure([p for p in paras if len(p) >= 2], r) + fewer([l for p in paras for l in p])
             rows.append([cname, wname] + [f"{x:.3f}" if isinstance(x, float) else str(x) for x in m])
             print(cname, wname, rows[-1][2:])
     with open(ROOT / "meaning/line-front-off.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("# written by tools/line-front-off.py\nbook\tpart\tpairs of words inside a line\tlink inside a line (bits)\tline breaks\tlink across the break (bits)"
                 "\topeners that are a word with a letter on the front\tlink across the break with that letter off (bits)"
-                "\tbreaks where the opener is a word seen inside lines\tlink across those breaks (bits)\n")
+                "\tbreaks where the opener is a word seen inside lines\tlink across those breaks (bits)"
+                "\tline openers changed, first lines of paragraphs too\tdifferent words as written\tdifferent words with the letter off\twords written once as written\twords written once with the letter off\n")
         for x in rows:
             f.write("\t".join(x) + "\n")
 
