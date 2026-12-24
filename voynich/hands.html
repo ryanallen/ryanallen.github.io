@@ -37,15 +37,16 @@
   <p>A score of 1 means we sorted the pages exactly the same way. A score of 0 means we agree no more than if I’d sorted them by flipping a coin.</p>
   <div class="wrap" id="hd-prop"></div>
   <h2 id="joins">Did they all follow the same rules?</h2>
-  <p>It looks like they did. In the Voynich, some letters hardly ever end up side by side when one word ends and the next one starts. On Reddit, Visible_Judge1104 said all five writers avoid the same ones. So I checked, using the five writers Lisa Fagin Davis found. Here’s how often a word ending in <i>n</i> comes right before one starting with <i>k</i>:</p>
-  <div class="wrap"><table><thead><tr><th>Writer</th><th>How often I’d expect it with the words in random order</th><th>How often they wrote it</th></tr></thead><tbody><tr><td>1</td><td>42</td><td>9</td></tr><tr><td>2</td><td>29</td><td>4</td></tr><tr><td>3</td><td>28</td><td>2</td></tr></tbody></table></div>
+  <p>It looks like they did. In the Voynich, some letters hardly ever end up side by side when one word ends and the next one starts. On Reddit, Visible_Judge1104 said all five scribes avoid the same ones. So I checked, using the five scribes Lisa Fagin Davis found. Here’s how often a word ending in <i>n</i> comes right before one starting with <i>k</i>:</p>
+  <div class="wrap"><table><thead><tr><th>Scribe</th><th>How often I’d expect it with the words in random order</th><th>How often they wrote it</th></tr></thead><tbody><tr><td>1</td><td>42</td><td>9</td></tr><tr><td>2</td><td>29</td><td>4</td></tr><tr><td>3</td><td>28</td><td>2</td></tr></tbody></table></div>
   <p>The first scribe avoids 18 pairs like this one. I checked all 18 against the second and third scribes. For both of them, every pair turned up less often than it would with the words in random order. The other two scribes wrote too little to be sure, but what they wrote fits.</p>
-  <p>So this isn’t one person’s habit. Maybe it’s a rule of a language or a code they all knew, or maybe they were taught to make it look this way. Or some of these writers are really the same person. <a href="evidence.html#joins-avoid">See every pair of letters</a>.</p>
-  <h2>Pages people disagree about</h2>
+  <p>So this isn’t one person’s habit. Maybe it’s a rule of a language or a code they all knew, or maybe they were taught to make it look this way. Or some of these scribes are really the same person. <a href="evidence.html#joins-avoid">See every pair of letters</a>.</p>
+  <h2>Pages where Currier and Davis differ, or Currier didn’t say</h2>
   <div class="wrap" id="hd-cont"></div>
   <h2>Notes someone may have added later</h2>
-  <p>The page numbers, the month names, the lines in German and a few other notes may not be by the people who wrote the main text. I measured their ink to compare it. A lower number means darker ink, and the main text is about 0.70.</p>
+  <p>The page numbers, the month names, the lines in German and a few other notes may not be by the people who wrote the main text. I measured how dark their ink is in the photos. A lower number means darker ink, and the main text is about 0.70.</p>
   <div class="wrap" id="hd-marks"></div>
+  <p>On average, every kind of note came out darker than the main text, and the numbers on the bundles are darkest. That fits someone adding them later with other ink. It doesn’t prove it. I only measured a few of each, and paint, wear and the photo all change how dark ink looks.</p>
   <img src="data/hands-marks.png" alt="Each note and the ink I measured in it" loading="lazy" style="width:100%;max-width:420px">
 <p class="all-data">Download everything behind this page: <a href="data/hands.json" download>hands.json</a>. Or <a href="evidence.html">see every test</a>.</p>
 </main>
@@ -64,7 +65,10 @@
   const rows = d.proposals.filter(r => String(r.cut) === '2').map(r => `<tr><td>${esc(names[r.proposal] || r.proposal)}</td><td>${esc(r.ari_page)}</td><td>${esc(r.ari_bifolio)}</td><td>${esc(r.pages)}</td></tr>`).join('');
   $('hd-prop').innerHTML = `<table><thead><tr><th>Who sorted them</th><th>Score, page by page</th><th>Score, sheet by sheet</th><th>Pages compared</th></tr></thead><tbody>${rows}</tbody></table>`;
   $('hd-cont').innerHTML = `<table><thead><tr><th>Page</th><th>Currier says</th><th>Davis says</th><th>What my measuring says</th></tr></thead><tbody>${d.contested.map(r => `<tr><td>${esc(r.page)}</td><td>${esc(r.currier === 'none' || !r.currier ? 'didn’t say' : 'scribe ' + r.currier)}</td><td>${esc(r.davis ? 'scribe ' + r.davis : '')}</td><td>${r.cluster ? 'closest to scribe ' + esc(r.cluster_mostly_davis) + '’s pages' : esc(({neither: 'fits neither answer', Davis: 'agrees with Davis', 'not keyed': 'I couldn’t measure this page'})[r.agrees_with] || (/letters$/.test(r.agrees_with) ? 'only ' + r.agrees_with + ' to go on' : r.agrees_with))}</td></tr>`).join('')}</tbody></table>`;
-  $('hd-marks').innerHTML = `<table><thead><tr><th>Note</th><th>Kind</th><th>Page</th><th>How dark (lower is darker)</th><th>How red the ink is</th><th>Pen width in pixels</th></tr></thead><tbody>${d.marks.filter(m => m.set !== 'text').map(m => `<tr><td>${esc(m.mark)}</td><td>${esc(m.set)}</td><td>${esc(m.page)}</td><td>${esc(m.darkness)}</td><td>${esc(m.red_green)}</td><td>${esc(m.stroke_px)}</td></tr>`).join('')}</tbody></table>`;
+  const KIND = {foliation: 'Page numbers', quire: 'Numbers on the bundles of sheets', month: 'Month names', f116v: 'Lines on the last page', f49v: 'The numbers 1 to 5 on page 49v', color: 'The color note on page 4r'};
+  const byKind = {};
+  for (const m of d.marks) if (m.set !== 'text' && m.darkness !== '') (byKind[m.set] ??= []).push(Number(m.darkness));
+  $('hd-marks').innerHTML = `<table><thead><tr><th>Note</th><th>How many I measured</th><th>How dark on average</th><th>Darkest and lightest</th></tr></thead><tbody>${Object.entries(byKind).map(([k, v]) => `<tr><td>${esc(KIND[k] || k)}</td><td>${v.length}</td><td>${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(2)}</td><td>${Math.min(...v).toFixed(2)} to ${Math.max(...v).toFixed(2)}</td></tr>`).join('')}</tbody></table>`;
 })();
 </script>
 </body>
