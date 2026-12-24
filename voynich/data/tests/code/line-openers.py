@@ -14,6 +14,8 @@ Voynich's lines are known to open with their own letters (Currier, 1976). Counte
                 A poem opens lines with common words ("und", "der"). René Zandbergen wrote in 1998 that the Voynich's first word of a line
                 is often a normal word with a letter added, so: of the openers never seen inside a line, how many are a word seen inside a
                 line once their first letter is taken off, beside the same for middle words written only once.
+Also counted: the cookbooks of the 1300s to 1500s typed out with their own lines by the University of Graz (sources/corpora/corema, CC BY 4.0),
+because a book of recipes is the nearest thing to what the Voynich looks like.
 Writes meaning/line-openers.tsv.
 """
 import collections, importlib, pathlib, random, statistics, sys
@@ -95,7 +97,9 @@ def main():
         sys.exit(0 if self_test() else 1)
     r = random.Random(7)
     rows = []
-    for name, part, pages in LR.books(sys.argv[1]):
+    M = importlib.import_module("middles")
+    cook = [("German cookbook: " + k, "", [[ws for ws, _, _ in pg] for pg in v]) for k, v in M.cookbooks().items()]
+    for name, part, pages in LR.books(sys.argv[1]) + cook:
         if sum(len(p) for p in pages) < 150:
             continue
         m = measure(pages, r)
@@ -110,7 +114,7 @@ def main():
     def med(sel, key):
         v = [m[key] for n, p, m in rows if sel(n)]
         return (statistics.median(v), min(v), max(v), len(v)) if v else None
-    for label, sel in (("Voynich (ZL)", lambda n: n == "Voynich"), ("German verse", lambda n: n.startswith("German, verse")), ("German not verse", lambda n: n.startswith("German, not verse")), ("fakes", lambda n: "fake" in n)):
+    for label, sel in (("Voynich (ZL)", lambda n: n == "Voynich"), ("German verse", lambda n: n.startswith("German, verse")), ("German not verse", lambda n: n.startswith("German, not verse")), ("German cookbooks", lambda n: n.startswith("German cookbook")), ("fakes", lambda n: "fake" in n)):
         print(label, {k: tuple(round(x, 3) for x in med(sel, k)) for k in ("opening", "closing", "openers once", "middles once", "openers never inside", "opener minus a letter", "middle minus a letter")})
 
 
