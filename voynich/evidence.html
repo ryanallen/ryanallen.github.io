@@ -136,6 +136,11 @@
   <p>The same sorter for a code with a letter in the beginning, the middle and the end of each word. Each hidden book comes twice, once with a real Bible in it and once with the letters jumbled. One real book, Italian with 20 choices copying the first way of writing, scores no higher than the texts that say nothing, so the program misses that one.</p>
   <div class="data" data-src="data/tests/parts-sort3.tsv">Loading…</div>
   <p class="get"><a href="data/tests/parts-sort3.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort3.py" download>The program that made it (parts-sort3.py)</a></p>
+  <h4 id="read-hidden">A solver that reads the letters out</h4>
+  <p>The rule tried: every word stands for one letter. The solver knows how the letters of one language follow each other, four at a time. It gives each word a letter so the learning pages read as much like that language as they can, then reads the last fifth of the pages with those letters. A word it never met is a blank.</p>
+  <p>“How well it reads” is how much the three letters before help to guess each letter, in bits. The German I hid gives about 0.6 on the pages kept back, and nonsense gives zero or less. The books with a message are Bibles I hid in fake Voynich, so the last two columns show what the solver read beside what the pages really say.</p>
+  <div class="data" data-src="data/tests/read-hidden.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/read-hidden.tsv" download>Download this table</a> <a href="data/tests/code/read-hidden.py" download>The program that made it (read-hidden.py)</a></p>
   <h4 id="hidden-parts">Two earlier tries that didn’t work</h4>
   <p>Before that I tried two programs that search for the letters. The first cuts each word once. It found the letters in 2 of 12 hidden Bibles, and it scored the Voynich the same as the fakes.</p>
   <div class="data" data-src="data/tests/hidden-parts.tsv">Loading…</div>
