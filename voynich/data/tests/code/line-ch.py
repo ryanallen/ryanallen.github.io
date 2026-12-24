@@ -50,7 +50,7 @@ def main():
             rows.append([cname, wname, n, a, round(ea), round(ea) - a, b, round(eb), b - round(eb), f"{100 * (b - eb) / (ea - a):.0f}", " ".join(f"{k} {v}" for k, v in f.most_common(6))])
             print(rows[-1])
     with open(ROOT / "meaning/line-ch.tsv", "w", encoding="utf-8", newline="\n") as f:
-        f.write("# written by tools/line-ch.py\nbook\tpart\tlines\topen with ch or sh\tas many as inside words would give\tmissing\topen with a letter and then ch or sh\tas many as inside words would give\textra\textra as a share of the missing (%)\tthe letter in front\n")
+        f.write("# written by tools/line-ch.py\nbook\tpart\tlines\topen with ch or sh\tas many as inside words would give\tmissing\topen with a letter and then ch or sh\tas many of those as inside words would give\textra\textra as a share of the missing (%)\tthe letter in front\n")
         for x in rows:
             f.write("\t".join(map(str, x)) + "\n")
 
