@@ -1,89 +1,89 @@
-Text	Which pages	Pairs of lines	Two lines in a row open with the same word	The same with the lines mixed	Opening gap	Opening gap for a word picked at random	Closing gap	Closing gap for a word picked at random
-Voynich	first way	1108	0.000	0.004	0.317	0.051	0.232	0.037
-Voynich	second way	1828	0.007	0.008	0.528	0.032	0.216	0.026
-Voynich, second typed copy	first way	1119	0.000	0.005	0.315	0.046	0.251	0.034
-Voynich, second typed copy	second way	1821	0.007	0.008	0.523	0.032	0.217	0.026
-quimqu's fake 1	first way	1106	0.004	0.006	0.332	0.046	0.230	0.036
-quimqu's fake 1	second way	1828	0.001	0.006	0.522	0.033	0.228	0.029
-quimqu's fake 2	first way	1106	0.001	0.004	0.325	0.044	0.223	0.040
-quimqu's fake 2	second way	1828	0.001	0.006	0.535	0.032	0.225	0.026
-quimqu's fake 3	first way	1106	0.004	0.005	0.331	0.046	0.214	0.036
-quimqu's fake 3	second way	1828	0.003	0.005	0.537	0.033	0.245	0.026
-quimqu's fake 4	first way	1106	0.001	0.004	0.306	0.046	0.200	0.038
-quimqu's fake 4	second way	1828	0.002	0.006	0.516	0.033	0.237	0.023
-quimqu's fake 5	first way	1106	0.001	0.004	0.310	0.049	0.212	0.040
-quimqu's fake 5	second way	1828	0.003	0.005	0.505	0.031	0.224	0.027
-my fake 1	first way	1106	0.002	0.002	0.335	0.045	0.256	0.034
-my fake 1	second way	1828	0.005	0.006	0.535	0.036	0.257	0.026
-my fake 2	first way	1106	0.004	0.006	0.318	0.046	0.232	0.043
-my fake 2	second way	1828	0.003	0.005	0.511	0.031	0.226	0.026
-my fake 3	first way	1106	0.002	0.005	0.299	0.049	0.225	0.043
-my fake 3	second way	1828	0.005	0.006	0.493	0.031	0.244	0.025
-my fake 4	first way	1106	0.007	0.004	0.320	0.044	0.215	0.035
-my fake 4	second way	1828	0.004	0.004	0.533	0.034	0.261	0.026
-my fake 5	first way	1106	0.002	0.004	0.312	0.048	0.247	0.037
-my fake 5	second way	1828	0.005	0.007	0.522	0.032	0.256	0.026
-German, verse: Straßburger Alexander (M008-G1)		6460	0.050	0.038	0.332	0.032	0.305	0.027
-German, verse: Balaam, Vorauer (Bücher Mosis 5) (M028-N1)		407	0.049	0.040	0.318	0.093	0.328	0.080
-German, verse: Linzer Entechrist (M065-G1)		1115	0.037	0.029	0.207	0.056	0.299	0.046
-German, not verse: Wien-Münchner Evangelienübersetzung (M067-G1)		1333	0.036	0.021	0.092	0.047	0.107	0.046
-German, not verse: Gebete u. Benediktionen von Muri (M077-G1)		1143	0.021	0.013	0.067	0.061	0.099	0.050
-German, not verse: Gebetsanweisungen zum Psalter Augsburg (M084A-N1)		319	0.053	0.071	0.287	0.100	0.207	0.087
-German, verse: Wiener Genesis (M088-N1)		5650	0.055	0.038	0.307	0.027	0.356	0.023
-German, verse: Graf Rudolf (M100-G1)		1312	0.034	0.032	0.323	0.051	0.293	0.043
-German, verse: Der arme Hartmann: Rede vom Glauben (M103-G1)		3100	0.075	0.049	0.346	0.037	0.359	0.032
-German, verse: Heinrich: 'Litanei' (G) (M107G-G1)		887	0.088	0.051	0.280	0.067	0.397	0.049
-German, verse: Die Hochzeit (M112-G1)		1018	0.104	0.066	0.408	0.055	0.429	0.049
-German, verse: Vorauer Joseph (Bücher Mosis 2) (M116-N1)		2400	0.060	0.038	0.320	0.039	0.386	0.034
-German, verse: Die Jüngere Judith (M119-N1)		1687	0.087	0.057	0.324	0.042	0.314	0.041
-German, verse: Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)		730	0.044	0.037	0.290	0.071	0.310	0.056
-German, verse: Kaiserchronik A (V) [Ausschnitt] (M121V-G1)		2444	0.057	0.037	0.310	0.041	0.355	0.035
-German, verse: Kaiserchronik A (V) (M121y2-N)		8822	0.053	0.038	0.296	0.024	0.373	0.024
-German, verse: Vorauer Moses  (Bücher Mosis 3) (M149-N1)		1263	0.078	0.052	0.323	0.052	0.424	0.046
-German, not verse: Wiener Physiologus (Jüngerer Physiologus) (M157-G1)		917	0.011	0.009	0.081	0.061	0.086	0.051
-German, not verse: Hoffmannsche Predigtsammlung (M165-G1)		1086	0.011	0.008	0.070	0.053	0.047	0.044
-German, not verse: Leysersche Predigten (M/G T 15) (M168-N1)		1507	0.020	0.014	0.060	0.049	0.106	0.043
-German, not verse: Wessobrunner (Ahd.) Predigtsammlung B (M182B-N1)		381	0.026	0.011	0.108	0.095	0.130	0.081
-German, not verse: Trierer Interlinearversion zum Psalter (M188-G1)		1610	0.019	0.012	0.074	0.042	0.130	0.039
-German, not verse: Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)		1211	0.010	0.014	0.065	0.048	0.098	0.038
-German, not verse: Windberger Psalter (M195-G1)		660	0.055	0.032	0.298	0.067	0.117	0.047
-German, verse: Mittelfränkische Reimbibel (A) (M199A-G1)		632	0.073	0.049	0.401	0.072	0.301	0.062
-German, verse: Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)		4264	0.059	0.040	0.352	0.035	0.268	0.024
-German, verse: König Rother (H) (M206-N1)		4826	0.023	0.027	0.377	0.033	0.318	0.025
-German, verse: Vorauer Sündenklage (M223-N1)		769	0.040	0.033	0.335	0.065	0.356	0.057
-German, not verse: Wiener Notker (M242-G1)		3491	0.013	0.008	0.032	0.036	0.072	0.028
-German, verse: Der Wilde Mann: Dichtungen (M243-N1)		1511	0.039	0.030	0.389	0.051	0.365	0.042
-German, not verse: Bartholomäus (M1) (M302-G1)		1795	0.023	0.019	0.082	0.044	0.143	0.041
-German, verse: Leben der heiligen Elisabeth (A) (M305-G1)		5044	0.032	0.032	0.344	0.030	0.322	0.033
-German, verse: Frauenfelder Flore (Bruchstücke) (M307-G1)		648	0.014	0.020	0.342	0.072	0.317	0.062
-German, verse: Marien Himmelfahrt (M310-G1)		1726	0.032	0.036	0.376	0.046	0.229	0.041
-German, verse: Hartmann von Aue: Iwein (B) (M312-G1)		2361	0.033	0.034	0.453	0.040	0.328	0.036
-German, verse: Landgraf Ludwigs Kreuzfahrt (M315-G1)		2513	0.018	0.024	0.288	0.040	0.210	0.034
-German, verse: Hugo von Langenstein: Martina (M317-G1)		2870	0.036	0.036	0.461	0.035	0.282	0.035
-German, not verse: Mühlhäuser Rechtsbuch (N) (M320-G1)		1265	0.017	0.010	0.045	0.051	0.086	0.042
-German, not verse: Nikolaus von Straßburg: Predigten (C) (M322-G1)		4132	0.018	0.012	0.037	0.033	0.098	0.031
-German, verse: Wolfram von Eschenbach: Parzival (D) (M325-G1)		2279	0.018	0.021	0.259	0.044	0.287	0.036
-German, not verse: Mitteldeutsche Predigten (K) (M330-G1)		669	0.016	0.013	0.085	0.070	0.100	0.062
-German, not verse: Schwarzwälder Predigten (Gr) (M332-G1)		1275	0.020	0.013	0.053	0.053	0.086	0.042
-German, verse: Rheinisches Marienlob (M335-G1)		4903	0.067	0.044	0.307	0.025	0.225	0.024
-German, not verse: Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)		2597	0.018	0.014	0.060	0.040	0.051	0.032
-German, not verse: Johannes Tauler: Predigten (W2) (M340-G1)		2988	0.018	0.013	0.042	0.037	0.105	0.030
-German, verse: Gottfried von Straßburg: Tristan (M342-G1)		2391	0.050	0.033	0.271	0.040	0.273	0.039
-German, verse: Winsbeke und Winsbekin (I[J]) (M355-G1)		1226	0.026	0.027	0.353	0.055	0.291	0.047
-German, verse: Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)		2147	0.041	0.043	0.391	0.042	0.290	0.041
-German, not verse: Baumgarten geistlicher Herzen (L) (M401-G1)		1270	0.028	0.014	0.073	0.044	0.101	0.044
-German, not verse: Berliner Evangelistar (M402y-N1)		833	0.024	0.021	0.078	0.062	0.072	0.053
-German, not verse: Rede von den 15 Graden (P) (M404-G1)		1553	0.014	0.009	0.061	0.044	0.095	0.037
-German, not verse: David von Augsburg: Traktate (M405y-N1)		866	0.016	0.014	0.063	0.064	0.100	0.058
-German, not verse: Hermann von Fritzlar: Heiligenleben (M407-G1)		2342	0.018	0.016	0.058	0.037	0.165	0.032
-German, not verse: Jenaer Martyrologium (M408-G1)		1221	0.019	0.019	0.110	0.050	0.079	0.048
-German, not verse: Augsburger Stadtbuch (M411-G1)		3316	0.018	0.015	0.068	0.038	0.105	0.035
-German, verse: Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)		1533	0.025	0.027	0.354	0.047	0.305	0.040
-German, not verse: Admonter Benediktinerregel (M508-N0)		1832	0.015	0.013	0.074	0.040	0.105	0.040
-German, verse: Vorauer Novelle (M512-N0)		444	0.032	0.028	0.434	0.093	0.393	0.077
-German, not verse: Franziskanerregel (Augsburger Drittordensregel) (M521-N1)		630	0.021	0.014	0.094	0.073	0.128	0.071
-German, not verse: Deutschordensregeln und -statuten (M527-N0)		1156	0.021	0.015	0.062	0.056	0.083	0.038
-German, verse: St. Galler (mittelrheinisches) Passionsspiel (M532-N0)		1761	0.023	0.017	0.295	0.049	0.265	0.046
-German, not verse:  Das Buch von guter Speise (A) (M539-N0)		1200	0.046	0.031	0.099	0.054	0.116	0.043
-German, verse: Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)		656	0.049	0.039	0.321	0.077	0.229	0.057
-German, not verse: Kölner Klosterpredigten (M547-N)		951	0.013	0.012	0.064	0.059	0.086	0.042
+Text	Which pages	Pairs of lines	Two lines in a row open with the same word	The same with the lines mixed	Opening gap	Opening gap for a word picked at random	Closing gap	Closing gap for a word picked at random	Openers written only once	Middle words written only once	Openers never seen inside a line	Of those, a word once the first letter is taken off	The same for middle words written once
+Voynich	first way	1108	0.000	0.004	0.317	0.051	0.232	0.037	0.364	0.231	0.435	0.477	0.296
+Voynich	second way	1828	0.007	0.008	0.528	0.032	0.216	0.026	0.308	0.155	0.390	0.548	0.365
+Voynich, second typed copy	first way	1119	0.000	0.005	0.315	0.046	0.251	0.034	0.322	0.189	0.383	0.530	0.314
+Voynich, second typed copy	second way	1821	0.007	0.008	0.523	0.032	0.217	0.026	0.248	0.122	0.342	0.620	0.426
+quimqu's fake 1	first way	1106	0.004	0.006	0.332	0.046	0.230	0.036	0.316	0.175	0.363	0.494	0.352
+quimqu's fake 1	second way	1828	0.001	0.006	0.522	0.033	0.228	0.029	0.243	0.132	0.328	0.650	0.271
+quimqu's fake 2	first way	1106	0.001	0.004	0.325	0.044	0.223	0.040	0.316	0.203	0.362	0.493	0.305
+quimqu's fake 2	second way	1828	0.001	0.006	0.535	0.032	0.225	0.026	0.265	0.129	0.373	0.679	0.290
+quimqu's fake 3	first way	1106	0.004	0.005	0.331	0.046	0.214	0.036	0.322	0.194	0.396	0.521	0.323
+quimqu's fake 3	second way	1828	0.003	0.005	0.537	0.033	0.245	0.026	0.249	0.145	0.354	0.638	0.318
+quimqu's fake 4	first way	1106	0.001	0.004	0.306	0.046	0.200	0.038	0.324	0.165	0.394	0.551	0.323
+quimqu's fake 4	second way	1828	0.002	0.006	0.516	0.033	0.237	0.023	0.246	0.130	0.337	0.649	0.328
+quimqu's fake 5	first way	1106	0.001	0.004	0.310	0.049	0.212	0.040	0.314	0.197	0.389	0.543	0.356
+quimqu's fake 5	second way	1828	0.003	0.005	0.505	0.031	0.224	0.027	0.237	0.140	0.334	0.654	0.355
+my fake 1	first way	1106	0.002	0.002	0.335	0.045	0.256	0.034	0.351	0.197	0.426	0.512	0.275
+my fake 1	second way	1828	0.005	0.006	0.535	0.036	0.257	0.026	0.292	0.140	0.372	0.611	0.396
+my fake 2	first way	1106	0.004	0.006	0.318	0.046	0.232	0.043	0.334	0.169	0.391	0.539	0.396
+my fake 2	second way	1828	0.003	0.005	0.511	0.031	0.226	0.026	0.292	0.136	0.371	0.636	0.360
+my fake 3	first way	1106	0.002	0.005	0.299	0.049	0.225	0.043	0.323	0.220	0.386	0.506	0.292
+my fake 3	second way	1828	0.005	0.006	0.493	0.031	0.244	0.025	0.270	0.142	0.348	0.618	0.326
+my fake 4	first way	1106	0.007	0.004	0.320	0.044	0.215	0.035	0.355	0.205	0.407	0.524	0.396
+my fake 4	second way	1828	0.004	0.004	0.533	0.034	0.261	0.026	0.281	0.157	0.364	0.645	0.393
+my fake 5	first way	1106	0.002	0.004	0.312	0.048	0.247	0.037	0.341	0.211	0.415	0.505	0.348
+my fake 5	second way	1828	0.005	0.007	0.522	0.032	0.256	0.026	0.264	0.141	0.359	0.630	0.300
+German, verse: Straßburger Alexander (M008-G1)		6460	0.050	0.038	0.332	0.032	0.305	0.027	0.043	0.084	0.071	0.172	0.065
+German, verse: Balaam, Vorauer (Bücher Mosis 5) (M028-N1)		407	0.049	0.040	0.318	0.093	0.328	0.080	0.192	0.248	0.258	0.127	0.038
+German, verse: Linzer Entechrist (M065-G1)		1115	0.037	0.029	0.207	0.056	0.299	0.046	0.106	0.216	0.150	0.137	0.052
+German, not verse: Wien-Münchner Evangelienübersetzung (M067-G1)		1333	0.036	0.021	0.092	0.047	0.107	0.046	0.152	0.166	0.168	0.060	0.048
+German, not verse: Gebete u. Benediktionen von Muri (M077-G1)		1143	0.021	0.013	0.067	0.061	0.099	0.050	0.212	0.206	0.230	0.055	0.049
+German, not verse: Gebetsanweisungen zum Psalter Augsburg (M084A-N1)		319	0.053	0.071	0.287	0.100	0.207	0.087	0.199	0.220	0.252	0.058	0.067
+German, verse: Wiener Genesis (M088-N1)		5650	0.055	0.038	0.307	0.027	0.356	0.023	0.058	0.094	0.095	0.082	0.068
+German, verse: Graf Rudolf (M100-G1)		1312	0.034	0.032	0.323	0.051	0.293	0.043	0.079	0.139	0.103	0.057	0.037
+German, verse: Der arme Hartmann: Rede vom Glauben (M103-G1)		3100	0.075	0.049	0.346	0.037	0.359	0.032	0.053	0.097	0.106	0.299	0.073
+German, verse: Heinrich: 'Litanei' (G) (M107G-G1)		887	0.088	0.051	0.280	0.067	0.397	0.049	0.112	0.222	0.177	0.140	0.024
+German, verse: Die Hochzeit (M112-G1)		1018	0.104	0.066	0.408	0.055	0.429	0.049	0.081	0.156	0.143	0.191	0.048
+German, verse: Vorauer Joseph (Bücher Mosis 2) (M116-N1)		2400	0.060	0.038	0.320	0.039	0.386	0.034	0.066	0.112	0.104	0.095	0.057
+German, verse: Die Jüngere Judith (M119-N1)		1687	0.087	0.057	0.324	0.042	0.314	0.041	0.048	0.132	0.089	0.114	0.043
+German, verse: Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)		730	0.044	0.037	0.290	0.071	0.310	0.056	0.119	0.195	0.163	0.120	0.020
+German, verse: Kaiserchronik A (V) [Ausschnitt] (M121V-G1)		2444	0.057	0.037	0.310	0.041	0.355	0.035	0.079	0.141	0.108	0.090	0.044
+German, verse: Kaiserchronik A (V) (M121y2-N)		8822	0.053	0.038	0.296	0.024	0.373	0.024	0.056	0.073	0.082	0.099	0.041
+German, verse: Vorauer Moses  (Bücher Mosis 3) (M149-N1)		1263	0.078	0.052	0.323	0.052	0.424	0.046	0.063	0.163	0.104	0.088	0.042
+German, not verse: Wiener Physiologus (Jüngerer Physiologus) (M157-G1)		917	0.011	0.009	0.081	0.061	0.086	0.051	0.193	0.190	0.203	0.062	0.044
+German, not verse: Hoffmannsche Predigtsammlung (M165-G1)		1086	0.011	0.008	0.070	0.053	0.047	0.044	0.151	0.168	0.157	0.051	0.042
+German, not verse: Leysersche Predigten (M/G T 15) (M168-N1)		1507	0.020	0.014	0.060	0.049	0.106	0.043	0.144	0.133	0.157	0.077	0.053
+German, not verse: Wessobrunner (Ahd.) Predigtsammlung B (M182B-N1)		381	0.026	0.011	0.108	0.095	0.130	0.081	0.240	0.250	0.292	0.043	0.010
+German, not verse: Trierer Interlinearversion zum Psalter (M188-G1)		1610	0.019	0.012	0.074	0.042	0.130	0.039	0.136	0.167	0.142	0.096	0.128
+German, not verse: Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)		1211	0.010	0.014	0.065	0.048	0.098	0.038	0.107	0.121	0.116	0.020	0.052
+German, not verse: Windberger Psalter (M195-G1)		660	0.055	0.032	0.298	0.067	0.117	0.047	0.139	0.135	0.190	0.038	0.043
+German, verse: Mittelfränkische Reimbibel (A) (M199A-G1)		632	0.073	0.049	0.401	0.072	0.301	0.062	0.094	0.215	0.138	0.088	0.070
+German, verse: Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)		4264	0.059	0.040	0.352	0.035	0.268	0.024	0.063	0.087	0.146	0.375	0.062
+German, verse: König Rother (H) (M206-N1)		4826	0.023	0.027	0.377	0.033	0.318	0.025	0.060	0.133	0.125	0.349	0.065
+German, verse: Vorauer Sündenklage (M223-N1)		769	0.040	0.033	0.335	0.065	0.356	0.057	0.115	0.217	0.172	0.115	0.080
+German, not verse: Wiener Notker (M242-G1)		3491	0.013	0.008	0.032	0.036	0.072	0.028	0.181	0.194	0.193	0.045	0.028
+German, verse: Der Wilde Mann: Dichtungen (M243-N1)		1511	0.039	0.030	0.389	0.051	0.365	0.042	0.102	0.211	0.188	0.215	0.051
+German, not verse: Bartholomäus (M1) (M302-G1)		1795	0.023	0.019	0.082	0.044	0.143	0.041	0.142	0.140	0.157	0.075	0.084
+German, verse: Leben der heiligen Elisabeth (A) (M305-G1)		5044	0.032	0.032	0.344	0.030	0.322	0.033	0.061	0.099	0.123	0.241	0.034
+German, verse: Frauenfelder Flore (Bruchstücke) (M307-G1)		648	0.014	0.020	0.342	0.072	0.317	0.062	0.106	0.186	0.139	0.085	0.063
+German, verse: Marien Himmelfahrt (M310-G1)		1726	0.032	0.036	0.376	0.046	0.229	0.041	0.063	0.140	0.165	0.372	0.043
+German, verse: Hartmann von Aue: Iwein (B) (M312-G1)		2361	0.033	0.034	0.453	0.040	0.328	0.036	0.047	0.109	0.202	0.169	0.056
+German, verse: Landgraf Ludwigs Kreuzfahrt (M315-G1)		2513	0.018	0.024	0.288	0.040	0.210	0.034	0.056	0.112	0.106	0.226	0.034
+German, verse: Hugo von Langenstein: Martina (M317-G1)		2870	0.036	0.036	0.461	0.035	0.282	0.035	0.068	0.147	0.153	0.204	0.029
+German, not verse: Mühlhäuser Rechtsbuch (N) (M320-G1)		1265	0.017	0.010	0.045	0.051	0.086	0.042	0.100	0.082	0.107	0.043	0.056
+German, not verse: Nikolaus von Straßburg: Predigten (C) (M322-G1)		4132	0.018	0.012	0.037	0.033	0.098	0.031	0.060	0.066	0.073	0.025	0.046
+German, verse: Wolfram von Eschenbach: Parzival (D) (M325-G1)		2279	0.018	0.021	0.259	0.044	0.287	0.036	0.067	0.141	0.093	0.109	0.051
+German, not verse: Mitteldeutsche Predigten (K) (M330-G1)		669	0.016	0.013	0.085	0.070	0.100	0.062	0.153	0.171	0.156	0.101	0.050
+German, not verse: Schwarzwälder Predigten (Gr) (M332-G1)		1275	0.020	0.013	0.053	0.053	0.086	0.042	0.110	0.115	0.111	0.034	0.059
+German, verse: Rheinisches Marienlob (M335-G1)		4903	0.067	0.044	0.307	0.025	0.225	0.024	0.032	0.072	0.051	0.252	0.043
+German, not verse: Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)		2597	0.018	0.014	0.060	0.040	0.051	0.032	0.115	0.132	0.135	0.054	0.050
+German, not verse: Johannes Tauler: Predigten (W2) (M340-G1)		2988	0.018	0.013	0.042	0.037	0.105	0.030	0.120	0.120	0.131	0.044	0.040
+German, verse: Gottfried von Straßburg: Tristan (M342-G1)		2391	0.050	0.033	0.271	0.040	0.273	0.039	0.074	0.129	0.118	0.260	0.037
+German, verse: Winsbeke und Winsbekin (I[J]) (M355-G1)		1226	0.026	0.027	0.353	0.055	0.291	0.047	0.058	0.144	0.149	0.419	0.087
+German, verse: Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)		2147	0.041	0.043	0.391	0.042	0.290	0.041	0.050	0.092	0.213	0.320	0.034
+German, not verse: Baumgarten geistlicher Herzen (L) (M401-G1)		1270	0.028	0.014	0.073	0.044	0.101	0.044	0.154	0.138	0.161	0.042	0.033
+German, not verse: Berliner Evangelistar (M402y-N1)		833	0.024	0.021	0.078	0.062	0.072	0.053	0.088	0.104	0.101	0.068	0.044
+German, not verse: Rede von den 15 Graden (P) (M404-G1)		1553	0.014	0.009	0.061	0.044	0.095	0.037	0.102	0.113	0.110	0.078	0.027
+German, not verse: David von Augsburg: Traktate (M405y-N1)		866	0.016	0.014	0.063	0.064	0.100	0.058	0.157	0.173	0.172	0.051	0.045
+German, not verse: Hermann von Fritzlar: Heiligenleben (M407-G1)		2342	0.018	0.016	0.058	0.037	0.165	0.032	0.107	0.110	0.118	0.042	0.022
+German, not verse: Jenaer Martyrologium (M408-G1)		1221	0.019	0.019	0.110	0.050	0.079	0.048	0.118	0.135	0.180	0.070	0.017
+German, not verse: Augsburger Stadtbuch (M411-G1)		3316	0.018	0.015	0.068	0.038	0.105	0.035	0.057	0.046	0.066	0.079	0.057
+German, verse: Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)		1533	0.025	0.027	0.354	0.047	0.305	0.040	0.101	0.141	0.140	0.138	0.040
+German, not verse: Admonter Benediktinerregel (M508-N0)		1832	0.015	0.013	0.074	0.040	0.105	0.040	0.132	0.144	0.135	0.039	0.058
+German, verse: Vorauer Novelle (M512-N0)		444	0.032	0.028	0.434	0.093	0.393	0.077	0.146	0.226	0.277	0.109	0.019
+German, not verse: Franziskanerregel (Augsburger Drittordensregel) (M521-N1)		630	0.021	0.014	0.094	0.073	0.128	0.071	0.155	0.204	0.189	0.024	0.052
+German, not verse: Deutschordensregeln und -statuten (M527-N0)		1156	0.021	0.015	0.062	0.056	0.083	0.038	0.167	0.184	0.181	0.041	0.018
+German, verse: St. Galler (mittelrheinisches) Passionsspiel (M532-N0)		1761	0.023	0.017	0.295	0.049	0.265	0.046	0.097	0.186	0.152	0.224	0.070
+German, not verse:  Das Buch von guter Speise (A) (M539-N0)		1200	0.046	0.031	0.099	0.054	0.116	0.043	0.085	0.080	0.092	0.052	0.030
+German, verse: Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)		656	0.049	0.039	0.321	0.077	0.229	0.057	0.092	0.173	0.150	0.068	0.067
+German, not verse: Kölner Klosterpredigten (M547-N)		951	0.013	0.012	0.064	0.059	0.086	0.042	0.121	0.113	0.132	0.023	0.053

@@ -10,6 +10,10 @@ Voynich's lines are known to open with their own letters (Currier, 1976). Counte
                 differences in share, from 0 (the same) to 1 (nothing shared). And the same gap for a random word of each line, which is
                 what the size of the sample alone gives.
   closing gap   the same for the last letter of the line's last word against the last letters of all other words.
+  rare openers  how many line-opening words are written only once in the whole text, beside the same count for the middle word of each line.
+                A poem opens lines with common words ("und", "der"). René Zandbergen wrote in 1998 that the Voynich's first word of a line
+                is often a normal word with a letter added, so: of the openers never seen inside a line, how many are a word seen inside a
+                line once their first letter is taken off, beside the same for middle words written only once.
 Writes meaning/line-openers.tsv.
 """
 import collections, importlib, pathlib, random, statistics, sys
@@ -59,6 +63,17 @@ def measure(pages, r):
                             r2[w[at]] += 1
             rnd.append(gap(e2, r2))
         out[name], out[name + " by luck"] = gap(edge, rest), statistics.mean(rnd)
+    flat = [l for p in L for l in p]
+    C = collections.Counter(tuple(w) for l in flat for w in l)
+    inside = collections.Counter(tuple(w) for l in flat for w in l[1:])
+    first, middle = [tuple(l[0]) for l in flat], [tuple(l[len(l) // 2]) for l in flat]
+    out["openers once"] = sum(C[w] == 1 for w in first) / max(1, len(first))
+    out["middles once"] = sum(C[w] == 1 for w in middle) / max(1, len(middle))
+    new = [w for w in first if inside[w] == 0]
+    once = [w for w in middle if C[w] == 1]
+    out["openers never inside"] = len(new) / max(1, len(first))
+    out["opener minus a letter"] = sum(len(w) > 1 and inside[w[1:]] > 0 for w in new) / max(1, len(new))
+    out["middle minus a letter"] = sum(len(w) > 1 and inside[w[1:]] > 0 for w in once) / max(1, len(once))
     return out
 
 
@@ -68,7 +83,9 @@ def self_test():
     verse = [[[("u", "n", "d")] + [r.choice(words) for _ in range(4)] for _ in range(30)] for _ in range(20)]
     prose = [[[r.choice(words) for _ in range(5)] for _ in range(30)] for _ in range(20)]
     v, p = measure(verse, r), measure(prose, r)
-    ok = v["same"] == 1 and v["opening"] > 0.9 and p["opening"] < 0.1 and abs(p["same"] - p["same mixed"]) < 0.03 and gap(collections.Counter("aab"), collections.Counter("aab")) == 0
+    add = [[[("x",) + r.choice(words)] + [r.choice(words) for _ in range(4)] for _ in range(30)] for _ in range(20)]
+    a = measure(add, r)
+    ok = a["openers never inside"] == 1 and a["opener minus a letter"] == 1 and v["same"] == 1 and v["opening"] > 0.9 and p["opening"] < 0.1 and abs(p["same"] - p["same mixed"]) < 0.03 and gap(collections.Counter("aab"), collections.Counter("aab")) == 0
     print("self-test", "pass" if ok else "FAIL", round(v["opening"], 2), round(p["opening"], 2), round(p["same"], 3))
     return ok
 
@@ -87,14 +104,14 @@ def main():
         rows.append((name, part, m))
     out = ROOT / "meaning/line-openers.tsv"
     with open(out, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# written by tools/line-openers.py\nbook\tpart\tpairs of lines\ttwo lines in a row open with the same word\tthe same with the lines mixed\topening gap\topening gap by luck\tclosing gap\tclosing gap by luck\n")
+        f.write("# written by tools/line-openers.py\nbook\tpart\tpairs of lines\ttwo lines in a row open with the same word\tthe same with the lines mixed\topening gap\topening gap by luck\tclosing gap\tclosing gap by luck\topeners written only once\tmiddle words written only once\topeners never seen inside a line\tof those, a word once the first letter is off\tthe same for middle words written once\n")
         for name, part, m in rows:
-            f.write(f"{name}\t{part}\t{m['pairs']}\t{m['same']:.3f}\t{m['same mixed']:.3f}\t{m['opening']:.3f}\t{m['opening by luck']:.3f}\t{m['closing']:.3f}\t{m['closing by luck']:.3f}\n")
+            f.write(f"{name}\t{part}\t{m['pairs']}\t{m['same']:.3f}\t{m['same mixed']:.3f}\t{m['opening']:.3f}\t{m['opening by luck']:.3f}\t{m['closing']:.3f}\t{m['closing by luck']:.3f}\t{m['openers once']:.3f}\t{m['middles once']:.3f}\t{m['openers never inside']:.3f}\t{m['opener minus a letter']:.3f}\t{m['middle minus a letter']:.3f}\n")
     def med(sel, key):
         v = [m[key] for n, p, m in rows if sel(n)]
         return (statistics.median(v), min(v), max(v), len(v)) if v else None
     for label, sel in (("Voynich (ZL)", lambda n: n == "Voynich"), ("German verse", lambda n: n.startswith("German, verse")), ("German not verse", lambda n: n.startswith("German, not verse")), ("fakes", lambda n: "fake" in n)):
-        print(label, {k: tuple(round(x, 3) for x in med(sel, k)) for k in ("same", "same mixed", "opening", "opening by luck", "closing", "closing by luck")})
+        print(label, {k: tuple(round(x, 3) for x in med(sel, k)) for k in ("opening", "closing", "openers once", "middles once", "openers never inside", "opener minus a letter", "middle minus a letter")})
 
 
 if __name__ == "__main__":
