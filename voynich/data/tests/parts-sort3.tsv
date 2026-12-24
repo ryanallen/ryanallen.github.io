@@ -1,4 +1,4 @@
-Kind	Text	Across a space	Across a space, with words traded on their page	What the order of words adds	Share of the hidden letters found, over luck
+Kind	Text	Score from one word to the next	The same score after words trade places on their page	How much the score drops when words trade places	Share of the hidden letters found, beyond what guessing gets
 Voynich	Voynich, first way	-0.009	-0.006	-0.003	
 Voynich	Voynich, second typed copy, first way	-0.005	-0.005	0.000	
 fake, says nothing	quimqu's fake 1, first way	-0.006	-0.005	-0.002	
@@ -11,18 +11,18 @@ fake, says nothing	my fake 2, first way	-0.008	-0.008	-0.001
 fake, says nothing	my fake 3, first way	0.001	-0.005	0.006	
 fake, says nothing	my fake 4, first way	-0.006	-0.008	0.002	
 fake, says nothing	my fake 5, first way	-0.007	-0.010	0.003	
-hidden Latin	Latin, 10 choices, first way	-0.016	-0.036	0.019	0.092
-hidden Latin, jumbled	Latin, 10 choices, first way	-0.035	-0.040	0.005	0.040
-hidden Latin	Latin, 20 choices, first way	-0.034	-0.040	0.006	0.074
-hidden Latin, jumbled	Latin, 20 choices, first way	-0.046	-0.039	-0.007	0.048
-hidden Italian	Italian, 10 choices, first way	-0.028	-0.042	0.014	0.079
-hidden Italian, jumbled	Italian, 10 choices, first way	-0.039	-0.037	-0.003	0.057
-hidden Italian	Italian, 20 choices, first way	-0.031	-0.028	-0.003	0.070
-hidden Italian, jumbled	Italian, 20 choices, first way	-0.044	-0.036	-0.008	0.050
-hidden German	German, 10 choices, first way	0.005	-0.023	0.029	0.096
-hidden German, jumbled	German, 10 choices, first way	-0.034	-0.032	-0.002	0.060
-hidden German	German, 20 choices, first way	-0.009	-0.032	0.023	0.056
-hidden German, jumbled	German, 20 choices, first way	-0.036	-0.045	0.010	0.047
+a hidden Latin Bible	A Latin Bible hidden two letters to a word, 10 choices for each letter, first way	-0.016	-0.036	0.019	0.092
+a hidden Latin Bible, with its letters jumbled first so it says nothing	A Latin Bible hidden two letters to a word, 10 choices for each letter, first way	-0.035	-0.040	0.005	0.040
+a hidden Latin Bible	A Latin Bible hidden two letters to a word, 20 choices for each letter, first way	-0.034	-0.040	0.006	0.074
+a hidden Latin Bible, with its letters jumbled first so it says nothing	A Latin Bible hidden two letters to a word, 20 choices for each letter, first way	-0.046	-0.039	-0.007	0.048
+a hidden Italian Bible	A Italian Bible hidden two letters to a word, 10 choices for each letter, first way	-0.028	-0.042	0.014	0.079
+a hidden Italian Bible, with its letters jumbled first so it says nothing	A Italian Bible hidden two letters to a word, 10 choices for each letter, first way	-0.039	-0.037	-0.003	0.057
+a hidden Italian Bible	A Italian Bible hidden two letters to a word, 20 choices for each letter, first way	-0.031	-0.028	-0.003	0.070
+a hidden Italian Bible, with its letters jumbled first so it says nothing	A Italian Bible hidden two letters to a word, 20 choices for each letter, first way	-0.044	-0.036	-0.008	0.050
+a hidden German Bible	A German Bible hidden two letters to a word, 10 choices for each letter, first way	0.005	-0.023	0.029	0.096
+a hidden German Bible, with its letters jumbled first so it says nothing	A German Bible hidden two letters to a word, 10 choices for each letter, first way	-0.034	-0.032	-0.002	0.060
+a hidden German Bible	A German Bible hidden two letters to a word, 20 choices for each letter, first way	-0.009	-0.032	0.023	0.056
+a hidden German Bible, with its letters jumbled first so it says nothing	A German Bible hidden two letters to a word, 20 choices for each letter, first way	-0.036	-0.045	0.010	0.047
 Voynich	Voynich, second way	-0.003	-0.007	0.005	
 Voynich	Voynich, second typed copy, second way	-0.001	-0.009	0.009	
 fake, says nothing	quimqu's fake 1, second way	-0.007	-0.006	-0.001	
@@ -35,15 +35,15 @@ fake, says nothing	my fake 2, second way	-0.008	-0.005	-0.003
 fake, says nothing	my fake 3, second way	-0.007	-0.006	-0.001	
 fake, says nothing	my fake 4, second way	-0.006	-0.006	-0.000	
 fake, says nothing	my fake 5, second way	-0.007	-0.007	-0.001	
-hidden Latin	Latin, 10 choices, second way	-0.002	-0.034	0.032	0.085
-hidden Latin, jumbled	Latin, 10 choices, second way	-0.049	-0.039	-0.009	0.066
-hidden Latin	Latin, 20 choices, second way	-0.026	-0.052	0.025	0.060
-hidden Latin, jumbled	Latin, 20 choices, second way	-0.055	-0.050	-0.005	0.042
-hidden Italian	Italian, 10 choices, second way	-0.017	-0.054	0.038	0.056
-hidden Italian, jumbled	Italian, 10 choices, second way	-0.076	-0.066	-0.010	0.043
-hidden Italian	Italian, 20 choices, second way	-0.024	-0.040	0.016	0.062
-hidden Italian, jumbled	Italian, 20 choices, second way	-0.049	-0.051	0.002	0.048
-hidden German	German, 10 choices, second way	0.018	-0.033	0.051	0.082
-hidden German, jumbled	German, 10 choices, second way	-0.049	-0.052	0.003	0.035
-hidden German	German, 20 choices, second way	0.017	-0.034	0.050	0.099
-hidden German, jumbled	German, 20 choices, second way	-0.047	-0.055	0.008	0.051
+a hidden Latin Bible	A Latin Bible hidden two letters to a word, 10 choices for each letter, second way	-0.002	-0.034	0.032	0.085
+a hidden Latin Bible, with its letters jumbled first so it says nothing	A Latin Bible hidden two letters to a word, 10 choices for each letter, second way	-0.049	-0.039	-0.009	0.066
+a hidden Latin Bible	A Latin Bible hidden two letters to a word, 20 choices for each letter, second way	-0.026	-0.052	0.025	0.060
+a hidden Latin Bible, with its letters jumbled first so it says nothing	A Latin Bible hidden two letters to a word, 20 choices for each letter, second way	-0.055	-0.050	-0.005	0.042
+a hidden Italian Bible	A Italian Bible hidden two letters to a word, 10 choices for each letter, second way	-0.017	-0.054	0.038	0.056
+a hidden Italian Bible, with its letters jumbled first so it says nothing	A Italian Bible hidden two letters to a word, 10 choices for each letter, second way	-0.076	-0.066	-0.010	0.043
+a hidden Italian Bible	A Italian Bible hidden two letters to a word, 20 choices for each letter, second way	-0.024	-0.040	0.016	0.062
+a hidden Italian Bible, with its letters jumbled first so it says nothing	A Italian Bible hidden two letters to a word, 20 choices for each letter, second way	-0.049	-0.051	0.002	0.048
+a hidden German Bible	A German Bible hidden two letters to a word, 10 choices for each letter, second way	0.018	-0.033	0.051	0.082
+a hidden German Bible, with its letters jumbled first so it says nothing	A German Bible hidden two letters to a word, 10 choices for each letter, second way	-0.049	-0.052	0.003	0.035
+a hidden German Bible	A German Bible hidden two letters to a word, 20 choices for each letter, second way	0.017	-0.034	0.050	0.099
+a hidden German Bible, with its letters jumbled first so it says nothing	A German Bible hidden two letters to a word, 20 choices for each letter, second way	-0.047	-0.055	0.008	0.051

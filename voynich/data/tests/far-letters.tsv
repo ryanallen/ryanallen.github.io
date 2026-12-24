@@ -8,11 +8,11 @@ fake	fake 2	6000	0.134	0.002	0.004	2	0.007	0.002
 fake	fake 3	6000	0.159	0.003	0.009	2	0.009	-0.000
 fake	fake 4	6000	0.131	0.003	0.005	2	0.007	0.001
 fake	fake 5	6000	0.133	-0.001	0.004	-1	0.010	-0.000
-coded book	German letter alike jumbled	6000	0.128	0.003	0.007	2	0.006	0.003
-coded book	German letter alike	6000	0.133	0.001	0.006	1	0.008	0.005
-coded book	German letter	6000	0.140	0.005	0.009	4	0.012	0.003
-coded book	Italian letter alike	6000	0.142	0.001	0.004	0	0.005	0.001
-coded book	Latin letter alike	6000	0.123	0.000	0.006	0	0.004	0.002
+coded book	A German Bible hidden one letter to a word, with its letters jumbled first so it says nothing	6000	0.128	0.003	0.007	2	0.006	0.003
+coded book	A German Bible hidden one letter to a word	6000	0.133	0.001	0.006	1	0.008	0.005
+coded book	A German Bible hidden one letter to a word, with favorite words used more often	6000	0.140	0.005	0.009	4	0.012	0.003
+coded book	A Italian Bible hidden one letter to a word	6000	0.142	0.001	0.004	0	0.005	0.001
+coded book	A Latin Bible hidden one letter to a word	6000	0.123	0.000	0.006	0	0.004	0.002
 coded book	my fake 1	6000	0.153	-0.000	0.004	-0	0.009	0.005
 coded book	my fake 2	6000	0.154	0.003	0.010	2	0.012	0.002
 coded book	my fake 3	6000	0.152	0.003	0.007	2	0.008	0.005

@@ -1,5 +1,5 @@
-Book	Pages	The rest of the word	Times the sh word stands before a word	A q word follows it (%)	Times the ch word does	A q word follows that one (%)	sh wins
-Voynich	second way	all 23 pairs: sh wins 20, ties 0, odds of that many wins by luck 0.0002	944	42.7	1250	27.8	
+Book	Pages	The rest of the word	Times the sh word stands before a word	A q word follows it (%)	Times the ch word does	A q word follows that one (%)	Does a q word follow the sh word more often?
+Voynich	second way	All 23 pairs together. A q word follows the sh word more often in 20 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.0002 of the time	944	42.7	1250	27.8	
 Voynich	second way	edy	285	51.2	322	40.7	yes
 Voynich	second way	ey	143	44.8	166	31.9	yes
 Voynich	second way	eey	66	42.4	77	37.7	yes
@@ -23,7 +23,7 @@ Voynich	second way	ar	11	9.1	26	23.1	no
 Voynich	second way	edain	10	50.0	10	10.0	yes
 Voynich	second way	eal	10	30.0	13	7.7	yes
 Voynich	second way	edal	10	20.0	15	13.3	yes
-Voynich	first way	all 12 pairs: sh wins 10, ties 0, odds of that many wins by luck 0.0193	405	15.8	653	6.6	
+Voynich	first way	All 12 pairs together. A q word follows the sh word more often in 10 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.0193 of the time	405	15.8	653	6.6	
 Voynich	first way	ol	85	11.8	184	4.3	yes
 Voynich	first way	o	70	7.1	29	3.4	yes
 Voynich	first way	or	54	7.4	137	3.6	yes
@@ -36,7 +36,7 @@ Voynich	first way	ody	17	23.5	24	12.5	yes
 Voynich	first way	eo	12	16.7	15	6.7	yes
 Voynich	first way	aiin	12	25.0	18	11.1	yes
 Voynich	first way	odaiin	11	54.5	21	0.0	yes
-Voynich, second typed copy	second way	all 24 pairs: sh wins 21, ties 0, odds of that many wins by luck 0.0001	1080	42.1	1428	26.3	
+Voynich, second typed copy	second way	All 24 pairs together. A q word follows the sh word more often in 21 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.0001 of the time	1080	42.1	1428	26.3	
 Voynich, second typed copy	second way	edy	323	49.5	358	39.4	yes
 Voynich, second typed copy	second way	ey	177	45.8	201	31.3	yes
 Voynich, second typed copy	second way	eey	79	43.0	87	36.8	yes
@@ -61,7 +61,7 @@ Voynich, second typed copy	second way	al	12	25.0	20	15.0	yes
 Voynich, second typed copy	second way	ear	11	9.1	20	10.0	no
 Voynich, second typed copy	second way	eeky	10	40.0	13	15.4	yes
 Voynich, second typed copy	second way	eal	10	30.0	17	5.9	yes
-Voynich, second typed copy	first way	all 13 pairs: sh wins 12, ties 0, odds of that many wins by luck 0.0017	467	16.7	779	6.9	
+Voynich, second typed copy	first way	All 13 pairs together. A q word follows the sh word more often in 12 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.0017 of the time	467	16.7	779	6.9	
 Voynich, second typed copy	first way	ol	91	11.0	216	4.2	yes
 Voynich, second typed copy	first way	o	84	6.0	39	2.6	yes
 Voynich, second typed copy	first way	or	59	10.2	154	3.2	yes
@@ -75,7 +75,7 @@ Voynich, second typed copy	first way	eo	16	6.2	22	4.5	yes
 Voynich, second typed copy	first way	aiin	12	25.0	20	15.0	yes
 Voynich, second typed copy	first way	odaiin	11	54.5	21	0.0	yes
 Voynich, second typed copy	first way	eody	11	54.5	16	25.0	yes
-my fake 1	second way	all 17 pairs: sh wins 10, ties 0, odds of that many wins by luck 0.3145	834	27.8	1096	27.4	
+my fake 1	second way	All 17 pairs together. A q word follows the sh word more often in 10 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.3145 of the time	834	27.8	1096	27.4	
 my fake 1	second way	edy	264	27.7	335	32.8	no
 my fake 1	second way	ey	118	31.4	151	22.5	yes
 my fake 1	second way	ckhy	73	31.5	75	38.7	no
@@ -93,7 +93,7 @@ my fake 1	second way	eky	17	29.4	19	15.8	yes
 my fake 1	second way	eody	17	23.5	37	32.4	no
 my fake 1	second way	ar	16	6.2	31	3.2	yes
 my fake 1	second way	eor	11	9.1	18	5.6	yes
-my fake 1	first way	all 12 pairs: sh wins 6, ties 0, odds of that many wins by luck 0.6128	337	11.6	565	12.2	
+my fake 1	first way	All 12 pairs together. A q word follows the sh word more often in 6 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.6128 of the time	337	11.6	565	12.2	
 my fake 1	first way	ol	65	3.1	133	9.0	no
 my fake 1	first way	o	48	8.3	22	0.0	yes
 my fake 1	first way	ey	39	25.6	72	19.4	yes
@@ -106,7 +106,7 @@ my fake 1	first way	eody	15	13.3	25	24.0	no
 my fake 1	first way	eey	15	20.0	33	21.2	no
 my fake 1	first way	ody	13	23.1	40	15.0	yes
 my fake 1	first way	eeey	11	18.2	10	20.0	no
-my fake 2	second way	all 18 pairs: sh wins 7, ties 0, odds of that many wins by luck 0.8811	752	27.7	1141	26.8	
+my fake 2	second way	All 18 pairs together. A q word follows the sh word more often in 7 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.8811 of the time	752	27.7	1141	26.8	
 my fake 2	second way	edy	213	34.7	375	36.3	no
 my fake 2	second way	ey	101	28.7	136	30.1	no
 my fake 2	second way	eedy	83	42.2	68	25.0	yes
@@ -125,7 +125,7 @@ my fake 2	second way	kaiin	12	8.3	10	10.0	no
 my fake 2	second way	ecthy	12	66.7	11	18.2	yes
 my fake 2	second way	eor	11	18.2	17	17.6	yes
 my fake 2	second way	eol	10	0.0	29	6.9	no
-my fake 2	first way	all 12 pairs: sh wins 3, ties 0, odds of that many wins by luck 0.9807	327	6.7	681	8.8	
+my fake 2	first way	All 12 pairs together. A q word follows the sh word more often in 3 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.9807 of the time	327	6.7	681	8.8	
 my fake 2	first way	ol	57	3.5	159	5.0	no
 my fake 2	first way	o	51	7.8	26	3.8	yes
 my fake 2	first way	ey	37	10.8	84	10.7	yes
@@ -138,7 +138,7 @@ my fake 2	first way	ody	17	11.8	49	18.4	no
 my fake 2	first way	edy	17	11.8	28	14.3	no
 my fake 2	first way	eody	11	0.0	26	11.5	no
 my fake 2	first way	aiin	10	0.0	33	9.1	no
-my fake 3	second way	all 19 pairs: sh wins 9, ties 0, odds of that many wins by luck 0.6762	908	36.5	1038	32.8	
+my fake 3	second way	All 19 pairs together. A q word follows the sh word more often in 9 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.6762 of the time	908	36.5	1038	32.8	
 my fake 3	second way	edy	306	43.5	369	39.0	yes
 my fake 3	second way	ey	130	44.6	123	38.2	yes
 my fake 3	second way	eedy	95	38.9	56	41.1	no
@@ -158,7 +158,7 @@ my fake 3	second way	dy	14	35.7	61	16.4	yes
 my fake 3	second way	ar	14	7.1	27	3.7	yes
 my fake 3	second way	ed	11	27.3	12	41.7	no
 my fake 3	second way	ckhey	10	70.0	10	30.0	yes
-my fake 3	first way	all 12 pairs: sh wins 5, ties 0, odds of that many wins by luck 0.8062	265	11.3	625	12.2	
+my fake 3	first way	All 12 pairs together. A q word follows the sh word more often in 5 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.8062 of the time	265	11.3	625	12.2	
 my fake 3	first way	ol	45	4.4	138	11.6	no
 my fake 3	first way	o	42	2.4	19	10.5	no
 my fake 3	first way	or	32	3.1	130	4.6	no
@@ -171,7 +171,7 @@ my fake 3	first way	eor	16	12.5	35	5.7	yes
 my fake 3	first way	eey	13	15.4	35	20.0	no
 my fake 3	first way	odaiin	11	18.2	16	18.8	no
 my fake 3	first way	edy	10	60.0	18	22.2	yes
-my fake 4	second way	all 21 pairs: sh wins 15, ties 1, odds of that many wins by luck 0.0207	937	25.2	1142	20.7	
+my fake 4	second way	All 21 pairs together. A q word follows the sh word more often in 15 of them and just as often in 1. If sh made no difference, a count that lopsided would come up 0.0207 of the time	937	25.2	1142	20.7	
 my fake 4	second way	edy	309	29.1	346	24.9	yes
 my fake 4	second way	ey	112	20.5	128	20.3	yes
 my fake 4	second way	eedy	83	26.5	69	24.6	yes
@@ -193,7 +193,7 @@ my fake 4	second way	edar	12	8.3	12	0.0	yes
 my fake 4	second way	eor	12	8.3	13	15.4	no
 my fake 4	second way	os	11	9.1	10	0.0	yes
 my fake 4	second way	ckhey	10	40.0	13	30.8	yes
-my fake 4	first way	all 12 pairs: sh wins 10, ties 0, odds of that many wins by luck 0.0193	303	11.6	661	10.6	
+my fake 4	first way	All 12 pairs together. A q word follows the sh word more often in 10 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.0193 of the time	303	11.6	661	10.6	
 my fake 4	first way	ol	55	7.3	149	11.4	no
 my fake 4	first way	o	40	7.5	21	4.8	yes
 my fake 4	first way	or	38	7.9	113	7.1	yes
@@ -206,7 +206,7 @@ my fake 4	first way	eol	16	18.8	41	7.3	yes
 my fake 4	first way	aiin	15	6.7	40	2.5	yes
 my fake 4	first way	eody	14	7.1	37	27.0	no
 my fake 4	first way	ar	11	18.2	26	11.5	yes
-my fake 5	second way	all 20 pairs: sh wins 9, ties 2, odds of that many wins by luck 0.5927	853	27.3	1186	26.1	
+my fake 5	second way	All 20 pairs together. A q word follows the sh word more often in 9 of them and just as often in 2. If sh made no difference, a count that lopsided would come up 0.5927 of the time	853	27.3	1186	26.1	
 my fake 5	second way	edy	299	31.8	437	32.0	no
 my fake 5	second way	ey	98	30.6	151	32.5	no
 my fake 5	second way	ckhy	71	29.6	81	19.8	yes
@@ -227,7 +227,7 @@ my fake 5	second way	eor	12	0.0	15	6.7	no
 my fake 5	second way	eo	12	0.0	10	10.0	no
 my fake 5	second way	al	11	27.3	16	6.2	yes
 my fake 5	second way	ed	10	10.0	16	37.5	no
-my fake 5	first way	all 12 pairs: sh wins 6, ties 0, odds of that many wins by luck 0.6128	304	10.5	642	9.0	
+my fake 5	first way	All 12 pairs together. A q word follows the sh word more often in 6 of them and just as often in 0. If sh made no difference, a count that lopsided would come up 0.6128 of the time	304	10.5	642	9.0	
 my fake 5	first way	ol	55	7.3	162	4.3	yes
 my fake 5	first way	o	41	2.4	28	3.6	no
 my fake 5	first way	or	41	4.9	137	10.9	no

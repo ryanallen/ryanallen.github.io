@@ -311,9 +311,52 @@ SAVED = {
 }
 
 
+# Headings and names as the tools write them, said so a reader landing on the table knows what each is (the owner, 24 December 2026: nothing cryptic)
+HEAD = {
+    "After dealing the words out at random: the middle (%)": "After I mixed up each page’s words 200 times: the middle result (%)", "Low (%)": "The low end of 95 in 100 of those (%)", "High (%)": "The high end (%)",
+    "The real share is": "Where the real book falls", "What the order of words adds": "How much the score drops when words trade places",
+    "Across a space": "Score from one word to the next", "Across a space, with words traded on their page": "The same score after words trade places on their page",
+    "Share of the hidden letters found, over luck": "Share of the hidden letters found, beyond what guessing gets", "sh wins": "Does a q word follow the sh word more often?",
+    "First two letters about the next word’s first letter, last two letters known": "How much a word’s first two letters tell about the next word’s first letter, once its last two letters are known",
+    "About its first two letters": "The same, about the next word’s first two letters", "The whole word about the next word’s first letter": "How much the whole word tells about the next word’s first letter",
+    "First two letters about the next word’s first letter, last three letters known": "The first number again, once the last three letters are known",
+    "First letter about first letter, last two letters known": "How much a word’s first letter tells about the next word’s first letter, once its last two letters are known",
+    "Of that, from pairs that start the same": "How much of that comes from two words that start the same", "From pairs that start differently": "How much comes from two words that start differently",
+    "What that pair adds": "How much of the number comes from that pair", "What is left without it": "What is left without that pair",
+    "How much that moves from one trade to the next": "How much that score changes from one round of trading to the next",
+    "The same, one word further on": "The same for a word and the word two after it", "The same, over the end of a line": "The same for the last word of a line and the first word of the next line",
+    "The same with every other plant page: the middle one": "Rare words shared with other plant pages: the middle result", "The most": "The most shared with any other plant page",
+}
+CLEAR = [
+    (r"^scribe_seed(\d+)$", r"quimqu's fake \1"),
+    (r"^(German|Latin|Italian) letter alike jumbled$", r"A \1 Bible hidden one letter to a word, with its letters jumbled first so it says nothing"),
+    (r"^(German|Latin|Italian) letter alike$", r"A \1 Bible hidden one letter to a word"),
+    (r"^(German|Latin|Italian) letter$", r"A \1 Bible hidden one letter to a word, with favorite words used more often"),
+    (r"^(German|Latin|Italian), (\d+) choices", r"A \1 Bible hidden two letters to a word, \2 choices for each letter"),
+    (r"^hidden (German|Latin|Italian)", r"a hidden \1 Bible"),
+    (r", jumbled\b", ", with its letters jumbled first so it says nothing"),
+    (r"^(?:back|full) (\d+)\b.*$", r"new fake \1 that fits each word to the last two letters of the word before"),
+    (r"^plain (\d+)\b.*$", r"new fake \1, written the usual way"),
+    (r"^deep (\d+)\b.*$", r"new fake \1 that fits the first four letters of each word to the word before"),
+    (r"^first (\d+)$", r"new fake \1 that fits each word to the first letter of the word before"),
+    (r"^first(?:2|two) (\d+)$", r"new fake \1 that fits each word to the first letter of the word before, unless the two start alike"),
+    (r"\bthe first sign\b", "the first letter"), (r"\blast two signs\b", "last two letters"),
+    (r"^all (\d+) pairs: sh wins (\d+), ties (\d+), odds of that many wins by luck ([\d.e-]+)$", r"All \1 pairs together. A q word follows the sh word more often in \2 of them and just as often in \3. If sh made no difference, a count that lopsided would come up \4 of the time"),
+    (r"^inside$", "inside that range"), (r"^below$", "below that range"), (r"^above$", "above that range"),
+    (r"^its own ten commonest$", "its own ten most common words"), (r"^Claus Anders's ten$", "Claus Anders’s ten words"),
+]
+
+
+def clear(s):
+    s = str(s)
+    for pat, to in CLEAR:
+        s = re.sub(pat, to, s)
+    return s
+
+
 def saved(name):
     f, _, cols, keep = SAVED[name]
-    save(name, [{label: say(q[c]) if q[c] not in ("", None) else "" for c, label, say in cols} for g in f.split("+") if (ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")).exists() for q in rows(ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")) if keep is None or keep(q)])
+    save(name, [{HEAD.get(label, label): clear(say(q[c])) if q[c] not in ("", None) else "" for c, label, say in cols} for g in f.split("+") if (ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")).exists() for q in rows(ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")) if keep is None or keep(q)])
 
 
 def code():

@@ -1,4 +1,4 @@
-Pages	Text	Words	What the order of words adds	The same, one word further on	The same, over the end of a line	Words cut in half	Words cut after the first letter	Words cut before the last two letters
+Pages	Text	Words	How much the score drops when words trade places	The same for a word and the word two after it	The same for the last word of a line and the first word of the next line	Words cut in half	Words cut after the first letter	Words cut before the last two letters
 second way, scribe 3	Voynich	6912	0.021	0.006	0.016	0.017	0.014	0.014
 second way, scribe 3	Voynich, second typed copy	7345	0.016	0.003	-0.015	0.016	0.021	0.017
 second way, scribe 3	quimqu's fake 1	6852	0.006	0.001	-0.013	0.012	-0.002	0.009
@@ -23,7 +23,7 @@ second way, all	my fake 2	16550	0.002	0.003	-0.001	0.007	0.001	0.004
 second way, all	my fake 3	16550	0.004	0.001	-0.009	0.007	0.006	0.004
 second way, all	my fake 4	16550	0.001	-0.000	-0.006	0.007	-0.005	0.004
 second way, all	my fake 5	16550	0.004	-0.001	-0.003	0.004	0.009	0.006
-a hidden book copying the second way	German, 20 choices	9000	0.039	0.001	0.043	0.012	0.054	0.009
-a hidden book copying the second way	German, 20 choices, jumbled	9000	-0.004	0.002	-0.016	-0.002	-0.000	0.002
-a hidden book copying the second way	German, 40 choices	9000	0.012	0.002	0.011	0.018	0.056	0.010
-a hidden book copying the second way	German, 40 choices, jumbled	9000	-0.006	0.007	-0.013	-0.002	0.006	-0.001
+a hidden book copying the second way	A German Bible hidden two letters to a word, 20 choices for each letter	9000	0.039	0.001	0.043	0.012	0.054	0.009
+a hidden book copying the second way	A German Bible hidden two letters to a word, 20 choices for each letter, with its letters jumbled first so it says nothing	9000	-0.004	0.002	-0.016	-0.002	-0.000	0.002
+a hidden book copying the second way	A German Bible hidden two letters to a word, 40 choices for each letter	9000	0.012	0.002	0.011	0.018	0.056	0.010
+a hidden book copying the second way	A German Bible hidden two letters to a word, 40 choices for each letter, with its letters jumbled first so it says nothing	9000	-0.006	0.007	-0.013	-0.002	0.006	-0.001

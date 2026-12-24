@@ -1,4 +1,4 @@
-Pages	Text	Words	Across a space	Across a space, with words traded on their page	What the order of words adds
+Pages	Text	Words	Score from one word to the next	The same score after words trade places on their page	How much the score drops when words trade places
 second way, all	Voynich	16686	0.001	-0.012	0.013
 second way, all	Voynich, second typed copy	17674	0.003	-0.010	0.013
 second way, all	my fake 1, as it was	16550	-0.011	-0.016	0.005
@@ -16,21 +16,21 @@ second way, all	my fake 2, q picked again from the last two letters	16550	-0.012
 second way, all	my fake 3, q picked again from the last two letters	16550	-0.012	-0.015	0.003
 second way, all	my fake 4, q picked again from the last two letters	16550	-0.014	-0.015	0.001
 second way, all	my fake 5, q picked again from the last two letters	16550	-0.012	-0.013	0.001
-second way, all	back 1, written again	16550	-0.009	-0.014	0.005
-second way, all	back 2, written again	16550	-0.013	-0.014	0.002
-second way, all	back 3, written again	16550	-0.011	-0.015	0.004
-second way, all	back 4, written again	16550	-0.010	-0.014	0.004
-second way, all	back 5, written again	16550	-0.012	-0.014	0.001
-second way, all	plain 1, written again	16550	-0.014	-0.015	0.002
-second way, all	plain 2, written again	16550	-0.012	-0.015	0.004
-second way, all	plain 3, written again	16550	-0.012	-0.013	0.001
-second way, all	plain 4, written again	16550	-0.011	-0.015	0.003
-second way, all	plain 5, written again	16550	-0.012	-0.014	0.002
-second way, all	full 1, the habit at the real book's strength	16550	-0.006	-0.015	0.009
-second way, all	full 2, the habit at the real book's strength	16550	-0.012	-0.015	0.003
-second way, all	full 3, the habit at the real book's strength	16550	-0.010	-0.013	0.003
-second way, all	full 4, the habit at the real book's strength	16550	-0.010	-0.015	0.005
-second way, all	full 5, the habit at the real book's strength	16550	-0.009	-0.014	0.005
+second way, all	new fake 1 that fits each word to the last two letters of the word before	16550	-0.009	-0.014	0.005
+second way, all	new fake 2 that fits each word to the last two letters of the word before	16550	-0.013	-0.014	0.002
+second way, all	new fake 3 that fits each word to the last two letters of the word before	16550	-0.011	-0.015	0.004
+second way, all	new fake 4 that fits each word to the last two letters of the word before	16550	-0.010	-0.014	0.004
+second way, all	new fake 5 that fits each word to the last two letters of the word before	16550	-0.012	-0.014	0.001
+second way, all	new fake 1, written the usual way	16550	-0.014	-0.015	0.002
+second way, all	new fake 2, written the usual way	16550	-0.012	-0.015	0.004
+second way, all	new fake 3, written the usual way	16550	-0.012	-0.013	0.001
+second way, all	new fake 4, written the usual way	16550	-0.011	-0.015	0.003
+second way, all	new fake 5, written the usual way	16550	-0.012	-0.014	0.002
+second way, all	new fake 1 that fits each word to the last two letters of the word before	16550	-0.006	-0.015	0.009
+second way, all	new fake 2 that fits each word to the last two letters of the word before	16550	-0.012	-0.015	0.003
+second way, all	new fake 3 that fits each word to the last two letters of the word before	16550	-0.010	-0.013	0.003
+second way, all	new fake 4 that fits each word to the last two letters of the word before	16550	-0.010	-0.015	0.005
+second way, all	new fake 5 that fits each word to the last two letters of the word before	16550	-0.009	-0.014	0.005
 second way, scribe 3	Voynich	6912	0.002	-0.019	0.021
 second way, scribe 3	Voynich, second typed copy	7345	-0.003	-0.019	0.016
 second way, scribe 3	my fake 1, as it was	6852	-0.014	-0.024	0.010
@@ -48,18 +48,18 @@ second way, scribe 3	my fake 2, q picked again from the last two letters	6852	-0
 second way, scribe 3	my fake 3, q picked again from the last two letters	6852	-0.017	-0.025	0.007
 second way, scribe 3	my fake 4, q picked again from the last two letters	6852	-0.019	-0.025	0.006
 second way, scribe 3	my fake 5, q picked again from the last two letters	6852	-0.025	-0.023	-0.003
-second way, scribe 3	back 1, written again	6852	-0.016	-0.023	0.007
-second way, scribe 3	back 2, written again	6852	-0.021	-0.021	0.000
-second way, scribe 3	back 3, written again	6852	-0.025	-0.021	-0.004
-second way, scribe 3	back 4, written again	6852	-0.021	-0.026	0.005
-second way, scribe 3	back 5, written again	6852	-0.018	-0.021	0.002
-second way, scribe 3	plain 1, written again	6852	-0.027	-0.025	-0.003
-second way, scribe 3	plain 2, written again	6852	-0.023	-0.028	0.005
-second way, scribe 3	plain 3, written again	6852	-0.021	-0.019	-0.002
-second way, scribe 3	plain 4, written again	6852	-0.029	-0.026	-0.003
-second way, scribe 3	plain 5, written again	6852	-0.014	-0.022	0.008
-second way, scribe 3	full 1, the habit at the real book's strength	6852	-0.016	-0.028	0.011
-second way, scribe 3	full 2, the habit at the real book's strength	6852	-0.021	-0.025	0.003
-second way, scribe 3	full 3, the habit at the real book's strength	6852	-0.018	-0.019	0.001
-second way, scribe 3	full 4, the habit at the real book's strength	6852	-0.021	-0.022	0.000
-second way, scribe 3	full 5, the habit at the real book's strength	6852	-0.024	-0.022	-0.002
+second way, scribe 3	new fake 1 that fits each word to the last two letters of the word before	6852	-0.016	-0.023	0.007
+second way, scribe 3	new fake 2 that fits each word to the last two letters of the word before	6852	-0.021	-0.021	0.000
+second way, scribe 3	new fake 3 that fits each word to the last two letters of the word before	6852	-0.025	-0.021	-0.004
+second way, scribe 3	new fake 4 that fits each word to the last two letters of the word before	6852	-0.021	-0.026	0.005
+second way, scribe 3	new fake 5 that fits each word to the last two letters of the word before	6852	-0.018	-0.021	0.002
+second way, scribe 3	new fake 1, written the usual way	6852	-0.027	-0.025	-0.003
+second way, scribe 3	new fake 2, written the usual way	6852	-0.023	-0.028	0.005
+second way, scribe 3	new fake 3, written the usual way	6852	-0.021	-0.019	-0.002
+second way, scribe 3	new fake 4, written the usual way	6852	-0.029	-0.026	-0.003
+second way, scribe 3	new fake 5, written the usual way	6852	-0.014	-0.022	0.008
+second way, scribe 3	new fake 1 that fits each word to the last two letters of the word before	6852	-0.016	-0.028	0.011
+second way, scribe 3	new fake 2 that fits each word to the last two letters of the word before	6852	-0.021	-0.025	0.003
+second way, scribe 3	new fake 3 that fits each word to the last two letters of the word before	6852	-0.018	-0.019	0.001
+second way, scribe 3	new fake 4 that fits each word to the last two letters of the word before	6852	-0.021	-0.022	0.000
+second way, scribe 3	new fake 5 that fits each word to the last two letters of the word before	6852	-0.024	-0.022	-0.002

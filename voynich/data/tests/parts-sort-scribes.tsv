@@ -1,4 +1,4 @@
-Pages	Text	Words	Across a space	Across a space, with words traded on their page	How much that moves from one trade to the next	What the order of words adds
+Pages	Text	Words	Score from one word to the next	The same score after words trade places on their page	How much that score changes from one round of trading to the next	How much the score drops when words trade places
 second way, all	Voynich	16686	0.001	-0.012	0.002	0.013
 second way, all	Voynich, second typed copy	17674	0.003	-0.010	0.002	0.013
 second way, all	quimqu's fake 1	16550	-0.014	-0.014	0.002	-0.000
