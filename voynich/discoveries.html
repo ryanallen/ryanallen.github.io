@@ -34,7 +34,7 @@
 </header>
   <main id="nd">
     <p>No one can read the main text of the Voynich, a book from the early 1400s. I can still count the lines on a page, measure the paint and see where the same words turn up twice.</p>
-    <p>Some of what I found looks new. I also tested things other people noticed. Then there are my discoveries that somebody else made first.</p>
+    <p>Some of what I found looks new. I also tested things other people noticed. Then there are things I thought I’d discovered, until I found out who got there first.</p>
     <p>I checked the Voynich Ninja forum, the old <a href="https://www.voynich.nu/hist/list/">Voynich mailing list</a> and the web. If I missed someone, click “Someone found this first.” You’ll need a free GitHub account to post the correction publicly. You can also <a href="evidence.html">check my counts</a>.</p>
     <h2 id="new">New, as far as I know</h2>
     <article id="lines">
@@ -69,7 +69,7 @@
       <div>
       <h3>You could toss a coin for some of the letters</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/458c6e1b8ab324636ea7f080a25a52313a304373"><time datetime="2026-12-23T10:29:55-07:00">23 December 2026, 10:29am</time></a></p>
-      <p>The Voynich has both <i>chol</i> and <i>shol</i>. That’s about as surprising as finding <i>bat</i> and <i>cat</i> in English. Here’s the odd part. Look at common Voynich words that take either <i>ch</i> or <i>sh</i>. For one word after another, about 3 in 10 spellings use <i>sh</i>. It’s like tossing the same lopsided coin.</p>
+      <p>Robert Firth noticed this in 1992. The Voynich has both <i>chol</i> and <i>shol</i>. That’s about as surprising as finding <i>bat</i> and <i>cat</i> in English. Here’s the odd part. Look at common Voynich words that take either <i>ch</i> or <i>sh</i>. For one word after another, about 3 in 10 spellings use <i>sh</i>. It’s like tossing the same lopsided coin.</p>
       <p>I looked for pairs like that in 170 texts in more than 100 languages. Almost none had any. The Voynich has several. So does a book of made-up words that John Dee and Edward Kelley wrote down in 1583. They said angels dictated it.</p>
       <p><b>Who knew what:</b> Robert Firth <a href="https://www.voynich.nu/hist/list/a1992.txt">noticed the <i>ch</i> and <i>sh</i> split in 1992</a>, and René Zandbergen <a href="https://www.voynich.ninja/thread-2995.html">brought it up again in 2019</a>. Torsten Timm <a href="https://arxiv.org/abs/1407.6639">showed that Voynich words turn into each other</a> when you swap letters that look alike. On the mailing list in January 2005, someone signing as Eric <a href="https://web.archive.org/web/20050428101929/http://www.voynich.net:80/Arch/2005/01/msg00055.html">suggested that <i>ch</i> and <i>sh</i> could be two signs for one letter</a>. John Koontz <a href="https://web.archive.org/web/20050428101937/http://www.voynich.net:80/Arch/2005/01/msg00057.html">answered the same day</a> that two letters showing up in the same places doesn’t make them the same letter, and that English <i>sh</i> and <i>ch</i> do it too. I haven’t seen anyone test it against real languages and made-up words. Dennis Stallings asked for tests on half-meaningless writing <a href="https://www.voynich.nu/hist/list/a1997J.txt">in 1997</a>.</p>
       <p><b>What it tells us about the Voynich:</b> It probably isn’t a language written the normal way. The words could be made up, or it could be a code where a letter can be written more than one way. I wrote <a href="meaning.html#two-signs">a program that undoes codes like that</a>. It worked on all 12 I made, and got nothing from the Voynich. So if it’s a code, it’s a harder kind.</p>
@@ -82,7 +82,7 @@
       <div>
       <h3>Each line starts over</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
-      <p>If a word ends in <i>y</i>, the next word often starts with <i>q</i>. I can use the last letter of one word to help guess the first letter of the next. But when the next word starts a new line, the last letter barely helps at all.</p>
+      <p>Prescott Currier said in 1976 that each line of the Voynich works like its own unit. Here’s one way to see it. If a word ends in <i>y</i>, the next word often starts with <i>q</i>. I can use the last letter of one word to help guess the first letter of the next. But when the next word starts a new line, the last letter barely helps at all.</p>
       <p>So I tried other books where I could see where the scribe ended each line. In old Tibetan verse and a lot of medieval German poems, the last letter stops helping at the end of a line too. In most of the German books that aren’t poems, the last letter still helps on the next line.</p>
       <p><b>Who knew what:</b> Everyone below noticed this before me. Prescott Currier said each line works like its own unit in 1976. I added the German and Tibetan books.</p>
       <p><b>What it tells us about the Voynich:</b> If you’re trying to read it, treat each line as its own piece. It could be verse, a list, or a habit of someone making it up. It could also be a code that starts over, but <a href="meaning.html#line-code">it isn’t any of the four I tried</a>.</p>
@@ -96,7 +96,7 @@
       <div>
       <h3>The q depends on the word before it</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/40da87b8972f73db52bdd6be03247a6b69d81fc7"><time datetime="2026-12-22T15:49:01-07:00">22 December 2026, 3:49pm</time></a></p>
-      <p>Find <i>okedy</i> and <i>qokedy</i> on the page. Now look one word to the left. If that word ends in <i>y</i>, you’re more likely to see the version with the <i>q</i>. I found 44 words with both spellings. All 44 do this.</p>
+      <p>People have known since at least 1998 that <i>q</i> likes to come after <i>y</i>. I counted it. Find <i>okedy</i> and <i>qokedy</i> on the page. Now look one word to the left. If that word ends in <i>y</i>, you’re more likely to see the version with the <i>q</i>. I found 44 words with both spellings. All 44 do this.</p>
       <p>Do real languages do that? I looked for a first letter like it in 117 texts. Only six have one that comes and goes on 20 or more words, and none depends on the word before as much. The closest is Mam, a Mayan language. That doesn’t mean the Voynich is in Mam.</p>
       <p><b>Who knew what:</b> People have known since at least 1998 that <i>q</i> likes to follow <i>y</i>. I added the 44 words and the comparison with real languages.</p>
       <p><b>What it tells us about the Voynich:</b> The <i>q</i> may not belong to the word. Anyone trying to read the book should try leaving it off.</p>
@@ -110,7 +110,7 @@
       <div>
       <h3>The greens match on two halves of a sheet</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/4fbc228dbe5ec5546227c7dc3c9caeea492c984d"><time datetime="2026-12-22T14:17:33-07:00">22 December 2026, 2:17pm</time></a></p>
-      <p>The two plants in the top row are 14 pages apart, but they’re on the same folded sheet. Their greens are almost the same.</p>
+      <p>Anton and Searcher, on the Voynich Ninja forum, noticed this first. The two plants in the top row are 14 pages apart, but they’re on the same folded sheet. Their greens are almost the same.</p>
       <p>Could I put the sheets back together just by matching the paint? I measured the greens on 19 sheets and tried all 31,104 ways to pair the halves within their bundles. Only 39 of those matched the greens as well as the real book does, and one of the 39 is the real book.</p>
       <p><b>Who knew what:</b> Anton and Searcher noticed the matching greens first. I measured them and tried the wrong pairs.</p>
       <p><b>What it tells us about the Voynich:</b> Both halves of a sheet may have been painted around the same time with the same paint. If so, the green could help show which pages belong together.</p>
@@ -124,7 +124,7 @@
       <div>
       <h3>The same phrase twice, with a small change</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/ecc6a76637433e661b6ba83573d40add82e1e721"><time datetime="2026-11-17T01:38:37-07:00">17 November 2026, 1:38am</time></a></p>
-      <p>The top two strips come from different pages. Read across them, one letter at a time. In four words, just one letter changes. I found 19 pairs of passages with differences that small.</p>
+      <p>Marke Fincher said in 2004 that the Voynich repeats phrases with small changes. I went looking for them. The top two strips come from different pages. Read across them, one letter at a time. In four words, just one letter changes. I found 19 pairs of passages with differences that small.</p>
       <p>Then I mixed up the order of the words in the book and looked again. A mixed-up book usually had about four pairs like that, and never more than six. So 19 is too many to be an accident.</p>
       <p><b>Who knew what:</b> Claus Anders <a href="https://web.archive.org/web/20050118154628/http://www.voynich.net/Arch/2002/03/msg00125.html">listed the longest repeated strings</a> on the mailing list in March 2002. They got longer when he counted <i>che</i> and <i>she</i> as the same, and <i>qo</i> and <i>o</i>. In December 2004, Marke Fincher <a href="https://web.archive.org/web/20081204182818/http://www.voynich.net/Arch/2004/12/msg00009.html">said on the list</a> that the Voynich seems to have few repeated phrases, but lots of them once you allow small changes to the words. So the idea in this card is Marke’s. Torsten Timm said in 2014 that the writers copied their own words and changed them a little. I made the list of 19 and compared it with books whose words I’d mixed up.</p>
       <p><b>What it tells us about the Voynich:</b> The writers didn’t make up every line from nothing. They were copying from something, or they had set phrases in mind. A real text and a fake can both do that.</p>
@@ -138,7 +138,7 @@
       <div>
       <h3>Most of the letters start with a curve</h3>
       <p class="when">First posted <a href="https://github.com/ryanallen/ryanallen.github.io/commit/06443f4d9f4d1c08e02f124c9605c6f5d515a424"><time datetime="2026-11-23T18:02:11-07:00">23 November 2026, 6:02pm</time></a></p>
-      <p>Most Voynich letters start with one of two pen strokes: a small curve like a <i>c</i>, or a short straight line like an <i>i</i>. The Voynich has about three curves for every straight line. In the Latin and Italian I counted, it’s about even.</p>
+      <p>Prescott Currier described this in 1976, and I counted it. Most Voynich letters start with one of two pen strokes: a small curve like a <i>c</i>, or a short straight line like an <i>i</i>. The Voynich has about three curves for every straight line. In the Latin and Italian I counted, it’s about even.</p>
       <p><b>Who knew what:</b> Prescott Currier described the two strokes in 1976. Jacques Guy <a href="https://web.archive.org/web/20040319184648/http://www.voynich.net/Arch/2003/02/msg00278.html">said in 2003</a> that <i>a</i> and <i>ee</i> are one letter shaped to fit the next stroke, and Brian Cham built a system on the two strokes in 2014. I counted them and compared them with other languages.</p>
       <p><b>What it tells us about the Voynich:</b> It isn’t ordinary Latin or Italian with each letter swapped for one that starts with the same stroke.</p>
       <p><b>Could I be wrong?</b> The exact number depends on how you sort the letters.</p>
