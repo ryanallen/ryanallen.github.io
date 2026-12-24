@@ -62,7 +62,7 @@ def tables(s):
 
 def pages(book, way):
     g = SC.voynich(book) if book in ("ZL", "IT") else SC.named(pathlib.Path(book))
-    return [(p, g[p]) for p in g if p in T.DEV and T.CUR[p] == way]
+    return [(p, g[p]) for p in g if p in T.DEV and T.CUR[p] and T.CUR[p] in way]  # way: A, B or AB for both
 
 
 def key_of(book, way):
@@ -280,8 +280,9 @@ def two_letters(words, cut, Ls, L1, K, seed, rounds=10, tries=6):
 def hidden(folder, lang, n, way):
     """A book that hides LANGUAGE two letters to a word, with n starts and n ends for each letter, copying the Voynich pages written this way."""
     T.cut.__defaults__ = (400000,)
-    s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:18000]
     V = [g for _, g in pages("ZL", way)]
+    need = max(18000, 2 * sum(len(l) for page in V for l in page))  # two letters for every word of the pages copied
+    s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:need]
     return PC.tuned(PC.kit(V), [s[i:i + 2] for i in range(0, len(s), 2)], n, 1, True), s
 
 
@@ -312,7 +313,7 @@ def one(book, way, names, Ls, L1, starts, two, folder, tries=6):
         a = best[0]
         learn = a[w]
         test = np.array([a[ids[v]] if v in ids else -1 for v in words[cut:]])
-    row = [name, "two letters to a word" if two else "a letter to a word", {"A": "first way", "B": "second way"}[way], cut, len(words) - cut, len(ids), f"{reads(learn, L, L1)[0]:.3f}", f"{reads(test, L, L1)[0]:.3f}", reads(test, L, L1)[1]]
+    row = [name, "two letters to a word" if two else "a letter to a word", {"A": "first way", "B": "second way", "AB": "both ways"}[way], cut, len(words) - cut, len(ids), f"{reads(learn, L, L1)[0]:.3f}", f"{reads(test, L, L1)[0]:.3f}", reads(test, L, L1)[1]]
     if key:
         ix = {c: i for i, c in enumerate(names)}
         k = np.array([ix.get(c, -2) for c in key])

@@ -1,0 +1,11 @@
+Page	Ring, from the outside in	Radius, in pixels of the photo	Share of the way round where I could follow the line (%)	How far its center is from the middle of all five centers (% of the biggest ring’s radius)	How far the line strays from a true circle (% of its radius)
+071r	1	2172	36	0.23	0.25
+071r	2	1488	49	0.16	0.29
+071r	3	1402	38	0.21	0.37
+071r	4	1351	52	0.32	0.28
+071r	5	572	44	0.28	0.94
+070v1	1	2090	42	0.08	0.26
+070v1	2	1339	60	0.27	0.33
+070v1	3	1228	48	0.19	0.44
+070v1	4	1181	42	0.14	0.32
+070v1	5	538	60	0.23	0.71
