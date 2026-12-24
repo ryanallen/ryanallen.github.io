@@ -30,7 +30,7 @@ def language(folder, lang):
     T.cut.__defaults__ = (400000,)
     if lang == "German verse":  # the 34 medieval German poems with real lines (texts_all.rem), for the owner's question of 24 December 2026
         s = [c for k, P in T.rem(folder).items() if k[0] == "V" for page in P for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)]
-        return tables(s)
+        return tables(s[110000:])  # the first 110,000 letters are kept for the hidden book, which needs two letters for every Voynich word
     s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][60000:]
     return tables(s)
 
@@ -285,7 +285,10 @@ def hidden(folder, lang, n, way):
     T.cut.__defaults__ = (400000,)
     V = [g for _, g in pages("ZL", way)]
     need = max(18000, 2 * sum(len(l) for page in V for l in page))  # two letters for every word of the pages copied
-    s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:need]
+    if lang == "German verse":
+        s = [c for k, P in T.rem(folder).items() if k[0] == "V" for page in P for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:need]
+    else:
+        s = [c for page in T.bible(folder)["Bible, " + lang] for l in page for w in l for c in re.sub(r"[\W\d_]", "", w)][:need]
     return PC.tuned(PC.kit(V), [s[i:i + 2] for i in range(0, len(s), 2)], n, 1, True), s
 
 
