@@ -1,4 +1,4 @@
-Pages	Text	Words	First letter of the next word	Its first two letters	Its first three	Its first four	Whether an e follows its tall letter	How many e it has	Its last two letters	The whole word	First letter, over a line end	Line ends counted
+Pages	Text	Words	First letter of the next word	Its first two letters	Its first three	Its first four	Whether an e follows its tall letter	How many e it has	Its last two letters	The whole word	First letter of the next word, from the last word of a line to the first word of the next line	Line ends counted
 second way, scribe 3	Voynich	6912	0.028	0.051	0.068	0.070	0.015	0.006	0.022	0.059	0.016	725
 second way, scribe 3	Voynich, second typed copy	7345	0.026	0.049	0.062	0.064	0.013	0.007	0.021	0.053	0.006	725
 second way, scribe 3	quimqu's fake 1	6852	0.002	-0.006	-0.007	-0.007	0.006	0.002	0.003	-0.014	0.013	725

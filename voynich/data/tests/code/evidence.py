@@ -40,6 +40,8 @@ def rows(path):
 
 def save(name, R):
     OUT.mkdir(parents=True, exist_ok=True)
+    head = lambda k: re.sub(r"^Writer (\d): found, of what luck gives$", r"Scribe \1: times they wrote it, of the times it would come up with the words in random order", HEAD.get(k, k))
+    R = [{head(k): v for k, v in q.items()} for q in R]
     with open(OUT / f"{name}.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(R[0]), delimiter="\t", lineterminator="\n")
         w.writeheader()
@@ -325,6 +327,12 @@ HEAD = {
     "What that pair adds": "How much of the number comes from that pair", "What is left without it": "What is left without that pair",
     "How much that moves from one trade to the next": "How much that score changes from one round of trading to the next",
     "The same, one word further on": "The same for a word and the word two after it", "The same, over the end of a line": "The same for the last word of a line and the first word of the next line",
+    "Right by luck": "How often a random guess is right", "Highest far link by luck": "The highest far link I got with the words in random order",
+    "The other writes those less than chance too": "The other scribe also writes those less often than they’d come up with the words in random order",
+    "Taking turns, over luck, %": "How much more often they take turns than the same letters in random order (%)",
+    "How often luck gives that gap": "How often a gap that big comes up when there’s no real difference", "The same by luck (%)": "The same with the letters in random order (%)",
+    "How often luck does as well": "How often a random order does as well", "Highest by luck": "The highest I got with the words in random order",
+    "First letter, over a line end": "First letter of the next word, from the last word of a line to the first word of the next line",
     "The same with every other plant page: the middle one": "Rare words shared with other plant pages: the middle result", "The most": "The most shared with any other plant page",
 }
 CLEAR = [

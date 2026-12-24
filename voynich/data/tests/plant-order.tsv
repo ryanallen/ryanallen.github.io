@@ -1,4 +1,4 @@
-Pages	How many pages	Plant book	Pages in a row	Best match (1 is perfect)	Best match with the pages in random order	How often luck does as well
+Pages	How many pages	Plant book	Pages in a row	Best match (1 is perfect)	Best match with the pages in random order	How often a random order does as well
 all plant pages	110	Macer, Latin verse	15	0.830	0.783	0.166
 plant pages by writer 1	80	Macer, Latin verse	15	0.736	0.764	0.707
 made up, lengths off by 0%	40	Macer, Latin verse	15			found 40 of 40

@@ -1,4 +1,4 @@
-Text	Kind	What counts as a letter	The vowels it picks	Share of the letters, %	Taking turns, over luck, %	Words with no vowel, %	Same in both halves, %	How much the next letter gives it away	Bits to guess the next letter
+Text	Kind	What counts as a letter	The vowels it picks	Share of the letters, %	How much more often they take turns than the same letters in random order (%)	Words with no vowel, %	Same in both halves, %	How much the next letter gives it away	Bits to guess the next letter
 Voynich, first way	Voynich	strokes as typed	o h y a n	45.55	12.34	1.79	68.12	0.59	2.16
 Voynich, first way	Voynich	ch and benches joined	o y a e n	46.30	16.66	2.05	100.00	0.55	2.35
 Voynich, first way	Voynich	Stolfi’s groups	o y a e	42.53	23.32	2.36	99.36	0.51	2.56

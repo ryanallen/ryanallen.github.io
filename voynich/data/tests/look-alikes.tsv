@@ -1,4 +1,4 @@
-Text	Kind	Longer words used	Near a look-alike (%)	With the words mixed up (%)	Top half of pages	Bottom half of pages	How often luck gives that gap
+Text	Kind	Longer words used	Near a look-alike (%)	With the words mixed up (%)	Top half of pages	Bottom half of pages	How often a gap that big comes up when there’s no real difference
 Voynich	Voynich	20000	28.1	18.0	0.292	0.286	0.470
 Voynich, pages written the first way	Voynich	7104	24.2	16.9	0.278	0.265	0.308
 Voynich, pages written the second way	Voynich	14481	29.8	21.9	0.308	0.310	0.850

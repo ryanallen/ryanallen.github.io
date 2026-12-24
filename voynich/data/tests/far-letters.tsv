@@ -1,4 +1,4 @@
-Kind	Text	Pairs of words	Link between the touching letters	Link between the far letters	Highest far link by luck	Far link next to the touching one (%)	Link between the two first letters	Link between the two last letters
+Kind	Text	Pairs of words	Link between the touching letters	Link between the far letters	The highest far link I got with the words in random order	Far link next to the touching one (%)	Link between the two first letters	Link between the two last letters
 Voynich	Voynich, first way	6000	0.084	0.006	0.007	7	0.036	0.010
 Voynich	Voynich, second way	6000	0.207	0.005	0.004	3	0.047	0.013
 Voynich	Voynich, second typed copy, first way	6000	0.104	0.006	0.005	6	0.036	0.009
