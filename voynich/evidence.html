@@ -113,6 +113,9 @@
   <p>For every two words side by side: how much the last two letters of the first word tell about a piece of the second, once its last letter is known. Counting that plainly gives too high a number on a short text. So I count it again after the words trade places on their page 20 times, and give the difference. The last columns do the same for the last word of a line and the first word of the next line. There are too few of those to read anything from: the fakes swing as far as the Voynich does.</p>
   <div class="data" data-src="data/tests/two-back-where.tsv">Loading…</div>
   <p class="get"><a href="data/tests/two-back-where.tsv" download>Download this table</a> <a href="data/tests/code/two-back-where.py" download>The program that made it (two-back-where.py)</a></p>
+  <p id="two-back-langs">The same count on 105 Bibles and 29 medieval German manuscripts, about 12,000 words of each. Five of the 134 come out below the Voynich’s lowest number, and 37 below its highest. Chinese cut into words is the lowest, close to zero.</p>
+  <div class="data" data-src="data/tests/two-back-langs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/two-back-langs.tsv" download>Download this table</a> <a href="data/tests/code/two-back-langs.py" download>The program that made it (two-back-langs.py)</a></p>
   <h4 id="fake-two-back">Teaching the fakes that habit</h4>
   <p>My five fakes come three ways here. First as they were. Then with the <i>q</i> picked again from the last letter of the word before, which changes as many words and teaches nothing new. Then with the <i>q</i> picked again from the last two letters. Then ten fakes written fresh, five the usual way (“plain”) and five that also fit the first two letters of each word to the last two letters before it (“back”).</p>
   <div class="data" data-src="data/tests/fake-two-back.tsv">Loading…</div>

@@ -1,0 +1,141 @@
+Kind	Text	Words	First letter of the next word	Its first two letters
+Voynich	Voynich, second way, scribe 3	6912	0.028	0.051
+Voynich	Voynich, second typed copy, second way, scribe 3	7345	0.026	0.049
+Voynich	Voynich, second way, scribe 2	8950	0.017	0.022
+Voynich	Voynich, second typed copy, second way, scribe 2	9505	0.020	0.030
+Voynich	Voynich, first way	8446	0.014	0.019
+Voynich	Voynich, second typed copy, first way	8923	0.014	0.015
+Bible	Achuar-NT	12144	0.106	0.223
+Bible	Afrikaans	12144	0.032	0.078
+Bible	Aguaruna-NT	12144	0.052	0.155
+Bible	Akawaio-NT	12144	0.127	0.284
+Bible	Albanian	12144	0.057	0.146
+Bible	Amharic	12144	0.029	0.046
+Bible	Amuzgo-NT	12144	0.036	0.101
+Bible	Arabic	12144	0.070	0.124
+Bible	Armenian-PART	12144	0.042	0.091
+Bible	Ashaninka-NT	12144	0.030	0.080
+Bible	Aukan-NT	12144	0.096	0.199
+Bible	Barasana-NT	12144	0.067	0.147
+Bible	Basque-NT	12144	0.038	0.102
+Bible	Bulgarian	12144	0.041	0.127
+Bible	Burmese	12144	0.038	0.136
+Bible	Cabecar-NT	12144	0.084	0.234
+Bible	Cakchiquel-NT	12144	0.048	0.114
+Bible	Camsa-NT	12144	0.083	0.208
+Bible	Cebuano	12144	0.082	0.192
+Bible	Chamorro-PART	12144	0.043	0.098
+Bible	Cherokee-NT	12144	0.018	0.032
+Bible	Chinantec-NT	12144	0.049	0.121
+Bible	Chinese-tok	12144	0.000	0.000
+Bible	Coptic-NT	12144	0.084	0.181
+Bible	Creole	12144	0.061	0.140
+Bible	Croatian	12144	0.024	0.108
+Bible	Czech	12144	0.028	0.067
+Bible	Danish	12144	0.035	0.110
+Bible	Dinka-NT	12144	0.043	0.116
+Bible	Dutch	12144	0.022	0.069
+Bible	English-WEB	12144	0.043	0.116
+Bible	English	12144	0.055	0.109
+Bible	Esperanto	12144	0.027	0.069
+Bible	Estonian-PART	12144	0.042	0.113
+Bible	Ewe-NT	12144	0.127	0.267
+Bible	Farsi	12144	0.056	0.134
+Bible	Finnish	12144	0.038	0.117
+Bible	French	12144	0.062	0.126
+Bible	Gaelic-PART	12144	0.054	0.119
+Bible	Galela-NT	12144	0.094	0.249
+Bible	German	12144	0.032	0.060
+Bible	Greek	12144	0.067	0.140
+Bible	Gujarati-NT	12144	0.079	0.167
+Bible	Hebrew	12144	0.056	0.144
+Bible	Hindi	12144	0.079	0.175
+Bible	Hungarian	12144	0.045	0.069
+Bible	Icelandic	12144	0.029	0.066
+Bible	Indonesian	12144	0.049	0.105
+Bible	Italian	12144	0.059	0.144
+Bible	Jakalteko-NT	12144	0.048	0.101
+Bible	Japanese-tok	12144	0.005	0.005
+Bible	K'iche'-NT-SIL	12144	0.044	0.091
+Bible	K'iche'-NT	12144	0.049	0.086
+Bible	Kabyle-NT	12144	0.065	0.151
+Bible	Kannada	12144	0.048	0.149
+Bible	Korean	12144	0.010	0.006
+Bible	Latin	12144	0.020	0.082
+Bible	Latvian-NT	12144	0.029	0.086
+Bible	Lithuanian	12144	0.027	0.066
+Bible	Lukpa-NT	12144	0.067	0.172
+Bible	Malagasy	12144	0.121	0.226
+Bible	Malayalam	12144	0.070	0.200
+Bible	Mam-NT	12144	0.067	0.156
+Bible	Manx-PART	12144	0.075	0.164
+Bible	Maori	12144	0.087	0.234
+Bible	Marathi	12144	0.085	0.175
+Bible	Nahuatl-NT	12144	0.032	0.080
+Bible	Nepali	12144	0.054	0.094
+Bible	Norwegian	12144	0.029	0.089
+Bible	Ojibwa-NT	12144	0.027	0.044
+Bible	Paite	12144	0.047	0.113
+Bible	Polish	12144	0.023	0.065
+Bible	Portuguese	12144	0.043	0.118
+Bible	Potawatomi-PART	12144	0.068	0.268
+Bible	Q'eqchi'	12144	0.064	0.116
+Bible	Quichua-NT	12144	0.052	0.159
+Bible	Romani-NT	12144	0.079	0.159
+Bible	Romanian	12144	0.059	0.155
+Bible	Russian	12144	0.021	0.076
+Bible	Serbian	12144	0.032	0.120
+Bible	Shona	12144	0.110	0.207
+Bible	Shuar-NT	12144	0.076	0.202
+Bible	Slovak	12144	0.022	0.068
+Bible	Slovene	12144	0.031	0.092
+Bible	Somali	12144	0.040	0.103
+Bible	Spanish	12144	0.043	0.107
+Bible	Swahili-NT	12144	0.088	0.182
+Bible	Swedish	12144	0.025	0.076
+Bible	Syriac-NT	12144	0.069	0.154
+Bible	Tachelhit-NT	12144	0.084	0.184
+Bible	Tagalog	12144	0.119	0.188
+Bible	Telugu	12144	0.068	0.202
+Bible	Thai-tok	12144	0.065	0.138
+Bible	Tuareg-PART	12144	0.078	0.135
+Bible	Turkish	12144	0.046	0.139
+Bible	Ukranian-NT	12144	0.031	0.064
+Bible	Uma-NT	12144	0.136	0.282
+Bible	Uspanteco-NT	12144	0.061	0.119
+Bible	Vietnamese-tok	12144	0.058	0.135
+Bible	Vietnamese	12144	0.063	0.134
+Bible	Wolaytta-NT	12144	0.081	0.244
+Bible	Wolof-NT	12144	0.036	0.100
+Bible	Xhosa	12144	0.094	0.230
+Bible	Zarma	12144	0.058	0.154
+Bible	Zulu-NT	12144	0.098	0.198
+medieval German poem	Straßburger Alexander (M008-G1)	12006	0.021	0.044
+medieval German poem	Wiener Genesis (M088-N1)	12022	0.013	0.035
+medieval German poem	Der arme Hartmann: Rede vom Glauben (M103-G1)	12021	0.018	0.044
+medieval German poem	Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	12083	0.017	0.048
+medieval German poem	Kaiserchronik A (V) (M121y2-N)	12086	0.021	0.070
+medieval German, not a poem	Trierer Interlinearversion zum Psalter (M188-G1)	12119	0.032	0.082
+medieval German, not a poem	Windberger Psalter (M195-G1)	12079	0.045	0.102
+medieval German poem	Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	12035	0.023	0.052
+medieval German poem	König Rother (H) (M206-N1)	12052	0.021	0.053
+medieval German, not a poem	Wiener Notker (M242-G1)	12032	0.021	0.049
+medieval German poem	Leben der heiligen Elisabeth (A) (M305-G1)	12086	0.013	0.051
+medieval German poem	Hartmann von Aue: Iwein (B) (M312-G1)	12115	0.018	0.045
+medieval German poem	Landgraf Ludwigs Kreuzfahrt (M315-G1)	12099	0.018	0.055
+medieval German poem	Hugo von Langenstein: Martina (M317-G1)	12001	0.023	0.058
+medieval German, not a poem	Mühlhäuser Rechtsbuch (N) (M320-G1)	12151	0.039	0.109
+medieval German, not a poem	Nikolaus von Straßburg: Predigten (C) (M322-G1)	12032	0.019	0.053
+medieval German poem	Wolfram von Eschenbach: Parzival (D) (M325-G1)	12030	0.019	0.035
+medieval German, not a poem	Schwarzwälder Predigten (Gr) (M332-G1)	12132	0.038	0.126
+medieval German poem	Rheinisches Marienlob (M335-G1)	12018	0.026	0.087
+medieval German, not a poem	Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	12101	0.038	0.080
+medieval German, not a poem	Johannes Tauler: Predigten (W2) (M340-G1)	12054	0.022	0.061
+medieval German poem	Gottfried von Straßburg: Tristan (M342-G1)	12038	0.021	0.044
+medieval German poem	Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	12069	0.024	0.071
+medieval German, not a poem	Baumgarten geistlicher Herzen (L) (M401-G1)	12070	0.025	0.064
+medieval German, not a poem	Rede von den 15 Graden (P) (M404-G1)	12083	0.025	0.075
+medieval German, not a poem	Hermann von Fritzlar: Heiligenleben (M407-G1)	12047	0.023	0.082
+medieval German, not a poem	Jenaer Martyrologium (M408-G1)	12181	0.047	0.118
+medieval German, not a poem	Augsburger Stadtbuch (M411-G1)	12055	0.021	0.073
+medieval German, not a poem	Admonter Benediktinerregel (M508-N0)	12089	0.028	0.071
