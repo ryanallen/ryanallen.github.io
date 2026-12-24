@@ -376,6 +376,10 @@
   <p>I used lines of five words or more. At each place in the line, I stick two neighboring words together. The table says how often that makes a word found at least three times somewhere else in the book. It also gives the length of the second word of the two.</p>
   <div class="data" data-src="data/tests/line-fill.tsv">Loading…</div>
   <p class="get"><a href="data/tests/line-fill.tsv" download>Download this table</a> <a href="data/tests/code/line-fill.py" download>The program that made it (line-fill.py)</a></p>
+  <h2 id="grille-trace">Looking for the trace of a table and a card</h2>
+  <p>Jorge Stolfi suggested this in 2004. I took every run of four words in a row and kept only how each word starts (its first two letters). When the same run of four starts comes back within 5,000 words, I note how far apart the two are. A table read the same way over and over brings runs back at one same distance, the size of the table. The table shows the most runs found at any one distance, next to the same count with each page’s words in random order. I did the same for how words end.</p>
+  <div class="data" data-src="data/tests/grille-trace.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/grille-trace.tsv" download>Download this table</a> <a href="data/tests/code/grille-trace.py" download>The program that made it (grille-trace.py)</a></p>
   <h2 id="para-ends">How words end at the end of a line and of a paragraph</h2>
   <p>Gabriel Landini asked for this in 2003. I used lines of three words or more. The table gives the last letter of three kinds of word. One is the last word of a line that ends a paragraph. One is the last word of any other line. One is a word inside a line.</p>
   <div class="data" data-src="data/tests/para-ends.tsv">Loading…</div>

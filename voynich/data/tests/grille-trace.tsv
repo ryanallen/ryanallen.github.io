@@ -1,0 +1,21 @@
+Book	Pages	Part of the word	Runs of four that come back within 5,000 words	The most that come back at one same distance	That distance, in words	The same with each page’s words in random order	The most in 30 random orders
+Voynich	first way	start	237	3	961	2.6	4
+Voynich	first way	end	945	5	292	4.1	6
+Voynich	second way	start	3336	6	1282	5.2	8
+Voynich	second way	end	32969	28	34	15.6	21
+Voynich, second typed copy	first way	start	228	3	613	2.6	4
+Voynich, second typed copy	first way	end	992	4	4198	4.0	5
+Voynich, second typed copy	second way	start	3414	6	2242	5.4	8
+Voynich, second typed copy	second way	end	28314	24	12	14.2	17
+a table-and-card text made here	first way	start	1184	463	1440	2.3	4
+a table-and-card text made here	first way	end	1654	495	1440	3.3	4
+a table-and-card text made here	second way	start	4361	1151	1440	4.7	6
+a table-and-card text made here	second way	end	14360	1373	1440	10.7	13
+quimqu's fake 1	second way	start	4377	7	614	7.3	9
+quimqu's fake 1	second way	end	20766	16	2762	16.6	22
+my fake 1	second way	start	3778	9	25	6.6	10
+my fake 1	second way	end	18501	16	264	14.0	18
+quimqu's fake 2	second way	start	2333	6	1577	5.3	7
+quimqu's fake 2	second way	end	10763	13	829	11.1	13
+my fake 2	second way	start	16415	29	20	21.5	28
+my fake 2	second way	end	40451	32	13	19.1	25
