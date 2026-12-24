@@ -1,0 +1,21 @@
+Fake	Fits words to the last two letters before them	Leaves it was scored on	How far from the Voynich on 27 rules (lower is closer)
+back 1	yes	odd	1.86
+back 2	yes	odd	3.16
+back 3	yes	odd	2.10
+back 4	yes	odd	2.53
+back 5	yes	odd	2.35
+plain 1	no	odd	2.24
+plain 2	no	odd	4.59
+plain 3	no	odd	3.60
+plain 4	no	odd	2.19
+plain 5	no	odd	2.78
+back 1	yes	even	3.61
+back 2	yes	even	2.91
+back 3	yes	even	3.57
+back 4	yes	even	3.46
+back 5	yes	even	3.64
+plain 1	no	even	2.97
+plain 2	no	even	4.02
+plain 3	no	even	2.28
+plain 4	no	even	3.42
+plain 5	no	even	4.83
