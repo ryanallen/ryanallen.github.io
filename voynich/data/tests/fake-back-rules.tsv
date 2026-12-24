@@ -72,6 +72,11 @@ first2-playoff	firsttwo 6	yes	odd	1.66
 first2-playoff	firsttwo 7	yes	odd	1.44
 first2-playoff	firsttwo 8	yes	odd	3.61
 first2-playoff	firsttwo 9	yes	odd	1.89
+deep4	deep 1	yes	odd	4.11
+deep4	deep 2	yes	odd	3.44
+deep4	deep 3	yes	odd	6.07
+deep4	deep 4	yes	odd	4.16
+deep4	deep 5	yes	odd	3.62
 back	back 1	yes	even	3.61
 back	back 2	yes	even	2.91
 back	back 3	yes	even	3.57
@@ -145,3 +150,8 @@ first2-playoff	firsttwo 6	yes	even	2.07
 first2-playoff	firsttwo 7	yes	even	2.81
 first2-playoff	firsttwo 8	yes	even	1.94
 first2-playoff	firsttwo 9	yes	even	2.95
+deep4	deep 1	yes	even	2.73
+deep4	deep 2	yes	even	4.68
+deep4	deep 3	yes	even	6.14
+deep4	deep 4	yes	even	4.80
+deep4	deep 5	yes	even	4.07

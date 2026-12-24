@@ -1,6 +1,6 @@
 """Work out rules that turn a book's words into letters, and see if they read on pages the rules never saw.
 
-    python voynich/tools/read-hidden.py FOLDER LANGUAGE BOOK [BOOK ...] [--way=B] [--starts=2] [--parts=2] [--out=TABLE.tsv]     FOLDER as in texts_all.py
+    python voynich/tools/read-hidden.py FOLDER LANGUAGE BOOK [BOOK ...] [--way=B] [--starts=2] [--parts=2] [--tries=6] [--out=TABLE.tsv]     FOLDER as in texts_all.py
 
 The rule tried here is the simplest one: every word stands for a letter, and many words can stand for the same letter. The solver knows only how
 the letters of LANGUAGE follow each other, four at a time, counted on a part of the Bible the test messages were not taken from. It gives each
@@ -277,7 +277,7 @@ def hidden(folder, lang, n, way):
     return PC.tuned(PC.kit(V), [s[i:i + 2] for i in range(0, len(s), 2)], n, 1, True), s
 
 
-def one(book, way, names, Ls, L1, starts, two, folder):
+def one(book, way, names, Ls, L1, starts, two, folder, tries=6):
     if book.startswith("two:"):  # two:LANGUAGE:CHOICES[:jumbled]
         _, lang, n, *j = book.split(":")
         P, key = hidden(folder, lang, int(n), way)
@@ -294,7 +294,7 @@ def one(book, way, names, Ls, L1, starts, two, folder):
     if two:
         key = key if book.startswith("two:") else None  # a key for whole words says nothing about parts
         assert key is None or len(key) == 2 * len(words), (book, len(key or []), len(words))
-        learn, test = max((two_letters(words, cut, Ls, L1, len(names), s) for s in range(starts)), key=lambda q: reads(q[0], L, L1)[0])
+        learn, test = max((two_letters(words, cut, Ls, L1, len(names), s, tries=tries) for s in range(starts)), key=lambda q: reads(q[0], L, L1)[0])
         ids, cut, words = {w for w in words[:cut]}, 2 * cut, [None] * (2 * len(words))
     else:
         assert key is None or len(key) == len(words), (book, len(key or []), len(words))
@@ -328,7 +328,7 @@ def main():
         out.write_text("# written by tools/read-hidden.py\n" + "\t".join(head) + "\n", encoding="utf-8", newline="\n")
     print(*head, sep="\t")
     for book in args[2:]:
-        row = [args[1]] + [str(x) for x in one(book, opt.get("way", "B"), names, Ls, L1, int(opt.get("starts", 2)), opt.get("parts") == "2", args[0])]
+        row = [args[1]] + [str(x) for x in one(book, opt.get("way", "B"), names, Ls, L1, int(opt.get("starts", 2)), opt.get("parts") == "2", args[0], int(opt.get("tries", 6)))]
         print(*row, sep="\t", flush=True)
         if out:
             with open(out, "a", encoding="utf-8", newline="\n") as f:
