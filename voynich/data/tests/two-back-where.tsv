@@ -1,0 +1,117 @@
+Pages	Text	Words	First letter of the next word	Its first two letters	Its first three	Its first four	Whether an e follows its tall letter	How many e it has	Its last two letters	The whole word	First letter, over a line end	Line ends counted
+second way, scribe 3	Voynich	6912	0.028	0.051	0.068	0.070	0.015	0.006	0.022	0.059	0.016	725
+second way, scribe 3	Voynich, second typed copy	7345	0.026	0.049	0.062	0.064	0.013	0.007	0.021	0.053	0.006	725
+second way, scribe 3	quimqu's fake 1	6852	0.002	-0.006	-0.007	-0.007	0.006	0.002	0.003	-0.014	0.013	725
+second way, scribe 3	quimqu's fake 2	6852	-0.001	-0.003	0.003	0.005	0.000	0.000	0.000	-0.003	0.008	725
+second way, scribe 3	quimqu's fake 3	6852	-0.001	-0.000	-0.009	-0.006	-0.001	0.000	0.001	-0.014	-0.001	725
+second way, scribe 3	quimqu's fake 4	6852	-0.002	-0.007	-0.002	-0.005	0.001	0.000	-0.004	-0.011	0.007	725
+second way, scribe 3	quimqu's fake 5	6852	-0.001	-0.008	-0.010	-0.012	0.001	0.000	0.000	-0.012	0.012	725
+second way, scribe 3	my fake 1	6852	0.007	-0.011	-0.001	0.011	0.003	0.003	0.003	0.012	0.001	725
+second way, scribe 3	my fake 2	6852	-0.001	0.002	-0.006	0.003	0.004	0.002	0.012	0.004	0.020	725
+second way, scribe 3	my fake 3	6852	0.000	-0.002	0.011	0.003	0.004	0.005	0.013	0.013	-0.011	725
+second way, scribe 3	my fake 4	6852	-0.001	-0.011	-0.005	-0.007	0.003	-0.002	0.005	-0.009	0.010	725
+second way, scribe 3	my fake 5	6852	0.001	-0.009	-0.008	-0.005	0.002	-0.001	0.006	-0.002	-0.005	725
+second way, scribe 3	back 1, fitted to the last two letters	6852	0.014	0.020	0.013	0.003	0.003	-0.002	0.015	0.012	-0.008	725
+second way, scribe 3	back 2, fitted to the last two letters	6852	0.004	-0.004	-0.007	-0.007	-0.001	-0.000	0.003	-0.006	0.006	725
+second way, scribe 3	back 3, fitted to the last two letters	6852	0.011	0.005	0.018	0.023	0.004	0.002	0.007	0.027	-0.003	725
+second way, scribe 3	back 4, fitted to the last two letters	6852	0.013	0.013	0.003	0.009	0.005	-0.002	0.009	0.004	0.007	725
+second way, scribe 3	back 5, fitted to the last two letters	6852	0.007	0.007	0.012	0.017	0.001	0.002	0.007	0.018	0.019	725
+second way, scribe 3	plain 1, fitted to the last two letters	6852	0.007	-0.006	-0.007	0.009	0.002	0.001	0.002	0.005	0.014	725
+second way, scribe 3	plain 2, fitted to the last two letters	6852	-0.009	-0.011	-0.005	0.001	0.003	0.003	0.014	0.008	-0.003	725
+second way, scribe 3	plain 3, fitted to the last two letters	6852	0.002	-0.002	0.009	0.000	0.003	0.000	0.016	0.004	0.006	725
+second way, scribe 3	plain 4, fitted to the last two letters	6852	-0.003	-0.011	-0.019	-0.011	0.001	0.002	-0.002	-0.019	0.007	725
+second way, scribe 3	plain 5, fitted to the last two letters	6852	0.004	0.001	0.005	0.003	-0.001	-0.001	0.004	-0.006	0.005	725
+second way, scribe 3	my fake 1, q picked again from the last two letters	6852	0.008	-0.011	-0.000	0.011	0.003	0.003	0.003	0.011	0.003	725
+second way, scribe 3	my fake 2, q picked again from the last two letters	6852	0.001	0.004	-0.003	0.002	0.004	0.001	0.014	0.004	0.013	725
+second way, scribe 3	my fake 3, q picked again from the last two letters	6852	0.003	0.001	0.013	0.005	0.003	0.003	0.016	0.002	-0.015	725
+second way, scribe 3	my fake 4, q picked again from the last two letters	6852	-0.001	-0.009	-0.004	-0.010	0.001	-0.002	0.005	-0.009	0.012	725
+second way, scribe 3	my fake 5, q picked again from the last two letters	6852	0.003	-0.006	-0.006	0.004	0.002	-0.000	0.005	0.006	-0.010	725
+second way, scribe 2	Voynich	8950	0.017	0.022	0.035	0.047	0.005	0.004	0.016	0.040	0.015	1043
+second way, scribe 2	Voynich, second typed copy	9505	0.020	0.030	0.041	0.051	0.007	0.005	0.016	0.045	0.008	1043
+second way, scribe 2	quimqu's fake 1	8879	0.003	0.002	-0.002	-0.001	0.003	0.001	-0.004	-0.004	0.016	1042
+second way, scribe 2	quimqu's fake 2	8879	0.000	0.003	0.007	-0.001	0.000	0.001	-0.000	-0.014	-0.006	1042
+second way, scribe 2	quimqu's fake 3	8879	-0.003	0.001	0.006	-0.002	0.002	0.001	-0.004	-0.012	-0.008	1042
+second way, scribe 2	quimqu's fake 4	8879	0.002	-0.005	-0.000	-0.007	-0.002	-0.001	-0.004	-0.017	0.002	1042
+second way, scribe 2	quimqu's fake 5	8879	-0.001	0.002	-0.004	-0.010	0.001	0.001	0.004	-0.007	0.002	1042
+second way, scribe 2	my fake 1	8879	0.005	-0.001	0.002	0.002	0.003	0.002	0.006	0.010	-0.012	1042
+second way, scribe 2	my fake 2	8879	0.002	0.003	0.016	0.023	0.003	0.005	0.018	0.021	0.001	1042
+second way, scribe 2	my fake 3	8879	-0.002	-0.003	0.000	0.003	0.003	0.001	0.003	0.008	-0.004	1042
+second way, scribe 2	my fake 4	8879	-0.002	-0.005	-0.002	0.008	0.003	0.003	0.012	0.013	0.026	1042
+second way, scribe 2	my fake 5	8879	0.001	-0.010	-0.004	0.011	0.002	0.003	0.010	0.025	0.004	1042
+second way, scribe 2	back 1, fitted to the last two letters	8879	0.010	0.017	0.022	0.011	0.004	0.005	0.009	0.018	-0.011	1042
+second way, scribe 2	back 2, fitted to the last two letters	8879	0.008	0.008	0.008	0.007	0.002	-0.000	0.011	0.010	0.005	1042
+second way, scribe 2	back 3, fitted to the last two letters	8879	0.009	0.011	0.006	0.008	0.002	0.006	0.006	0.006	0.010	1042
+second way, scribe 2	back 4, fitted to the last two letters	8879	0.015	0.025	0.027	0.026	0.007	0.007	0.010	0.022	0.001	1042
+second way, scribe 2	back 5, fitted to the last two letters	8879	0.004	0.009	0.011	0.011	0.001	0.005	0.009	0.016	0.016	1042
+second way, scribe 2	plain 1, fitted to the last two letters	8879	0.007	0.008	0.011	0.016	0.004	0.003	0.017	0.023	0.009	1042
+second way, scribe 2	plain 2, fitted to the last two letters	8879	-0.001	0.002	0.013	0.018	0.002	0.006	0.007	0.022	-0.018	1042
+second way, scribe 2	plain 3, fitted to the last two letters	8879	-0.002	-0.003	-0.001	0.002	0.002	-0.001	0.006	0.004	-0.022	1042
+second way, scribe 2	plain 4, fitted to the last two letters	8879	0.001	0.003	0.019	0.011	0.003	0.001	0.010	0.006	-0.015	1042
+second way, scribe 2	plain 5, fitted to the last two letters	8879	0.004	0.006	0.007	0.011	0.004	0.004	0.013	0.015	-0.005	1042
+second way, scribe 2	my fake 1, q picked again from the last two letters	8879	0.008	0.003	0.011	0.012	0.004	0.002	0.007	0.017	-0.013	1042
+second way, scribe 2	my fake 2, q picked again from the last two letters	8879	0.007	0.009	0.023	0.028	0.002	0.005	0.017	0.028	0.001	1042
+second way, scribe 2	my fake 3, q picked again from the last two letters	8879	-0.001	-0.004	0.004	0.007	0.003	0.001	0.002	0.015	-0.009	1042
+second way, scribe 2	my fake 4, q picked again from the last two letters	8879	0.002	-0.001	0.003	0.015	0.004	0.002	0.013	0.020	0.018	1042
+second way, scribe 2	my fake 5, q picked again from the last two letters	8879	0.003	-0.011	-0.004	0.007	0.003	0.004	0.010	0.024	0.006	1042
+second way, all	Voynich	16686	0.020	0.030	0.041	0.050	0.008	0.005	0.016	0.045	0.012	1856
+second way, all	Voynich, second typed copy	17674	0.021	0.033	0.043	0.052	0.008	0.006	0.020	0.050	0.009	1846
+second way, all	quimqu's fake 1	16550	0.001	-0.002	-0.005	-0.005	0.004	0.000	0.003	-0.008	0.006	1855
+second way, all	quimqu's fake 2	16550	-0.001	0.001	-0.000	-0.002	0.001	0.003	-0.001	-0.014	-0.001	1855
+second way, all	quimqu's fake 3	16550	0.000	-0.001	-0.002	-0.004	0.001	-0.001	0.001	-0.013	-0.002	1855
+second way, all	quimqu's fake 4	16550	-0.001	-0.007	-0.006	-0.012	0.000	0.001	0.000	-0.021	-0.002	1855
+second way, all	quimqu's fake 5	16550	-0.002	0.002	-0.002	-0.008	0.001	-0.001	0.002	-0.006	0.009	1855
+second way, all	my fake 1	16550	0.003	-0.002	0.007	0.015	0.003	0.002	0.005	0.017	-0.004	1855
+second way, all	my fake 2	16550	0.003	0.005	0.005	0.012	0.003	0.003	0.012	0.013	0.002	1855
+second way, all	my fake 3	16550	-0.000	0.001	0.008	0.006	0.003	0.003	0.006	0.005	-0.007	1855
+second way, all	my fake 4	16550	-0.002	-0.003	0.001	0.004	0.004	0.002	0.009	0.008	0.007	1855
+second way, all	my fake 5	16550	0.001	-0.005	-0.004	0.002	0.001	0.002	0.006	0.012	-0.001	1855
+second way, all	back 1, fitted to the last two letters	16550	0.011	0.031	0.029	0.016	0.004	0.001	0.011	0.021	-0.005	1855
+second way, all	back 2, fitted to the last two letters	16550	0.007	0.010	0.009	0.007	0.002	0.001	0.009	0.009	0.013	1855
+second way, all	back 3, fitted to the last two letters	16550	0.011	0.019	0.014	0.018	0.004	0.005	0.006	0.020	0.000	1855
+second way, all	back 4, fitted to the last two letters	16550	0.013	0.024	0.015	0.015	0.004	0.003	0.009	0.012	-0.003	1855
+second way, all	back 5, fitted to the last two letters	16550	0.005	0.011	0.012	0.017	0.000	0.001	0.011	0.019	0.012	1855
+second way, all	plain 1, fitted to the last two letters	16550	0.005	0.002	0.003	0.013	0.004	0.004	0.011	0.017	0.005	1855
+second way, all	plain 2, fitted to the last two letters	16550	-0.002	-0.000	0.006	0.013	0.002	0.002	0.010	0.017	-0.011	1855
+second way, all	plain 3, fitted to the last two letters	16550	-0.000	-0.001	0.004	0.002	0.002	0.002	0.009	0.004	-0.010	1855
+second way, all	plain 4, fitted to the last two letters	16550	-0.001	-0.002	0.006	0.005	0.002	0.002	0.003	0.003	-0.005	1855
+second way, all	plain 5, fitted to the last two letters	16550	0.003	0.004	0.008	0.006	0.003	0.003	0.005	0.005	0.000	1855
+second way, all	my fake 1, q picked again from the last two letters	16550	0.005	0.002	0.010	0.017	0.003	0.002	0.006	0.017	-0.008	1855
+second way, all	my fake 2, q picked again from the last two letters	16550	0.006	0.010	0.012	0.016	0.003	0.003	0.013	0.016	0.005	1855
+second way, all	my fake 3, q picked again from the last two letters	16550	0.001	0.002	0.008	0.005	0.003	0.003	0.007	0.008	-0.014	1855
+second way, all	my fake 4, q picked again from the last two letters	16550	0.000	-0.001	0.002	0.006	0.003	0.001	0.008	0.007	0.007	1855
+second way, all	my fake 5, q picked again from the last two letters	16550	0.002	-0.004	-0.003	0.001	0.001	0.002	0.006	0.013	-0.001	1855
+first way	Voynich	8446	0.014	0.019	0.007	0.013	0.007	0.011	0.013	0.011	0.008	1151
+first way	Voynich, second typed copy	8923	0.014	0.015	0.006	0.008	0.011	0.007	0.004	0.007	-0.000	1151
+first way	quimqu's fake 1	8320	0.006	-0.000	-0.004	-0.010	-0.000	0.001	0.006	-0.008	-0.007	1151
+first way	quimqu's fake 2	8320	-0.000	-0.003	-0.009	-0.008	0.002	-0.000	0.003	-0.013	0.004	1151
+first way	quimqu's fake 3	8320	0.001	-0.002	-0.001	-0.004	0.002	0.001	-0.000	-0.012	-0.002	1151
+first way	quimqu's fake 4	8320	-0.001	-0.009	-0.009	-0.008	0.003	0.001	-0.003	-0.001	0.002	1151
+first way	quimqu's fake 5	8320	0.000	0.006	-0.008	-0.007	0.003	0.005	0.002	-0.018	0.013	1151
+first way	my fake 1	8320	0.001	-0.008	-0.004	0.003	0.002	0.003	0.006	-0.003	0.009	1151
+first way	my fake 2	8320	0.004	0.002	0.012	0.011	0.005	0.001	0.006	0.015	-0.004	1151
+first way	my fake 3	8320	0.002	-0.006	0.001	0.013	0.003	0.003	-0.002	0.002	-0.005	1151
+first way	my fake 4	8320	0.003	0.006	-0.000	-0.002	0.003	0.000	0.002	0.001	-0.002	1151
+first way	my fake 5	8320	0.006	-0.003	-0.004	0.002	0.004	0.002	-0.009	0.005	-0.014	1151
+first way	back 1, fitted to the last two letters	8320	0.018	0.032	0.020	0.013	0.004	0.004	0.011	0.013	-0.004	1151
+first way	back 2, fitted to the last two letters	8320	0.011	0.032	0.011	0.017	0.011	0.009	0.002	0.016	-0.002	1151
+first way	back 3, fitted to the last two letters	8320	0.020	0.039	0.035	0.034	0.009	0.007	0.015	0.031	0.004	1151
+first way	back 4, fitted to the last two letters	8320	0.011	0.035	0.024	0.016	0.002	0.000	0.005	0.017	0.001	1151
+first way	back 5, fitted to the last two letters	8320	0.020	0.037	0.014	0.010	0.006	0.004	0.006	0.005	0.001	1151
+first way	plain 1, fitted to the last two letters	8320	0.004	0.007	-0.001	-0.006	0.001	0.002	-0.003	-0.009	-0.004	1151
+first way	plain 2, fitted to the last two letters	8320	0.002	-0.001	-0.002	-0.004	-0.001	0.003	-0.002	-0.003	-0.015	1151
+first way	plain 3, fitted to the last two letters	8320	0.004	0.008	0.009	0.001	0.002	0.002	0.007	-0.005	-0.011	1151
+first way	plain 4, fitted to the last two letters	8320	-0.000	0.000	0.003	0.009	-0.001	-0.000	0.005	0.023	0.003	1151
+first way	plain 5, fitted to the last two letters	8320	0.002	0.005	0.003	0.003	0.001	0.005	0.004	0.002	-0.016	1151
+first way	my fake 1, q picked again from the last two letters	8320	-0.001	-0.011	-0.007	-0.001	0.002	0.004	0.005	-0.003	0.008	1151
+first way	my fake 2, q picked again from the last two letters	8320	0.005	0.001	0.015	0.010	0.004	0.001	0.007	0.011	-0.001	1151
+first way	my fake 3, q picked again from the last two letters	8320	0.005	-0.002	0.006	0.014	0.003	0.002	-0.003	0.001	0.003	1151
+first way	my fake 4, q picked again from the last two letters	8320	0.004	0.006	0.004	0.003	0.003	0.002	0.002	0.002	-0.001	1151
+first way	my fake 5, q picked again from the last two letters	8320	0.006	-0.003	0.001	0.003	0.004	0.002	-0.006	-0.001	-0.012	1151
+a hidden book copying the second way	German, 20 choices	9000	0.018	0.043	0.052	0.045	0.003	0.007	0.009	0.044	0.007	1076
+a hidden book copying the second way	German, 20 choices, jumbled	9000	-0.002	-0.004	-0.013	-0.014	-0.001	-0.003	0.003	-0.007	0.005	1076
+a hidden book copying the second way	German, 40 choices	9000	0.017	0.038	0.060	0.051	0.007	0.001	0.030	0.046	0.014	1076
+a hidden book copying the second way	German, 40 choices, jumbled	9000	-0.005	-0.006	-0.009	-0.007	-0.004	-0.000	0.001	-0.007	-0.006	1076
+a hidden book copying the first way	German, 20 choices	9000	0.037	0.066	0.079	0.084	0.007	0.004	0.029	0.066	-0.010	1076
+a hidden book copying the first way	German, 20 choices, jumbled	9000	0.002	-0.002	-0.005	-0.004	0.003	-0.001	-0.002	-0.003	-0.008	1076
+a hidden book copying the first way	German, 40 choices	9000	0.013	0.025	0.034	0.040	0.003	0.003	0.014	0.026	-0.002	1076
+a hidden book copying the first way	German, 40 choices, jumbled	9000	0.001	-0.001	-0.004	-0.006	0.002	0.003	-0.002	-0.008	-0.009	1076

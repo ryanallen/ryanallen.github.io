@@ -100,7 +100,7 @@
   <div class="data" data-src="data/tests/parts-sort-scribes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/parts-sort-scribes.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort-scribes.py" download>The program that made it (parts-sort-scribes.py)</a></p>
   <h4 id="parts-sort-lead">Where the small gap comes from</h4>
-  <p>Four checks on what the order of words adds, on the star pages and on all the pages written the second way. The first number is the one from the table above. The next is the same thing for the word after next. Then for the last word of a line and the first word of the next line, which is rough because there are few of those. The last three cut the words in other places. Two German books with a hidden message, and the same two jumbled, are at the bottom.</p>
+  <p>Four checks on what the order of words adds, on the star pages and on all the pages written the second way. The first number is the one from the table above. The next is the same thing for the word after next. Then for the last word of a line and the first word of the next line, which is too rough to read because there are few of those. The last three cut the words in other places. Two German books with a hidden message, and the same two jumbled, are at the bottom.</p>
   <div class="data" data-src="data/tests/parts-sort-lead.tsv">Loading…</div>
   <p class="get"><a href="data/tests/parts-sort-lead.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort-lead.py" download>The program that made it (parts-sort-lead.py)</a></p>
   <p>Here the program knows more than the last letter of each word. It knows the last two, or the last three, and words only trade places with words that end the same way. With three letters almost no words are left to trade, so a hidden message goes too. The middle column is the one to read.</p>
@@ -109,6 +109,10 @@
   <p>Every end of a word and start of the next word on the star pages, with how often they stand together and how often they do after the words trade places 40 times. The ones at the top stand together more than the last letter explains.</p>
   <div class="data" data-src="data/tests/parts-sort-lead-parts.tsv">Loading…</div>
   <p class="get"><a href="data/tests/parts-sort-lead-parts.tsv" download>Download this table</a> <a href="data/tests/code/parts-sort-lead.py" download>The program that made it (parts-sort-lead.py)</a></p>
+  <h4 id="two-back-where">Counting it directly</h4>
+  <p>For every two words side by side: how much the last two letters of the first word tell about a piece of the second, once its last letter is known. Counting that plainly gives too high a number on a short text. So I count it again after the words trade places on their page 20 times, and give the difference. The last columns do the same for the last word of a line and the first word of the next line. There are too few of those to read anything from: the fakes swing as far as the Voynich does.</p>
+  <div class="data" data-src="data/tests/two-back-where.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/two-back-where.tsv" download>Download this table</a> <a href="data/tests/code/two-back-where.py" download>The program that made it (two-back-where.py)</a></p>
   <h4 id="fake-two-back">Teaching the fakes that habit</h4>
   <p>My five fakes come three ways here. First as they were. Then with the <i>q</i> picked again from the last letter of the word before, which changes as many words and teaches nothing new. Then with the <i>q</i> picked again from the last two letters. Then ten fakes written fresh, five the usual way (“plain”) and five that also fit the first two letters of each word to the last two letters before it (“back”).</p>
   <div class="data" data-src="data/tests/fake-two-back.tsv">Loading…</div>
