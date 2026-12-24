@@ -63,15 +63,15 @@
   </ul>
   <h3>For each folded sheet</h3>
   <ul>
-    <li>The sheet gets its own leaning between each of these: <i>t</i> or <i>k</i>, <i>sh</i> or <i>ch</i>, and <i>dy</i> or <i>y</i> on the end.</li>
-    <li>It also leans toward putting a <i>q</i> on the front or not, and an <i>e</i> after a tall letter or not. All four pages of the sheet share these leanings.</li>
-    <li>The sheet also leans toward common words or toward rare ones.</li>
+    <li>For each sheet, the program decides how much it favors <i>t</i> over <i>k</i>, <i>sh</i> over <i>ch</i>, and <i>dy</i> over <i>y</i> at the end of a word.</li>
+    <li>It also decides how often to put a <i>q</i> on the front of a word, and how often to put an <i>e</i> after a tall letter. All four pages of the sheet share these choices.</li>
+    <li>Each sheet also uses more common words or more rare ones.</li>
   </ul>
   <h3>For each line</h3>
   <ul>
-    <li>The sheet’s leanings drift a little from one line to the next.</li>
-    <li>The line leans toward longer words or shorter ones.</li>
-    <li>The line gets its own liking for words that start with a tall letter (<i>k</i>, <i>t</i>, <i>p</i> or <i>f</i>).</li>
+    <li>The sheet’s choices change a little from one line to the next.</li>
+    <li>Each line favors longer words or shorter ones.</li>
+    <li>Each line has more or fewer words that start with a tall letter (<i>k</i>, <i>t</i>, <i>p</i> or <i>f</i>).</li>
     <li>Early in a line there are more words that start with <i>ch</i> or <i>sh</i>, and more with an <i>e</i>. Later in the line there are more that start with <i>o</i> or <i>d</i>.</li>
   </ul>
   <h3>For each word</h3>
@@ -79,17 +79,17 @@
     <li>The writer either copies a word from the page so far or makes a new one. It copies about 3 words in 100, and almost never on the first line of a paragraph. <a href="evidence.html#fakes">See my fakes beside the real book</a>.</li>
     <li>A copy comes from nearby more often than from far up the page, and it has to fit the last letter of the word before.</li>
     <li>About half the copies get one letter swapped, added or dropped, the way real neighbors differ.</li>
-    <li>A changed copy gets its front picked again to fit the word before.</li>
-    <li>A copied word that ended a line loses its line-end spelling half the time. A copied <i>p</i> or <i>f</i> turns back into <i>k</i> or <i>t</i> unless it’s on a first line. Right after a drawing, a copied word loses its <i>q</i>.</li>
+    <li>When the program changes a copy, it picks the copy’s first letters again so they fit the word before.</li>
+    <li>If the copied word was the last word of its line, half the time it loses the special ending that last words get. A copied <i>p</i> or <i>f</i> turns back into <i>k</i> or <i>t</i> unless it’s on a first line. Right after a drawing, a copied word loses its <i>q</i>.</li>
     <li>A new word is built one letter at a time. Each letter depends on the two before it. The first two letters also depend on the last letter of the word before.</li>
-    <li>There are separate counts for a word that starts a line, starts a paragraph, comes after a drawing, or comes after another word.</li>
+    <li>The program keeps separate counts for a word that starts a line, starts a paragraph, comes after a drawing, or comes after another word.</li>
     <li>A new word is thrown away if its parts are in the wrong order. Words with two tall letters are thrown away 35 times in 100, and words with both <i>e</i> and <i>i</i> 25 times in 100. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>.</li>
-    <li>The writer makes several new words and keeps one. The pick leans toward the line’s word length, the sheet’s common or rare words, and a good fit with the letter before. The 20 commonest words are held to that fit more strictly than the rest.</li>
-    <li>How readily the same word comes twice in a row depends on the kind of word. Words like <i>chol</i> do it a lot, and words that end in <i>aiin</i> do it little.</li>
+    <li>The writer makes several new words and keeps one. It favors a word that’s the right length for the line, as common or rare as the sheet likes, and a good fit after the last letter of the word before. The 20 most common words have to fit that last letter more closely than other words do.</li>
+    <li>Some kinds of words are written twice in a row more than others. Words like <i>chol</i> often are, and words that end in <i>aiin</i> rarely are.</li>
   </ul>
   <h3>At the start and end of lines and paragraphs</h3>
   <ul>
-    <li>If the first word of a line starts with the same letter as the line above, it’s written again. That happens every time for <i>ch</i>, two times in three for <i>o</i> or <i>q</i>, half the time for a tall letter and never for <i>s</i>. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>.</li>
+    <li>If the first word of a line starts with the same letter as the line above, the program throws the word away and writes another. It does that every time for <i>ch</i>, two times in three for <i>o</i> or <i>q</i>, half the time for a tall letter and never for <i>s</i>. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>.</li>
     <li>On the first line of a paragraph, about 4 words in 10 have their <i>k</i> or <i>t</i> turned into <i>p</i> or <i>f</i>. An <i>e</i> right after it becomes <i>ch</i>. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>, and <a href="evidence.html#fakes">here are the fakes beside the real book</a>.</li>
     <li>The first line also gets rarer words, more <i>t</i> and more <i>sh</i>.</li>
     <li>The last word of a line gets a new ending: <i>iin</i> becomes <i>m</i>, <i>l</i> becomes <i>ly</i>, <i>r</i> becomes <i>ry</i>, <i>s</i> becomes <i>sy</i> and <i>y</i> becomes <i>g</i>. Each scribe does it at their own rate. It happens less before a drawing and at the end of a paragraph.</li>
@@ -98,15 +98,16 @@
   <h3>What I added</h3>
   <ul>
     <li>The writer takes a liking to certain letters in one patch of the page, about three words wide and one or two lines tall. Words with those letters get picked more there. That’s what makes neighbors look alike.</li>
-    <li>A second, weaker liking lasts for about 13 lines. <a href="evidence.html#fakes">See my fakes beside the real book</a>.</li>
+    <li>A second, weaker liking for certain letters lasts for about 13 lines. <a href="evidence.html#fakes">See my fakes beside the real book</a>.</li>
     <li>The same patches lean toward long words or short ones, so long words sit near long words.</li>
-    <li>The writer goes easy on letters the line has already used a lot, from four words back.</li>
+    <li>The writer uses a letter less once the line has already used it a lot, looking four or more words back.</li>
     <li>About 2 words in 100, the writer thinks of what came after this word before, on a page by the same scribe or on a leaf nearby, and writes that again. <a href="evidence.html#fakes">See my fakes beside the real book</a>.</li>
-    <li>A copy leans toward a word that stood in the same place in its line.</li>
-    <li>Now and then an unchanged copy gets its front picked again too.</li>
+    <li>When the writer copies, it favors a word that was in the same place in its own line.</li>
+    <li>Now and then, the program also picks new first letters for a copy it didn’t change.</li>
   </ul>
   <h3>What it still gets wrong</h3>
-  <p>The writer fits a word to the last letter of the word before. The real book looks back two letters. <a href="evidence.html#two-back-where">I measured that</a> and tested a version that does it on 16 new pairs of fakes. It didn’t score closer to the real book, so the writer here stays as it is. In the real book a word that starts with <i>sh</i> also draws a word that starts with <i>q</i>. <a href="meaning.html#first-fake">I tried teaching it that</a> two ways. The better one scored a little closer to the real book on 16 pairs of fakes, but not by enough to be sure, so it isn’t in the writer here. <a href="meaning.html#better-fake">Here’s everything else it misses</a>.</p>
+  <p>The program picks each word to fit the last letter of the word before. The real book also fits the letter before that one. <a href="evidence.html#two-back-where">I measured that</a>, and made a version of the program that does it too. I compared 16 fakes from that version with 16 from this one. The new version wasn’t any closer to the real book, so I didn’t change the program on this page.</p>
+  <p>In the real book, when a word starts with <i>sh</i>, the next word often starts with <i>q</i>. <a href="meaning.html#first-fake">I tried two ways of adding that</a>. The better one made fakes that were a little closer to the real book, but the difference was too small to be sure of. So that isn’t in the program on this page either. <a href="meaning.html#better-fake">Here’s everything else it misses</a>.</p>
   <h3>The code</h3>
   <p>Quim Quadrada’s program is <a href="https://github.com/quimqu/voynich-scribe">on GitHub</a>. <a href="data/fake-maker.zip" download>Download my version</a> (430 KB). It has the writer that runs on this page, the Python one it was rewritten from, the settings both use and a note on how to run each. Or read the page’s writer right here: <a href="fake.js">fake.js</a>.</p>
   <h2>Does this mean the Voynich is nonsense?</h2>
