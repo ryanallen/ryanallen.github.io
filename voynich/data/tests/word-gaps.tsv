@@ -1,0 +1,86 @@
+Book	Pages	Repeats counted	Repeats that come within 30 words of the last use (%)	The same with each page’s words in random order (%)	Times as many
+Voynich	first way	4454	26.0	25.3	1.03
+Voynich	second way	7499	24.2	21.2	1.14
+Voynich, second typed copy	first way	5222	27.0	26.2	1.03
+Voynich, second typed copy	second way	8293	27.0	24.3	1.11
+quimqu's fake 1	first way	4635	26.3	25.2	1.04
+quimqu's fake 1	second way	7849	26.9	24.0	1.12
+quimqu's fake 2	first way	4656	26.8	25.0	1.07
+quimqu's fake 2	second way	7666	25.9	22.4	1.16
+quimqu's fake 3	first way	4645	26.2	24.5	1.07
+quimqu's fake 3	second way	7689	26.6	22.8	1.16
+quimqu's fake 4	first way	4668	26.3	25.1	1.05
+quimqu's fake 4	second way	7697	26.2	22.8	1.15
+quimqu's fake 5	first way	4649	27.7	25.8	1.07
+quimqu's fake 5	second way	7668	27.3	23.6	1.16
+my fake 1	first way	4228	20.1	19.5	1.03
+my fake 1	second way	7462	22.0	21.6	1.02
+my fake 2	first way	4665	23.9	23.3	1.03
+my fake 2	second way	7703	24.1	23.1	1.04
+my fake 3	first way	4395	22.1	21.5	1.03
+my fake 3	second way	7779	25.0	23.8	1.05
+my fake 4	first way	4482	22.2	21.5	1.03
+my fake 4	second way	7531	21.8	21.3	1.02
+my fake 5	first way	4467	22.7	22.1	1.03
+my fake 5	second way	7833	26.7	25.5	1.05
+German, verse: Straßburger Alexander (M008-G1)		8048	27.8	26.4	1.05
+German, verse: Linzer Entechrist (M065-G1)		3179	31.5	29.1	1.08
+German, not verse: Wien-Münchner Evangelienübersetzung (M067-G1)		6207	38.2	35.7	1.07
+German, not verse: Gebete u. Benediktionen von Muri (M077-G1)		3413	36.4	33.8	1.08
+German, verse: Wiener Genesis (M088-N1)		7700	32.3	29.8	1.09
+German, verse: Graf Rudolf (M100-G1)		4549	27.6	26.9	1.03
+German, verse: Der arme Hartmann: Rede vom Glauben (M103-G1)		8007	31.2	29.8	1.05
+German, verse: Heinrich: 'Litanei' (G) (M107G-G1)		2563	33.6	31.1	1.08
+German, verse: Die Hochzeit (M112-G1)		3282	38.4	35.9	1.07
+German, verse: Vorauer Joseph (Bücher Mosis 2) (M116-N1)		7720	31.6	29.5	1.07
+German, verse: Die Jüngere Judith (M119-N1)		6344	32.9	30.8	1.07
+German, verse: Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)		2015	30.5	29.1	1.05
+German, verse: Kaiserchronik A (V) [Ausschnitt] (M121V-G1)		7882	27.3	25.9	1.05
+German, verse: Kaiserchronik A (V) (M121y2-N)		8404	25.9	24.0	1.08
+German, verse: Vorauer Moses  (Bücher Mosis 3) (M149-N1)		3861	35.9	34.9	1.03
+German, not verse: Wiener Physiologus (Jüngerer Physiologus) (M157-G1)		3339	34.9	31.0	1.13
+German, not verse: Hoffmannsche Predigtsammlung (M165-G1)		7595	29.5	25.2	1.17
+German, not verse: Leysersche Predigten (M/G T 15) (M168-N1)		6635	36.2	31.9	1.14
+German, not verse: Trierer Interlinearversion zum Psalter (M188-G1)		7874	31.2	27.8	1.12
+German, not verse: Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)		8389	36.8	31.6	1.16
+German, not verse: Windberger Psalter (M195-G1)		8204	32.0	26.2	1.22
+German, verse: Mittelfränkische Reimbibel (A) (M199A-G1)		2057	36.7	31.9	1.15
+German, verse: Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)		7911	25.9	24.2	1.07
+German, verse: König Rother (H) (M206-N1)		7999	20.9	21.0	1.00
+German, verse: Vorauer Sündenklage (M223-N1)		2250	35.1	32.7	1.07
+German, not verse: Wiener Notker (M242-G1)		6983	29.0	26.3	1.11
+German, verse: Der Wilde Mann: Dichtungen (M243-N1)		5295	26.2	24.4	1.07
+German, not verse: Bartholomäus (M1) (M302-G1)		7899	35.3	33.2	1.06
+German, verse: Leben der heiligen Elisabeth (A) (M305-G1)		7943	26.6	25.3	1.05
+German, verse: Marien Himmelfahrt (M310-G1)		6068	28.8	26.5	1.09
+German, verse: Hartmann von Aue: Iwein (B) (M312-G1)		8763	27.2	25.7	1.06
+German, verse: Landgraf Ludwigs Kreuzfahrt (M315-G1)		8627	27.4	26.5	1.03
+German, verse: Hugo von Langenstein: Martina (M317-G1)		7670	27.8	25.4	1.10
+German, not verse: Mühlhäuser Rechtsbuch (N) (M320-G1)		9272	33.8	30.8	1.10
+German, not verse: Nikolaus von Straßburg: Predigten (C) (M322-G1)		8867	32.2	28.9	1.11
+German, verse: Wolfram von Eschenbach: Parzival (D) (M325-G1)		7978	22.3	21.0	1.06
+German, not verse: Mitteldeutsche Predigten (K) (M330-G1)		5962	34.3	30.0	1.14
+German, not verse: Schwarzwälder Predigten (Gr) (M332-G1)		8737	38.4	31.8	1.21
+German, verse: Rheinisches Marienlob (M335-G1)		8527	30.3	25.7	1.18
+German, not verse: Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)		8544	36.2	32.9	1.10
+German, not verse: Johannes Tauler: Predigten (W2) (M340-G1)		8189	33.6	29.7	1.13
+German, verse: Gottfried von Straßburg: Tristan (M342-G1)		8331	27.8	25.2	1.10
+German, verse: Winsbeke und Winsbekin (I[J]) (M355-G1)		5051	24.3	23.8	1.02
+German, verse: Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)		8823	28.5	26.8	1.06
+German, not verse: Baumgarten geistlicher Herzen (L) (M401-G1)		8278	36.4	31.2	1.17
+German, not verse: Berliner Evangelistar (M402y-N1)		5299	39.7	35.6	1.12
+German, not verse: Rede von den 15 Graden (P) (M404-G1)		8593	32.2	27.5	1.17
+German, not verse: David von Augsburg: Traktate (M405y-N1)		3486	37.8	32.4	1.17
+German, not verse: Hermann von Fritzlar: Heiligenleben (M407-G1)		8506	35.8	32.9	1.09
+German, not verse: Jenaer Martyrologium (M408-G1)		8455	35.4	32.4	1.09
+German, not verse: Augsburger Stadtbuch (M411-G1)		9471	37.3	34.9	1.07
+German, verse: Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)		5961	28.6	26.3	1.09
+German, not verse: Admonter Benediktinerregel (M508-N0)		7946	31.8	29.7	1.07
+German, not verse: Deutschordensregeln und -statuten (M527-N0)		5551	38.3	34.1	1.12
+German, verse: St. Galler (mittelrheinisches) Passionsspiel (M532-N0)		6572	19.1	18.0	1.06
+German, not verse:  Das Buch von guter Speise (A) (M539-N0)		6045	38.7	38.7	1.00
+German, verse: Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)		1850	35.9	32.9	1.09
+German, not verse: Kölner Klosterpredigten (M547-N)		8338	36.4	29.7	1.23
+German Bible, cut into lines of eight words		9225	36.2	32.6	1.11
+Italian Bible, cut into lines of eight words		8491	28.7	25.2	1.14
+Latin Bible, cut into lines of eight words		7364	35.0	32.0	1.09
