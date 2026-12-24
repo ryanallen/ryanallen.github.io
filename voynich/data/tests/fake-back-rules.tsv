@@ -46,6 +46,11 @@ back-playoff	plain 6	no	odd	2.06
 back-playoff	plain 7	no	odd	2.14
 back-playoff	plain 8	no	odd	3.19
 back-playoff	plain 9	no	odd	1.85
+first	first 1	yes	odd	2.02
+first	first 2	yes	odd	1.83
+first	first 3	yes	odd	3.46
+first	first 4	yes	odd	1.71
+first	first 5	yes	odd	2.57
 back	back 1	yes	even	3.61
 back	back 2	yes	even	2.91
 back	back 3	yes	even	3.57
@@ -93,3 +98,8 @@ back-playoff	plain 6	no	even	4.31
 back-playoff	plain 7	no	even	2.93
 back-playoff	plain 8	no	even	2.51
 back-playoff	plain 9	no	even	2.12
+first	first 1	yes	even	4.36
+first	first 2	yes	even	3.03
+first	first 3	yes	even	3.73
+first	first 4	yes	even	2.58
+first	first 5	yes	even	3.41

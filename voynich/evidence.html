@@ -126,8 +126,12 @@
   <p class="get"><a href="data/tests/fake-back-rules.tsv" download>Download this table</a> <a href="data/tests/code/fake-back-rules.py" download>The program that made it (fake-back-rules.py)</a></p>
   <h4 id="habit-or-message">A habit or a message</h4>
   <p>For every two words side by side: once the last two letters of the first word are known, how much the rest of it still tells about the start of the second. Counting that plainly gives too high a number on a short text. So I count it again 20 times with the first words dealt out again, and give the difference. A first word only moves to a pair on the same page whose first word has the same last letters and the same place in its line. The last columns name the pair of first letters that adds the most and what’s left without it. The 15 fakes are Quim Quadrada’s five, my five, and my five taught to fit the last two letters.</p>
+  <p>Below them are 15 more of mine. Five have the <i>q</i> picked again from the last letter of the word before. Five have it picked from that letter and from whether the word starts with <i>sh</i>. Five were written fresh, with every word fitted to the first letter of the word before.</p>
   <div class="data" data-src="data/tests/habit-or-message.tsv">Loading…</div>
   <p class="get"><a href="data/tests/habit-or-message.tsv" download>Download this table</a> <a href="data/tests/code/habit-or-message.py" download>The program that made it (habit-or-message.py)</a></p>
+  <p id="sh-or-word">Is it the letter <i>sh</i>, or a few common words? Every pair of words that differ only in starting with <i>sh</i> or <i>ch</i>, where each stands before another word at least 10 times, and how often a <i>q</i> word follows each. The first row for each book adds its pairs up.</p>
+  <div class="data" data-src="data/tests/sh-or-word.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/sh-or-word.tsv" download>Download this table</a> <a href="data/tests/code/sh-or-word.py" download>The program that made it (sh-or-word.py)</a></p>
   <h4 id="parts-sort3">Three parts to a word</h4>
   <p>The same sorter for a code with a letter in the beginning, the middle and the end of each word. Each hidden book comes twice, once with a real Bible in it and once with the letters jumbled. One real book, Italian with 20 choices copying the first way of writing, scores no higher than the texts that say nothing, so the program misses that one.</p>
   <div class="data" data-src="data/tests/parts-sort3.tsv">Loading…</div>

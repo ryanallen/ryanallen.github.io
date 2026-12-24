@@ -1,6 +1,6 @@
 """Once the end of a word is known, does the rest of that word say anything about how the next word starts?
 
-    python voynich/tools/habit-or-message.py FOLDER     FOLDER as in texts_all.py
+    python voynich/tools/habit-or-message.py FOLDER [NAME=DIR ...]     FOLDER as in texts_all.py; DIR: more fakes in the skribe's layout
 
 A habit of fitting each word to the end of the word before stops at that end. A message hidden two letters to a word does not: the start of a
 word is a letter, its end the next letter and the start of the next word the one after, and in a language a letter depends on the letter two
@@ -107,6 +107,10 @@ def main():
         books[f.stem] = SC.named(f)
     for f in sorted((grid.ROOT / "sources/controls/hidden/back-full").glob("full ?.txt")):
         books[f"my fake {f.stem[-1]}, taught the last two signs"] = SC.named(f)
+    for a in sys.argv[2:]:  # more fakes: NAME=FOLDER
+        name, d = a.split("=")
+        for f in sorted(pathlib.Path(d).glob("* ?.txt")):
+            books[f"my fake {f.stem[-1]}, {name}"] = SC.named(f)
     sets = {"second way": lambda p: T.CUR[p] == "B", "first way": lambda p: T.CUR[p] == "A"}
     jobs = [(s, n, [g[p] for p in g if p in T.DEV and keep(p)]) for s, keep in sets.items() for n, g in books.items()]
     T.cut.__defaults__ = (60000,)

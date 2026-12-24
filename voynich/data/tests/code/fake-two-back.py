@@ -1,13 +1,14 @@
 """Teach a fake to look two letters back when it puts q on a word, as the real book does.
 
-    python voynich/tools/fake-two-back.py IN OUT [--one]     IN: a folder of fakes in the skribe's layout; OUT: where the changed copies go
+    python voynich/tools/fake-two-back.py IN OUT [--one|--sh]     IN: a folder of fakes in the skribe's layout; OUT: where the changed copies go
     python voynich/tools/fake-two-back.py --score NAME=DIR ...   what the order of words adds in each folder's fakes (parts-sort-scribes.py)
 
 In the real book a word that can come with or without q in front (okedy and qokedy) takes it more after a word in edy than after other words
 in y. The skribe and our fake pick the q from the last letter alone. Here the q is picked again on every word that can take it and does not
 start its line, with the odds the real book has after the last two letters of the word before (learned on the odd leaves only, pulled toward
 the odds after the last letter where the two letters are rare). Nothing else in the fake changes. Prints how many words changed. With --one the q is picked again from the last letter alone,
-which changes as many words and teaches nothing new: the copies to compare with. --score writes meaning/fake-two-back.tsv.
+which changes as many words and teaches nothing new: the copies to compare with. With --sh it is picked from the last letter and from
+whether the word before starts with sh, which is where the real book's tie between the starts of neighbors sits (habit-or-message.py). --score writes meaning/fake-two-back.tsv.
 """
 import collections, pathlib, random, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -32,14 +33,17 @@ def learn():
     L = [[toks[i] for i in words(toks)] for _, page, toks in lines(REAL) if page and int((re.match(r"f(\d+)", page) or [0, 86])[1]) % 2 == 1]
     n = collections.Counter(w for l in L for w in l)
     both = {b for b in n if b.startswith("o") and n[b] >= 2 and n["q" + b] >= 2}
-    one, two = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0])
+    one, two, sh = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0])
     for l in L:
         for a, w in zip(l, l[1:]):
             if base(w) in both:
                 one[a[-1:]][w[0] == "q"] += 1
                 two[a[-2:]][w[0] == "q"] += 1
+                sh[a[:2] == "sh", a[-1:]][w[0] == "q"] += 1
     every = sum(v[1] for v in one.values()) / sum(sum(v) for v in one.values())
     r1 = {k: (v[1] + 4 * every) / (sum(v) + 4) for k, v in one.items()}
+    if "--sh" in sys.argv:  # the odds after a word that starts with sh, and after one that does not, for each last letter
+        return both, lambda a: (sh[a[:2] == "sh", a[-1:]][1] + 6 * r1.get(a[-1:], every)) / (sum(sh[a[:2] == "sh", a[-1:]]) + 6)
     if "--one" in sys.argv:
         return both, lambda a: r1.get(a[-1:], every)
     return both, lambda a: (two[a[-2:]][1] + 6 * r1.get(a[-1:], every)) / (sum(two[a[-2:]]) + 6) if a[-2:] in two else r1.get(a[-1:], every)
