@@ -65,7 +65,7 @@
 </div>
 
 <h2 class="sec">Real languages</h2>
-<p class="sub">Someone living near the Alps in the 1400s could have known any of these eight languages. Even the closest scored about twice as far from the Voynich as its own pages did. <a href="evidence.html#fingerprints">See all eight</a>.</p>
+<p class="sub">Someone living near the Alps in the 1400s could have known any of these eight languages. Even the closest one was about twice as far from the Voynich as the Voynich’s pages are from each other. <a href="evidence.html#fingerprints">See all eight</a>.</p>
 <label class="toggle"><input type="checkbox" id="forms">Also show each one in medieval shorthand, without its vowels, and written in syllables</label>
 <div class="chart" id="langs">Loading…</div>
 
@@ -146,9 +146,10 @@
     const m = document.createElement('div'); m.className = 'gmeta';
     const currier = counts(g.currier, {'-': 'unclassified'}).sort((a, b) => b[1] - a[1]);
     const [main, n] = currier[0];
-    const mix = n === g.pages.length ? `All of these are the kind called ${main}` : n / g.pages.length >= 0.75 ? `Most of these are the kind called ${main} (${n} of ${g.pages.length})` : 'These are a mix of both kinds';
+    const way = {A: 'the first way', B: 'the second way'}[main] || main;
+    const mix = n === g.pages.length ? `All of these pages are written ${way}` : n / g.pages.length >= 0.75 ? `Most of these pages are written ${way} (${n} of ${g.pages.length})` : 'These pages are a mix of both ways';
     const nearest = g.nearest.replace(/([a-z]+(?:-[a-z]+)+) \(([^)]+)\)/g, (_, id, form) => `${(texts[id] || [id])[0]}${forms[form] ? ' (' + forms[form] + ')' : ''}`);
-    m.innerHTML = `<b>${esc(mix)}.</b> In the 1970s, Prescott Currier noticed that the Voynich has two kinds of pages, A and B, that use somewhat different words. <details><summary>Who wrote these pages and what they're about</summary>Kinds of page: ${esc(describe(currier))}. Who wrote them, by Lisa Fagin Davis’s numbers: ${esc(describe(counts(g.hand, {'@': 'more than one person'})))}. What they’re about: ${esc(describe(counts(g.section, subjects)))}. The closest texts, though none is a match: ${esc(nearest)}.</details>`; out.append(m);
+    m.innerHTML = `<b>${esc(mix)}.</b> The Voynich is spelled two ways, and each page uses one or the other. Prescott Currier noticed that in the 1970s and called them A and B. I call them the first way and the second way. <details><summary>Who wrote these pages and what they're about</summary>Kinds of page: ${esc(describe(currier))}. Who wrote them, by Lisa Fagin Davis’s numbers: ${esc(describe(counts(g.hand, {'@': 'more than one person'})))}. What they’re about: ${esc(describe(counts(g.section, subjects)))}. The closest texts, though none is a match: ${esc(nearest)}.</details>`; out.append(m);
     const p = document.createElement('div'); p.className = 'pages'; out.append(p);
     p.innerHTML = g.pages.map(x => `<div class="pg"><img loading="lazy" alt="${esc(x.page)}" src="${esc(x.iiif)}/${esc(x.region)}/!150,200/0/default.jpg">${esc(x.page)}</div>`).join('');
   }

@@ -38,8 +38,8 @@
   <div class="wrap" id="hd-prop"></div>
   <h2 id="joins">Did they all follow the same rules?</h2>
   <p>It looks like they did. In the Voynich, some letters hardly ever end up side by side when one word ends and the next one starts. On Reddit, Visible_Judge1104 said all five writers avoid the same ones. So I checked, using the five writers Lisa Fagin Davis found. Here’s how often a word ending in <i>n</i> comes right before one starting with <i>k</i>:</p>
-  <div class="wrap"><table><thead><tr><th>Writer</th><th>What luck would give</th><th>What they wrote</th></tr></thead><tbody><tr><td>1</td><td>42</td><td>9</td></tr><tr><td>2</td><td>29</td><td>4</td></tr><tr><td>3</td><td>28</td><td>2</td></tr></tbody></table></div>
-  <p>The first scribe avoids 18 pairs like this one. I checked all 18 against the second and third scribes. Every pair turned up less often than I’d expect by chance for both of them. The other two scribes wrote too little to be sure, but what they wrote fits.</p>
+  <div class="wrap"><table><thead><tr><th>Writer</th><th>How often I’d expect it with the words in random order</th><th>How often they wrote it</th></tr></thead><tbody><tr><td>1</td><td>42</td><td>9</td></tr><tr><td>2</td><td>29</td><td>4</td></tr><tr><td>3</td><td>28</td><td>2</td></tr></tbody></table></div>
+  <p>The first scribe avoids 18 pairs like this one. I checked all 18 against the second and third scribes. For both of them, every pair turned up less often than it would with the words in random order. The other two scribes wrote too little to be sure, but what they wrote fits.</p>
   <p>So this isn’t one person’s habit. Maybe it’s a rule of a language or a code they all knew, or maybe they were taught to make it look this way. Or some of these writers are really the same person. <a href="evidence.html#joins-avoid">See every pair of letters</a>.</p>
   <h2>Pages people disagree about</h2>
   <div class="wrap" id="hd-cont"></div>
@@ -56,8 +56,8 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   let d;
   try { d = await (await fetch('data/hands.json')).json(); } catch (e) { $('hd-found').textContent = 'The scribes did not load: ' + e.message; return; }
-  const names = {davis: 'Lisa Fagin Davis: five people (2020)', currier_hand: 'Prescott Currier: seven people (1976)', currier_language: 'Prescott Currier: two kinds of text, A and B (1976)',
-                 kluge_b: 'Kluge: three kinds of B', section: 'What the page is about'};
+  const names = {davis: 'Lisa Fagin Davis: five people (2020)', currier_hand: 'Prescott Currier: seven people (1976)', currier_language: 'Prescott Currier: the two ways of spelling (1976)',
+                 kluge_b: 'Kluge: three kinds of pages written the second way', section: 'What the page is about'};
   $('hd-found').innerHTML = `<b>I can tell two kinds of handwriting apart.</b> Prescott Currier noticed in 1976 that the writing stands upright on some pages and leans on others. Lisa Fagin Davis sees five scribes. My first group includes 110 of the 113 pages Davis gives to the first scribe. My second group includes nearly all the pages Davis gives to the second and third. My measurements can’t tell those two apart. Two groups could still mean more than two people.`;
   $('hd-stab').innerHTML = d.stability.map(([k, v]) => `<div>${k} groups <span class="bar" style="width:${Math.round(v * 200)}px"></span> ${v.toFixed(2)}${v >= 0.95 ? ' <b>passes</b>' : ''}</div>`).join('');
   $('hd-hands').innerHTML = Object.entries(d.hands).map(([h, g]) => `<div class="box"><b>Group ${esc(h)}</b> has ${g.pages.length} pages. Who Davis says wrote them: ${Object.entries(g.davis).sort().map(([k, n]) => (k === '@' ? 'more than one person' : 'person ' + esc(k)) + ', ' + n + (n === 1 ? ' page' : ' pages')).join('; ')}.<div class="pages">${g.pages.map(esc).join(' ')}</div></div>`).join('');
