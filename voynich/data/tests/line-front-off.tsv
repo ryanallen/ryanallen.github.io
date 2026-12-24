@@ -1,0 +1,5 @@
+Text	Which pages	Pairs of words inside a line	Link inside a line (bits)	Line breaks	Link across the break (bits)	Openers that are a word with a letter on the front	Link across the break with that letter taken off (bits)	Breaks where the opener is a word seen inside lines	Link across those breaks (bits)
+Voynich	first way	7203	0.088	1055	0.007	180	0.001	646	0.013
+Voynich	second way	14762	0.199	1576	0.002	274	0.003	1082	0.003
+Voynich, second typed copy	first way	7658	0.109	1043	0.007	180	0.003	693	-0.003
+Voynich, second typed copy	second way	15720	0.223	1554	0.008	257	0.010	1134	0.009
