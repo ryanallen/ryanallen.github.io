@@ -1,0 +1,33 @@
+Typed copy	Page with jars	Plant page	How alike the drawings are said to be	Rare words on the page with jars	Rare words both pages have	Which	The same with every other plant page: the middle one	The most	Plant pages with as many or more (%)
+first	f100r	f96v	similar	36	0		0	3	100
+first	f100v	f13v	similar	31	0		0	1	100
+first	f100v	f90v2	similar	31	0		0	1	100
+first	f101r	f30v	similar	70	1	cheoldy	0	3	18
+first	f101r	f49r	similar	70	0		0	3	100
+first	f101r	f4v	similar	70	1	sheeor	0	3	18
+first	f101v	f37r	similar	71	0		0	3	100
+first	f88r	f90r2	similar	38	0		0	2	100
+first	f88v	f94v	similar	47	0		0	1	100
+first	f89r1	f30r	similar	47	0		0	2	100
+first	f89r1	f33r	similar	47	0		0	2	100
+first	f89v2	f10v	similar	62	0		0	1	100
+first	f89v2	f24r	similar	62	0		0	1	100
+first	f89v2	f48r	same	62	0		0	2	100
+first	f89v2	f48v	same	62	1	otees	0	2	34
+first	all	15 pairs			3		3.4 is what the other plant pages give on average, added up		
+second	f100r	f96v	similar	36	0		0	3	100
+second	f100v	f13v	similar	30	0		0	1	100
+second	f100v	f90v2	similar	30	0		0	1	100
+second	f101r	f30v	similar	59	0		0	2	100
+second	f101r	f49r	similar	59	0		0	2	100
+second	f101r	f4v	similar	59	0		0	2	100
+second	f101v	f37r	similar	71	0		0	2	100
+second	f88r	f90r2	similar	33	0		0	1	100
+second	f88v	f94v	similar	48	0		0	1	100
+second	f89r1	f30r	similar	35	0		0	2	100
+second	f89r1	f33r	similar	35	0		0	1	100
+second	f89v2	f10v	similar	60	0		0	2	100
+second	f89v2	f24r	similar	60	0		0	2	100
+second	f89v2	f48r	same	60	0		0	2	100
+second	f89v2	f48v	same	60	0		0	2	100
+second	all	15 pairs			0		2.8 is what the other plant pages give on average, added up		
