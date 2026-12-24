@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 KAT = ROOT / "sources/latin-notes/hands/kat"
 HANDS = ROOT / "sources/latin-notes/hands"
 TABLE = ROOT / "scribes/note-hand-survey.tsv"
-COLS = ["book", "place", "date", "spelling (dialect)", "script, per the catalogue", "who named it", "page looked at", "l", "b", "last s", "d", "h",
+COLS = ["book", "what it is", "in verse", "place", "date", "spelling (dialect)", "script, per the catalogue", "who named it", "page looked at", "l", "b", "last s", "d", "h",
         "letters apart", "verdict", "looked", "notes"]
 # nearest first: the prayer book with the note's l, b and s is from the northern Upper Rhine, spelled südrheinfränkisch
 NEAR = ["südrheinfränk", "oberrhein", "elsass", "elsäss", "basel", "niederalemann", "alemann", "bodensee", "schweiz", "schwäb", "schwab", "rheinfränk",
@@ -52,6 +52,18 @@ def described():
         yield f.stem, place, date, ss[1].strip() if ss else "", sc[1].strip() if sc else ""
 
 
+def what(book):
+    """The catalogue's title for the book, and whether its text is verse: the description says the lines are set out as verse."""
+    f = KAT / f"{book}.txt"
+    if not f.exists():
+        return "", ""
+    t = f.read_text(encoding="utf-8", errors="replace")
+    lines = [l.strip() for l in t.splitlines() if l.strip()]
+    title = lines[1] if len(lines) > 1 else ""
+    verse = bool(re.search(r"Verse? abgesetzt|abgesetzte Verse|versweise|Reimpaar|Strophen|strophisch|Verse nicht abgesetzt", t))
+    return title[:90], "yes" if verse else "no"
+
+
 def is15(date):
     return bool(re.search(r"\b1[34]\d\d|15\. ?Jh|Viertel 15|Hälfte 15|H\. 15|um 14|14\. ?Jh|Viertel 14|Hälfte 14", date)) and not re.search(r"\b1[5-9]\d\d", date[:12])
 
@@ -66,6 +78,8 @@ def queue():
     for book, place, date, ss, sc in described():
         if is15(date) and book not in R:
             R[book] = {"book": book, "place": place, "date": date, "spelling (dialect)": ss, "script, per the catalogue": sc}
+    for r in R.values():
+        r["what it is"], r["in verse"] = what(r["book"])
     save(R)
     todo = [r for r in R.values() if not r.get("verdict")]
     print(len(R), "books in the table,", len(todo), "not looked at yet")
@@ -113,8 +127,8 @@ def fetch(n, out):
         r["page looked at"] = label
         im = Image.open(p).convert("RGB")
         w, h = im.size
-        cw = int(w * 0.5)
-        c = im.crop((int(w * .25), int(h * .40), int(w * .25) + cw, int(h * .40) + int(cw * .34)))
+        cw = int(w * 0.32)  # narrow, so a letter is tall enough to judge: at half the page a d was a few pixels and was misjudged
+        c = im.crop((int(w * .34), int(h * .40), int(w * .34) + cw, int(h * .40) + int(cw * .34)))
         c = c.resize((1100, round(c.height * 1100 / c.width)), Image.LANCZOS)
         d = ImageDraw.Draw(c)
         d.rectangle([0, 0, 1100, 26], fill=(0, 0, 0))
