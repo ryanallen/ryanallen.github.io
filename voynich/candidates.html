@@ -59,9 +59,9 @@
   try { d = await (await fetch('data/candidates.json')).json(); } catch (e) { $('cd-out').textContent = 'The proposed solutions did not load: ' + e.message; return; }
   const FAM = [['language', 'A language with its letters swapped'], ['cipher', 'Secret codes'], ['generator', 'Ways to make fake text'],
                ['proposed decipherment', 'Solutions people have published'], ['control', 'Checks on my own test']];
-  const NAMES = {'ENT.h2': 'how hard the next letter is to guess', 'WL.mean': 'average word length', 'WL.share': 'mix of word lengths', 'TYPE.ratio': 'different words per 1,000',
-                 'REP.adjacent': 'same word twice in a row', 'LINE.first': 'letters that start a line', 'LINE.last': 'letters that end a line', 'NEAR.edit1': 'next word is one letter off',
-                 'SLOT.fit': 'letters in the usual order', 'NOVEL': 'words the Voynich never uses'};
+  const NAMES = {'ENT.h2': 'how hard the next letter is to guess (higher is harder)', 'WL.mean': 'average word length, in letters', 'WL.share': 'how far its mix of word lengths is from the Voynich’s', 'TYPE.ratio': 'different words, as a share of all words',
+                 'REP.adjacent': 'share of words written twice in a row', 'LINE.first': 'how different the starts of lines are from the rest', 'LINE.last': 'how different the ends of lines are from the rest', 'NEAR.edit1': 'share of words one letter off from the word before',
+                 'SLOT.fit': 'share of words with their letters in the usual order', 'NOVEL': 'share of its words the Voynich never uses'};
   const TITLES = {
     'latin-sub': 'Latin letter swap', 'german-sub': 'German letter swap', 'italian-sub': 'Italian letter swap',
     'french-sub': 'French letter swap', 'czech-sub': 'Czech letter swap', 'hebrew-sub': 'Hebrew letter swap',
