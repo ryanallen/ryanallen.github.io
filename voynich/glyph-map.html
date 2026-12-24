@@ -87,7 +87,7 @@
         tr.appendChild(el("td", p.page));
         tr.appendChild(el("td", SECTION[p.section] || p.section));
         tr.appendChild(el("td", p.language));
-        tr.appendChild(el("td", p.hand && p.hand !== "@" ? "Person " + p.hand : ""));
+        tr.appendChild(el("td", p.hand && p.hand !== "@" ? "Scribe " + p.hand : ""));
         ["words", "letters", "owner", "checked", "auto"].forEach(function (k) { tr.appendChild(el("td", p[k].toLocaleString(), "n")); });
         var td = el("td", null, "n"), a = el("a", "zip, " + mb(p.bytes));
         a.href = "glyph-map/pages/" + encodeURIComponent(p.page) + ".zip"; a.setAttribute("download", "");

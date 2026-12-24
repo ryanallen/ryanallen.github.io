@@ -251,7 +251,8 @@
         for (const d of rows) {
           const [x, y, w, hh] = d.region;
           const c = document.createElement('div'); c.className = 'card';
-          const props = d.proposals.map(q => `<li>${esc(q.named)} (${esc(q.by)}; ${esc(q.where)})</li>`).join('');
+          const src = w => String(w).split(';').map(s => s.trim().replace(/^#\d+( and #\d+)?,?\s*/, '').replace(/a(\d{4})\w*\.txt( messages? [\d and]+)?/, 'the old mailing list, $1').replace(/^a\d+ message \d+/, 'the old mailing list').replace(/tickets\/\S+, Why \(the owner's message\)/, 'my own guess')).filter((s, i, all) => s && all.indexOf(s) === i).join('; ');
+          const props = d.proposals.map(q => `<li>${esc(q.named)} (${esc(q.by)}${src(q.where) ? '; ' + esc(src(q.where)) : ''})</li>`).join('');
           const words = d.words.length ? `<p class="w">${d.words.slice(0, 12).map(esc).join('<br>')}${d.words.length > 12 ? `<br>and ${d.words.length - 12} more` : ''}</p>` : '';
           const note = section.examples ? null : parallels[d.id];
           const detail = section.examples?.[d.id];
