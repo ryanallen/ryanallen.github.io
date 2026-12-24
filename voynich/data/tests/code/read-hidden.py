@@ -13,7 +13,7 @@ letters before helps to guess a letter, over knowing only how common it is; hidd
 book with a known message (keys.json beside it): the share of letters right on the pages kept back, among words the solver had seen.
 BOOK is a file in the skribe's layout, ZL or IT for the Voynich's two typed copies, or two:LANGUAGE:CHOICES[:jumbled], a book written here that
 hides the language two letters to a word (part-codes.py) with that many starts and ends for each letter. With --parts=2 the rule tried is two
-letters to a word: every word is cut into a start and an end, by how common the pieces are on the learning pages, and each piece gets a letter.
+letters to a word: every word is a start and an end, each standing for a letter, and where each word is cut is found while reading (two_letters).
 With --out each row is added to that table.
 """
 import collections, importlib, json, math, pathlib, random, re, sys
@@ -79,17 +79,19 @@ def key_of(book, way):
     return out
 
 
-def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), hold=1.0):
+def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), hold=1.0, spread=0.0, heat=1.0, kind=None, blank=()):
     """A letter for each of V words, so the stream w reads as well as it can. The commonest words are worked out first with the rest left
     blank, then more are let in, step by step. Returns the letters and the score in bits a letter."""
     r = np.random.default_rng(seed)
     where = [np.flatnonzero(w == v) for v in range(V)]
-    order = sorted(range(V), key=lambda v: -len(where[v]))
+    order = sorted((v for v in range(V) if v not in blank and len(where[v])), key=lambda v: -len(where[v]))  # blank: words that never get a letter
     a = np.full(V, K)
     x = a[w]
     off = np.arange(N)
-    have = np.zeros(K + 1)  # words of the stream that read as each letter so far
-    have[K] = len(w)
+    kind = np.zeros(V, int) if kind is None else kind  # starts and ends are each held to the language's letters, apart
+    have = np.zeros((kind.max() + 1, K + 1))  # words of the stream that read as each letter so far
+    for v in range(V):
+        have[kind[v], K] += len(where[v])
 
     def best(v, L, temp):
         P = where[v]
@@ -98,21 +100,22 @@ def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), ho
         M = w[S[:, None] + off[None]] == v
         Wc = np.where(M[None], np.arange(K)[:, None, None], W[None])
         sc = L[Wc[..., 0], Wc[..., 1], Wc[..., 2], Wc[..., 3]].sum(1)
-        have[a[v]] -= len(P)
-        known = len(w) - have[K]  # a letter already used more than the language uses it costs, one used less is helped
-        sc = sc - hold * len(P) * np.log2((have[:K] + len(P) + 1) / ((known + len(P) + K) * share))
+        h = have[kind[v]]
+        h[a[v]] -= len(P)
+        known = h.sum() - h[K]  # a letter already used more than the language uses it costs, one used less is helped
+        sc = sc - hold * len(P) * np.log2((h[:K] + len(P) + 1) / ((known + len(P) + K) * share))
         if temp > 0:
-            p = np.exp((sc - sc.max()) * math.log(2) / temp)
+            p = np.exp((sc - sc.max()) * math.log(2) / (temp * heat * len(P) ** spread))
             c = r.choice(K, p=p / p.sum())
         else:
             c = int(sc.argmax())
         a[v] = c
         x[P] = c
-        have[c] += len(P)
+        h[c] += len(P)
 
     done = 0
     for si, n in enumerate(steps):
-        n = min(n, V)
+        n = min(n, len(order))
         for v in order[done:n]:  # a newcomer takes the letter that fits what is already there
             best(v, Ls[0 if si == 0 else 2], 2.0 if si == 0 else 0)
         sweeps = 45 if si == 0 else 9
@@ -123,9 +126,66 @@ def solve(w, V, Ls, K, seed, share, steps=(40, 100, 250, 600, 1500, 10 ** 9), ho
             for v in order[:n]:
                 best(v, Ls[stage], temp)
         done = n
-        if n == V:
+        if n == len(order):
             break
     L = Ls[2]
+    return a, float(L[x[:-3], x[1:-2], x[2:-1], x[3:]].mean())
+
+
+def shake(w, V, Ls, K, a, seed, share, rounds=60, part=.33, hold=1.0, kind=None, blank=()):
+    """Keep the best answer, give a part of its words no letter, let each take the letter that fits best, and keep the result if the whole
+    stream reads better. Returns the letters and the score."""
+    r = np.random.default_rng(seed)
+    L, off = Ls[2], np.arange(N)
+    where = [np.flatnonzero(w == v) for v in range(V)]
+    order = sorted((v for v in range(V) if v not in blank and len(where[v])), key=lambda v: -len(where[v]))
+    kind = np.zeros(V, int) if kind is None else kind
+
+    def score(x, have):
+        s = float(L[x[:-3], x[1:-2], x[2:-1], x[3:]].sum())
+        for h in have:
+            q = h[:K] / max(1, h[:K].sum())
+            s -= hold * h[:K].sum() * float((q[q > 0] * np.log2(q[q > 0] / share[q > 0])).sum())
+        return s
+
+    def fit(a, x, have, vs):
+        for v in vs:
+            P = where[v]
+            if not len(P):
+                continue
+            S = np.unique(np.clip((P[:, None] - off[None]).ravel(), 0, len(x) - N))
+            W = x[S[:, None] + off[None]]
+            M = w[S[:, None] + off[None]] == v
+            Wc = np.where(M[None], np.arange(K)[:, None, None], W[None])
+            sc = L[Wc[..., 0], Wc[..., 1], Wc[..., 2], Wc[..., 3]].sum(1)
+            h = have[kind[v]]
+            h[a[v]] -= len(P)
+            known = h.sum() - h[K]
+            sc = sc - hold * len(P) * np.log2((h[:K] + len(P) + 1) / ((known + len(P) + K) * share))
+            a[v] = int(sc.argmax())
+            x[P] = a[v]
+            h[a[v]] += len(P)
+
+    a = a.copy()
+    x = a[w]
+    have = np.zeros((kind.max() + 1, K + 1))
+    for v in range(V):
+        have[kind[v], a[v]] += len(where[v])
+    best = score(x, have)
+    for _ in range(rounds):
+        b, y, h = a.copy(), x.copy(), have.copy()
+        loose = [v for v in order if r.random() < part]
+        for v in loose:
+            h[kind[v], b[v]] -= len(where[v])
+            h[kind[v], K] += len(where[v])
+            b[v] = K
+            y[where[v]] = K
+        fit(b, y, h, loose)
+        for _ in range(3):
+            fit(b, y, h, order)
+        s = score(y, h)
+        if s > best:
+            a, x, have, best = b, y, h, s
     return a, float(L[x[:-3], x[1:-2], x[2:-1], x[3:]].mean())
 
 
@@ -138,19 +198,75 @@ def reads(x, L, L1):
     return float((L[a, b, c, d] - L1[d]).mean()), int(ok.sum())
 
 
-def parts(P, cutoff):
-    """Every word cut into a start and an end, as part-codes.py cuts them, counted on the learning pages only. A word of one sign is a start."""
-    words = [w for page in P for l in page for w in l]
-    A, B = PC.cut(collections.Counter(tuple(w) for w in words[:cutoff] if len(w) > 1))
-    out = []
-    for w in words:
-        w = tuple(w)
-        if len(w) < 2:
-            out.append(("start", w))
-            continue
-        i = max(range(1, len(w)), key=lambda i: (A[w[:i]] * B[w[i:]], A[w[:i]] + B[w[i:]]))
-        out += [("start", w[:i]), ("end", w[i:])]
-    return out, sum(1 if len(w) < 2 else 2 for w in words[:cutoff])
+def two_letters(words, cut, Ls, L1, K, seed, rounds=10, tries=6):
+    """Two letters to a word, the cut found while reading. words: every word as a tuple of signs; the first `cut` are learned on. A rough cut
+    first (each word cut where its start and its end are found in the most different words), then the letters, then every word is cut again
+    where the letters around it fit best among the starts and ends in use, and the letters are shaken and settled; that goes round. Starts
+    and ends are each held to the language's mix of letters, apart: without that the search reads every end as e or n. A word of one sign
+    is a start with a blank after it. Returns the letters read on the learning words and on the rest (2 a word, -1 a blank)."""
+    L, share = Ls[2], 2.0 ** L1
+    learn = words[:cut]
+    W = collections.Counter(w for w in learn if len(w) > 1)
+    A, B = collections.Counter(), collections.Counter()
+    for w in W:
+        for i in range(1, len(w)):
+            A[w[:i]] += 1 / (len(w) - 1)
+            B[w[i:]] += 1 / (len(w) - 1)
+    for _ in range(20):
+        at = {w: max(range(1, len(w)), key=lambda i: (A[w[:i]] * B[w[i:]], A[w[:i]] + B[w[i:]])) for w in W}
+        A, B = collections.Counter(), collections.Counter()
+        for w, i in at.items():
+            A[w[:i]] += 1
+            B[w[i:]] += 1
+    cur = [at[w] if len(w) > 1 else 1 for w in learn]
+
+    def local(x, j, a, b):
+        seg = x[2 * j - 3:2 * j + 5].copy()
+        seg[3], seg[4] = a, b
+        return L[seg[:-3], seg[1:-2], seg[2:-1], seg[3:]].sum()
+
+    def fitted(x, ws, cur, ls, le, cs, ce):
+        """Each word cut where the letters fit best, among starts and ends that have letters. x is padded with 4 blanks at each side."""
+        for j, w in enumerate(ws):
+            best = None
+            for i in range(1, len(w)):
+                if w[:i] in ls and w[i:] in le:
+                    s = local(x, j + 2, ls[w[:i]], le[w[i:]]) + .5 * (math.log2(cs[w[:i]] + 1) + math.log2(ce[w[i:]] + 1))
+                    if best is None or s > best[0]:
+                        best = (s, i)
+            if len(w) == 1 and w in ls:
+                best = (0, 1)
+            if best:
+                cur[j] = best[1]
+                x[2 * j + 4], x[2 * j + 5] = ls[w[:cur[j]]], le[w[cur[j]:]] if len(w) > 1 else K
+            elif cur[j] is None:
+                x[2 * j + 4], x[2 * j + 5] = K, K
+        return x
+
+    ls, le = {}, {}
+    for rnd in range(rounds):
+        stream = [p for w, c in zip(learn, cur) for p in ((("s", w[:c]), ("e", w[c:])) if len(w) > 1 else (("s", w), ("none", ())))]
+        ids = {("none", ()): 0}
+        wv = np.array([ids.setdefault(v, len(ids)) for v in stream])
+        kd = np.array([{"none": 0, "s": 0, "e": 1}[v[0]] for v in ids])
+        if rnd == 0:
+            a = max((solve(wv, len(ids), Ls, K, seed * 100 + s, share, spread=.5, kind=kd, blank=(0,)) for s in range(tries)), key=lambda q: q[1])[0]  # the first read is chancy, so the best of several
+        else:  # keep the letters the pieces had, and only shake them
+            a0 = np.array([K if v[0] == "none" else (ls if v[0] == "s" else le).get(v[1], 0) for v in ids])
+            a, _ = shake(wv, len(ids), Ls, K, a0, seed + rnd, share, rounds=12, part=.15, kind=kd, blank=(0,))
+        a[0] = K
+        ls = {v[1]: int(a[i]) for v, i in ids.items() if v[0] == "s"}
+        le = {v[1]: int(a[i]) for v, i in ids.items() if v[0] == "e"}
+        cs = collections.Counter(w[:c] for w, c in zip(learn, cur))
+        ce = collections.Counter(w[c:] for w, c in zip(learn, cur) if len(w) > 1)
+        x = np.concatenate([np.full(4, K), a[wv], np.full(4, K)])
+        x = fitted(x, learn, cur, ls, le, cs, ce)
+    rest = words[cut:]
+    y, rc = np.full(2 * len(rest) + 8, K), [None] * len(rest)
+    for _ in range(3):  # the pages kept back, read with the starts and ends learned: left to right, then twice more with both neighbors known
+        y = fitted(y, rest, rc, ls, le, cs, ce)
+    out = lambda z: np.where(z[4:-4] == K, -1, z[4:-4])
+    return out(x), out(y)
 
 
 def hidden(folder, lang, n, way):
@@ -173,25 +289,27 @@ def one(book, way, names, Ls, L1, starts, two, folder):
     else:
         P, key, name = [g for _, g in pages(book, way)], key_of(book, way), {"ZL": "Voynich", "IT": "Voynich, second typed copy"}.get(book, pathlib.Path(book).stem)
     cut = sum(len(l) for page in P[:len(P) * 4 // 5] for l in page)
-    if two:
-        words, cut = parts(P, cut)
-        key = key if book.startswith("two:") else None  # a key for whole words says nothing about parts
-    else:
-        words = [tuple(w) for page in P for l in page for w in l]
-    assert key is None or len(key) == len(words), (book, len(key or []), len(words))
-    ids = {}
-    w = np.array([ids.setdefault(v, len(ids)) for v in words[:cut]])
-    best = max((solve(w, len(ids), Ls, len(names), s, 2.0 ** L1) for s in range(starts)), key=lambda q: q[1])
+    words = [tuple(w) for page in P for l in page for w in l]
     L = Ls[2]
-    a = best[0]
-    learn = a[w]
-    test = np.array([a[ids[v]] if v in ids else -1 for v in words[cut:]])
+    if two:
+        key = key if book.startswith("two:") else None  # a key for whole words says nothing about parts
+        assert key is None or len(key) == 2 * len(words), (book, len(key or []), len(words))
+        learn, test = max((two_letters(words, cut, Ls, L1, len(names), s) for s in range(starts)), key=lambda q: reads(q[0], L, L1)[0])
+        ids, cut, words = {w for w in words[:cut]}, 2 * cut, [None] * (2 * len(words))
+    else:
+        assert key is None or len(key) == len(words), (book, len(key or []), len(words))
+        ids = {}
+        w = np.array([ids.setdefault(v, len(ids)) for v in words[:cut]])
+        best = max((solve(w, len(ids), Ls, len(names), s, 2.0 ** L1) for s in range(starts)), key=lambda q: q[1])
+        a = best[0]
+        learn = a[w]
+        test = np.array([a[ids[v]] if v in ids else -1 for v in words[cut:]])
     row = [name, "two letters to a word" if two else "a letter to a word", {"A": "first way", "B": "second way"}[way], cut, len(words) - cut, len(ids), f"{reads(learn, L, L1)[0]:.3f}", f"{reads(test, L, L1)[0]:.3f}", reads(test, L, L1)[1]]
     if key:
         ix = {c: i for i, c in enumerate(names)}
         k = np.array([ix.get(c, -2) for c in key])
         seen = test >= 0
-        row += [f"{(learn == k[:cut]).mean():.3f}", f"{(test[seen] == k[cut:][seen]).mean():.3f}", f"{seen.mean():.3f}"]
+        row += [f"{(learn == k[:cut]).mean():.3f}", f"{(test[seen] == k[cut:][seen]).mean():.3f}" if seen.any() else "", f"{seen.mean():.3f}"]
         show = "".join(names[i] if i >= 0 else "_" for i in test[:150])
         row += [show, "".join(key[cut:cut + 150])]
     else:
