@@ -1,0 +1,13 @@
+How far the edge moves	How I used the space	Right edge	Line pairs	Only the first too long	Only the second too long	Extra points per 100
+0	Leave space	Known	6000	917	0	11.8833
+0	Leave space	Estimated	6000	488	0	6.0131
+0	Even edge	Known	6000	0	0	0.0000
+0	Even edge	Estimated	6000	0	0	0.0000
+2	Leave space	Known	6000	894	0	11.6536
+2	Leave space	Estimated	6000	599	159	4.7810
+2	Even edge	Known	6000	0	0	0.0000
+2	Even edge	Estimated	6000	153	87	0.1524
+5	Leave space	Known	6000	930	0	11.7619
+5	Leave space	Estimated	6000	525	320	0.1619
+5	Even edge	Known	6000	0	0	0.0000
+5	Even edge	Estimated	6000	563	381	-0.6905
