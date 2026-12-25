@@ -336,6 +336,10 @@
   <p>A word’s last letter already says a lot about which word comes next in the Voynich, so I ran it again with that taken out. That isn’t fair to Chinese and Japanese. Many of their words are only one or two signs long, so taking out the spelling takes out the whole word.</p>
   <div class="data" data-src="data/tests/same-company.tsv">Loading…</div>
   <p class="get"><a href="data/tests/same-company.tsv" download>Download this table</a> <a href="data/tests/code/same-company.py" download>The program that made it (same-company.py)</a></p>
+  <h2 id="page-key">Does the code change on every page?</h2>
+  <p>I learned which letter follows which from all the other pages. Then I traded two letters everywhere on one page, to see if the page fit the others better that way. I tried every two common letters on every working page with enough writing. To check that this works, I traded letters on half the pages on purpose and had the program look for them.</p>
+  <div class="data" data-src="data/tests/page-key.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/page-key.tsv" download>Download this table</a> <a href="data/tests/code/page-key.py" download>The program that made it (page-key.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
