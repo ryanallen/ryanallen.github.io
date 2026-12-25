@@ -888,6 +888,12 @@
   <div class="data" data-src="data/tests/rs-search.tsv">Loading…</div>
   <p class="get"><a href="data/tests/rs-search.tsv" download>Download the scores</a> <a href="data/tests/code/rs-search.py" download>Get rs-search.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
 
+  <h2 id="rs-align">What if one reader puts in an extra space?</h2>
+  <p>I took a word with exactly the same word on each side of it in all three copies. The two neighbors had to occur together with one word between them just once on the line in each copy. I could then count from the left and from the right and see where the numbers agreed. In one case all three copies had the same number of words, yet the word I wanted had moved.</p>
+  <p>I used the <a href="#rs-same">same test</a> of how often two copies disagree with the first in the same place. The last row mixes the readings across all the rows above it on the same page and with the same final letter. RF draws on one of the copies I’m comparing it with. These aren’t three independent votes.</p>
+  <div class="data" data-src="data/tests/rs-align.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-align.tsv" download>Download the scores</a> <a href="data/tests/code/rs-align.py" download>Get rs-align.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

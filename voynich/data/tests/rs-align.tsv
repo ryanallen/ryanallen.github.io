@@ -1,0 +1,7 @@
+Position agrees from	Words compared	Takahashi differs	RF differs	Both differ	Both by chance	As many in 10,000	Words ending in as	Both read ar
+Both ends	1025	14	11	5	2.9916	568	7	3
+Equal count, shifted	1	0	0	0	0.0000	10000	0	0
+Left only	295	10	5	4	2.2424	134	2	1
+Neither end	45	2	2	0	0.0000	10000	1	0
+Right only	202	7	3	3	2.2027	2027	2	1
+All	1568	33	21	12	6.7170	0	12	5

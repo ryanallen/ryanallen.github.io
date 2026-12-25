@@ -1019,6 +1019,17 @@ SAVED = {
         ("trials", "As unusual in 20,000", str),
         ("all", "For any ending (%)", str),
     ], None),
+    "rs-align": ("rs-align", "rs-align.py", [
+        ("where", "Position agrees from", str),
+        ("count", "Words compared", str),
+        ("it", "Takahashi differs", str),
+        ("rf", "RF differs", str),
+        ("both", "Both differ", str),
+        ("random", "Both by chance", str),
+        ("high", "As many in 10,000", str),
+        ("ends", "Words ending in as", str),
+        ("hits", "Both read ar", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
