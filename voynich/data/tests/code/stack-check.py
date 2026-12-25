@@ -15,7 +15,7 @@ import numpy as np
 import grid
 
 
-def german(path):
+def german(path, keep_words=False):
     text = path.read_text(encoding="utf8")
     genre = re.search(r"<genre>([PV])</genre>", text)
     columns = re.findall(r'<column [^>]*range="l(\d+)\.\.l(\d+)"', text)
@@ -30,7 +30,8 @@ def german(path):
     for n, span in re.findall(r'<line [^>]*id="l(\d+)"[^>]*range="([^"]+)"', text):
         lo, hi = span.split("..")[0], span.split("..")[-1]
         if lo in pos and hi in pos:
-            lines[int(n)] = "".join(words[pos[lo]:pos[hi]+1])
+            row = words[pos[lo]:pos[hi]+1]
+            lines[int(n)] = [w for w in row if w] if keep_words else "".join(row)
     pages = []
     for a, b in columns:
         first, last = int(a), int(b)
