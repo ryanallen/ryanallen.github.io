@@ -8,6 +8,7 @@
   css.textContent = `
     body { background: none; }
     .snow-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+    .snow-sky[hidden] { display: none; }
     .snow-play { position: absolute; z-index: 3; pointer-events: none; }
     .snow-grab, .snow-grab * { cursor: grab !important; }
     .snow-hold, .snow-hold * { cursor: grabbing !important; user-select: none; -webkit-user-select: none; }
@@ -33,7 +34,9 @@
   };
   function sizeSky() {
     vw = innerWidth; vh = innerHeight;
-    const d = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(2.5e6 / (vw * vh)));
+    // One canvas pixel per screen pixel, or per 2x2 block on dense screens. Any other scale makes
+    // browsers without a GPU resample the whole window every time the flakes move.
+    const ratio = devicePixelRatio || 1, d = ratio >= 2 ? ratio / 2 : ratio;
     sky.width = Math.round(vw * d); sky.height = Math.round(vh * d);
     skyCx.setTransform(sky.width / vw, 0, 0, sky.height / vh, 0, 0);
     const count = Math.round(limit(vw * vh / 9500, 40, 170));
@@ -41,7 +44,8 @@
     while (flakes.length < count) flakes.push(flake(true));
   }
   function moveFlakes(dt, now) {
-    const rect = heroSeen && ready ? bar.getBoundingClientRect() : null;
+    // Worked out from the layout, since measuring the tilted bar would force the page to lay out again.
+    const landing = heroSeen && ready, left = lockup.offsetLeft + barX - scrollX, line = lockup.offsetTop + barY - scrollY;
     const stirring = now - mouse.at < 120, settle = 1 - Math.exp(-dt * 1.6);
     const wind = Math.sin(now / 7000) * 9;
     skyCx.clearRect(0, 0, vw, vh);
@@ -61,9 +65,13 @@
       f.vy += (f.fall - f.vy) * settle;
       const before = f.y;
       f.x += f.vx * dt; f.y += f.vy * dt;
-      if (rect && f.x > rect.left && f.x < rect.right) {
-        const at = (f.x - rect.left) / rect.width * W, top = rect.top - height(at);
-        if (before <= top && f.y >= top) { pile(at, 18, 14); f = flakes[i] = flake(); }
+      if (landing && f.x > left && f.x < left + W) {
+        const at = f.x - left, top = line - height(at);
+        if (before <= top && f.y >= top) {
+          // Once the snow is deep enough, flakes melt into it.
+          if (height(at) < caps[Math.round(at / COL)] * 1.15) pile(at, 18, 14, 12);
+          f = flakes[i] = flake();
+        }
       }
       if (f.y > vh + 6 || f.x < -40 || f.x > vw + 40) f = flakes[i] = flake();
       skyCx.moveTo(f.x + f.r, f.y);
@@ -95,12 +103,12 @@
     for (const s of stacks) s.x = limit(s.x * scale, 0, W);
   }
   // Puts an area of snow down around x.
-  function pile(x, spread, area) {
+  function pile(x, spread, area, settle = 40) {
     const from = Math.max(0, Math.ceil((x - spread) / COL)), to = Math.min(H.length - 1, Math.floor((x + spread) / COL));
     let sum = 0;
     for (let i = from; i <= to; i++) sum += 1 - ((i * COL - x) / spread) ** 2;
     for (let i = from; i <= to; i++) H[i] = Math.min(H[i] + area / COL * (1 - ((i * COL - x) / spread) ** 2) / (sum || 1), 44);
-    stir = 40; dirty = true;
+    stir = Math.max(stir, settle); dirty = true;
   }
   // Takes the snow between two points and returns its area.
   function scoop(a, b, most) {
@@ -206,13 +214,17 @@
 
   // ---- Pointer ----
   // The name's block tilts toward the pointer, so window points are turned back through that tilt.
-  let spot = null, look = null, combed = 0, rolling = null, skipClick = false;
+  let spot = null, look = null, combed = 0, rolling = null, skipClick = false, tilt = null, tiltAt = 0;
   function local(e) {
     const r = hero.getBoundingClientRect(), hw = lockup.offsetWidth / 2, hh = lockup.offsetHeight / 2;
     let x = e.clientX - r.left - lockup.offsetLeft - hw, y = e.clientY - r.top - lockup.offsetTop - hh;
-    const t = getComputedStyle(lockup).transform;
-    if (t && t !== 'none') {
-      const m = new DOMMatrix(t);
+    // The tilt eases for 900 ms after it last changed; past that the same matrix holds.
+    if (!tilt || performance.now() - tiltAt < 1000) {
+      const t = getComputedStyle(lockup).transform;
+      tilt = new DOMMatrix(t === 'none' ? '' : t);
+    }
+    if (!tilt.isIdentity) {
+      const m = tilt;
       const a = m.m11 - x * m.m14, b = m.m21 - x * m.m24, c = m.m12 - y * m.m14, d = m.m22 - y * m.m24;
       const u = x * m.m44 - m.m41, v = y * m.m44 - m.m42, det = a * d - b * c;
       if (det) { x = (u * d - b * v) / det; y = (a * v - u * c) / det; }
@@ -256,7 +268,10 @@
     if (held && !e.buttons && e.pointerType !== 'touch') drop();
     const p = local(e);
     look = p;
-    if (stacks.some(s => s.balls.length > 1) || held) dirty = true;
+    if (stacks.some(s => s.balls.length > 1) || held) { dirty = true; wake(); }
+    // The name and the bar hold still while the pointer plays with the snow, which keeps rolling
+    // steady and spares redrawing the whole name. Elsewhere they tilt toward it.
+    if (held || rolling || inSnow(p) || hit(p)) { e.stopPropagation(); wake(); } else tiltAt = now;
     if (rolling && !held) {
       // On a touch screen a ball rolls with the finger until the finger lifts it off the bar.
       if (rolling.s && p.y < rolling.y - 16) { lift(rolling.s, 0, p); held.dx *= .5; }
@@ -266,7 +281,7 @@
     else if (spot && e.pointerType !== 'touch' && !e.buttons) comb(spot, p);
     spot = p;
     if (e.pointerType !== 'touch') cursor(p);
-  }, { passive: true });
+  }, { passive: true, capture: true });
   hero.addEventListener('pointerdown', e => {
     skipClick = false;
     if (!ready || e.button || !e.isPrimary || reducedMotion.matches) return;
@@ -283,10 +298,10 @@
     rolling = null;
     if (!held) return;
     loose.push({ x: held.x, y: held.y, vy: 0, balls: held.balls, missed: held.y > 0 });
-    held = null; cursor(spot);
+    held = null; cursor(spot); wake();
   };
   addEventListener('pointerup', drop); addEventListener('pointercancel', drop); addEventListener('blur', drop);
-  hero.addEventListener('pointerleave', () => { if (!held) { spot = null; combed = 0; cursor(null); } });
+  hero.addEventListener('pointerleave', () => { tiltAt = performance.now(); if (!held) { spot = null; combed = 0; cursor(null); } });
   // A finger on the snow plays with it. Anywhere else it scrolls the page.
   hero.addEventListener('touchstart', e => {
     if (!ready || e.touches.length > 1 || reducedMotion.matches) return;
@@ -309,18 +324,21 @@
   }
   const snow = cx.createPattern(grain, 'repeat');
   let view = null;
-  // The canvas covers the snow alone, and the whole opening only while something is in the air.
+  // The canvas covers the snow, stretched only as far as whatever is in the air.
   function frameView() {
-    const air = held || loose.length || bits.length;
-    let v;
-    if (air) v = [-lockup.offsetLeft, -lockup.offsetTop, hero.clientWidth, hero.clientHeight];
-    else {
-      let top = 60, side = 24;
-      for (const s of stacks) { const b = s.balls[s.balls.length - 1];
-        top = Math.max(top, b.r * 1.3 - centers(s).pop()); side = Math.max(side, s.balls[0].r * 2); }
-      top = Math.ceil(top / 40) * 40; side = Math.ceil(side / 40) * 40;
-      v = [barX - side, barY - top, W + side * 2, top + 16];
+    let top = 60, left = 24, right = 24, bottom = 14;
+    const reach = (x, y, r) => { top = Math.max(top, r - y); left = Math.max(left, r - x);
+      right = Math.max(right, x + r - W); bottom = Math.max(bottom, y + r); };
+    for (const s of held ? [...stacks, ...loose, held] : [...stacks, ...loose]) {
+      const ys = centers(s); s.balls.forEach((b, i) => reach(s.x, ys[i], b.r * (s.balls.length > 1 ? 1.8 : 1.1)));
     }
+    for (const b of bits) reach(b.x, b.y, b.r);
+    // Grows in steps, so it is not made again on every move, and never past the opening.
+    const step = v => Math.ceil(v / 80) * 80;
+    left = Math.min(step(left), lockup.offsetLeft + barX); top = Math.min(step(top), lockup.offsetTop + barY);
+    right = Math.min(step(right), hero.clientWidth - lockup.offsetLeft - barX - W);
+    if (bottom > 14) bottom = Math.min(step(bottom), hero.clientHeight - lockup.offsetTop - barY);
+    const v = [barX - left, barY - top, W + left + right, top + bottom];
     const d = Math.min(devicePixelRatio || 1, 2, Math.sqrt(3e6 / (v[2] * v[3]))), key = v.join() + d;
     if (view !== key) {
       view = key;
@@ -400,26 +418,48 @@
   }
 
   // ---- One loop for all of it ----
-  let raf = 0, last = 0, pace = 16, odd = false, waited = 0;
+  // Flakes move 30 times a second, or every frame while the pointer blows them about. Between
+  // those the loop sleeps, unless a ball is moving. Past the opening it times the frame after each
+  // flake drawing. A device that keeps missing them stops the flakes there, so the page scrolls freely.
+  let raf = 0, nap = 0, last = 0, flaked = 0, cost = 16, tired = false, past = 0;
+  const probe = drawn => requestAnimationFrame(now => {
+    if (heroSeen || now - drawn > 400 || drawn - past < 600) return;
+    cost += (now - drawn - cost) * .08;
+    if (cost > 25) { tired = true; sky.hidden = true; }
+  });
   function frame(now) {
-    raf = requestAnimationFrame(frame);
-    const dt = Math.min((now - (last || now)) / 1000, .05);
-    last = now; pace += (dt * 1000 - pace) * .05; waited += dt;
-    // A slow machine draws the flakes on every other frame, so rolling a ball stays quick.
-    odd = !odd;
-    if (pace < 24 || odd) { moveFlakes(waited, now); waited = 0; }
-    if (!ready || !heroSeen) return;
-    grown += dt;
-    if (grown > .1) { grow(grown); grown = 0; }
-    if (stir > 0) { stir--; slump(); dirty = true; }
-    if (loose.length) loose = loose.filter(s => fall(s, dt));
-    if (bits.length) { dirty = true;
-      bits = bits.filter(b => { b.vy += 420 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.life -= dt * 1.7; return b.life > 0; }); }
-    if (dirty) drawPlay();
+    raf = 0;
+    const dt = Math.min((now - (last || now)) / 1000, .05), since = now - (flaked || now);
+    last = now;
+    if (heroSeen) past = now;
+    const blown = cost < 20 && now - mouse.at < 500;
+    if (!flaked || since >= 28 || (blown && since > 14)) {
+      flaked = now;
+      if (heroSeen || !tired) {
+        if (sky.hidden) sky.hidden = false;
+        moveFlakes(Math.min(since / 1000, .1), now);
+        if (!heroSeen) probe(now);
+      }
+      if (ready && heroSeen && stir > 0) { stir--; slump(); dirty = true; }
+    }
+    if (ready && heroSeen) {
+      grown += dt;
+      if (grown > .1) { grow(grown); grown = 0; }
+      if (loose.length) loose = loose.filter(s => fall(s, dt));
+      if (bits.length) { dirty = true;
+        bits = bits.filter(b => { b.vy += 420 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.life -= dt * 1.7; return b.life > 0; }); }
+      if (dirty) drawPlay();
+    }
+    if (dirty || held || loose.length || bits.length || blown) raf = requestAnimationFrame(frame);
+    else nap = setTimeout(wake, Math.max(0, 25 - (performance.now() - flaked)));
+  }
+  function wake() {
+    clearTimeout(nap);
+    if (!raf && !document.hidden && !reducedMotion.matches) raf = requestAnimationFrame(frame);
   }
   const sync = () => {
-    cancelAnimationFrame(raf); raf = last = 0;
-    if (!document.hidden && !reducedMotion.matches) raf = requestAnimationFrame(frame);
+    cancelAnimationFrame(raf); clearTimeout(nap); raf = last = flaked = 0;
+    wake();
   };
   // Snow settles once the light bar has opened.
   const begin = () => setTimeout(() => { sizeBar(); ready = true; }, 900);
@@ -428,6 +468,10 @@
     .observe(lockup, { attributes: true, attributeFilter: ['class'] });
   new ResizeObserver(() => { if (ready) sizeBar(); }).observe(lockup);
   addEventListener('resize', sizeSky);
+  // Moving to a screen with a different pixel density does not always count as a resize.
+  const watchDensity = () => matchMedia(`(resolution: ${devicePixelRatio || 1}dppx)`)
+    .addEventListener('change', () => { sizeSky(); dirty = true; watchDensity(); }, { once: true });
+  watchDensity();
   document.addEventListener('visibilitychange', sync);
   reducedMotion.addEventListener('change', sync);
   sizeSky(); sync();

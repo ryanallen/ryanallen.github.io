@@ -1259,7 +1259,11 @@ document.addEventListener('visibilitychange', () => {
 });
 const onScreen = new IntersectionObserver(entries => { for (const e of entries) e.target.classList.toggle('off', !e.isIntersecting); },
   { rootMargin: '200px 0px' });
-document.querySelectorAll('.tile, .hero-stage, .lane').forEach(el => onScreen.observe(el));
+document.querySelectorAll('.tile, .lane').forEach(el => onScreen.observe(el));
+// The big pictures sit just under the opening and animate without a pointer, so they wait until they are really in
+// view. Running them early costs a slow device half the opening's frames.
+const stageOnScreen = new IntersectionObserver(entries => { for (const e of entries) e.target.classList.toggle('off', !e.isIntersecting); });
+document.querySelectorAll('.hero-stage').forEach(el => stageOnScreen.observe(el));
 
 // The Leaftext phone alternates between the request at sunset and the test result at night.
 {
