@@ -303,6 +303,13 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "plant-gaps": ("plant-gaps", "plant-endings.py", [
+        ("text", "Book", str), ("before", "Lead before copying (points)", str),
+        ("after", "Lead from the two averages after copying (points)", str),
+        ("lead", "First group ahead by 11.9 or more", int), ("either", "Either group ahead by 11.9 or more", int),
+        ("both", "Both scores reached", int), ("firstLead", "Copy in first group only, ahead by 11.9 or more", int),
+        ("firstBoth", "Copy in first group only, both scores reached", int),
+        ("example", "First try that reached both when only the first group copied", str)], None),
     "plant-endings": ("plant-endings", "plant-endings.py", [
         ("text", "Book", str), ("pages", "Pages or chapters", int), ("original", "Original (%)", str),
         ("mixed", "Half the words mixed (%)", str), ("low", "Lowest after mixing (%)", str),

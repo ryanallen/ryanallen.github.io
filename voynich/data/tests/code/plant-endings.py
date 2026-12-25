@@ -101,10 +101,9 @@ def mixed(pairs, rng):
     return result
 
 
-def sparse(name, chapters):
+def trials(name, chapters):
     pairs = [(c[:N], c[-N:]) for c in chapters if len(c) >= N * 2]
     rng = random.Random("third " + name)
-    trials = []
     for _ in range(100):
         trial = []
         for a, b in pairs:
@@ -112,8 +111,42 @@ def sparse(name, chapters):
             if rng.randrange(3) == 0:
                 end[rng.randrange(N)] = rng.choice(a)
             trial.append((a, end))
-        trials.append(score(trial))
-    return f"{statistics.mean(trials):.1f}"
+        yield score(trial)
+
+
+def sparse(name, chapters):
+    return f"{statistics.mean(trials(name, chapters)):.1f}"
+
+
+def gaps():
+    with (ROOT / "meaning/plant-endings.tsv").open(encoding="utf8") as stream:
+        old = {row["text"]: row for row in csv.DictReader(stream, delimiter="\t")}
+    rows = []
+    books = iter(fakes(plants()))
+    for first, a in books:
+        second, b = next(books)
+        name = first.split(",")[0]
+        assert first == name + ", first spelling style" and second == name + ", second spelling style"
+        x, y = list(trials(first, a)), list(trials(second, b))
+        for key, values in [(first, x), (second, y)]:
+            assert f"{statistics.mean(values):.1f}" == old[key]["third"]
+        diff = [i-j for i, j in zip(x, y)]
+        assert len(diff) == 100
+        fixed = score([(c[:N], c[-N:]) for c in b if len(c) >= 2*N])
+        assert f"{fixed:.1f}" == old[second]["original"]
+        hits = [(j, i) for j, i in enumerate(x, 1) if i >= 65.9 and fixed <= 54]
+        example = f"{hits[0][0]} ({hits[0][1]:.1f}%, {fixed:.1f}%)" if hits else ""
+        rows.append([name] + [f"{float(old[first][k])-float(old[second][k]):.1f}"
+                              for k in ("original", "third")] +
+                    [sum(d >= 11.9 for d in diff), sum(abs(d) >= 11.9 for d in diff),
+                     sum(i >= 65.9 and j <= 54 for i, j in zip(x, y)),
+                     sum(i-fixed >= 11.9 for i in x), len(hits), example])
+    assert len(rows) == 21
+    with (ROOT / "meaning/plant-gaps.tsv").open("w", encoding="utf8", newline="") as stream:
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow("text before after lead either both firstLead firstBoth example".split())
+        writer.writerows(rows)
+    print("Lead, either way, both scores, first group only lead and both:", *[sum(v) for v in list(zip(*rows))[3:-1]])
 
 
 def run(name, chapters):
@@ -144,6 +177,9 @@ def check():
 
 if __name__ == "__main__":
     check()
+    if sys.argv[1:] == ["--gaps"]:
+        gaps()
+        sys.exit()
     if sys.argv[1:] == ["--third"]:
         out = ROOT / "meaning/plant-endings.tsv"
         rows = list(csv.reader(out.read_text(encoding="utf8").splitlines(), delimiter="\t"))
@@ -156,7 +192,7 @@ if __name__ == "__main__":
                 writer.writerow(row + [extra.get(row[0], "")])
         sys.exit()
     if sys.argv[1:] not in (["--controls"], ["--all"]):
-        sys.exit("Use --controls or --all")
+        sys.exit("Use --controls, --all or --gaps")
     styles = plants()
     rows = [run(*book) for book in herbals()]
     rows.extend(run(*book) for book in fakes(styles))

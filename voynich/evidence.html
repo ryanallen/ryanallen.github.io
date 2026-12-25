@@ -496,8 +496,8 @@
   <div class="data" data-src="data/tests/note-pair.tsv">Loading…</div>
   <p class="get"><a href="data/tests/note-pair.tsv" download>Download this table</a> <a href="data/tests/code/note-pair.py" download>The program that made it (note-pair.py)</a></p>
   <h2 id="balsam-copies">What happens when you put a drop of balsam in goat’s milk?</h2>
-  <p>In Konrad of Megenberg’s <i>Book of Nature</i>, the milk curdles right away and the drop sinks. Then comes the warning that lots of things curdle milk. I read that in five copies of one book. That’s one account of the test.</p>
-  <p>I was looking for the spelling <i>palsen</i> in the <a href="discoveries.html#goats-liver">last line of the Voynich</a>. In all five copies the word for the sap starts with <i>b</i>. I didn’t see <i>so nim</i> (“then take”) or <i>probiren</i> (“to test”) in the milk instructions.</p>
+  <p>In Konrad of Megenberg’s <i>Book of Nature</i>, the milk curdles right away and the drop sinks. Then comes the warning that lots of things curdle milk. I read that in six copies of one book. That’s one account of the test.</p>
+  <p>I was looking for the spelling <i>palsen</i> in the <a href="discoveries.html#goats-liver">last line of the Voynich</a>. In all six copies the word for the sap starts with <i>b</i>. I didn’t see <i>so nim</i> (“then take”) or <i>probiren</i> (“to test”) in the milk instructions.</p>
   <div class="wide"><table>
     <thead><tr><th>Copy</th><th>When it was written</th><th>Where to look on the page</th></tr></thead>
     <tbody>
@@ -506,6 +506,7 @@
       <tr><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg300/0567">Heidelberg, Cpg 300</a></td><td>1443 to 1451</td><td>270r, top of the right column</td></tr>
       <tr><td><a href="https://www.digitale-sammlungen.de/en/view/bsb00152860?page=335">Munich, Cgm 249</a></td><td>1447</td><td>About two thirds of the way down</td></tr>
       <tr><td><a href="https://digi.ub.uni-heidelberg.de/diglit/cpg311/0463">Heidelberg, Cpg 311</a></td><td>About 1455 to 1460</td><td>227r, starting on line 12</td></tr>
+      <tr><td><a href="https://www.e-codices.unifr.ch/en/csg/1111/399">St. Gallen, Cod. Sang. 1111</a></td><td>Third quarter of the 1400s</td><td>The drop is at the foot of <a href="https://www.e-codices.unifr.ch/en/csg/1111/398">page 398</a>. The milk is on the second line of page 399, on the left.</td></tr>
     </tbody>
   </table></div>
   <h2 id="note-17r">Where else are the two Voynich words from page 17r?</h2>
@@ -523,6 +524,21 @@
   <p>I used the working plant pages in one typed copy of the Voynich, by Zandbergen and Landini. I tried counting doubtful spaces as breaks between words and leaving them out. I used whole chapters from Marco Ponzi’s reading of a Latin plant book and a German plant book from the collection by Gaskell and Bowern.</p>
   <div class="data" data-src="data/tests/plant-endings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-endings.tsv" download>Download this table</a> <a href="data/tests/code/plant-endings.py" download>The program that made it (plant-endings.py)</a></p>
+  <h3 id="plant-gaps">Can a fake get both scores?</h3>
+  <p>The first group of plant pages beat the second by 11.9 points. The biggest lead in a fake book was 5.4 points. After copying, the biggest lead I got from the averages above was 3.9 points.</p>
+  <p>A writer only has to write the book once. So I looked at each try on its own. I paired the first try on the 79 pages with the first try on the 30, and so on up to 100. Then I let the first group copy the same words as before and left the other group alone.</p>
+  <p>Here’s how often a fake got at least as far as the Voynich in 2,100 tries. “Both scores” means the first group scored at least 65.9% and the second at most 54.0%.</p>
+  <div class="wide"><table>
+    <thead><tr><th>What I counted</th><th>Both groups copy</th><th>Only the first group copies</th></tr></thead>
+    <tbody>
+      <tr><td>First group ahead by at least 11.9 points</td><td>0</td><td>99</td></tr>
+      <tr><td>Both scores</td><td>0</td><td>20</td></tr>
+    </tbody>
+  </table></div>
+  <p>When both groups copied, the second group came out ahead by at least that much 77 times. When only the first copied, try 4 on Quim Quadrada’s fifth book gave me 65.9% and 54.0% when I rounded them.</p>
+  <p>In the table below each count is out of 100 tries on one book. I chose the copying rules after I saw the scores. These counts can’t tell me the odds that the Voynich is a fake.</p>
+  <div class="data" data-src="data/tests/plant-gaps.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-gaps.tsv" download>Download this table</a> <a href="data/tests/code/plant-endings.py" download>Run the same test with plant-endings.py --gaps</a></p>
   <h2 id="own-words">Does each plant page keep using its own word?</h2>
   <p>I counted the plant pages that have a word used at least twice there and on no other plant page in the group. Then I mixed all the words up between the pages 200 times and counted again, to see how often it happens for no reason. The German book is Konrad of Megenberg’s <i>Book of Nature</i>, from <a href="https://archive.org/details/dasbuchdernatur00pfeigoog">an edition of 1861</a> that a computer read from scans, so some of its words are misspelled. I used three sets of its chapters, cut to the same lengths as the Voynich pages.</p>
   <p>There are two plant books as well. The Italian one is in Latin, from northern Italy in the early 1400s, and <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi typed it out</a>. I also checked how often it repeats a plant’s name. It does on 4 of 97 pages, if the name is spelled the same. The German one only has 17 chapters I could separate, so its numbers are rough.</p>
