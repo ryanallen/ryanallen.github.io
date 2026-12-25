@@ -462,6 +462,18 @@ SAVED = {
         ("later", "Percent lined up farther down", str),
         ("per100", "Lined up per 100 pairs of lines", str),
     ], None),
+    "maker-try": ("maker-try", "maker-try.py", [
+        ("leaves", "Which leaves", str),
+        ("version", "How I wrote it", str),
+        ("seed", "Starting number", int),
+        ("rate_a", "A repeats per 100 pairs of lines", str),
+        ("near_a", "A percent lined up one line down", str),
+        ("far_a", "A percent lined up farther down", str),
+        ("rate_b", "B repeats per 100 pairs of lines", str),
+        ("near_b", "B percent lined up one line down", str),
+        ("far_b", "B percent lined up farther down", str),
+        ("error", "How far off on average", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
