@@ -1446,6 +1446,44 @@
   <div class="data" data-src="data/tests/room-eyes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-eyes.tsv" download>Download the scores</a> <a href="data/tests/code/room-eyes.py" download>Get room-eyes.py</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a> <a href="data/tests/room-slots.tsv" download>room-slots.tsv</a></p>
 
+  <h2 id="end-s">What if I give better odds to s alone?</h2>
+  <p>I went back to <a href="#end-weight">the five choices</a>. I doubled the weight of <i>s</i> by itself. I tried the same thing with <i>cthy</i>. That’s the longer word that came closest to being offered as often. I had 529 chances to pick it and 575 to pick <i>s</i>.</p>
+  <p>I gave both versions of the writer the same draw. I worked out how often they’d pick different words over all possible draws. The last column counts how often I’d get <i>s</i> where the usual writer would have picked another one-letter word.</p>
+  <p>I’d expect 61 choices of <i>s</i> the usual way, 106 favoring all single letters and 107 favoring just <i>s</i>. I got 60 favoring <i>cthy</i>. These are before the writer finishes the line.</p>
+  <div class="data" data-src="data/tests/end-s.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-s.tsv" download>Download the scores</a> <a href="data/tests/code/end-s.py" download>Get end-s.py</a> <a href="data/tests/code/end-weight.py" download>end-weight.py</a> <a href="data/tests/end-weight.tsv" download>end-weight.tsv</a></p>
+
+  <h2 id="end-write">What happens when I let the writer finish the book?</h2>
+  <p>I gave twice the weight to a word that’s just <i>s</i> at the end of a line. I used the first hand on the plant pages where the paragraph keeps going. I let the writer go on from there, even when picking a different word changed what it wrote next.</p>
+  <p>On the even leaves the book has eight of those little <i>s</i> endings. My usual writer averaged about four. Giving <i>s</i> twice the weight got me eight. I still got too few one-letter words in all, about twelve where I wanted sixteen.</p>
+  <p>For each set of leaves I made a dozen books. I checked them against the <a href="#end-double">earlier tests</a> too. A lower score means a closer match. On each set six did better than usual and six did worse.</p>
+  <div class="data" data-src="data/tests/end-write.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-write.tsv" download>Download the scores</a> <a href="data/tests/code/end-write.py" download>Get end-write.py</a> <a href="data/tests/code/end-double.py" download>end-double.py</a> <a href="data/tests/end-double.tsv" download>end-double.tsv</a> <a href="data/tests/end-even.tsv" download>end-even.tsv</a></p>
+
+  <h2 id="room-move">What if I miss the space by a little?</h2>
+  <p>I <a href="#room-slots">measured the last two spaces</a> again. I moved the place I was looking by a quarter of a typical letter. At the darker setting the last space came out about eight pixels smaller looking a little to the left and only one pixel smaller looking a little to the right.</p>
+  <p>I got all four readings on 147 lines with the search in the middle. The last space was about five pixels smaller. Looking the height of a letter below the same places gave me nearly three pixels of that difference.</p>
+  <p>I subtracted what I got below each line and averaged each page separately. On 17 of 31 pages the last space still came out smaller. I flipped a coin for each page to swap last and previous. In 1,629 of 10,000 tries I got a difference at least that far in the same direction.</p>
+  <p>The first two gaps are in the units of the boxes around the words. The rest are pixels in the scan. On 81 of 94 lines where the last two boxes touch or overlap and I got both readings, the program still found space between the marks.</p>
+  <div class="data" data-src="data/tests/room-move.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-move.tsv" download>Download the scores</a> <a href="data/tests/code/room-move.py" download>Get room-move.py</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a> <a href="data/tests/room-slots.tsv" download>room-slots.tsv</a></p>
+
+  <h2 id="room-facing">Do the same two letters get closer at the end?</h2>
+  <p>I picked the last space on one line and the space one back on a different line. I wanted the same letter on either side of the space in both places. I used each line once at most. I tried on the same page first, then in the same hand.</p>
+  <p>On my first try on the same page I could measure 74 pairs at the darker setting. The last space was smaller in 40 and bigger in 32. The difference averaged three pixels. Swapping the spaces at random gave me as small an average 384 times in 10,000.</p>
+  <p>I tried 500 ways of pairing the lines. All gave me a smaller last space on average looking in the middle. Looking below the line did too in 442 of them. Moving a little to the right on the first try wiped out the difference.</p>
+  <p>For a check I drew two strokes and let only the pair of letters set the space. Every try gave me zero difference. The boxes have their own scale. The scans and drawings are in pixels.</p>
+  <div class="data" data-src="data/tests/room-facing.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-facing.tsv" download>Download the scores</a> <a href="data/tests/code/room-facing.py" download>Get room-facing.py</a> <a href="data/tests/code/room-move.py" download>room-move.py</a> <a href="data/tests/room-move.tsv" download>room-move.tsv</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a></p>
+
+  <h2 id="room-cluster">Can I get past the little flecks of ink?</h2>
+  <p>I <a href="#room-marks">kept picking up stray marks</a> at the ends of lines. This time I wanted a group of at least two marks wide enough together to make a letter. I let them be up to three quarters of a letter apart. I took the last such group in the strip.</p>
+  <p>I got within a letter of the end of the box on 259 of 372 lines. The old way got 227. Leaving out the line I’d already looked at on each page I got 242 against 223.</p>
+  <p>I tried the other eleven boxes on the page. Going by the middle distance I got 138 in range. Where I could check halfway down to the next line, I got 102 there against 156 on the line itself.</p>
+  <p>I drew a line where I knew the end. A dot and a high page number didn’t fool it. A number close to the writing did. It still got all three page numbers I’d seen in the scans wrong.</p>
+  <div class="data" data-src="data/tests/room-cluster.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-cluster.tsv" download>Download the scores</a> <a href="data/tests/code/room-cluster.py" download>Get room-cluster.py</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a> <a href="data/tests/code/room-marks.py" download>room-marks.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
