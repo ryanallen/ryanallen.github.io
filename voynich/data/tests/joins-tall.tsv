@@ -1,0 +1,253 @@
+Typed copy	Section	Hand	Paragraph	Letter	Lines	At the start	Mixed within lines	Words after the first	Of those starting that way
+IT	A	4	Continue	k	47	2	0.844	190	4
+IT	A	4	Continue	t	47	2	0.595	190	2
+IT	A	4	Continue	p	47	0	0.0	190	0
+IT	A	4	Continue	f	47	0	0.0	190	0
+IT	A	4	Start	k	17	0	0.333	44	1
+IT	A	4	Start	t	17	2	0.583	44	0
+IT	A	4	Start	p	17	0	0.0	44	0
+IT	A	4	Start	f	17	0	0.0	44	0
+IT	All	All	Continue	k	2632	21	79.343	18934	631
+IT	All	All	Continue	t	2632	172	64.323	18934	352
+IT	All	All	Continue	p	2632	36	8.296	18934	32
+IT	All	All	Continue	f	2632	2	1.818	18934	15
+IT	All	All	Start	k	406	28	15.009	3226	111
+IT	All	All	Start	t	406	93	18.749	3226	65
+IT	All	All	Start	p	406	176	24.914	3226	60
+IT	All	All	Start	f	406	10	3.936	3226	22
+IT	B	2	Continue	k	574	1	11.845	4341	102
+IT	B	2	Continue	t	574	25	11.179	4341	76
+IT	B	2	Continue	p	574	15	3.148	4341	8
+IT	B	2	Continue	f	574	1	0.222	4341	1
+IT	B	2	Start	k	59	1	1.768	451	16
+IT	B	2	Start	t	59	4	1.653	451	11
+IT	B	2	Start	p	59	39	4.932	451	6
+IT	B	2	Start	f	59	0	0.2	451	2
+IT	C	4	Continue	k	16	0	0.333	100	2
+IT	C	4	Continue	t	16	1	0.628	100	4
+IT	C	4	Continue	p	16	0	0.0	100	0
+IT	C	4	Continue	f	16	0	0.0	100	0
+IT	H	1	Continue	k	871	12	36.607	4626	229
+IT	H	1	Continue	t	871	34	21.867	4626	104
+IT	H	1	Continue	p	871	2	1.277	4626	7
+IT	H	1	Continue	f	871	0	0.436	4626	3
+IT	H	1	Start	k	84	16	3.702	488	7
+IT	H	1	Start	t	84	24	6.171	488	14
+IT	H	1	Start	p	84	15	3.162	488	7
+IT	H	1	Start	f	84	6	1.948	488	6
+IT	H	2	Continue	k	207	2	8.872	1669	82
+IT	H	2	Continue	t	207	36	7.371	1669	23
+IT	H	2	Continue	p	207	3	0.899	1669	4
+IT	H	2	Continue	f	207	0	0.485	1669	5
+IT	H	2	Start	k	27	1	1.255	220	12
+IT	H	2	Start	t	27	10	1.198	220	0
+IT	H	2	Start	p	27	12	1.791	220	5
+IT	H	2	Start	f	27	0	0.154	220	2
+IT	H	3	Continue	k	47	0	1.785	378	17
+IT	H	3	Continue	t	47	10	3.011	378	16
+IT	H	3	Continue	p	47	2	0.243	378	0
+IT	H	3	Continue	f	47	0	0.236	378	2
+IT	H	3	Start	k	8	0	0.411	61	4
+IT	H	3	Start	t	8	5	0.861	61	3
+IT	H	3	Start	p	8	2	0.433	61	2
+IT	H	3	Start	f	8	0	0.0	61	0
+IT	H	5	Continue	k	32	0	1.134	289	12
+IT	H	5	Continue	t	32	5	1.713	289	14
+IT	H	5	Continue	p	32	1	0.111	289	0
+IT	H	5	Continue	f	32	0	0.0	289	0
+IT	H	5	Start	k	2	0	0.0	17	0
+IT	H	5	Start	t	2	0	0.0	17	0
+IT	H	5	Start	p	2	1	0.211	17	1
+IT	H	5	Start	f	2	0	0.1	17	1
+IT	P	1	Continue	k	101	2	1.996	1049	24
+IT	P	1	Continue	t	101	10	1.188	1049	4
+IT	P	1	Continue	p	101	0	0.0	1049	0
+IT	P	1	Continue	f	101	0	0.0	1049	0
+IT	P	1	Start	k	17	4	0.784	198	6
+IT	P	1	Start	t	17	5	0.586	198	1
+IT	P	1	Start	p	17	3	0.653	198	3
+IT	P	1	Start	f	17	1	0.372	198	3
+IT	S	3	Continue	k	589	2	12.786	5110	127
+IT	S	3	Continue	t	589	36	11.687	5110	73
+IT	S	3	Continue	p	589	8	1.629	5110	9
+IT	S	3	Continue	f	589	1	0.438	5110	4
+IT	S	3	Start	k	164	5	6.162	1534	60
+IT	S	3	Start	t	164	38	6.727	1534	33
+IT	S	3	Start	p	164	89	11.827	1534	33
+IT	S	3	Start	f	164	3	0.85	1534	6
+IT	T	2	Continue	k	148	0	3.14	1182	32
+IT	T	2	Continue	t	148	13	5.083	1182	36
+IT	T	2	Continue	p	148	5	0.989	1182	4
+IT	T	2	Continue	f	148	0	0.0	1182	0
+IT	T	2	Start	k	28	1	0.593	213	5
+IT	T	2	Start	t	28	5	0.969	213	3
+IT	T	2	Start	p	28	15	1.905	213	3
+IT	T	2	Start	f	28	0	0.311	213	2
+IT with ZL breaks	A	4	Continue	k	47	2	0.844	190	4
+IT with ZL breaks	A	4	Continue	t	47	2	0.595	190	2
+IT with ZL breaks	A	4	Continue	p	47	0	0.0	190	0
+IT with ZL breaks	A	4	Continue	f	47	0	0.0	190	0
+IT with ZL breaks	A	4	Start	k	17	0	0.333	44	1
+IT with ZL breaks	A	4	Start	t	17	2	0.583	44	0
+IT with ZL breaks	A	4	Start	p	17	0	0.0	44	0
+IT with ZL breaks	A	4	Start	f	17	0	0.0	44	0
+IT with ZL breaks	All	All	Continue	k	2658	21	80.26	19058	637
+IT with ZL breaks	All	All	Continue	t	2658	177	64.652	19058	351
+IT with ZL breaks	All	All	Continue	p	2658	39	8.835	19058	33
+IT with ZL breaks	All	All	Continue	f	2658	2	1.984	19058	16
+IT with ZL breaks	All	All	Start	k	380	28	14.092	3102	105
+IT with ZL breaks	All	All	Start	t	380	88	18.42	3102	66
+IT with ZL breaks	All	All	Start	p	380	173	24.376	3102	59
+IT with ZL breaks	All	All	Start	f	380	10	3.769	3102	21
+IT with ZL breaks	B	2	Continue	k	573	0	11.536	4331	101
+IT with ZL breaks	B	2	Continue	t	573	24	10.929	4331	76
+IT with ZL breaks	B	2	Continue	p	573	16	3.239	4331	8
+IT with ZL breaks	B	2	Continue	f	573	1	0.222	4331	1
+IT with ZL breaks	B	2	Start	k	60	2	2.078	461	17
+IT with ZL breaks	B	2	Start	t	60	5	1.903	461	11
+IT with ZL breaks	B	2	Start	p	60	38	4.841	461	6
+IT with ZL breaks	B	2	Start	f	60	0	0.2	461	2
+IT with ZL breaks	C	4	Continue	k	16	0	0.333	100	2
+IT with ZL breaks	C	4	Continue	t	16	1	0.628	100	4
+IT with ZL breaks	C	4	Continue	p	16	0	0.0	100	0
+IT with ZL breaks	C	4	Continue	f	16	0	0.0	100	0
+IT with ZL breaks	H	1	Continue	k	880	13	37.274	4646	230
+IT with ZL breaks	H	1	Continue	t	880	35	22.034	4646	104
+IT with ZL breaks	H	1	Continue	p	880	2	1.419	4646	8
+IT with ZL breaks	H	1	Continue	f	880	0	0.603	4646	4
+IT with ZL breaks	H	1	Start	k	75	15	3.036	468	6
+IT with ZL breaks	H	1	Start	t	75	23	6.004	468	14
+IT with ZL breaks	H	1	Start	p	75	15	3.019	468	6
+IT with ZL breaks	H	1	Start	f	75	6	1.782	468	5
+IT with ZL breaks	H	2	Continue	k	212	2	8.872	1699	82
+IT with ZL breaks	H	2	Continue	t	212	36	7.371	1699	23
+IT with ZL breaks	H	2	Continue	p	212	6	1.332	1699	4
+IT with ZL breaks	H	2	Continue	f	212	0	0.485	1699	5
+IT with ZL breaks	H	2	Start	k	22	1	1.255	190	12
+IT with ZL breaks	H	2	Start	t	22	10	1.198	190	0
+IT with ZL breaks	H	2	Start	p	22	9	1.357	190	5
+IT with ZL breaks	H	2	Start	f	22	0	0.154	190	2
+IT with ZL breaks	H	3	Continue	k	48	0	1.785	380	17
+IT with ZL breaks	H	3	Continue	t	48	10	3.011	380	16
+IT with ZL breaks	H	3	Continue	p	48	2	0.243	380	0
+IT with ZL breaks	H	3	Continue	f	48	0	0.236	380	2
+IT with ZL breaks	H	3	Start	k	7	0	0.411	59	4
+IT with ZL breaks	H	3	Start	t	7	5	0.861	59	3
+IT with ZL breaks	H	3	Start	p	7	2	0.433	59	2
+IT with ZL breaks	H	3	Start	f	7	0	0.0	59	0
+IT with ZL breaks	H	5	Continue	k	32	0	1.134	289	12
+IT with ZL breaks	H	5	Continue	t	32	5	1.713	289	14
+IT with ZL breaks	H	5	Continue	p	32	1	0.111	289	0
+IT with ZL breaks	H	5	Continue	f	32	0	0.0	289	0
+IT with ZL breaks	H	5	Start	k	2	0	0.0	17	0
+IT with ZL breaks	H	5	Start	t	2	0	0.0	17	0
+IT with ZL breaks	H	5	Start	p	2	1	0.211	17	1
+IT with ZL breaks	H	5	Start	f	2	0	0.1	17	1
+IT with ZL breaks	P	1	Continue	k	102	2	1.996	1057	24
+IT with ZL breaks	P	1	Continue	t	102	11	1.299	1057	4
+IT with ZL breaks	P	1	Continue	p	102	0	0.0	1057	0
+IT with ZL breaks	P	1	Continue	f	102	0	0.0	1057	0
+IT with ZL breaks	P	1	Start	k	16	4	0.784	190	6
+IT with ZL breaks	P	1	Start	t	16	4	0.475	190	1
+IT with ZL breaks	P	1	Start	p	16	3	0.653	190	3
+IT with ZL breaks	P	1	Start	f	16	1	0.372	190	3
+IT with ZL breaks	S	3	Continue	k	595	2	13.255	5156	132
+IT with ZL breaks	S	3	Continue	t	595	39	11.863	5156	72
+IT with ZL breaks	S	3	Continue	p	595	7	1.5	5156	9
+IT with ZL breaks	S	3	Continue	f	595	1	0.438	5156	4
+IT with ZL breaks	S	3	Start	k	158	5	5.693	1488	55
+IT with ZL breaks	S	3	Start	t	158	35	6.551	1488	34
+IT with ZL breaks	S	3	Start	p	158	90	11.956	1488	33
+IT with ZL breaks	S	3	Start	f	158	3	0.85	1488	6
+IT with ZL breaks	T	2	Continue	k	153	0	3.231	1210	33
+IT with ZL breaks	T	2	Continue	t	153	14	5.208	1210	36
+IT with ZL breaks	T	2	Continue	p	153	5	0.989	1210	4
+IT with ZL breaks	T	2	Continue	f	153	0	0.0	1210	0
+IT with ZL breaks	T	2	Start	k	23	1	0.502	185	4
+IT with ZL breaks	T	2	Start	t	23	4	0.844	185	3
+IT with ZL breaks	T	2	Start	p	23	15	1.905	185	3
+IT with ZL breaks	T	2	Start	f	23	0	0.311	185	2
+ZL	A	4	Continue	k	47	2	0.916	193	5
+ZL	A	4	Continue	t	47	2	0.587	193	2
+ZL	A	4	Continue	p	47	0	0.0	193	0
+ZL	A	4	Continue	f	47	0	0.0	193	0
+ZL	A	4	Start	k	17	0	0.333	43	1
+ZL	A	4	Start	t	17	2	0.583	43	0
+ZL	A	4	Start	p	17	0	0.0	43	0
+ZL	A	4	Start	f	17	0	0.0	43	0
+ZL	All	All	Continue	k	2658	20	67.854	17873	494
+ZL	All	All	Continue	t	2658	177	60.876	17873	287
+ZL	All	All	Continue	p	2658	39	8.926	17873	30
+ZL	All	All	Continue	f	2658	2	1.919	17873	15
+ZL	All	All	Start	k	380	28	11.861	2887	76
+ZL	All	All	Start	t	380	87	18.479	2887	60
+ZL	All	All	Start	p	380	172	24.598	2887	47
+ZL	All	All	Start	f	380	11	4.057	2887	18
+ZL	B	2	Continue	k	573	0	7.17	4013	57
+ZL	B	2	Continue	t	573	24	9.613	4013	57
+ZL	B	2	Continue	p	573	17	3.563	4013	8
+ZL	B	2	Continue	f	573	0	0.111	4013	1
+ZL	B	2	Start	k	60	2	1.599	421	12
+ZL	B	2	Start	t	60	5	1.689	421	8
+ZL	B	2	Start	p	60	37	4.621	421	2
+ZL	B	2	Start	f	60	0	0.125	421	1
+ZL	C	4	Continue	k	16	0	0.2	93	1
+ZL	C	4	Continue	t	16	1	0.693	93	4
+ZL	C	4	Continue	p	16	0	0.0	93	0
+ZL	C	4	Continue	f	16	0	0.0	93	0
+ZL	H	1	Continue	k	880	13	35.128	4374	204
+ZL	H	1	Continue	t	880	35	20.805	4374	88
+ZL	H	1	Continue	p	880	1	1.179	4374	7
+ZL	H	1	Continue	f	880	1	0.568	4374	3
+ZL	H	1	Start	k	75	15	3.156	435	6
+ZL	H	1	Start	t	75	23	5.852	435	12
+ZL	H	1	Start	p	75	15	3.262	435	6
+ZL	H	1	Start	f	75	6	1.893	435	4
+ZL	H	2	Continue	k	212	2	8.71	1613	76
+ZL	H	2	Continue	t	212	36	7.203	1613	19
+ZL	H	2	Continue	p	212	6	1.403	1613	4
+ZL	H	2	Continue	f	212	0	0.51	1613	5
+ZL	H	2	Start	k	22	1	1.225	179	11
+ZL	H	2	Start	t	22	10	1.268	179	0
+ZL	H	2	Start	p	22	9	1.322	179	4
+ZL	H	2	Start	f	22	0	0.167	179	2
+ZL	H	3	Continue	k	48	0	0.774	345	7
+ZL	H	3	Continue	t	48	10	2.696	345	11
+ZL	H	3	Continue	p	48	2	0.254	345	0
+ZL	H	3	Continue	f	48	0	0.25	345	2
+ZL	H	3	Start	k	7	0	0.222	52	2
+ZL	H	3	Start	t	7	5	0.862	52	2
+ZL	H	3	Start	p	7	2	0.361	52	1
+ZL	H	3	Start	f	7	0	0.125	52	1
+ZL	H	5	Continue	k	32	0	1.001	267	10
+ZL	H	5	Continue	t	32	5	1.426	267	10
+ZL	H	5	Continue	p	32	1	0.111	267	0
+ZL	H	5	Continue	f	32	0	0.0	267	0
+ZL	H	5	Start	k	2	0	0.0	17	0
+ZL	H	5	Start	t	2	0	0.0	17	0
+ZL	H	5	Start	p	2	1	0.211	17	1
+ZL	H	5	Start	f	2	0	0.1	17	1
+ZL	P	1	Continue	k	102	1	1.674	991	20
+ZL	P	1	Continue	t	102	11	1.372	991	4
+ZL	P	1	Continue	p	102	0	0.0	991	0
+ZL	P	1	Continue	f	102	0	0.0	991	0
+ZL	P	1	Start	k	16	4	0.675	171	4
+ZL	P	1	Start	t	16	4	0.524	171	1
+ZL	P	1	Start	p	16	3	0.721	171	3
+ZL	P	1	Start	f	16	1	0.397	171	2
+ZL	S	3	Continue	k	595	2	9.898	4837	92
+ZL	S	3	Continue	t	595	39	11.421	4837	60
+ZL	S	3	Continue	p	595	7	1.387	4837	7
+ZL	S	3	Continue	f	595	1	0.48	4837	4
+ZL	S	3	Start	k	158	5	4.213	1393	37
+ZL	S	3	Start	t	158	34	6.841	1393	34
+ZL	S	3	Start	p	158	90	12.229	1393	28
+ZL	S	3	Start	f	158	4	1.05	1393	6
+ZL	T	2	Continue	k	153	0	2.384	1147	22
+ZL	T	2	Continue	t	153	14	5.058	1147	32
+ZL	T	2	Continue	p	153	5	1.03	1147	4
+ZL	T	2	Continue	f	153	0	0.0	1147	0
+ZL	T	2	Start	k	23	1	0.436	176	3
+ZL	T	2	Start	t	23	4	0.861	176	3
+ZL	T	2	Start	p	23	15	1.87	176	2
+ZL	T	2	Start	f	23	0	0.2	176	1

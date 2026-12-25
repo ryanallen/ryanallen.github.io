@@ -978,6 +978,18 @@
   <div class="data" data-src="data/tests/joins-other.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-other.tsv" download>Download the scores</a> <a href="data/tests/code/joins-other.py" download>Get joins-other.py</a> </p>
 
+  <h2 id="joins-tall">Which tall letter starts a line?</h2>
+  <p>I counted lines in hands 1 to 5 where I had the line and the previous one on its page in both copies. I took the first letter of every word. The column for mixing shows how many openings I’d expect if any word on its line could come first.</p>
+  <p>ZL is Zandbergen and Landini. IT is Takahashi. I tried Takahashi with both sets of paragraph marks. I used either a start or an end mark to tell me the paragraph had changed. H is the plant section. See the <a href="#omit-line">earlier work on first lines</a>.</p>
+  <div class="data" data-src="data/tests/joins-tall.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-tall.tsv" download>Download the scores</a> <a href="data/tests/code/joins-tall.py" download>Get joins-tall.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="joins-second">How far into a line can I see the difference?</h2>
+  <p>I looked for changes to the very first letter on all <a href="#joins-tall">3,038 lines</a>. For the table I took lines that continue a paragraph in Zandbergen and Landini. I kept their words and checked what happens when I require Takahashi to agree about more of the line.</p>
+  <p>For the first word I used the chance of drawing that letter from all the words on that line. For the second word I kept the first one still and mixed up the rest. The last two columns are for the second word.</p>
+  <div class="data" data-src="data/tests/joins-second.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-second.tsv" download>Download the scores</a> <a href="data/tests/code/joins-second.py" download>Get joins-second.py</a> <a href="data/tests/code/joins-tall.py" download>joins-tall.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
