@@ -1,0 +1,13 @@
+Letters	Hand	Inside lines	At breaks	Average by chance	Fewest possible	Most possible	At least that far that way (%)	Chance of catching a change (%)
+nk	1	Fewer	10	7.723	1	25	91.06	55.508
+nk	2	Fewer	0	0.454	0	3	60.923	0
+ra	1	More	1	0.4	0	1	40.0	0
+ra	2	More	0	0.071	0	1	100.0	0
+rk	1	Fewer	0	2.438	0	16	6.846	0
+rk	2	Fewer	0	0.254	0	2	76.154	0
+sq	1	Fewer	10	9.121	0	41	71.423	82.83
+sq	2	Fewer	2	0.941	0	5	95.382	0
+ya	1	Fewer	0	0.2	0	1	80.0	0
+ya	2	Fewer	0	0.429	0	1	57.143	0
+yk	1	More	8	7.824	0	27	54.762	90.422
+yk	2	More	1	1.031	0	3	75.385	23.377

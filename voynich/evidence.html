@@ -934,6 +934,19 @@
   <div class="data" data-src="data/tests/joins-hands.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-hands.tsv" download>Download the scores</a> <a href="data/tests/code/joins-hands.py" download>Get joins-hands.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
 
+  <h2 id="joins-chance">How often can a missing pair tell me anything?</h2>
+  <p>The <a href="#joins-hands">two writers</a> both use six pairs often or seldom in the same direction inside the line. For each I kept the letters at the ends and beginnings of lines on the same page. I counted all the ways those letters could meet at a break.</p>
+  <p>I looked for a result I’d get no more than five times in a hundred by chance in that direction. I also worked out how often I’d catch a change I put in myself. For a favorite I made a pairing four times as likely for every extra match. For a pair they avoid I made it a quarter as likely. I tried one pair at a time.</p>
+  <div class="data" data-src="data/tests/joins-chance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-chance.tsv" download>Download the scores</a> <a href="data/tests/code/joins-chance.py" download>Get joins-chance.py</a> <a href="data/tests/code/joins-hands.py" download>joins-hands.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
+
+  <h2 id="joins-carry">Does each pair behave the same at a break?</h2>
+  <p>I kept the <a href="#joins-chance">same six pairs</a>. Suppose a writer avoids <i>n</i> before <i>k</i> just as strongly at a break as anywhere else. Where would the times they do meet fall?</p>
+  <p>I kept the number of times they meet on each page. I also kept how often each letter was available on either side of a space or a line break. I counted all the ways to pair the letters up, then kept only those where I’d have picked that pair for this test.</p>
+  <p>For the last two columns I made up pairings that follow the same rule throughout or start over at each break. In the second I made the odds four times as high for a favorite or a quarter as high for a pair the writer avoids, inside the line only. I counted a difference if I’d get one that far in that direction at most five times in a hundred under the first rule.</p>
+  <div class="data" data-src="data/tests/joins-carry.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-carry.tsv" download>Download the scores</a> <a href="data/tests/code/joins-carry.py" download>Get joins-carry.py</a> <a href="data/tests/code/joins-chance.py" download>joins-chance.py</a> <a href="data/tests/code/joins-hands.py" download>joins-hands.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
