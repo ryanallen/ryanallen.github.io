@@ -390,6 +390,14 @@ SAVED = {
         ("high", "Highest after mixing", str),
         ("example", "Example and dictionary numbers", str),
     ], None),
+    "votes-apart": ("votes-apart", "votes-apart.py", [
+        ("trial", "Mix number (0 for original)", int),
+        ("files", "Files compared", int),
+        ("weight", "Sum of the smaller counts", int),
+        ("shared", "Percent right for shared entries", str),
+        ("separate", "Percent right for separate entries", str),
+        ("difference", "Difference in percentage points", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
