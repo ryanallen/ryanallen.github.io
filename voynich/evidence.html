@@ -1542,6 +1542,22 @@
   <div class="data" data-src="data/tests/stack-side.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-side.tsv" download>Download the scores</a> <a href="data/tests/code/stack-side.py" download>Get stack-side.py</a> <a href="data/tests/code/stack-span.py" download>stack-span.py</a> <a href="data/tests/code/stack-ruler.py" download>stack-ruler.py</a> <a href="data/tests/stack-span.tsv" download>stack-span.tsv</a></p>
 
+  <h2 id="stack-reset">Which line did I copy first?</h2>
+  <p>I gave every line the same opening. I changed one letter for two lines and went back to the old spelling. I wrote the upper one first and copied down. Then I wrote the lower one first and copied up.</p>
+  <p>I tried picking one opening for each pair of lines before writing either one. If the pairs always started on an odd line, I could catch the difference when the change started on an even line.</p>
+  <p>I let the change start on either kind of line on a thousand pages. Pairing from the odd lines gave me 530 identical pages. Pairing from the even lines gave me the other 470. Allow either pairing and I got all the same pages as copying up or down.</p>
+  <p>For a check I changed the letter on just one line. That broke both ways of pairing the lines every time. These are all made-up pages.</p>
+  <div class="data" data-src="data/tests/stack-reset.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-reset.tsv" download>Download the scores</a> <a href="data/tests/code/stack-reset.py" download>Get stack-reset.py</a> <a href="data/tests/code/stack-twins.py" download>stack-twins.py</a></p>
+
+  <h2 id="stack-pages">Do I get a lead on the same pages?</h2>
+  <p>I kept only pages where I could look on the next line and two to five lines away. I counted <a href="#stack-side">matches anywhere across the line</a> for every 10,000 pairs of places I could look. I let each place count the same, then each page. A German page here is a column.</p>
+  <p>I drew whole pages at random with replacement 2,000 times. Low and High cut off the bottom and top two and a half percent of the differences.</p>
+  <p>With three letters’ leeway in line width, the next line won on 24 of 59 B pages and lost on 22. Drawing the pages again sometimes put the farther lines ahead. In my fakes with copies moved a word to the side the next line won on every page. It also won on every page with the same words picked for both lines in advance.</p>
+  <p>With one letter’s leeway in A, the next line won on only one page and lost on nine. That leaves 60 ties. With more leeway the difference is hard to see.</p>
+  <div class="data" data-src="data/tests/stack-pages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-pages.tsv" download>Download the scores</a> <a href="data/tests/code/stack-pages.py" download>Get stack-pages.py</a> <a href="data/tests/code/stack-side.py" download>stack-side.py</a> <a href="data/tests/stack-side.tsv" download>stack-side.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
