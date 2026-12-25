@@ -1,0 +1,7 @@
+Pages with a planted word	Trials	Average matches	Trials with two or fewer	Trials that stood out	Using all words
+0	1000	1.899	702	31	20
+1	1000	2.768	457	95	56
+2	1000	3.619	221	129	96
+4	1000	5.337	10	438	306
+8	1000	8.707	0	975	748
+20	1000	18.945	0	1000	1000

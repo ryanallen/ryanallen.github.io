@@ -746,6 +746,18 @@
   <div class="data" data-src="data/tests/labels-plant.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-plant.tsv" download>Download the scores</a> <a href="data/tests/code/labels-plant.py" download>Get labels-plant.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
 
+  <h2 id="labels-rare">What if I leave out the common words?</h2>
+  <p>I repeated the <a href="#labels-plant">same thousand tries</a> for each number of planted words. This time a label only counted if the paragraphs on just one page in its group used it. I checked that again after each change. The last two columns compare how often the same books stood out by either count.</p>
+  <p>In the manuscript that left two matches. Putting labels on other pages gave me 1.85 on average. Of all the ways of arranging the piles, 56 in 100 did at least as well. The only word I counted twice in the original 17 was <i>otedy</i>.</p>
+  <div class="data" data-src="data/tests/labels-rare.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-rare.tsv" download>Download the scores</a> <a href="data/tests/code/labels-rare.py" download>Get labels-rare.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a> <a href="data/tests/code/labels-plant.py" download>labels-plant.py</a> <a href="data/tests/labels-plant.tsv" download>labels-plant.tsv</a></p>
+
+  <h2 id="labels-readers">Do the other copies have the same word?</h2>
+  <p>I checked the <a href="#labels-near">17 matches</a> in <a href="https://www.voynich.nu/transcr.html">three typed copies</a>. The reference copy combines Zandbergen and Landini’s work with Glen Claston’s, so I can’t count it as a third independent vote. Some of its signs have numbers.</p>
+  <p>I put the label from each copy in the table. All the counts look for the spelling in the first copy. “Here” means I found it in a paragraph on that page. “Pages” counts how many working pages have it in a paragraph. I had 170 pages with clear paragraph words in the first and last copies and 169 in Takahashi’s.</p>
+  <div class="data" data-src="data/tests/labels-readers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-readers.tsv" download>Download the scores</a> <a href="data/tests/code/labels-readers.py" download>Get labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
