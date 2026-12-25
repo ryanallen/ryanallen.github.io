@@ -1598,6 +1598,22 @@
   <div class="data" data-src="data/tests/labels-pool.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-pool.tsv" download>Download the scores</a> <a href="data/tests/code/labels-pool.py" download>Get labels-pool.py</a> <a href="data/tests/code/labels-eight.py" download>labels-eight.py</a> <a href="data/tests/code/labels-deal.py" download>labels-deal.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
 
+  <h2 id="labels-order">Do those short lines keep changing one letter?</h2>
+  <p>I took the <a href="#labels-pool">three short lines</a> in order down the left side of the pool. I counted a pair if the words were the same or I could get from one spelling to the other by changing, putting in or taking out one letter. Torsten Timm has <a href="https://arxiv.org/abs/1407.6639">studied these small changes</a>.</p>
+  <p>I got <i>otedy</i>, <i>oteey</i> and <i>qotedy</i>. The first two are close. The last two need two changes. Every way of putting those three words in order gave me at least one close pair.</p>
+  <p>Take the five single words and there are two close pairs. I got that many in 36 of the 120 ways to put them in order. In the paragraphs I found 321 stretches of five words on a line in this hand on the bath pages, each word four to six letters long. Fourteen had at least two close pairs.</p>
+  <p>I tried all nine words by the pool in their typed order. I got four close pairs. I got at least four in 8,448 of 362,880 orders. Changing the order above the heads can cost me one of those pairs.</p>
+  <p>The last rows give totals for a thousand invented runs apiece. I got thirteen close pairs making each word up fresh. Changing one letter each time got me all four thousand.</p>
+  <div class="data" data-src="data/tests/labels-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-order.tsv" download>Download the scores</a> <a href="data/tests/code/labels-order.py" download>Get labels-order.py</a> <a href="data/tests/code/labels-pool.py" download>labels-pool.py</a></p>
+
+  <h2 id="labels-blocks">Do I have to read lol then olol?</h2>
+  <p>In <a href="#labels-order">my count of nine words</a> I’d pulled two pairs of words apart. This time I kept each entry together. Of 5,040 ways to order the seven entries I got four or more close pairs in 288.</p>
+  <p>I kept the three entries above the heads apart from the four down the side. I got four or more close pairs in 24 of 144 orders. The position of <i>lol</i> helps. Put it just before <i>olol</i> and I got that many three times in ten.</p>
+  <p>I mixed the entries within each unbroken stretch on the page and looked for the best seven in a row. I got at least four close pairs 1,115 times in 20,000 tries. This stretch has nine words to work with. The others have seven.</p>
+  <div class="data" data-src="data/tests/labels-blocks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-blocks.tsv" download>Download the scores</a> <a href="data/tests/code/labels-blocks.py" download>Get labels-blocks.py</a> <a href="data/tests/code/labels-pool.py" download>labels-pool.py</a> <a href="data/tests/code/labels-order.py" download>labels-order.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
