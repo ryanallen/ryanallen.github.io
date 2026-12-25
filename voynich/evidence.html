@@ -562,6 +562,18 @@
   <p>The first two counts are for pairs of entries in a row. The first looks for nuts and then fish. The second also requires milk with the nuts and vinegar with the fish. The percentages are for the headings.</p>
   <div class="data" data-src="data/tests/note-foods.tsv">Loading…</div>
   <p class="get"><a href="data/tests/note-foods.tsv" download>Download this table</a> <a href="data/tests/code/note-foods.py" download>Get note-foods.py</a> and <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a></p>
+  <h3 id="other-foods">What if I leave out the fish?</h3>
+  <p>I can still pick the right recipe about two times in three. Look at entry 12 in B3 in the University of Graz’s CoReMA collection. The heading says fish. Take fish out of both sets of instructions and I’m left with vinegar in one and bread in the other. I picked vinegar and got it right.</p>
+  <p>I looked for 16 foods, the same ones as above plus vinegar. I checked how much more or less often each one turns up under a heading like “fish” than under headings in general. I used other books for that. I gave each instruction the sum of the differences for the foods I had left. Higher wins.</p>
+  <p>I kept the Munich and Dessau copies of the same cookbook together. I also kept three collections with recipes in common together. I skipped instructions that shared five words in a row with any I used from the book I was testing. I could still have different versions of a recipe on both sides.</p>
+  <p>Both instructions had to come from the same book and start at a form of “take.” I picked the closest length I could find, up to a quarter longer than the shorter one. I got 110 right and 46 wrong. The 8 ties got half a point each. That’s 114 points out of 164.</p>
+  <p>The numbers count entries from the start of each file. “None” means I didn’t find any of the foods on my list after I left out the ones in the heading.</p>
+  <div class="data" data-src="data/tests/other-foods.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/other-foods.tsv" download>Download the pairs</a></p>
+  <p>I filled each instruction with words picked at random from the instructions in that book. I tried letting each one copy a food from its own heading if I found one. I also tried keeping the first full line after “take” and making up the rest. Even with a whole line the best I got in 100 tries was 103 points.</p>
+  <p>There’s a much easier way to get all 114 points. Put every word in each recipe in random order. The vinegar’s still there. So this test can tell me which foods go together without telling me whether a single sentence in the Voynich makes sense.</p>
+  <div class="data" data-src="data/tests/food-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/food-copies.tsv" download>Download the 100 tries</a> <a href="data/tests/code/note-other-foods.py" download>Get note-other-foods.py</a> <a href="data/tests/code/note-foods.py" download>note-foods.py</a> <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a></p>
   <h3 id="nim">How much does “take” tell me?</h3>
   <p>There are three tests at the bottom of <a href="discoveries.html#schiltberger">Schiltberger’s page</a>. All three start with <i>Nim</i>. One uses a hand, one a knife and one a bowl or cup of goat’s milk. I moved each of those things to the next test. That put the milk in the test with the sun. All three still started with the right word.</p>
   <p>There’s even a <i>so</i> nearby. It belongs to the end of the knife test. The page says <i>so ist er gerecht</i>, “then it’s genuine.” After that comes <i>Nim</i>. I can’t join the two and call it <i>so nim</i>.</p>

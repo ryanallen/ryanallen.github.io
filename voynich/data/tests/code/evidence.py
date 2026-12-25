@@ -303,6 +303,13 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "other-foods": ("other-foods", "note-other-foods.py", [
+        ("book", "Graz file", str), ("own", "Right entry", int), ("other", "Other entry", int),
+        ("heading", "In the heading", str), ("first", "Left in the right entry", str),
+        ("second", "Left in the other entry", str), ("points", "Points", str)], None),
+    "food-copies": ("food-copies", "note-other-foods.py", [
+        ("trial", "Try", int), ("mix", "Random words", str),
+        ("word", "Copy a food", str), ("line", "Copy a line", str)], None),
     "note-foods": ("note-foods", "note-foods.py", [
         ("trial", "Book order or try", str), ("nutfish", "Nuts then fish", int),
         ("both", "All four foods", int), ("score", "Right heading (%)", str),

@@ -1,0 +1,165 @@
+Graz file	Right entry	Other entry	In the heading	Left in the right entry	Left in the other entry	Points
+A1	14	9	fish	almonds, milk, vinegar	nuts, wine	1
+A1	24	1	fish	salt, wine	honey	1
+B3	6	14	almonds, milk	eggs	honey	0
+B3	12	5	fish	vinegar	bread	1
+B3	13	12	fish	vinegar	vinegar	0.5
+B4	87	59	meat	None	honey, wine	1
+B4	121	39	fish	wine	almonds	0
+B4	185	56	fish	wine	sugar	0
+B4	221	176	meat	eggs	wine	1
+B4	239	250	meat	None	wine	1
+B4	243	129	meat	None	eggs	0
+B4	244	39	meat	eggs	almonds	1
+BS1	2	246	almonds	bread, milk, sugar	fish, milk, sugar	0
+BS1	3	251	almonds	bread, milk	None	1
+BS1	5	74	almonds	milk, sugar	eggs, meat	1
+BS1	18	64	fish	vinegar	wine	1
+BS1	21	30	wine	almonds	eggs	1
+BS1	30	21	milk	eggs	almonds, wine	1
+BS1	103	114	almonds	None	fish	0
+BS1	142	177	meat	eggs	None	1
+BS1	148	233	fish	vinegar, wine	bread, wine	1
+BS1	150	6	fish	None	almonds, sugar	1
+BS1	152	212	fish	honey	None	0
+BS1	160	210	vinegar	wine	almonds, meat, milk, sugar	1
+BS1	161	154	vinegar	wine	honey, sugar	1
+BS1	167	103	almonds	milk, sugar	None	1
+BS1	207	174	nuts	milk, sugar	eggs, vinegar	1
+BS1	222	103	meat	eggs	None	1
+BS1	227	109	meat	eggs	None	1
+BS1	233	148	wine	bread	fish, vinegar	1
+BS1	236	179	fish	None	bread, eggs	1
+BS1	246	2	almonds, fish	milk, sugar	bread, milk, sugar	1
+BS1	250	183	almonds	bread, meat	None	0
+BS1	258	32	fish	almonds, bread, milk, sugar	sugar	0
+BS1	279	109	fish	None	None	0.5
+BS1	287	137	milk	fish	None	1
+BS2	28	5	milk	almonds, eggs	vinegar, wine	1
+DB1	7	14	eggs	almonds, milk, sugar	None	1
+DS1	25	27	milk	None	eggs, meat	0
+ER1	9	48	cheese	eggs	None	0
+ER1	15	26	eggs	almonds, bread	vinegar	1
+ER1	19	18	pears	eggs	None	1
+ER1	20	8	pears	sugar	eggs, milk	1
+ER1	22	2	meat	milk, sugar	fish	0
+ER1	47	2	fish	vinegar, wine	None	1
+ER1	48	9	fish	None	eggs	1
+ER2	43	26	fish	wine	None	1
+ER2	45	57	fish	bread	eggs	1
+ER2	46	91	almonds	milk	sugar	1
+ER2	57	166	eggs	None	wine	1
+ER2	76	64	almonds	milk	None	1
+ER2	77	81	almonds	milk, sugar	eggs, milk, nuts, sugar, wine	1
+ER2	81	77	eggs	milk, nuts, sugar, wine	milk, sugar	0
+ER2	88	11	wine	None	None	0.5
+ER2	99	148	fish	sugar, wine	None	1
+ER2	107	148	fish	wine	None	1
+ER2	109	18	eggs	None	meat	1
+ER2	124	15	nuts	None	milk, sugar	0
+ER2	125	75	fish	almonds, bread, milk, sugar	sugar	0
+ER2	126	107	almonds	milk	fish, wine	1
+ER2	158	48	wine	sugar	sugar	0.5
+ER2	168	24	almonds, milk	None	bread	1
+GR1	147	144	eggs	almonds	fish, vinegar, wine	1
+H2	10	15	pears	sugar	almonds, honey, salt, vinegar, wine	1
+H2	14	13	pears	bread, fish, honey, meat, wine	honey, sugar, wine	0
+H2	44	17	fish	apples	eggs	1
+H2	76	19	nuts	milk, vinegar	almonds, fish, milk, vinegar	1
+H2	93	73	milk	eggs	eggs	0.5
+H2	98	31	eggs	nuts	wine	1
+H3	7	35	almonds, milk	fish, sugar	None	1
+H3	11	77	fish	almonds, bread, butter, milk	almonds, cheese, milk, sugar	0
+H3	12	22	fish	meat, wine	eggs, milk	1
+H3	14	42	milk	None	None	0.5
+H3	22	12	eggs	milk	fish, meat, wine	1
+H3	35	63	almonds	milk	honey	1
+H3	41	12	milk	eggs, honey, sugar, wine	fish, meat, wine	1
+H3	65	17	almonds, cheese, milk	sugar, wine	eggs, vinegar	0
+H3	70	39	almonds	bread, milk, sugar	sugar	1
+H3	77	11	cheese	almonds, milk, sugar	almonds, bread, butter, milk	1
+H3	78	17	cheese	almonds, milk	eggs, vinegar	0
+H3	79	36	cheese, nuts	milk, sugar	honey, meat, sugar, wine	0
+H3	80	45	nuts	milk, sugar	bread, eggs	1
+H3	82	45	nuts	eggs, milk	bread, eggs	1
+H4	19	12	pears	sugar	honey, vinegar, wine	0
+H4	30	44	meat	eggs	eggs, honey, vinegar	1
+H4	42	13	meat	eggs	None	1
+H4	48	39	wine	bread	milk	1
+H4	51	59	fish	almonds	eggs	1
+HA1	4	27	milk	None	meat, wine	1
+HA1	9	15	almonds	milk	honey, wine	1
+HA1	22	25	wine	None	honey	1
+HA1	27	19	meat	wine	vinegar, wine	1
+HA1	29	1	fish	wine	vinegar	0
+K1	43	23	almonds	fish, milk	fish, salt	1
+K1	46	161	almonds	milk, wine	vinegar	1
+K1	55	46	almonds, fish	sugar	milk, wine	0
+K1	83	90	eggs	salt	milk, pears, wine	1
+K1	92	100	pears	bread, eggs, wine	None	1
+K1	101	90	meat	honey, sugar, wine	eggs, milk, pears, wine	0
+K1	117	53	pears	honey, salt	None	1
+K1	126	36	eggs	honey, wine	bread, wine	1
+K1	127	59	eggs	milk	pears, vinegar, wine	1
+K1	130	98	eggs	milk	None	1
+K1	142	98	wine	None	None	0.5
+K1	150	91	pears	None	bread, eggs	0
+K1	160	94	vinegar	wine	eggs	1
+K1	161	46	vinegar	None	milk, wine	0
+KA1	36	83	salt	bread, vinegar	None	1
+KA1	80	3	fish	bread	meat, wine	1
+KA1	85	91	salt	eggs, vinegar	None	1
+KA1	97	101	nuts	wine	bread, milk	0
+KA2	3	11	milk	eggs	almonds, eggs, sugar	0
+KA2	8	45	almonds	sugar	fish, sugar	0
+KA2	11	3	eggs	almonds, sugar	milk	1
+KA2	12	31	milk	None	sugar	0
+KA2	31	12	fish	sugar	milk	1
+KA2	32	5	fish	vinegar, wine	eggs	1
+KA2	34	7	eggs	honey, milk	None	1
+KA2	40	7	almonds	milk, sugar	eggs	1
+KA2	43	16	fish	bread, sugar, wine	None	1
+KA2	44	13	fish	None	almonds, vinegar, wine	0
+KA2	45	8	fish	almonds, sugar	sugar	1
+M11	11	40	pears	eggs	bread, eggs	0
+M11	21	25	fish	salt, vinegar	bread, milk	1
+M11	26	57	milk	meat	None	0
+M11	49	33	fish	eggs	bread, salt	0
+M11	74	64	almonds	milk, sugar	None	1
+M11	75	48	almonds	milk	eggs	1
+M11	76	39	almonds	butter, milk, sugar	eggs, fish	1
+M2	2	50	salt	bread, eggs, pears, vinegar	bread, vinegar	1
+M2	11	10	nuts	honey, wine	honey, wine	0.5
+M2	82	51	eggs	salt	milk, salt	0
+M5	14	11	fish	vinegar	wine	0
+M5	15	11	fish	vinegar	wine	0
+M5	16	14	fish	honey, vinegar	vinegar	0
+M5	18	21	fish	None	eggs	1
+M9	11	55	fish	almonds, honey	None	1
+M9	14	77	eggs	honey, wine	wine	1
+M9	30	72	almonds	milk, sugar	eggs, honey, meat	1
+M9	49	19	eggs	None	honey, wine	1
+M9	57	101	almonds	milk	eggs, honey	1
+M9	74	36	meat	eggs, salt	almonds, sugar	1
+M9	92	93	almonds	milk, sugar	eggs	1
+M9	102	13	fish	wine	honey, wine	1
+N1	1	7	almonds	milk, sugar	eggs	1
+N1	2	5	fish	None	vinegar, wine	0
+N1	9	6	meat	eggs	None	1
+N1	24	12	meat	wine	eggs	0
+PA1	18	10	almonds	milk	eggs, vinegar	1
+PA1	74	20	fish	bread	almonds, wine	0
+PR1	31	71	cheese	eggs, sugar	meat, wine	1
+SB2	22	26	nuts	honey, wine	almonds, wine	1
+W1	23	61	fish	bread	honey, sugar, wine	0
+W1	188	9	fish	wine	eggs, wine	1
+W1	193	9	fish	almonds, sugar, wine	eggs, wine	1
+WO1	2	5	fish	almonds, milk	sugar	0
+WO1	5	2	almonds	sugar	milk	0
+WO1	29	73	meat	sugar	bread, eggs	0
+WO1	52	62	meat	None	fish, vinegar, wine	1
+WO1	62	52	fish	vinegar, wine	meat	1
+WO1	64	31	fish	salt	vinegar	0
+WO1	79	21	meat	eggs	None	1
+WO1	85	33	wine	bread	milk	1
+WO1	88	82	fish	None	meat	1
