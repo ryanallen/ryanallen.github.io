@@ -1,0 +1,266 @@
+Text	Pages in a row	Word pairs that came back	How many more than the rules explain (0.5 is half again as many)	How far outside an accident (over 3 is a lot)
+Voynich ZL	1	312	0.266	3.6
+Voynich ZL	2	457	0.261	4.2
+Voynich ZL	4	654	0.218	3.8
+Voynich ZL	8	1018	0.220	5.2
+Voynich ZL	16	1516	0.234	6.0
+Voynich IT	1	420	0.210	4.3
+Voynich IT	2	745	0.231	5.4
+Voynich IT	4	1067	0.216	5.9
+Voynich IT	8	1705	0.210	6.9
+Voynich IT	16	2342	0.220	7.0
+Voynich RF	1	255	0.217	3.3
+Voynich RF	2	412	0.202	3.5
+Voynich RF	4	598	0.187	4.1
+Voynich RF	8	1013	0.201	5.4
+Voynich RF	16	1440	0.234	7.1
+quimqu fake 1	1	197	-0.042	-0.6
+quimqu fake 1	2	330	0.015	0.2
+quimqu fake 1	4	495	-0.013	-0.2
+quimqu fake 1	8	826	0.033	0.8
+quimqu fake 1	16	1225	0.055	1.3
+quimqu fake 2	1	169	0.072	0.9
+quimqu fake 2	2	268	0.081	1.1
+quimqu fake 2	4	417	0.099	1.7
+quimqu fake 2	8	719	0.064	1.2
+quimqu fake 2	16	1056	0.054	1.2
+quimqu fake 3	1	168	0.099	1.2
+quimqu fake 3	2	270	0.055	0.8
+quimqu fake 3	4	414	0.072	1.2
+quimqu fake 3	8	692	0.060	1.4
+quimqu fake 3	16	1013	0.033	0.9
+quimqu fake 4	1	163	0.110	1.3
+quimqu fake 4	2	266	0.133	2.0
+quimqu fake 4	4	436	0.142	2.5
+quimqu fake 4	8	755	0.177	4.1
+quimqu fake 4	16	1041	0.174	4.8
+quimqu fake 5	1	205	0.014	0.2
+quimqu fake 5	2	338	0.016	0.3
+quimqu fake 5	4	490	0.024	0.4
+quimqu fake 5	8	769	-0.003	-0.1
+quimqu fake 5	16	1098	-0.002	-0.1
+my fake 1	1	260	0.295	3.8
+my fake 1	2	447	0.293	4.8
+my fake 1	4	691	0.303	5.6
+my fake 1	8	956	0.274	5.7
+my fake 1	16	1595	0.246	5.9
+my fake 2	1	204	0.245	2.4
+my fake 2	2	352	0.286	3.9
+my fake 2	4	561	0.283	4.9
+my fake 2	8	1010	0.336	6.7
+my fake 2	16	1469	0.284	5.9
+my fake 3	1	301	0.240	3.3
+my fake 3	2	507	0.190	3.1
+my fake 3	4	750	0.134	2.8
+my fake 3	8	1155	0.132	3.1
+my fake 3	16	1861	0.123	3.2
+my fake 4	1	226	0.131	1.8
+my fake 4	2	382	0.114	1.9
+my fake 4	4	566	0.166	2.9
+my fake 4	8	943	0.173	3.3
+my fake 4	16	1459	0.168	3.5
+my fake 5	1	193	0.367	4.8
+my fake 5	2	287	0.190	3.1
+my fake 5	4	488	0.210	5.1
+my fake 5	8	829	0.169	4.1
+my fake 5	16	1484	0.182	5.3
+German, new table every page	1	57	1.015	5.5
+German, new table every page	2	80	0.682	4.4
+German, new table every page	4	107	0.268	2.4
+German, new table every page	8	185	0.177	2.3
+German, new table every page	16	297	0.065	1.0
+German, new table every page	1	62	1.035	5.5
+German, new table every page	2	87	0.623	4.8
+German, new table every page	4	125	0.298	2.9
+German, new table every page	8	207	0.183	2.4
+German, new table every page	16	354	0.129	2.1
+German, new table every page, half junk	1	26	-0.072	-0.4
+German, new table every page, half junk	2	49	-0.037	-0.3
+German, new table every page, half junk	4	85	-0.090	-0.8
+German, new table every page, half junk	8	167	-0.028	-0.4
+German, new table every page, half junk	16	296	-0.028	-0.5
+German, new table every page, half junk	1	26	-0.113	-0.7
+German, new table every page, half junk	2	57	0.075	0.6
+German, new table every page, half junk	4	101	0.078	0.8
+German, new table every page, half junk	8	190	0.112	1.5
+German, new table every page, half junk	16	346	0.119	1.9
+German, new table every 2 pages	1	66	1.628	8.0
+German, new table every 2 pages	2	124	1.766	11.9
+German, new table every 2 pages	4	158	0.935	8.2
+German, new table every 2 pages	8	224	0.467	5.7
+German, new table every 2 pages	16	338	0.240	3.7
+German, new table every 2 pages	1	70	1.515	8.6
+German, new table every 2 pages	2	135	1.596	10.6
+German, new table every 2 pages	4	171	0.858	8.1
+German, new table every 2 pages	8	256	0.598	7.4
+German, new table every 2 pages	16	378	0.304	4.8
+German, new table every 2 pages, half junk	1	36	0.211	1.0
+German, new table every 2 pages, half junk	2	61	0.098	0.7
+German, new table every 2 pages, half junk	4	105	-0.008	-0.1
+German, new table every 2 pages, half junk	8	179	-0.039	-0.5
+German, new table every 2 pages, half junk	16	313	-0.010	-0.1
+German, new table every 2 pages, half junk	1	27	-0.021	-0.1
+German, new table every 2 pages, half junk	2	53	0.039	0.3
+German, new table every 2 pages, half junk	4	98	0.019	0.2
+German, new table every 2 pages, half junk	8	174	0.005	0.1
+German, new table every 2 pages, half junk	16	305	-0.001	-0.0
+German, new table every 4 pages	1	58	1.089	5.4
+German, new table every 4 pages	2	108	1.278	9.5
+German, new table every 4 pages	4	211	1.352	14.0
+German, new table every 4 pages	8	273	0.748	10.3
+German, new table every 4 pages	16	383	0.409	7.3
+German, new table every 4 pages	1	60	0.997	4.9
+German, new table every 4 pages	2	106	0.912	6.0
+German, new table every 4 pages	4	198	0.985	10.6
+German, new table every 4 pages	8	257	0.484	7.3
+German, new table every 4 pages	16	394	0.307	5.3
+German, new table every 4 pages, half junk	1	27	0.151	0.8
+German, new table every 4 pages, half junk	2	48	0.135	0.9
+German, new table every 4 pages, half junk	4	93	0.098	0.9
+German, new table every 4 pages, half junk	8	169	0.087	1.2
+German, new table every 4 pages, half junk	16	283	-0.009	-0.1
+German, new table every 4 pages, half junk	1	24	-0.200	-1.1
+German, new table every 4 pages, half junk	2	45	-0.147	-1.1
+German, new table every 4 pages, half junk	4	92	-0.074	-0.9
+German, new table every 4 pages, half junk	8	191	0.070	0.8
+German, new table every 4 pages, half junk	16	318	-0.002	-0.0
+German, new table every 8 pages	1	75	1.568	9.3
+German, new table every 8 pages	2	127	1.669	12.8
+German, new table every 8 pages	4	214	1.372	13.8
+German, new table every 8 pages	8	387	1.349	17.7
+German, new table every 8 pages	16	493	0.730	13.6
+German, new table every 8 pages	1	56	1.059	7.0
+German, new table every 8 pages	2	96	0.932	6.8
+German, new table every 8 pages	4	185	0.948	11.5
+German, new table every 8 pages	8	341	1.031	15.1
+German, new table every 8 pages	16	478	0.623	11.3
+German, new table every 8 pages, half junk	1	25	-0.152	-0.8
+German, new table every 8 pages, half junk	2	48	-0.094	-0.7
+German, new table every 8 pages, half junk	4	104	0.057	0.6
+German, new table every 8 pages, half junk	8	179	0.010	0.1
+German, new table every 8 pages, half junk	16	309	-0.007	-0.1
+German, new table every 8 pages, half junk	1	35	0.264	1.4
+German, new table every 8 pages, half junk	2	55	0.140	1.0
+German, new table every 8 pages, half junk	4	95	0.069	0.6
+German, new table every 8 pages, half junk	8	162	0.028	0.3
+German, new table every 8 pages, half junk	16	287	-0.001	-0.0
+German, one table	1	64	1.257	8.3
+German, one table	2	128	1.434	12.4
+German, one table	4	217	1.183	13.4
+German, one table	8	383	1.087	14.9
+German, one table	16	672	1.085	17.3
+German, one table	1	74	1.170	7.5
+German, one table	2	131	1.192	9.2
+German, one table	4	238	1.283	13.6
+German, one table	8	423	1.268	16.7
+German, one table	16	724	1.233	22.0
+German, one table, half junk	1	17	-0.279	-1.6
+German, one table, half junk	2	40	-0.089	-0.8
+German, one table, half junk	4	92	0.048	0.6
+German, one table, half junk	8	172	0.051	0.7
+German, one table, half junk	16	315	0.039	0.7
+German, one table, half junk	1	12	-0.483	-2.5
+German, one table, half junk	2	39	-0.168	-1.1
+German, one table, half junk	4	77	-0.171	-1.5
+German, one table, half junk	8	144	-0.182	-2.3
+German, one table, half junk	16	293	-0.071	-1.2
+Latin, new table every page	1	61	1.049	6.9
+Latin, new table every page	2	78	0.547	4.0
+Latin, new table every page	4	120	0.338	3.2
+Latin, new table every page	8	192	0.174	2.1
+Latin, new table every page	16	321	0.084	1.3
+Latin, new table every page	1	51	0.807	5.0
+Latin, new table every page	2	73	0.389	3.3
+Latin, new table every page	4	110	0.160	1.8
+Latin, new table every page	8	198	0.117	1.6
+Latin, new table every page	16	308	-0.021	-0.4
+Latin, new table every page, half junk	1	32	0.182	1.1
+Latin, new table every page, half junk	2	63	0.230	1.6
+Latin, new table every page, half junk	4	99	-0.017	-0.2
+Latin, new table every page, half junk	8	175	-0.042	-0.6
+Latin, new table every page, half junk	16	318	-0.076	-1.3
+Latin, new table every page, half junk	1	16	-0.297	-1.5
+Latin, new table every page, half junk	2	37	-0.187	-1.4
+Latin, new table every page, half junk	4	80	-0.121	-1.2
+Latin, new table every page, half junk	8	157	-0.081	-1.1
+Latin, new table every page, half junk	16	295	-0.068	-1.2
+Latin, new table every 2 pages	1	49	0.651	3.5
+Latin, new table every 2 pages	2	77	0.408	3.1
+Latin, new table every 2 pages	4	114	0.182	1.9
+Latin, new table every 2 pages	8	193	0.079	1.0
+Latin, new table every 2 pages	16	320	-0.013	-0.2
+Latin, new table every 2 pages	1	55	0.869	5.6
+Latin, new table every 2 pages	2	95	0.759	6.2
+Latin, new table every 2 pages	4	141	0.503	4.5
+Latin, new table every 2 pages	8	218	0.287	3.7
+Latin, new table every 2 pages	16	341	0.140	2.2
+Latin, new table every 2 pages, half junk	1	31	-0.041	-0.3
+Latin, new table every 2 pages, half junk	2	60	0.080	0.7
+Latin, new table every 2 pages, half junk	4	107	0.017	0.2
+Latin, new table every 2 pages, half junk	8	201	0.073	0.9
+Latin, new table every 2 pages, half junk	16	361	0.068	1.1
+Latin, new table every 2 pages, half junk	1	18	-0.264	-1.4
+Latin, new table every 2 pages, half junk	2	44	-0.053	-0.4
+Latin, new table every 2 pages, half junk	4	78	-0.081	-0.7
+Latin, new table every 2 pages, half junk	8	154	-0.051	-0.7
+Latin, new table every 2 pages, half junk	16	290	-0.022	-0.4
+Latin, new table every 4 pages	1	64	0.900	5.1
+Latin, new table every 4 pages	2	108	0.882	6.1
+Latin, new table every 4 pages	4	177	0.827	7.8
+Latin, new table every 4 pages	8	243	0.445	5.4
+Latin, new table every 4 pages	16	363	0.231	3.7
+Latin, new table every 4 pages	1	68	1.264	6.5
+Latin, new table every 4 pages	2	117	1.135	9.5
+Latin, new table every 4 pages	4	197	0.886	7.9
+Latin, new table every 4 pages	8	281	0.551	6.7
+Latin, new table every 4 pages	16	422	0.347	5.3
+Latin, new table every 4 pages, half junk	1	31	0.172	0.9
+Latin, new table every 4 pages, half junk	2	61	0.266	1.8
+Latin, new table every 4 pages, half junk	4	100	0.086	0.8
+Latin, new table every 4 pages, half junk	8	171	-0.001	-0.0
+Latin, new table every 4 pages, half junk	16	283	-0.036	-0.5
+Latin, new table every 4 pages, half junk	1	25	-0.043	-0.2
+Latin, new table every 4 pages, half junk	2	56	0.198	1.4
+Latin, new table every 4 pages, half junk	4	100	0.102	1.0
+Latin, new table every 4 pages, half junk	8	168	0.009	0.1
+Latin, new table every 4 pages, half junk	16	288	-0.013	-0.2
+Latin, new table every 8 pages	1	50	0.827	4.8
+Latin, new table every 8 pages	2	86	0.633	4.9
+Latin, new table every 8 pages	4	155	0.601	5.9
+Latin, new table every 8 pages	8	288	0.656	9.1
+Latin, new table every 8 pages	16	414	0.379	5.5
+Latin, new table every 8 pages	1	34	0.194	1.2
+Latin, new table every 8 pages	2	74	0.466	3.4
+Latin, new table every 8 pages	4	147	0.487	5.1
+Latin, new table every 8 pages	8	291	0.547	7.1
+Latin, new table every 8 pages	16	444	0.356	6.1
+Latin, new table every 8 pages, half junk	1	22	-0.152	-0.9
+Latin, new table every 8 pages, half junk	2	41	-0.170	-1.1
+Latin, new table every 8 pages, half junk	4	85	-0.095	-0.9
+Latin, new table every 8 pages, half junk	8	155	-0.135	-1.7
+Latin, new table every 8 pages, half junk	16	283	-0.083	-1.3
+Latin, new table every 8 pages, half junk	1	23	-0.263	-1.6
+Latin, new table every 8 pages, half junk	2	52	-0.117	-1.0
+Latin, new table every 8 pages, half junk	4	96	-0.089	-0.9
+Latin, new table every 8 pages, half junk	8	192	0.006	0.1
+Latin, new table every 8 pages, half junk	16	331	-0.041	-0.7
+Latin, one table	1	57	0.511	2.5
+Latin, one table	2	117	0.732	5.3
+Latin, one table	4	220	0.845	8.6
+Latin, one table	8	372	0.703	9.8
+Latin, one table	16	653	0.676	12.0
+Latin, one table	1	43	0.748	3.9
+Latin, one table	2	81	0.716	5.2
+Latin, one table	4	152	0.611	5.9
+Latin, one table	8	249	0.370	5.4
+Latin, one table	16	416	0.304	5.4
+Latin, one table, half junk	1	19	-0.384	-2.3
+Latin, one table, half junk	2	48	-0.144	-1.1
+Latin, one table, half junk	4	86	-0.124	-1.2
+Latin, one table, half junk	8	174	-0.036	-0.4
+Latin, one table, half junk	16	323	0.011	0.2
+Latin, one table, half junk	1	32	0.137	0.7
+Latin, one table, half junk	2	60	0.216	1.6
+Latin, one table, half junk	4	109	0.145	1.4
+Latin, one table, half junk	8	194	0.078	1.0
+Latin, one table, half junk	16	332	0.054	0.8

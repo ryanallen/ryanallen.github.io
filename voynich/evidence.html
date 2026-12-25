@@ -375,6 +375,10 @@
   <p>I gave every Voynich word to a letter of the alphabet. Then I spelled out Bibles, picking any word that stands for the next letter. I tried it plain, with junk words mixed in, with words that stand for two letters, and with a new table every so often. “Letters in random order” is the same code with no message.</p>
   <div class="data" data-src="data/tests/code-or-fake.tsv">Loading…</div>
   <p class="get"><a href="data/tests/code-or-fake.tsv" download>Download this table</a> <a href="data/tests/code/code-or-fake.py" download>The program that made it (code-or-fake.py)</a></p>
+  <h2 id="stretch-code">What if the code changes every few pages?</h2>
+  <p>A new table hides from the last test, because that one adds up the whole book. So here I only looked at a few pages in a row. If they share a table, the same two words should keep coming back together there. I counted that, and compared it with my new orders that keep all the spelling rules.</p>
+  <div class="data" data-src="data/tests/stretch-code.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stretch-code.tsv" download>Download this table</a> <a href="data/tests/code/stretch-code.py" download>The program that made it (stretch-code.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
