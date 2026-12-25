@@ -350,6 +350,14 @@
   <p>I hid a German Bible under 16 made-up cards to check that this works, and all 16 scored higher than any fake. I left out the first line of each paragraph and the first and last word of each line, because those have habits of their own.</p>
   <div class="data" data-src="data/tests/card-holes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/card-holes.tsv" download>Download this table</a> <a href="data/tests/code/card-holes.py" download>The program that made it (card-holes.py)</a></p>
+  <h2 id="line-sorted">Were the words of each line put in ABC order?</h2>
+  <p>If they were, two copies of a word would always end up side by side, whatever the alphabet. I also had the program find the best order for the first letters on half the pages, and then try it on the other half. 50 is a coin toss and 100 is perfect order.</p>
+  <div class="data" data-src="data/tests/line-sorted.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/line-sorted.tsv" download>Download this table</a> <a href="data/tests/code/line-sorted.py" download>The program that made it (line-sorted.py)</a></p>
+  <h2 id="doubled-words">When a word comes back on its line, is it side by side?</h2>
+  <p>I only used lines that have the same word at least twice. I counted how often the two copies touch, then mixed up the words of each line 40 times and counted again. If the two counts are the same, the last number is 1. Under 1 means the writer keeps the copies apart. The real texts are cut into lines as long as the Voynich’s.</p>
+  <div class="data" data-src="data/tests/doubled-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/doubled-words.tsv" download>Download this table</a> <a href="data/tests/code/doubled-words.py" download>The program that made it (doubled-words.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>

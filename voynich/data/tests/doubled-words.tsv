@@ -1,0 +1,228 @@
+Text	Kind	Times a word came back on its line	How many were side by side, out of 100	The same, each line mixed up	One divided by the other	Lowest it might be	Highest it might be
+Voynich ZL	Voynich	795	24.8	22.8	1.09	1	1.21
+Voynich ZL, way A	Voynich	234	24.8	23.4	1.06	0.879	1.26
+Voynich ZL, way B	Voynich	550	24.7	23	1.08	0.957	1.21
+Voynich IT	Voynich	979	23.5	22.2	1.06	0.978	1.13
+Voynich IT, way A	Voynich	280	26.1	23.6	1.11	0.959	1.3
+Voynich IT, way B	Voynich	690	22.3	21.9	1.02	0.906	1.14
+Voynich RF	Voynich	796	22	21.8	1.01	0.907	1.12
+Voynich RF, way A	Voynich	256	24.2	22.9	1.06	0.925	1.27
+Voynich RF, way B	Voynich	530	20.8	21.7	0.956	0.866	1.06
+Bible, Indonesian	real text	1518	39.3	23.9	1.64	1.52	1.77
+my fake, version 3, copy 2	a fake I made	625	33.1	23.5	1.41	1.28	1.61
+my fake, version 1, copy 4	a fake I made	547	34.2	24.7	1.38	1.22	1.55
+my fake, version 2, copy 3	a fake I made	715	33.6	24.3	1.38	1.24	1.51
+my fake, version 2, copy 1	a fake I made	585	33.3	24.3	1.37	1.25	1.54
+my fake, version 2, copy 2	a fake I made	583	33.6	24.9	1.35	1.19	1.51
+my fake, version 2, copy 4	a fake I made	622	32.8	24.5	1.34	1.23	1.49
+my fake, version 4, copy 4	a fake I made	501	33.1	24.8	1.33	1.18	1.48
+my fake, version 1, copy 5	a fake I made	690	34.5	25.9	1.33	1.22	1.49
+my fake, version 4, copy 5	a fake I made	623	32.4	25	1.3	1.2	1.44
+my fake, version 1, copy 2	a fake I made	616	31	24.1	1.28	1.16	1.46
+my fake, version 3, copy 4	a fake I made	622	31.2	24.4	1.28	1.18	1.42
+my fake, version 1, copy 1	a fake I made	540	29.6	23.4	1.27	1.13	1.46
+my fake, version 4, copy 3	a fake I made	539	30.8	24.3	1.27	1.14	1.47
+my fake, version 1, copy 3	a fake I made	605	31.1	24.8	1.25	1.14	1.42
+my fake, version 3, copy 5	a fake I made	618	28.6	23	1.24	1.11	1.38
+my fake, version 4, copy 2	a fake I made	541	29.6	24	1.23	1.14	1.37
+my fake, version 3, copy 1	a fake I made	563	29.8	24.3	1.23	1.13	1.33
+my fake, version 4, copy 1	a fake I made	505	28.9	23.7	1.22	1.07	1.36
+my fake, version 3, copy 3	a fake I made	713	28.6	23.6	1.21	1.08	1.4
+my fake, version 2, copy 5	a fake I made	598	27.9	23.3	1.2	1.07	1.37
+German with every word scrambled, so it says nothing	a fake I made	410	25.4	23.1	1.1	0.971	1.24
+quimqu fake 5	someone else’s fake	918	23.5	23.9	0.985	0.934	1.05
+quimqu fake 1	someone else’s fake	857	21	23.3	0.903	0.839	0.984
+quimqu fake 3	someone else’s fake	820	21.1	23.5	0.897	0.804	0.99
+quimqu fake 2	someone else’s fake	868	21.3	24.3	0.876	0.814	0.96
+quimqu fake 4	someone else’s fake	847	18.3	23.7	0.771	0.695	0.852
+timm-schinner generated_text	someone else’s fake	554	15.9	23	0.69	0.623	0.759
+Ottoman Turkish	real text	177	14.7	21.6	0.681	0.542	0.897
+Bible, Italian, each letter a word	real words in a code	11671	17.3	25.8	0.671	0.658	0.688
+Bible, Dinka-NT	real text	1433	13.2	23.4	0.564	0.524	0.608
+Bible, Uma-NT	real text	1257	12.3	22.4	0.546	0.509	0.591
+naibbe nathist_output_ciphertext_respaced	real words in a code	455	10.5	20.6	0.511	0.453	0.608
+naibbe nathist_book16	real text	140	12.9	25.6	0.502	0.4	0.602
+German in a code, version 1	real words in a code	335	10.7	22.2	0.484	0.413	0.581
+Bible, German, each letter a word	real words in a code	10213	12.1	25.2	0.48	0.469	0.493
+Bible, Ewe-NT	real text	849	10.6	22.3	0.476	0.435	0.533
+Bible, Latin, each letter a word	real words in a code	10869	11.9	25.3	0.471	0.457	0.484
+Tibetan prose, a syllable as a word	real text	1344	10.2	21.8	0.467	0.43	0.506
+Bible, Wolaytta-NT	real text	661	10.6	22.9	0.462	0.422	0.504
+Bible, Creole	real text	1587	10.5	23	0.456	0.424	0.505
+naibbe nathist_output_ciphertext	real words in a code	497	9.46	21.5	0.441	0.388	0.495
+P Berliner Evangelistar (M402y-N1)	real text	456	8.99	20.7	0.435	0.363	0.514
+V St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	real text	222	9.01	21.1	0.428	0.351	0.543
+Bible, Galela-NT	real text	1890	9.52	23	0.415	0.387	0.448
+Bible, Wolof-NT	real text	823	8.87	21.8	0.407	0.358	0.445
+German in a code, version 2	real words in a code	298	8.72	22.1	0.394	0.346	0.464
+Bible, Uspanteco-NT	real text	1017	8.55	21.7	0.394	0.362	0.435
+Uyghur	real text	453	8.61	22.2	0.388	0.345	0.449
+Italian in a code, version 2	real words in a code	352	8.52	22.5	0.378	0.319	0.442
+Bible, Amuzgo-NT	real text	1559	8.85	23.8	0.371	0.342	0.404
+Bible, Zulu-NT	real text	333	7.21	20.8	0.346	0.3	0.407
+P Trierer Interlinearversion zum Psalter (M188-G1)	real text	451	7.32	21.8	0.336	0.299	0.388
+Bible, Hindi	real text	960	7.08	22.6	0.314	0.293	0.333
+V Die Jüngere Judith (M119-N1)	real text	387	6.72	21.6	0.311	0.262	0.366
+Bible, Barasana-NT	real text	1280	7.03	22.6	0.311	0.292	0.331
+V Vorauer Moses  (Bücher Mosis 3) (M149-N1)	real text	351	5.98	20.8	0.288	0.252	0.345
+V Rheinisches Marienlob (M335-G1)	real text	1273	5.89	21.5	0.274	0.258	0.295
+Bible, Portuguese	real text	1021	6.46	23.7	0.273	0.25	0.296
+Bible, Tuareg-PART	real text	997	6.02	22.6	0.267	0.25	0.288
+Bible, Potawatomi-PART	real text	1252	5.83	22.1	0.264	0.247	0.281
+Bible, Turkish	real text	416	6.73	25.9	0.26	0.226	0.304
+Bible, Syriac-NT	real text	697	6.31	24.4	0.259	0.243	0.284
+Latin in a code, version 2	real words in a code	346	5.49	21.7	0.253	0.226	0.297
+Bible, Aukan-NT	real text	1752	5.08	22.1	0.23	0.214	0.247
+Bible, Shuar-NT	real text	630	5.08	22.1	0.229	0.199	0.264
+Bible, Nepali	real text	556	4.86	21.6	0.225	0.196	0.265
+Bible, Vietnamese-tok	real text	750	4.93	22.1	0.223	0.197	0.252
+V Hartmann von Aue: Iwein (B) (M312-G1)	real text	382	4.71	21.2	0.223	0.188	0.261
+Bible, Vietnamese	real text	764	4.84	22	0.221	0.203	0.24
+P Wessobrunner (Ahd.) Predigtsammlung B (M182B-N1)	real text	118	4.24	19.2	0.221	0.178	0.297
+Bible, Amharic	real text	468	5.56	25.5	0.218	0.198	0.248
+Bible, Zarma	real text	1447	5.18	24.2	0.214	0.203	0.24
+Bible, Chinantec-NT	real text	1530	4.84	22.9	0.211	0.195	0.226
+Tibetan, words	real text	1646	4.56	21.8	0.209	0.191	0.222
+Bible, Hebrew	real text	584	4.97	24.1	0.206	0.183	0.227
+Bible, Ashaninka-NT	real text	838	4.53	22.4	0.203	0.187	0.225
+P Mitteldeutsche Predigten (K) (M330-G1)	real text	400	4	20.7	0.193	0.168	0.226
+P Schwarzwälder Predigten (Gr) (M332-G1)	real text	756	4.1	21.3	0.192	0.164	0.223
+Bible, Shona	real text	506	4.74	25.4	0.187	0.171	0.217
+P Deutschordensregeln und -statuten (M527-N0)	real text	405	3.95	21.2	0.186	0.167	0.213
+Bible, Akawaio-NT	real text	1279	3.91	21.1	0.185	0.172	0.206
+V Gottfried von Straßburg: Tristan (M342-G1)	real text	476	3.99	22.2	0.18	0.164	0.205
+Bible, Thai-tok	real text	779	3.85	21.5	0.179	0.159	0.2
+P Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	real text	590	3.9	22	0.177	0.153	0.2
+P Augsburger Stadtbuch (M411-G1)	real text	836	3.83	21.7	0.177	0.162	0.193
+V Kaiserchronik A (V) (M121y2-N)	real text	1403	3.85	21.9	0.176	0.162	0.186
+Bible, Cabecar-NT	real text	1214	3.87	22.6	0.171	0.161	0.188
+P Johannes Tauler: Predigten (W2) (M340-G1)	real text	794	3.9	23.1	0.169	0.155	0.19
+Bible, Xhosa	real text	383	3.66	21.7	0.168	0.147	0.2
+Bible, Arabic	real text	562	4.27	25.5	0.167	0.149	0.185
+P Hoffmannsche Predigtsammlung (M165-G1)	real text	463	3.67	22.2	0.165	0.148	0.193
+Bible, Achuar-NT	real text	742	3.64	22	0.165	0.15	0.185
+Old Church Slavonic	real text	999	3.7	22.5	0.164	0.153	0.183
+Bible, Paite	real text	2505	4.63	28.3	0.164	0.157	0.171
+V Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	real text	250	3.2	19.8	0.162	0.131	0.211
+P Mühlhäuser Rechtsbuch (N) (M320-G1)	real text	486	3.29	20.5	0.16	0.148	0.18
+P Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	real text	674	3.71	23.5	0.158	0.143	0.176
+V Kaiserchronik A (F: Fragmente Fr, Mz) (M121F-N1)	real text	131	3.05	19.5	0.157	0.125	0.2
+Armenian	real text	346	3.18	20.8	0.153	0.136	0.178
+Bible, Chinese-tok	real text	1085	3.41	22.5	0.152	0.142	0.166
+V Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	real text	424	3.3	22	0.15	0.128	0.173
+V Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	real text	633	3.16	21.7	0.146	0.127	0.168
+V Vorauer Sündenklage (M223-N1)	real text	173	2.89	20	0.145	0.116	0.192
+P Windberger Psalter (M195-G1)	real text	515	3.11	21.5	0.145	0.13	0.162
+V Heinrich: 'Litanei' (G) (M107G-G1)	real text	220	3.18	22.1	0.144	0.125	0.175
+P Franziskanerregel (Augsburger Drittordensregel) (M521-N1)	real text	140	2.86	20.1	0.142	0.111	0.191
+P Wiener Notker (M242-G1)	real text	589	3.06	21.6	0.141	0.13	0.154
+Bible, Burmese	real text	285	3.16	22.6	0.14	0.122	0.173
+Persian	real text	823	2.92	21.6	0.135	0.123	0.156
+P Rede von den 15 Graden (P) (M404-G1)	real text	573	2.97	22.1	0.134	0.121	0.156
+V Vorauer Joseph (Bücher Mosis 2) (M116-N1)	real text	473	2.75	20.6	0.134	0.115	0.161
+Bible, Gujarati-NT	real text	739	2.84	21.3	0.133	0.119	0.146
+P Hermann von Fritzlar: Heiligenleben (M407-G1)	real text	641	2.96	22.4	0.132	0.121	0.151
+P David von Augsburg: Traktate (M405y-N1)	real text	265	2.64	20.1	0.132	0.113	0.175
+Bible, Kannada	real text	487	3.08	24.3	0.127	0.113	0.143
+P Wien-Münchner Evangelienübersetzung (M067-G1)	real text	575	2.78	22.3	0.125	0.115	0.139
+V Die Hochzeit (M112-G1)	real text	319	2.51	20.3	0.123	0.0988	0.149
+Bible, Telugu	real text	417	2.64	21.4	0.123	0.107	0.141
+Bible, Manx-PART	real text	1262	2.85	23.6	0.121	0.111	0.13
+Bible, Quichua-NT	real text	689	2.9	24.7	0.117	0.108	0.128
+Bible, Marathi	real text	517	2.51	22	0.114	0.104	0.126
+V Der Wilde Mann: Dichtungen (M243-N1)	real text	255	2.35	20.7	0.114	0.0882	0.15
+P Leysersche Predigten (M/G T 15) (M168-N1)	real text	483	2.48	21.9	0.113	0.101	0.129
+V Winsbeke und Winsbekin (I[J]) (M355-G1)	real text	189	2.12	19	0.111	0.085	0.135
+P Nikolaus von Straßburg: Predigten (C) (M322-G1)	real text	784	2.42	21.8	0.111	0.0974	0.123
+Bible, Malayalam	real text	598	2.51	22.8	0.11	0.0999	0.12
+Coptic	real text	540	2.59	23.8	0.109	0.0977	0.12
+Bible, Estonian-PART	real text	1049	2.48	23.1	0.107	0.101	0.116
+Bible, Lukpa-NT	real text	1514	2.44	22.8	0.107	0.0989	0.115
+P Gebete u. Benediktionen von Muri (M077-G1)	real text	290	2.07	19.6	0.106	0.0907	0.12
+Bible, Afrikaans	real text	1759	2.39	22.6	0.106	0.0974	0.114
+Akkadian	real text	942	2.34	22.6	0.103	0.0935	0.115
+Bible, Albanian	real text	1241	2.42	23.4	0.103	0.0943	0.113
+Georgian	real text	407	2.21	21.8	0.101	0.0873	0.122
+P Bartholomäus (M1) (M302-G1)	real text	500	2.2	22.2	0.0991	0.0878	0.115
+Bible, Korean	real text	421	2.38	24	0.0988	0.0891	0.113
+V Straßburger Alexander (M008-G1)	real text	1013	2.17	22.1	0.0984	0.0897	0.108
+P Baumgarten geistlicher Herzen (L) (M401-G1)	real text	561	2.14	21.9	0.0979	0.0876	0.107
+P Kölner Klosterpredigten (M547-N)	real text	603	2.16	22.2	0.0973	0.0866	0.108
+V Der arme Hartmann: Rede vom Glauben (M103-G1)	real text	591	2.2	22.6	0.0971	0.085	0.11
+Bible, Farsi	real text	863	2.2	22.9	0.096	0.0899	0.104
+Icelandic	real text	845	2.13	22.3	0.0954	0.0857	0.104
+Bible, Jakalteko-NT	real text	1497	2.27	23.8	0.0953	0.088	0.103
+V Herbort von Fritzlar: 'Liet von Troye' (S) (M541S-N)	real text	164	1.83	19.3	0.0946	0.075	0.126
+P Jenaer Martyrologium (M408-G1)	real text	551	2	21.6	0.0926	0.0815	0.109
+Bible, French	real text	1022	1.96	21.9	0.0894	0.0833	0.0985
+Bible, Lithuanian	real text	521	1.92	21.8	0.0882	0.0763	0.102
+Bible, Ojibwa-NT	real text	571	1.93	22	0.0874	0.0779	0.0967
+Ancient Hebrew	real text	1032	2.03	23.3	0.0874	0.0805	0.0938
+Old East Slavic	real text	1012	1.98	23.1	0.0855	0.0784	0.0944
+Bible, Armenian-PART	real text	901	2	23.5	0.085	0.0769	0.0933
+Bible, Aguaruna-NT	real text	371	1.89	23.1	0.0817	0.0714	0.0947
+Bible, Dutch	real text	865	1.73	21.7	0.08	0.0724	0.0899
+V Wiener Genesis (M088-N1)	real text	1047	1.72	21.8	0.079	0.072	0.0857
+Bible, Croatian	real text	698	1.72	21.8	0.0789	0.0689	0.0954
+V Landgraf Ludwigs Kreuzfahrt (M315-G1)	real text	366	1.64	21.1	0.0776	0.0659	0.0955
+V Mittelfränkische Reimbibel (A) (M199A-G1)	real text	141	1.42	19.1	0.0743	0.0587	0.0955
+Bible, Gaelic-PART	real text	672	1.64	22.1	0.074	0.0662	0.0822
+Bible, Icelandic	real text	838	1.55	21.3	0.073	0.0673	0.0818
+Bible, Ukranian-NT	real text	736	1.63	22.4	0.0729	0.0663	0.0795
+Bible, Cherokee-NT	real text	1102	1.72	23.7	0.0728	0.0678	0.0782
+P Admonter Benediktinerregel (M508-N0)	real text	502	1.59	22.2	0.0717	0.0629	0.0842
+V Graf Rudolf (M100-G1)	real text	231	1.3	18.4	0.0707	0.0588	0.0938
+Bible, Kabyle-NT	real text	949	1.58	22.5	0.0701	0.0641	0.077
+Bible, Somali	real text	872	1.61	22.9	0.07	0.0636	0.0754
+Bible, Q'eqchi'	real text	1298	1.54	22.1	0.0698	0.0645	0.0755
+Bible, Nahuatl-NT	real text	1346	1.49	21.7	0.0684	0.064	0.0725
+Gothic	real text	1192	1.68	24.9	0.0675	0.0631	0.0738
+PV Das Buch von guter Speise (A) (M539-N0)	real text	572	1.4	20.9	0.0671	0.06	0.0756
+V Marien Himmelfahrt (M310-G1)	real text	306	1.31	20.9	0.0625	0.0547	0.0742
+Bible, Swahili-NT	real text	939	1.38	23.9	0.0579	0.0528	0.0634
+Bible, Hungarian	real text	1222	1.31	23.9	0.0547	0.0509	0.0578
+Bible, Swedish	real text	1078	1.21	22.5	0.0536	0.0498	0.0584
+Bible, Czech	real text	781	1.15	23.2	0.0496	0.0457	0.0546
+V Linzer Entechrist (M065-G1)	real text	207	0.966	19.5	0.0495	0.04	0.0626
+Bible, Italian	real text	808	1.11	23.2	0.048	0.042	0.0542
+Bible, Slovene	real text	1065	1.03	22.5	0.046	0.0426	0.0496
+P Wiener Physiologus (Jüngerer Physiologus) (M157-G1)	real text	229	0.873	19.2	0.0454	0.0375	0.0541
+Bible, Mam-NT	real text	795	1.01	22.2	0.0454	0.0406	0.0516
+Bible, Romanian	real text	1161	1.03	22.9	0.0452	0.0407	0.049
+V Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	real text	407	0.983	21.8	0.0451	0.0395	0.0534
+Bible, Romani-NT	real text	1366	1.02	23	0.0447	0.0415	0.0482
+Bible, Greek	real text	1127	1.06	24.1	0.0441	0.0404	0.0478
+Bible, German	real text	1341	0.969	22.3	0.0435	0.0406	0.0473
+V Hugo von Langenstein: Martina (M317-G1)	real text	431	0.928	21.8	0.0426	0.0374	0.0514
+Bible, English-WEB	real text	1373	0.947	22.8	0.0415	0.0381	0.0447
+Bible, Polish	real text	807	0.991	24.2	0.041	0.0377	0.0463
+Bible, Coptic-NT	real text	942	0.955	23.7	0.0402	0.0363	0.044
+Bible, Serbian	real text	1165	0.944	23.8	0.0397	0.0368	0.0437
+Bible, Russian	real text	906	0.883	23.2	0.0381	0.0351	0.041
+Bible, Camsa-NT	real text	852	0.822	21.7	0.0379	0.0355	0.041
+Bible, Chamorro-PART	real text	1830	0.874	23.6	0.037	0.0344	0.039
+Bible, Spanish	real text	1138	0.879	23.7	0.037	0.0342	0.041
+Bible, Maori	real text	2174	0.874	23.7	0.0368	0.0349	0.039
+Bible, Slovak	real text	1152	0.868	23.9	0.0363	0.0341	0.0391
+V Leben der heiligen Elisabeth (A) (M305-G1)	real text	620	0.806	22.5	0.0359	0.0316	0.0391
+Bible, Japanese-tok	real text	1029	0.777	21.7	0.0358	0.0329	0.0394
+V König Rother (H) (M206-N1)	real text	380	0.789	22.7	0.0348	0.0303	0.0407
+Bible, Tachelhit-NT	real text	997	0.802	23.7	0.0339	0.031	0.0367
+Bible, K'iche'-NT	real text	2383	0.881	26.1	0.0338	0.0321	0.036
+Bible, K'iche'-NT-SIL	real text	2110	0.806	24.6	0.0328	0.0307	0.035
+Bible, Tagalog	real text	1595	0.752	23.1	0.0326	0.0304	0.0352
+Bible, Finnish	real text	1004	0.797	25.3	0.0315	0.0291	0.0346
+Bible, Esperanto	real text	1579	0.697	23.8	0.0293	0.0278	0.0311
+Bible, Danish	real text	1334	0.675	23.1	0.0292	0.0269	0.0318
+Bible, Bulgarian	real text	1109	0.631	22.1	0.0286	0.0259	0.032
+Bible, Latvian-NT	real text	1062	0.659	23.6	0.0279	0.0258	0.0303
+Bible, Basque-NT	real text	909	0.66	23.7	0.0279	0.0257	0.0303
+Bible, Norwegian	real text	1356	0.59	23.4	0.0252	0.0232	0.0272
+Bible, Latin	real text	1139	0.615	24.8	0.0248	0.0232	0.0267
+Bible, English	real text	1441	0.486	22.2	0.0219	0.02	0.0235
+Hungarian	real text	840	0.476	23.1	0.0206	0.0191	0.0226
+V Wolfram von Eschenbach: Parzival (D) (M325-G1)	real text	262	0.382	19.2	0.0199	0.0166	0.0238
+Bible, Cebuano	real text	1879	0.426	23.7	0.018	0.0169	0.0194
+Bible, Malagasy	real text	1410	0.355	24	0.0148	0.0137	0.016
+Bible, Cakchiquel-NT	real text	1857	0.323	24.4	0.0132	0.0126	0.014
+Middle French	real text	872	0.229	21.8	0.0105	0.00961	0.0118
