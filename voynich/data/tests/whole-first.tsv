@@ -1,0 +1,13 @@
+Writer	Times elsewhere	Pairs	Both first	First and copied	Rest	Copies in rest
+Ordinary	None	39	1	0	38	37
+Ordinary	1 to 4	34	1	0	33	24
+Ordinary	5 to 19	15	0	0	15	7
+Ordinary	20 or more	307	20	0	287	18
+Favor the line above	None	29	1	0	28	27
+Favor the line above	1 to 4	16	0	0	16	10
+Favor the line above	5 to 19	15	0	0	15	9
+Favor the line above	20 or more	156	9	0	147	21
+No single word copies	None	0	0	0	0	0
+No single word copies	1 to 4	2	2	0	0	0
+No single word copies	5 to 19	8	0	0	8	0
+No single word copies	20 or more	145	4	0	141	0

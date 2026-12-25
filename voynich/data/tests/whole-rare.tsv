@@ -1,0 +1,25 @@
+Writer	Books	Times elsewhere	Pairs	Direct copies	Percent copied	Source moved
+Ordinary	Odd	None	17	17	100.0	0
+Ordinary	Odd	1 to 4	22	14	63.64	0
+Ordinary	Odd	5 to 19	10	4	40.0	0
+Ordinary	Odd	20 or more	142	9	6.34	0
+Ordinary	Even	None	22	20	90.91	0
+Ordinary	Even	1 to 4	12	10	83.33	0
+Ordinary	Even	5 to 19	5	3	60.0	0
+Ordinary	Even	20 or more	165	9	5.45	1
+Favor the line above	Odd	None	20	19	95.0	0
+Favor the line above	Odd	1 to 4	9	6	66.67	0
+Favor the line above	Odd	5 to 19	10	6	60.0	0
+Favor the line above	Odd	20 or more	59	5	8.47	0
+Favor the line above	Even	None	9	8	88.89	0
+Favor the line above	Even	1 to 4	7	4	57.14	0
+Favor the line above	Even	5 to 19	5	3	60.0	0
+Favor the line above	Even	20 or more	97	16	16.49	0
+No single word copies	Odd	None	0	0	No matches	0
+No single word copies	Odd	1 to 4	0	0	No matches	0
+No single word copies	Odd	5 to 19	8	0	0.0	0
+No single word copies	Odd	20 or more	79	0	0.0	0
+No single word copies	Even	None	0	0	No matches	0
+No single word copies	Even	1 to 4	2	0	0.0	0
+No single word copies	Even	5 to 19	0	0	No matches	0
+No single word copies	Even	20 or more	66	0	0.0	0
