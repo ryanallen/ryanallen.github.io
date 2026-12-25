@@ -1,0 +1,16 @@
+Text	Change rate	Pages with pairs	Both r	Both s	One of each	All pairs	Pairs made different	Pairs made alike	Expected different	Percent different
+Zandbergen and Landini	As written	95	475	3	31	509	0	0	31	6.0904
+Takahashi	As written	95	477	3	29	509	0	0	29	5.6974
+Reference	As written	95	478	3	28	509	0	0	28	5.501
+German prose	As written	2071	37759	6572	5787	50118	0	0	5787	11.5467
+German prose	Both differ	2071	37759	6572	5787	50118	468.78464	214.33333	6041.4513	12.0545
+German prose	Either differs	2071	37759	6572	5787	50118	1951.4774	873.17899	6865.29841	13.6983
+German verse	As written	322	4732	132	90	4954	0	0	90	1.8167
+German verse	Both differ	322	4732	132	90	4954	9.41564	3.33333	96.0823	1.9395
+German verse	Either differs	322	4732	132	90	4954	69.99849	13.57977	146.41872	2.9556
+One ending	As written	95	456	53	0	509	0	0	0	0.0
+One ending	Both differ	95	456	53	0	509	3.78052	0.0	3.78052	0.7427
+One ending	Either differs	95	456	53	0	509	16.91206	0.0	16.91206	3.3226
+Mixed endings	As written	95	414	9	86	509	0	0	86	16.8959
+Mixed endings	Both differ	95	414	9	86	509	0.64198	3.18519	83.45679	16.3962
+Mixed endings	Either differs	95	414	9	86	509	5.48086	12.97622	78.50464	15.4233

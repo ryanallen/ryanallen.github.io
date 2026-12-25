@@ -1614,6 +1614,23 @@
   <div class="data" data-src="data/tests/labels-blocks.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-blocks.tsv" download>Download the scores</a> <a href="data/tests/code/labels-blocks.py" download>Get labels-blocks.py</a> <a href="data/tests/code/labels-pool.py" download>labels-pool.py</a> <a href="data/tests/code/labels-order.py" download>labels-order.py</a></p>
 
+  <h2 id="rs-noise">How far can a few wrong letters move the count?</h2>
+  <p>I took words on the same page that were alike up to a final <i>r</i> or <i>s</i>. I counted every pair. A word can belong to several pairs. I kept the same places in all three copies where the word counts on the line agreed.</p>
+  <p>Of 509 pairs, Zandbergen and Landini had 31 with one of each ending. Takahashi had 29. The reference copy had 28.</p>
+  <p>On those repeated spellings I found two disagreements in 514 words ending in <i>r</i> and four in just 27 ending in <i>s</i>. Want both other copies to differ from the first and I got none for <i>r</i> and one for <i>s</i>.</p>
+  <p>I tried both sets of numbers as chances of getting a letter wrong. I let each word take its own chance. I don’t know which readings are wrong. The copies can share a reading too.</p>
+  <p>At the higher rates the share of pairs with different endings went from about twelve percent to fourteen in German prose. In verse it went from about two to three. In one made-up book I gave the same start the same ending every time on a page. I’d get about three percent different by mistake.</p>
+  <div class="data" data-src="data/tests/rs-noise.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-noise.tsv" download>Download the scores</a> <a href="data/tests/code/rs-noise.py" download>Get rs-noise.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a> <a href="data/tests/code/rs-twice.py" download>rs-twice.py</a></p>
+
+  <h2 id="rs-fixed">Could mistakes alone give me 31 pairs?</h2>
+  <p>I made up 10,000 books. I kept the number of final <i>r</i> and <i>s</i> on every page. If the letters before the ending were the same on that page I gave them the same ending. I picked at random among all the ways that worked.</p>
+  <p>Then I put in mistakes at the <a href="#rs-noise">two rates I’d tried on German</a>. At the higher rates I got about seven pairs with different endings on average. One book reached 28. None reached 31. If I made the same mistake every time the spelling came up on the page, the pairs stayed alike.</p>
+  <p>In another set I mixed the endings freely on each page. Every book reached 31. Low and High leave out the bottom and top two and a half percent of the tries.</p>
+  <p>For this test I used the disagreements as a stand-in for mistakes. A mistake all the copies share can’t show up that way.</p>
+  <div class="data" data-src="data/tests/rs-fixed.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-fixed.tsv" download>Download the scores</a> <a href="data/tests/code/rs-fixed.py" download>Get rs-fixed.py</a> <a href="data/tests/code/rs-noise.py" download>rs-noise.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -1,0 +1,11 @@
+Endings	Rate of slips	How slips happen	Books	Average	Low	Middle	High	At least 28	At least 29	At least 31
+Fixed	None	None	10000	0.0	0	0	0	0	0	0
+Fixed	Both	Individual	10000	0.8095	0	0	3	0	0	0
+Fixed	Both	Together	10000	0.0	0	0	0	0	0	0
+Fixed	Either	Individual	10000	6.73	1	6	15	1	0	0
+Fixed	Either	Together	10000	0.0	0	0	0	0	0	0
+Shuffled	None	None	10000	89.2974	69	89	109	10000	10000	10000
+Shuffled	Both	Individual	10000	86.523	67	86	107	10000	10000	10000
+Shuffled	Both	Together	10000	85.9822	66	86	106	10000	10000	10000
+Shuffled	Either	Individual	10000	80.9845	61	81	101	10000	10000	10000
+Shuffled	Either	Together	10000	76.4634	57	76	97	10000	10000	10000
