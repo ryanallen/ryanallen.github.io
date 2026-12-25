@@ -624,6 +624,12 @@
   <div class="data" data-src="data/tests/stack-steps.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-steps.tsv" download>Download the scores</a> <a href="data/tests/code/stack-steps.py" download>Get stack-steps.py</a> <a href="data/tests/code/stack-frame.py" download>stack-frame.py</a> <a href="data/tests/code/stack-margin.py" download>stack-margin.py</a></p>
 
+  <h2 id="stack-ruler">What if I round off the positions in books I can read?</h2>
+  <p>I took the words and line breaks from <a href="#stack-check">40 old German texts</a>. I made up the distances. I gave some letters more room than others, moved the start of each line by less than a letter and kept the end in place. I did the same with nonsense split into words of five letters.</p>
+  <p>I counted six letters in a row starting at the beginning of a word on neighboring lines. I left out the last word. I kept the first words separate. Then I rounded every distance to the nearest third of a letter and counted again. It’s the very same writing both times.</p>
+  <div class="data" data-src="data/tests/stack-ruler.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-ruler.tsv" download>Download the scores</a> <a href="data/tests/code/stack-ruler.py" download>Get stack-ruler.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

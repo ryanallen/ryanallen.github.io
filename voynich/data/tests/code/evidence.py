@@ -575,6 +575,17 @@ SAVED = {
         ("near", "Other pairs nearby", str),
         ("equal", "Pairs on the same mark", str),
     ], None),
+    "stack-ruler": ("stack-ruler", "stack-ruler.py", [
+        ("book", "Text", str),
+        ("kind", "Where", str),
+        ("pairs", "Repeats", str),
+        ("exact", "Ties before rounding", str),
+        ("tied", "Ties after rounding", str),
+        ("half", "Within half a letter", str),
+        ("half_round", "Within half after rounding", str),
+        ("one", "Within one letter", str),
+        ("one_round", "Within one after rounding", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
