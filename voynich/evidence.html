@@ -1501,6 +1501,30 @@
   <div class="data" data-src="data/tests/room-ruler.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-ruler.tsv" download>Download the scores</a> <a href="data/tests/code/room-ruler.py" download>Get room-ruler.py</a> <a href="data/tests/code/room-cluster.py" download>room-cluster.py</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a></p>
 
+  <h2 id="room-agree">What if both guesses agree?</h2>
+  <p>I wanted the last dark mark and the last group of marks to come within five pixels of each other. I took two more lines on each page and <a href="#room-ruler">read the ruler</a> before looking at the guesses. I still left out the worst miss I’d found on each page.</p>
+  <p>The guesses agreed on 35 of 62 lines. I could read 34 of those. The group came within five pixels of my reading 31 times and never missed by more than 35.</p>
+  <p>The box got that close nine times. I tried the group from the other line on the page. I could do that 33 times and got that close six times.</p>
+  <p>On the 24 lines I could read where the guesses disagreed, the group missed by more than 35 pixels seven times.</p>
+  <div class="data" data-src="data/tests/room-agree.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-agree.tsv" download>Download the scores</a> <a href="data/tests/code/room-agree.py" download>Get room-agree.py</a> <a href="data/tests/code/room-ruler.py" download>room-ruler.py</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a></p>
+
+  <h2 id="room-hard">Can both guesses be way off?</h2>
+  <p>I took <a href="#room-marks">one line on each page</a> where the last dark mark had been farthest from the box. I’d seen these strips before. I put the ruler underneath and read them with the guesses hidden. These are deliberately hard cases.</p>
+  <p>The two guesses agreed on eleven lines. I could read ten of them. Four came within five pixels of my reading. Five missed by more than 35.</p>
+  <p>On page 111 they both took the page number for the end of the line. They agreed to the pixel and missed by 179. They did the same on page 108. On page 107 they gave two different wrong answers.</p>
+  <p>I drew the number 21 at different heights past a row of strokes. The guesses agreed ten times. They got all ten right. My drawing missed something that mattered on the page.</p>
+  <div class="data" data-src="data/tests/room-hard.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-hard.tsv" download>Download the scores</a> <a href="data/tests/code/room-hard.py" download>Get room-hard.py</a> <a href="data/tests/code/room-ruler.py" download>room-ruler.py</a> <a href="data/tests/code/room-marks.py" download>room-marks.py</a> <a href="data/tests/code/room-cluster.py" download>room-cluster.py</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a></p>
+
+  <h2 id="room-digits">The same three strokes</h2>
+  <p>I drew a row of little strokes ending at 305 on my ruler. Then I drew a number off to the right. I tried three distances and 21 heights. I measured how far the last group missed by if I counted the extra marks as a number and if I counted them as writing.</p>
+  <p>With 108 and 111 I got the same tally for each number. The two guesses agreed 57 times out of 63 and missed by more than 35 pixels in 33 of those.</p>
+  <p>With 21 I got that big a miss when they agreed only at the closest spacing.</p>
+  <p>I tried three plain strokes beside the row. At a distance of 60 and a height of 120 both guesses said 410. If those strokes are the last word that’s dead on. If they’re a page number I’ve missed by 105.</p>
+  <div class="data" data-src="data/tests/room-digits.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-digits.tsv" download>Download the scores</a> <a href="data/tests/code/room-digits.py" download>Get room-digits.py</a> <a href="data/tests/code/room-hard.py" download>room-hard.py</a> <a href="data/tests/code/room-cluster.py" download>room-cluster.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
