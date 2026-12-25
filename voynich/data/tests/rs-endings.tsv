@@ -1,0 +1,43 @@
+Other copy	Where	Two endings	Words compared	Ending in either	Any different ending	First to second	Second to first	Pages with a switch
+Takahashi	Labels	rs	208	42	3	3	0	3
+Takahashi	Labels	rl	208	69	3	0	0	0
+Takahashi	Labels	sl	208	41	0	0	0	0
+Takahashi	Labels	ry	208	123	3	0	0	0
+Takahashi	Labels	sy	208	95	0	0	0	0
+Takahashi	Labels	os	208	11	0	0	0	0
+Takahashi	Labels	or	208	39	3	0	0	0
+Takahashi	Paragraphs	rs	14122	2407	64	28	25	41
+Takahashi	Paragraphs	rl	14122	4199	43	3	3	5
+Takahashi	Paragraphs	sl	14122	2482	33	0	1	1
+Takahashi	Paragraphs	ry	14122	8094	50	0	0	0
+Takahashi	Paragraphs	sy	14122	6377	40	0	0	0
+Takahashi	Paragraphs	os	14122	667	41	0	0	0
+Takahashi	Paragraphs	or	14122	2384	51	0	0	0
+Takahashi	Neighbors agree	rs	12675	2138	52	21	23	35
+Takahashi	Neighbors agree	rl	12675	3744	31	2	2	3
+Takahashi	Neighbors agree	sl	12675	2224	29	0	0	0
+Takahashi	Neighbors agree	ry	12675	7275	37	0	0	0
+Takahashi	Neighbors agree	sy	12675	5755	35	0	0	0
+Takahashi	Neighbors agree	os	12675	584	37	0	0	0
+Takahashi	Neighbors agree	or	12675	2104	39	0	0	0
+Reference	Labels	rs	298	56	2	1	1	2
+Reference	Labels	rl	298	84	1	0	0	0
+Reference	Labels	sl	298	54	1	0	0	0
+Reference	Labels	ry	298	172	2	0	0	0
+Reference	Labels	sy	298	142	2	0	0	0
+Reference	Labels	os	298	20	1	0	0	0
+Reference	Labels	or	298	50	1	0	0	0
+Reference	Paragraphs	rs	14758	2638	49	21	24	35
+Reference	Paragraphs	rl	14758	4580	26	0	0	0
+Reference	Paragraphs	sl	14758	2712	25	0	0	0
+Reference	Paragraphs	ry	14758	8167	32	0	0	0
+Reference	Paragraphs	sy	14758	6299	31	0	0	0
+Reference	Paragraphs	os	14758	757	30	0	0	0
+Reference	Paragraphs	or	14758	2625	31	0	0	0
+Reference	Neighbors agree	rs	11463	2079	39	18	18	28
+Reference	Neighbors agree	rl	11463	3605	22	0	0	0
+Reference	Neighbors agree	sl	11463	2128	19	0	0	0
+Reference	Neighbors agree	ry	11463	6286	25	0	0	0
+Reference	Neighbors agree	sy	11463	4809	22	0	0	0
+Reference	Neighbors agree	os	11463	596	20	0	0	0
+Reference	Neighbors agree	or	11463	2073	23	0	0	0

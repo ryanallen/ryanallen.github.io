@@ -853,6 +853,23 @@
   <div class="data" data-src="data/tests/labels-beside.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-beside.tsv" download>Download the scores</a> <a href="data/tests/code/labels-beside.py" download>Get labels-beside.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a> <a href="data/tests/code/herba-pairs.py" download>herba-pairs.py</a> <a href="data/tests/code/labels-herbal.py" download>labels-herbal.py</a></p>
 
+  <h2 id="rs-endings">How often does a final r turn into an s?</h2>
+  <p>I compared Zandbergen and Landini’s copy with Takahashi’s and the reference copy. I used working pages with paragraph text. I matched words by place in a line when the copies had the same number of words. I needed two or more letters, no doubtful letters and the same spelling up to the last letter. I joined doubtful spaces. I counted labels of one word separately.</p>
+  <p>For <i>rs</i> the first count of endings includes both <i>r</i> and <i>s</i> in the first copy. The next counts any change to them. Then I counted <i>r</i> becoming <i>s</i> and the other way around. I repeated the paragraph count requiring the words on either side to match too, where there was one. These are names for the shapes. We don’t know their sounds.</p>
+  <div class="data" data-src="data/tests/rs-endings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-endings.tsv" download>Download the scores</a> <a href="data/tests/code/rs-endings.py" download>Get rs-endings.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="rs-check">Are any other endings as easy to mix up?</h2>
+  <p>I ranked all the pairs among the <a href="#rs-endings">different endings</a>. I also tried 5,000 ways to make mistakes at the very same places. I picked a different final letter at random each time, giving letters that end more words a better chance of coming up. This checks one simple kind of mistake. A reader looking at the shapes could make quite different mistakes.</p>
+  <div class="data" data-src="data/tests/rs-check.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-check.tsv" download>Download the scores</a> <a href="data/tests/code/rs-check.py" download>Get rs-check.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="rs-same">Do the same spots give trouble twice?</h2>
+  <p>I took the <a href="#rs-endings">words ending in <i>r</i> or <i>s</i></a> that I could compare in all three copies. I counted how often Takahashi and the reference copy both differed from Zandbergen and Landini in the same place. The reference copy draws on Zandbergen and Landini, so these aren’t three independent votes.</p>
+  <p>If the reference copy differed at two of ten words ending in <i>r</i> on one page, I picked two of those ten places at random instead. I did the same for <i>s</i>, keeping labels and paragraphs apart. I counted again with matching neighbors in the paragraphs.</p>
+  <div class="data" data-src="data/tests/rs-same.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-same.tsv" download>Download the scores</a> <a href="data/tests/code/rs-same.py" download>Get rs-same.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

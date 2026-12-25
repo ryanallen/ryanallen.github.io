@@ -1,0 +1,10 @@
+Where	Words	Takahashi differs	Reference differs	Both differ	Average after mixing	As many in 10,000 tries
+Labels r	32	2	1	0	0.0000	10000
+Labels s	6	0	0	0	0.0000	10000
+Labels rs	38	2	1	0	0.0000	10000
+Paragraphs r	1700	18	13	6	1.4766	1
+Paragraphs s	298	18	16	10	6.6298	24
+Paragraphs rs	1998	36	29	16	8.1649	0
+Neighbors agree r	1271	13	11	6	1.5255	2
+Neighbors agree s	221	12	11	6	4.0739	458
+Neighbors agree rs	1492	25	22	12	5.5885	1
