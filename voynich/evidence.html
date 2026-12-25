@@ -331,6 +331,11 @@
   <p>C, S, T, K, P and F stand for <i>ch, sh, cth, ckh, cph</i> and <i>cfh</i>, which I count as one letter each. An empty box means the writer didn’t write enough to tell.</p>
   <div class="data" data-src="data/tests/joins-avoid-list.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-avoid-list.tsv" download>Download this table</a> <a href="data/tests/code/joins-avoid.py" download>The program that made it (joins-avoid.py)</a></p>
+  <h2 id="same-company">Do common words keep the same neighbors?</h2>
+  <p>I dealt each book’s pages into two halves and listed which words stand right before and after each common word. Then each word in one half had to find itself in the other half, by its neighbors alone. A score of 0.5 is a guess, and 1 means every word found itself. I did ten different deals and averaged them.</p>
+  <p>A word’s last letter already says a lot about which word comes next in the Voynich, so I ran it again with that taken out. That isn’t fair to Chinese and Japanese. Many of their words are only one or two signs long, so taking out the spelling takes out the whole word.</p>
+  <div class="data" data-src="data/tests/same-company.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/same-company.tsv" download>Download this table</a> <a href="data/tests/code/same-company.py" download>The program that made it (same-company.py)</a></p>
   <h2 id="steady-swaps-short">Coin-toss letters in every text</h2>
   <p>I counted how many pairs of letters score under 0.05, which is close to a coin toss. Long texts have more words to go on, so I used the same number from each one, 5,334. That’s how many words John Dee’s angel book has. For longer texts I took up to four pieces and averaged them.</p>
   <div class="data" data-src="data/tests/steady-swaps-short.tsv">Loading…</div>
