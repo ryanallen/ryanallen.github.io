@@ -526,6 +526,17 @@ SAVED = {
         ("previous", "Error on 27 earlier tests", str),
         ("miss", "How far I missed in B", str),
     ], None),
+    "stack-margin": ("stack-margin", "stack-margin.py", [
+        ("scope", "Where I looked", str),
+        ("page", "Page", str),
+        ("top", "First line", str),
+        ("bottom", "Next line", str),
+        ("distance", "Distance across in sign widths", str),
+        ("others", "Other pairs", int),
+        ("half", "Within half a sign", int),
+        ("one", "Within one sign", int),
+        ("two", "Within two signs", int),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
