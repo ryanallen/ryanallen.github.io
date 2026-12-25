@@ -308,6 +308,16 @@ SAVED = {
         ("source", "Words from", str), ("omitted", "Line left out", str),
         ("pairs", "Comparisons", int), ("points", "Points", str),
         ("percent", "Right (%)", str)], None),
+    "star-swap": ("star-swap", "star-swap.py", [
+        ("group", "Which openings I took from Takahashi", str),
+        ("swaps", "How many I changed", int),
+        ("pairs", "Pairs", int),
+        ("points", "Points", str),
+        ("percent", "Percent right", str),
+        ("low", "Lowest percent after mixing", str),
+        ("mean", "Average after mixing", str),
+        ("high", "Highest after mixing", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
