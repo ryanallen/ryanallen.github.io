@@ -552,6 +552,16 @@ SAVED = {
         ("raw", "Same start in the source", str),
         ("same", "Same start on the scan", str),
     ], None),
+    "maker-split": ("maker-split", "maker-split.py", [
+        ("leaves", "Which leaves", str),
+        ("version", "Who wrote it", str),
+        ("seed", "Book number", int),
+        ("target", "Repeats in B per 100 pairs of lines", str),
+        ("rate", "Repeats in my fake B", str),
+        ("repeats", "Error on repeats", str),
+        ("previous", "Error on 27 earlier tests", str),
+        ("miss", "How far I missed in B", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
