@@ -66,7 +66,7 @@ def main():
             if draw(apart_sheet,same_group):
                 indices[edge].append(i)
         if not indices:
-            rows.append([subset,"None",0,0,"","",""])
+            rows.append([subset,"None",0,0,"No pairs","No pairs","No pairs"])
             continue
         for name in list(indices)+["Equal weight"]:
             groups = indices if name=="Equal weight" else {name:indices[name]}

@@ -789,6 +789,18 @@
   <div class="data" data-src="data/tests/pages-bundles.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-bundles.tsv" download>Download the scores</a> <a href="data/tests/code/pages-bundles.py" download>Get pages-bundles.py</a> </p>
 
+  <h2 id="pages-fold">Can the words tell which pages share a sheet?</h2>
+  <p>I looked for three pages on different leaves at equal steps in the present binding. One neighbor had to be on the same folded sheet as the middle page and the other on a different sheet. I kept the gathering, section, hand and Currier mark the same. I got 34 sets of three, with 18 different pairs on the same sheet. The scores are averages for <a href="#pages-apart">samples of 50 words</a>.</p>
+  <p>I picked a pile of 150 or 1,500 words at random from pages alike in all four ways. I gave each sheet its own pile or used one pile for the whole gathering. I filled each page by picking words from the pile and putting them back, keeping each page’s length. The rows marked “Equal weight” count each gathering once.</p>
+  <div class="data" data-src="data/tests/pages-fold.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-fold.tsv" download>Download the scores</a> <a href="data/tests/code/pages-fold.py" download>Get pages-fold.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="pages-trade">What happens if I trade whole leaves?</h2>
+  <p>I kept the front and back of each leaf together. I traded leaves with the same sides available, in the same gathering and section, with the same hand and Currier mark. I kept the same <a href="#pages-fold">34 sets of positions</a> and counted the shared words again. I tried 20,000 arrangements.</p>
+  <p>The last two columns count how often I got at least as big an average lead or a lead in at least as many gatherings. I also left out each gathering in turn. These are several looks at the same pages.</p>
+  <div class="data" data-src="data/tests/pages-trade.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-trade.tsv" download>Download the scores</a> <a href="data/tests/code/pages-trade.py" download>Get pages-trade.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-fold.py" download>pages-fold.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

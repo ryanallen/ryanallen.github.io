@@ -1,0 +1,31 @@
+Writing	Gathering	Sets of three	Books	Same sheet	Other sheet	Extra shared words	Books favoring same sheet
+Manuscript	A	2	1	5.9438	5.8417	0.1021	1
+Manuscript	C	8	1	6.1565	4.9285	1.2280	1
+Manuscript	D	5	1	5.1103	4.7560	0.3543	1
+Manuscript	M	10	1	7.5456	7.3912	0.1544	1
+Manuscript	T	9	1	5.4013	4.8479	0.5534	1
+Manuscript	Equal weight	34	1	6.0315	5.5531	0.4784	1
+Gathering of 150 words	A	2	300	14.5245	14.5080	0.0165	156
+Gathering of 150 words	C	8	300	14.5682	14.5048	0.0634	149
+Gathering of 150 words	D	5	300	14.8325	14.8024	0.0301	142
+Gathering of 150 words	M	10	300	15.0138	15.0218	-0.0081	142
+Gathering of 150 words	T	9	300	14.2772	14.2790	-0.0017	137
+Gathering of 150 words	Equal weight	34	300	14.6432	14.6232	0.0200	154
+Sheet of 150 words	A	2	300	14.6838	5.7732	8.9106	300
+Sheet of 150 words	C	8	300	14.6508	5.7542	8.8966	300
+Sheet of 150 words	D	5	300	14.7886	6.5722	8.2164	300
+Sheet of 150 words	M	10	300	15.0090	6.7265	8.2826	300
+Sheet of 150 words	T	9	300	14.2488	4.7368	9.5120	300
+Sheet of 150 words	Equal weight	34	300	14.6762	5.9126	8.7636	300
+Gathering of 1500 words	A	2	300	8.0017	8.1159	-0.1142	144
+Gathering of 1500 words	C	8	300	8.1081	8.1200	-0.0120	148
+Gathering of 1500 words	D	5	300	9.1143	9.1929	-0.0786	145
+Gathering of 1500 words	M	10	300	9.2510	9.2480	0.0030	149
+Gathering of 1500 words	T	9	300	7.2187	7.2184	0.0003	142
+Gathering of 1500 words	Equal weight	34	300	8.3387	8.3790	-0.0403	139
+Sheet of 1500 words	A	2	300	8.0800	6.9673	1.1127	237
+Sheet of 1500 words	C	8	300	8.1640	7.0173	1.1467	277
+Sheet of 1500 words	D	5	300	9.1971	8.1279	1.0692	245
+Sheet of 1500 words	M	10	300	9.2092	8.1674	1.0419	300
+Sheet of 1500 words	T	9	300	7.1998	5.9891	1.2107	300
+Sheet of 1500 words	Equal weight	34	300	8.3700	7.2538	1.1162	300
