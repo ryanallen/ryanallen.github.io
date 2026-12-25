@@ -95,3 +95,15 @@
     wait = setTimeout(build, 120);
   }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'open'] });
 })();
+
+// A link to something inside a folded part opens that part first.
+(() => {
+  const open = () => {
+    const to = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!to || !to.closest('details:not([open])')) return;
+    for (let d = to.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+    to.scrollIntoView();
+  };
+  addEventListener('hashchange', open);
+  open();
+})();
