@@ -1,0 +1,57 @@
+Book	Which word	What has to match	Leaves	Same on both sides	Same by luck	How often a random order does as well
+Voynich (ZL)	word 1	first letter	51	17	17.3	0.616
+Voynich (ZL)	word 1	first letter, tall letter taken off	51	8	10.8	0.899
+Voynich (ZL)	word 1	first two letters, tall letter taken off	51	4	3.3	0.427
+Voynich (ZL)	word 2	first letter	51	6	7.2	0.753
+Voynich (ZL)	word 2	first letter, tall letter taken off	51	7	7.8	0.697
+Voynich (ZL)	word 2	first two letters, tall letter taken off	51	3	2.7	0.528
+Voynich (ZL)	word 3	first letter	51	4	6.2	0.917
+Voynich (ZL)	word 3	first letter, tall letter taken off	51	6	7.9	0.852
+Voynich (ZL)	word 3	first two letters, tall letter taken off	51	2	2.0	0.628
+Voynich (ZL)	word 4	first letter	51	8	7.0	0.398
+Voynich (ZL)	word 4	first letter, tall letter taken off	51	9	8.4	0.478
+Voynich (ZL)	word 4	first two letters, tall letter taken off	51	3	1.9	0.310
+Voynich (ZL)	word 5	first letter	51	6	5.4	0.453
+Voynich (ZL)	word 5	first letter, tall letter taken off	51	6	5.8	0.535
+Voynich (ZL)	word 5	first two letters, tall letter taken off	51	3	1.9	0.291
+Voynich (ZL)	word 6	first letter	51	11	6.4	0.041
+Voynich (ZL)	word 6	first letter, tall letter taken off	51	12	6.8	0.023
+Voynich (ZL)	word 6	first two letters, tall letter taken off	51	6	2.5	0.030
+Voynich (IT)	word 1	first letter	51	17	17.4	0.615
+Voynich (IT)	word 1	first letter, tall letter taken off	51	9	12.2	0.931
+Voynich (IT)	word 1	first two letters, tall letter taken off	51	5	4.4	0.454
+Voynich (IT)	word 2	first letter	51	7	7.6	0.661
+Voynich (IT)	word 2	first letter, tall letter taken off	51	8	8.1	0.585
+Voynich (IT)	word 2	first two letters, tall letter taken off	51	4	2.7	0.295
+Voynich (IT)	word 3	first letter	51	5	6.8	0.883
+Voynich (IT)	word 3	first letter, tall letter taken off	51	7	8.3	0.791
+Voynich (IT)	word 3	first two letters, tall letter taken off	51	2	2.1	0.648
+Voynich (IT)	word 4	first letter	51	8	6.7	0.349
+Voynich (IT)	word 4	first letter, tall letter taken off	51	9	8.3	0.447
+Voynich (IT)	word 4	first two letters, tall letter taken off	51	3	1.7	0.238
+Voynich (IT)	word 5	first letter	51	5	5.3	0.635
+Voynich (IT)	word 5	first letter, tall letter taken off	51	5	5.8	0.729
+Voynich (IT)	word 5	first two letters, tall letter taken off	51	2	2.3	0.690
+Voynich (IT)	word 6	first letter	51	5	6.5	0.815
+Voynich (IT)	word 6	first letter, tall letter taken off	51	5	7.2	0.883
+Voynich (IT)	word 6	first two letters, tall letter taken off	51	2	2.1	0.618
+Voynich (RF)	word 1	first letter	51	16	17.1	0.708
+Voynich (RF)	word 1	first letter, tall letter taken off	51	8	9.8	0.822
+Voynich (RF)	word 1	first two letters, tall letter taken off	51	4	3.1	0.379
+Voynich (RF)	word 2	first letter	51	5	7.2	0.881
+Voynich (RF)	word 2	first letter, tall letter taken off	51	6	7.8	0.839
+Voynich (RF)	word 2	first two letters, tall letter taken off	51	3	3.0	0.597
+Voynich (RF)	word 3	first letter	51	4	6.5	0.934
+Voynich (RF)	word 3	first letter, tall letter taken off	51	7	8.1	0.751
+Voynich (RF)	word 3	first two letters, tall letter taken off	51	2	2.0	0.616
+Voynich (RF)	word 4	first letter	51	7	6.9	0.560
+Voynich (RF)	word 4	first letter, tall letter taken off	51	9	8.7	0.518
+Voynich (RF)	word 4	first two letters, tall letter taken off	51	2	1.8	0.548
+Voynich (RF)	word 5	first letter	51	10	6.2	0.072
+Voynich (RF)	word 5	first letter, tall letter taken off	51	10	6.7	0.108
+Voynich (RF)	word 5	first two letters, tall letter taken off	51	5	2.5	0.080
+Voynich (RF)	word 6	first letter	51	8	5.9	0.230
+Voynich (RF)	word 6	first letter, tall letter taken off	51	9	6.3	0.164
+Voynich (RF)	word 6	first two letters, tall letter taken off	51	4	2.1	0.145
+Circa instans, French	plant name	first letter	85	69	6.9	0.0002
+Circa instans, French	plant name	first two letters	85	9	1.3	0.0002
