@@ -318,6 +318,16 @@ SAVED = {
         ("mean", "Average after mixing", str),
         ("high", "Highest after mixing", str),
     ], None),
+    "star-doubt": ("star-doubt", "star-doubt.py", [
+        ("copy", "Typed copy", str),
+        ("spaces", "At a doubtful gap", str),
+        ("changed", "Openings changed", int),
+        ("lost", "Words lost from those openings", int),
+        ("trial", "Mix number (0 for original)", int),
+        ("pairs", "Pairs", int),
+        ("points", "Points", str),
+        ("percent", "Percent right", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
