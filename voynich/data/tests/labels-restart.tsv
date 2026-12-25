@@ -1,0 +1,25 @@
+Copy	Doubtful spaces	Shuffle	Where	Pages	Stretches	With four or more	Most pairs	Where they start	Mixes	Had nine words	Matched best or beat it	Got four or more
+ZL	Join	Free	f75v	1	1	1	4	f75v.50	20000	20000	1162	1162
+ZL	Join	Free	Elsewhere	8	28	0	3	f70v2.5	20000	20000	1501	141
+ZL	Join	Same sizes	f75v	1	1	1	4	f75v.50	20000	20000	966	966
+ZL	Join	Same sizes	Elsewhere	8	28	0	3	f70v2.5	20000	20000	1564	156
+ZL	Split	Free	f75v	1	1	1	4	f75v.50	20000	20000	1157	1157
+ZL	Split	Free	Elsewhere	9	22	0	3	f70v2.5	20000	20000	1560	132
+ZL	Split	Same sizes	f75v	1	1	1	4	f75v.50	20000	20000	971	971
+ZL	Split	Same sizes	Elsewhere	9	22	0	3	f70v2.5	20000	20000	1626	154
+IT	Join	Free	f75v	1	6	1	4	f75v.50	20000	20000	1061	1061
+IT	Join	Free	Elsewhere	7	24	0	3	f70v2.2 f70v2.3 f70v2.4	20000	20000	1372	99
+IT	Join	Same sizes	f75v	1	6	1	4	f75v.50	20000	20000	968	968
+IT	Join	Same sizes	Elsewhere	7	24	0	3	f70v2.2 f70v2.3 f70v2.4	20000	20000	1781	145
+IT	Split	Free	f75v	1	6	1	4	f75v.50	20000	20000	1061	1061
+IT	Split	Free	Elsewhere	7	24	0	3	f70v2.2 f70v2.3 f70v2.4	20000	20000	1372	99
+IT	Split	Same sizes	f75v	1	6	1	4	f75v.50	20000	20000	968	968
+IT	Split	Same sizes	Elsewhere	7	24	0	3	f70v2.2 f70v2.3 f70v2.4	20000	20000	1781	145
+RF	Join	Free	f75v	1	1	1	4	f75v.50	20000	20000	1126	1126
+RF	Join	Free	Elsewhere	7	19	0	3	f70v2.5	20000	20000	1331	116
+RF	Join	Same sizes	f75v	1	1	1	4	f75v.50	20000	20000	998	998
+RF	Join	Same sizes	Elsewhere	7	19	0	3	f70v2.5	20000	20000	1220	99
+RF	Split	Free	f75v	1	1	1	4	f75v.50	20000	20000	1103	1103
+RF	Split	Free	Elsewhere	9	26	0	3	f70v2.5	20000	20000	1287	118
+RF	Split	Same sizes	f75v	1	1	1	4	f75v.50	20000	20000	1027	1027
+RF	Split	Same sizes	Elsewhere	9	26	0	3	f70v2.5	20000	20000	1165	127

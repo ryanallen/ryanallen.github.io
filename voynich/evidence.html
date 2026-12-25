@@ -1733,6 +1733,21 @@
   <div class="data" data-src="data/tests/labels-positions.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-positions.tsv" download>Download the scores</a> <a href="data/tests/code/labels-positions.py" download>Get labels-positions.py</a> <a href="data/tests/code/labels-short.py" download>labels-short.py</a> <a href="data/tests/labels-choice.tsv" download>labels-choice.tsv</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
 
+  <h2 id="labels-restart">What if I take each copy from the start?</h2>
+  <p>I let each copy supply its own stretches of seven label entries containing nine words. I treated <a href="#end-shapes">a numbered sign</a> as one letter. I tried joining the words at each doubtful space, then splitting them. I used the typed order throughout.</p>
+  <p>I <a href="#labels-runs">mixed up the entries</a> on each page, keeping the words in each entry together. I did that again with long entries only allowed to trade places with others the same size. I looked for the best stretch each time.</p>
+  <p>Four pairs turned up in about one mix in twenty on the pool page. Elsewhere I got that many less than once in a hundred mixes. The copies share much of the same work, and I picked the size of the group by looking at the pool.</p>
+  <div class="data" data-src="data/tests/labels-restart.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-restart.tsv" download>Download the scores</a> <a href="data/tests/code/labels-restart.py" download>Get labels-restart.py</a> <a href="data/tests/code/labels-runs.py" download>labels-runs.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="labels-baths">Can the paragraphs do it too?</h2>
+  <p>I took nine words at a time from paragraphs in the same hand in the bathing section. I stopped at a missing line number, another kind of writing, a new paragraph or an unreadable word. I kept words together at doubtful spaces.</p>
+  <p>First I moved along one word at a time. Then I moved nine at a time so I couldn’t count the same pair twice. I counted neighboring words that were identical or one letter apart, then left out identical pairs.</p>
+  <p>I mixed the words on each line 2,000 times and counted how often I got as many stretches with at least four pairs. I also checked how often I got even one such stretch and how often I matched the highest score.</p>
+  <p>I made up 100 lines of nine words apiece for each test. I picked five letters out of six with replacement for each word. Then I tried repeating the first word or changing one letter at every step. Only the last kind got four every time once I left exact repeats out.</p>
+  <div class="data" data-src="data/tests/labels-baths.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-baths.tsv" download>Download the scores</a> <a href="data/tests/code/labels-baths.py" download>Get labels-baths.py</a> <a href="data/tests/labels-restart.tsv" download>labels-restart.tsv</a> <a href="data/tests/labels-choice.tsv" download>labels-choice.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
