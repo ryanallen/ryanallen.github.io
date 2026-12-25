@@ -1,0 +1,127 @@
+Text	Keep together	Letter before	Before r	Before s	Repeated groups	With both endings	Average mixed	As many	As many for any letter	All mixed	Average in all
+Three copies	Page	a	772	5	102	1	19.82	2000	2000	18	44.283
+Three copies	Page	i	134	1	7	0	0.919	2000	2000	18	44.283
+Three copies	Page	o	754	119	99	17	23.544	1952	1996	18	44.283
+Three copies	Page and size	a	772	5	102	1	2.993	2000	2000	18	18.0
+Three copies	Page and size	i	134	1	7	0	0.244	2000	2000	18	18.0
+Three copies	Page and size	o	754	119	99	17	14.763	64	64	18	18.0
+Three copies	Page and letter	a	772	5	102	1	1.5255	1844	2000	18	20.0635
+Three copies	Page and letter	i	134	1	7	0	0.0	2000	2000	18	20.0635
+Three copies	Page and letter	o	754	119	99	17	18.538	1509	1509	18	20.0635
+Equal chance	Page	a	673	104	102	28	32.9405	1835	1993	64	68.4785
+Equal chance	Page	i	114	21	7	0	1.611	2000	2000	64	68.4785
+Equal chance	Page	o	723	150	99	36	33.927	686	1050	64	68.4785
+Equal chance	Page and size	a	673	104	102	28	29.321	1728	2000	64	64.0
+Equal chance	Page and size	i	114	21	7	0	0.977	2000	2000	64	64.0
+Equal chance	Page and size	o	723	150	99	36	33.702	249	249	64	64.0
+Equal chance	Page and letter	a	673	104	102	28	30.294	1621	1989	64	66.311
+Equal chance	Page and letter	i	114	21	7	0	0.812	2000	2000	64	66.311
+Equal chance	Page and letter	o	723	150	99	36	35.205	945	1011	64	66.311
+Favors os	Page	a	772	5	102	1	23.7075	2000	2000	51	56.4975
+Favors os	Page	i	133	2	7	1	0.8445	1241	2000	51	56.4975
+Favors os	Page	o	610	263	99	49	31.9455	0	0	51	56.4975
+Favors os	Page and size	a	772	5	102	1	7.2185	2000	2000	51	51.0
+Favors os	Page and size	i	133	2	7	1	0.997	1503	2000	51	51.0
+Favors os	Page and size	o	610	263	99	49	42.7845	0	0	51	51.0
+Favors os	Page and letter	a	772	5	102	1	1.119	1544	2000	51	47.2
+Favors os	Page and letter	i	133	2	7	1	0.5865	1173	2000	51	47.2
+Favors os	Page and letter	o	610	263	99	49	45.4945	437	437	51	47.2
+German prose	Page	a	1567	947	465	54	216.6895	2000	2000	867	3117.1605
+German prose	Page	b	27	13	6	0	3.3835	2000	2000	867	3117.1605
+German prose	Page	c	1	24	4	0	1.9085	2000	2000	867	3117.1605
+German prose	Page	d	3	24	4	0	3.2345	2000	2000	867	3117.1605
+German prose	Page	e	19215	3661	3744	694	1741.675	2000	2000	867	3117.1605
+German prose	Page	f	0	16	3	0	1.5195	2000	2000	867	3117.1605
+German prose	Page	g	2	15	2	0	1.1325	2000	2000	867	3117.1605
+German prose	Page	h	1	73	10	0	5.732	2000	2000	867	3117.1605
+German prose	Page	i	6325	2404	1645	116	705.0725	2000	2000	867	3117.1605
+German prose	Page	l	1	830	197	0	119.8175	2000	2000	867	3117.1605
+German prose	Page	m	32	21	11	0	6.846	2000	2000	867	3117.1605
+German prose	Page	n	49	830	133	0	77.193	2000	2000	867	3117.1605
+German prose	Page	o	891	142	162	1	58.5625	2000	2000	867	3117.1605
+German prose	Page	p	10	3	1	0	0.525	2000	2000	867	3117.1605
+German prose	Page	r	10	348	32	0	16.3805	2000	2000	867	3117.1605
+German prose	Page	u	761	1197	263	0	118.736	2000	2000	867	3117.1605
+German prose	Page	v	113	103	33	1	12.9165	2000	2000	867	3117.1605
+German prose	Page	y	42	123	22	0	10.8855	2000	2000	867	3117.1605
+German prose	Page	æ	139	0	12	0	1.7445	2000	2000	867	3117.1605
+German prose	Page	ˢ	26	151	18	1	9.3645	2000	2000	867	3117.1605
+German prose	Page	ᵃ	0	7	1	0	0.5545	2000	2000	867	3117.1605
+German prose	Page	ᵉ	257	6	64	0	3.287	2000	2000	867	3117.1605
+German prose	Page and size	a	1567	947	465	54	50.8705	450	2000	867	867.0
+German prose	Page and size	b	27	13	6	0	0.259	2000	2000	867	867.0
+German prose	Page and size	c	1	24	4	0	0.0	2000	2000	867	867.0
+German prose	Page and size	d	3	24	4	0	0.0	2000	2000	867	867.0
+German prose	Page and size	e	19215	3661	3744	694	642.9015	0	0	867	867.0
+German prose	Page and size	f	0	16	3	0	0.0	2000	2000	867	867.0
+German prose	Page and size	g	2	15	2	0	0.0	2000	2000	867	867.0
+German prose	Page and size	h	1	73	10	0	0.0	2000	2000	867	867.0
+German prose	Page and size	i	6325	2404	1645	116	134.013	2000	2000	867	867.0
+German prose	Page and size	l	1	830	197	0	9.9105	2000	2000	867	867.0
+German prose	Page and size	m	32	21	11	0	0.467	2000	2000	867	867.0
+German prose	Page and size	n	49	830	133	0	5.3465	2000	2000	867	867.0
+German prose	Page and size	o	891	142	162	1	5.05	2000	2000	867	867.0
+German prose	Page and size	p	10	3	1	0	0.0	2000	2000	867	867.0
+German prose	Page and size	r	10	348	32	0	2.8835	2000	2000	867	867.0
+German prose	Page and size	u	761	1197	263	0	10.5035	2000	2000	867	867.0
+German prose	Page and size	v	113	103	33	1	1.212	1554	2000	867	867.0
+German prose	Page and size	y	42	123	22	0	1.414	2000	2000	867	867.0
+German prose	Page and size	æ	139	0	12	0	0.346	2000	2000	867	867.0
+German prose	Page and size	ˢ	26	151	18	1	0.9695	1423	2000	867	867.0
+German prose	Page and size	ᵃ	0	7	1	0	0.3465	2000	2000	867	867.0
+German prose	Page and size	ᵉ	257	6	64	0	0.507	2000	2000	867	867.0
+German prose	Page and letter	a	1567	947	465	54	147.5125	2000	2000	867	1964.995
+German prose	Page and letter	b	27	13	6	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	c	1	24	4	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	d	3	24	4	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	e	19215	3661	3744	694	1291.3165	2000	2000	867	1964.995
+German prose	Page and letter	f	0	16	3	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	g	2	15	2	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	h	1	73	10	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	i	6325	2404	1645	116	465.1075	2000	2000	867	1964.995
+German prose	Page and letter	l	1	830	197	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	m	32	21	11	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	n	49	830	133	0	2.09	2000	2000	867	1964.995
+German prose	Page and letter	o	891	142	162	1	6.4355	2000	2000	867	1964.995
+German prose	Page and letter	p	10	3	1	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	r	10	348	32	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	u	761	1197	263	0	48.6925	2000	2000	867	1964.995
+German prose	Page and letter	v	113	103	33	1	2.1775	2000	2000	867	1964.995
+German prose	Page and letter	y	42	123	22	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	æ	139	0	12	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	ˢ	26	151	18	1	1.663	2000	2000	867	1964.995
+German prose	Page and letter	ᵃ	0	7	1	0	0.0	2000	2000	867	1964.995
+German prose	Page and letter	ᵉ	257	6	64	0	0.0	2000	2000	867	1964.995
+German verse	Page	a	315	91	60	4	15.4	2000	2000	40	196.039
+German verse	Page	d	23	1	1	0	0.0	2000	2000	40	196.039
+German verse	Page	e	2853	222	467	36	112.099	2000	2000	40	196.039
+German verse	Page	i	1145	41	230	0	52.776	2000	2000	40	196.039
+German verse	Page	l	0	44	2	0	1.4765	2000	2000	40	196.039
+German verse	Page	n	0	68	9	0	5.9765	2000	2000	40	196.039
+German verse	Page	o	113	7	10	0	2.9265	2000	2000	40	196.039
+German verse	Page	u	33	28	3	0	0.864	2000	2000	40	196.039
+German verse	Page	v	99	26	17	0	4.0365	2000	2000	40	196.039
+German verse	Page	y	1	10	1	0	0.2965	2000	2000	40	196.039
+German verse	Page	æ	24	0	2	0	0.1875	2000	2000	40	196.039
+German verse	Page and size	a	315	91	60	4	3.3265	870	2000	40	40.0
+German verse	Page and size	d	23	1	1	0	0.0	2000	2000	40	40.0
+German verse	Page and size	e	2853	222	467	36	31.6725	8	8	40	40.0
+German verse	Page and size	i	1145	41	230	0	3.4745	2000	2000	40	40.0
+German verse	Page and size	l	0	44	2	0	0.335	2000	2000	40	40.0
+German verse	Page and size	n	0	68	9	0	0.0	2000	2000	40	40.0
+German verse	Page and size	o	113	7	10	0	0.6825	2000	2000	40	40.0
+German verse	Page and size	u	33	28	3	0	0.0	2000	2000	40	40.0
+German verse	Page and size	v	99	26	17	0	0.509	2000	2000	40	40.0
+German verse	Page and size	y	1	10	1	0	0.0	2000	2000	40	40.0
+German verse	Page and size	æ	24	0	2	0	0.0	2000	2000	40	40.0
+German verse	Page and letter	a	315	91	60	4	14.5135	2000	2000	40	96.42
+German verse	Page and letter	d	23	1	1	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	e	2853	222	467	36	70.704	2000	2000	40	96.42
+German verse	Page and letter	i	1145	41	230	0	10.5405	2000	2000	40	96.42
+German verse	Page and letter	l	0	44	2	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	n	0	68	9	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	o	113	7	10	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	u	33	28	3	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	v	99	26	17	0	0.662	2000	2000	40	96.42
+German verse	Page and letter	y	1	10	1	0	0.0	2000	2000	40	96.42
+German verse	Page and letter	æ	24	0	2	0	0.0	2000	2000	40	96.42

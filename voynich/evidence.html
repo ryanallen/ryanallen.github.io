@@ -1647,6 +1647,22 @@
   <div class="data" data-src="data/tests/rs-three.tsv">Loading…</div>
   <p class="get"><a href="data/tests/rs-three.tsv" download>Download the scores</a> <a href="data/tests/code/rs-three.py" download>Get rs-three.py</a> <a href="data/tests/code/rs-noise.py" download>rs-noise.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a></p>
 
+  <h2 id="rs-vowel">Is it nearly always o?</h2>
+  <p>I kept places where all three copies agree. I took a word without its last letter and looked for it again on the page with both an <i>r</i> and an <i>s</i> at the end. In 17 of 18 groups that had both, the letter before them was <i>o</i>.</p>
+  <p>I had 208 repeated groups to look at. Only 99 had <i>o</i> there. I traded the marks for having both endings among groups of the same size on the same page. I got as many for one letter 64 times in 2,000 tries.</p>
+  <p>I tried mixing up the endings themselves. This time I kept them with the same letter before them on the same page. I got at least seventeen after <i>o</i> in 1,509 tries. There’s so much more <i>os</i> than <i>as</i> in this count that I’d expect about that many.</p>
+  <p>I tried made-up endings that favored <i>os</i> and got the same kind of result. In German prose the mix gave me about twice as many groups with both endings as I found in the books. The last two columns count all letters together.</p>
+  <div class="data" data-src="data/tests/rs-vowel.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-vowel.tsv" download>Download the scores</a> <a href="data/tests/code/rs-vowel.py" download>Get rs-vowel.py</a> <a href="data/tests/code/rs-noise.py" download>rs-noise.py</a> <a href="data/tests/code/rs-three.py" download>rs-three.py</a></p>
+
+  <h2 id="rs-filter">Which words did I lose?</h2>
+  <p>I took the same working pages and started with each typed copy in turn. I set a word aside if another copy lacked the line, then if the word counts differed. I checked the rest of the spelling before I compared <i>r</i> and <i>s</i>. The table gives the first reason a word fell out.</p>
+  <p>Zandbergen and Landini have 38 words ending in <i>as</i> and 222 in <i>os</i>. Requiring agreement all the way through left five of the first lot and 119 of the second.</p>
+  <p>Even after I lined the words up and checked the rest of the spelling, I lost nine of fourteen <i>as</i> and nine of 128 <i>os</i> to the last letter. Here a difference in either of the other copies counts. In <a href="#rs-before">my earlier check</a> I wanted both to differ.</p>
+  <p>I tried three copies of made-up lines. I let one copy slip about three times in a hundred. I lost about as many <i>as</i> as <i>os</i> from equal piles. I could make the <i>as</i> pile shrink much more just by having that copy slip more often there.</p>
+  <div class="data" data-src="data/tests/rs-filter.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-filter.tsv" download>Download the scores</a> <a href="data/tests/code/rs-filter.py" download>Get rs-filter.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-before.py" download>rs-before.py</a> <a href="data/tests/code/rs-vowel.py" download>rs-vowel.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
