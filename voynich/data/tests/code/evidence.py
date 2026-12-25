@@ -497,6 +497,13 @@ SAVED = {
         ("high", "Most after trading", str),
         ("matches", "Tries with as many or more", int),
     ], None),
+    "maker-both": ("maker-both", "maker-both.py", [
+        ("leaves", "Which leaves", str),
+        ("version", "How I wrote it", lambda v: {"Usual":"Usual maker", "More":"Copy more", "Closer":"Look closer", "More and closer":"Both changes"}[v]),
+        ("seed", "Book number", int),
+        ("repeats", "Error on repeats", str),
+        ("previous", "Error on the 27 tests", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
