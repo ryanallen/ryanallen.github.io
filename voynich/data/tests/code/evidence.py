@@ -504,6 +504,18 @@ SAVED = {
         ("repeats", "Error on repeats", str),
         ("previous", "Error on the 27 tests", str),
     ], None),
+    "stack-width": ("stack-width", "stack-width.py", [
+        ("style", "Kind of writing", str),
+        ("kind", "Where the repeats start", str),
+        ("width", "How many signs apart I allowed", str),
+        ("pairs", "Pairs", str),
+        ("hits", "Line up", int),
+        ("traded", "Average after trading places", str),
+        ("high", "Tries out of 500 as high", int),
+        ("most", "Most on any one page", int),
+        ("page", "Page with the biggest extra count", str),
+        ("rest", "Extra count without that page", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

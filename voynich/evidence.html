@@ -588,6 +588,12 @@
   <div class="data" data-src="data/tests/maker-both.tsv">Loading…</div>
   <p class="get"><a href="data/tests/maker-both.tsv" download>Download the scores</a> <a href="data/tests/code/maker-both.py" download>Get maker-both.py</a> <a href="data/tests/code/maker-try.py" download>maker-try.py</a> <a href="data/tests/code/drift-tune.py" download>drift-tune.py</a></p>
 
+  <h2 id="stack-width">What happens if I count the first word too?</h2>
+  <p>I used the <a href="#stack-boxes">same word positions</a> and put the first word back. When I traded places, the first word could only trade with another first word of the same length on that page. I left the last word out.</p>
+  <p>I let the starts be half a sign apart, one sign apart or two signs apart. I took the number that lined up and subtracted the average after 500 trades. Then I did it again without the page that gave me the biggest lift. A minus sign means fewer lined up than I got by trading places.</p>
+  <div class="data" data-src="data/tests/stack-width.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-width.tsv" download>Download the scores</a> <a href="data/tests/code/stack-width.py" download>Get stack-width.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

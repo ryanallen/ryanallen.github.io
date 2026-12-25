@@ -1,0 +1,19 @@
+Kind of writing	Where the repeats start	How many signs apart I allowed	Pairs	Line up	Average after trading places	Tries out of 500 as high	Most on any one page	Page with the biggest extra count	Extra count without that page
+A	Both inside	0.5	33	0	1.334	500	0	None	-1.334
+A	One at the start	0.5	1	0	0.000	500	0	None	0.000
+A	Both at the start	0.5	0	0	0.000	500	0	None	0.000
+A	Both inside	1	33	3	2.122	179	1	f21v	0.064
+A	One at the start	1	1	1	0.112	56	1	f45r	0.000
+A	Both at the start	1	0	0	0.000	500	0	None	0.000
+A	Both inside	2	33	5	3.814	165	1	f90v1	0.252
+A	One at the start	2	1	1	0.112	56	1	f45r	0.000
+A	Both at the start	2	0	0	0.000	500	0	None	0.000
+B	Both inside	0.5	339	4	8.092	480	1	f40v	-4.994
+B	One at the start	0.5	48	0	0.110	500	0	None	-0.110
+B	Both at the start	0.5	6	6	2.920	2	1	f80r	2.226
+B	Both inside	1	339	17	15.898	202	2	f75r	-0.404
+B	One at the start	1	48	0	0.182	500	0	None	-0.182
+B	Both at the start	1	6	6	3.468	7	1	f80r	1.788
+B	Both inside	2	339	36	31.622	109	3	f75r	2.416
+B	One at the start	2	48	0	0.470	500	0	None	-0.470
+B	Both at the start	2	6	6	4.476	53	1	f80r	0.780
