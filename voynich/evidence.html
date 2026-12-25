@@ -1405,6 +1405,47 @@
   <div class="data" data-src="data/tests/end-weight.tsv">Loading…</div>
   <p class="get"><a href="data/tests/end-weight.tsv" download>Download the scores</a> <a href="data/tests/code/end-weight.py" download>Get end-weight.py</a> <a href="data/tests/code/end-maker.py" download>end-maker.py</a> <a href="data/tests/end-maker.tsv" download>end-maker.tsv</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a></p>
 
+  <h2 id="end-double">What if a one-letter ending gets twice the chance?</h2>
+  <p>I <a href="#end-weight">doubled the weight</a> of each one-letter choice for the last word. That gives it better odds against longer words. I did that only in the first hand in the plant section, on lines with two or more words where the paragraph carries on. I let my writer go on making up words from there.</p>
+  <p>I tried the odd-numbered leaves I’m working on. In the manuscript I had 18 of these endings in 445 lines. My usual writer averaged about nine, the changed one about 16. All twelve books got closer. The last column is the average squared miss on <a href="#maker-spread">27 other tests</a>. Lower is better. Six got better and six got worse.</p>
+  <div class="data" data-src="data/tests/end-double.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-double.tsv" download>Download the scores</a> <a href="data/tests/code/end-double.py" download>Get end-double.py</a> <a href="data/tests/code/end-maker.py" download>end-maker.py</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a> <a href="data/tests/code/maker-spread.py" download>maker-spread.py</a></p>
+
+  <h2 id="end-first">What if I leave out the first page?</h2>
+  <p>The list I use puts f1r in the plant section. It’s a page of writing. I left it out and kept all the other pages where they were. I repeated <a href="#end-alone">the one-letter count</a> and <a href="#maker-columns">the two ways of picking the old break</a> in hand one. I kept the same choices on every other page. For the fakes I used the one spelling I had.</p>
+  <p>The last six columns are for the <a href="#joins-once">shorter words</a> across all hands on the plant pages with the trade groups kept apart. Leaving out f1r didn’t change those counts for Zandbergen and Landini’s copy.</p>
+  <div class="data" data-src="data/tests/end-first.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-first.tsv" download>Download the scores</a> <a href="data/tests/code/end-first.py" download>Get end-first.py</a> <a href="data/tests/code/end-alone.py" download>end-alone.py</a> <a href="data/tests/code/maker-columns.py" download>maker-columns.py</a> <a href="data/tests/code/joins-once.py" download>joins-once.py</a></p>
+
+  <h2 id="room-last">Is the last gap smaller than the one before it?</h2>
+  <p>I went back to <a href="#room-rail">the 33 pages with a steady edge</a>. I needed the last three words to match consecutive boxes in the original measurements. That gave me 311 lines. I subtracted the right edge of one box from the left of the next. If the boxes overlap I get a negative number.</p>
+  <p>I got 3.22 for the last gap and 4.59 for the one before it. I averaged the earlier gaps I had on each line and got 5.83 across the lines. On 157 lines I had all the gaps. There the last one was smaller than the average of the earlier ones by 2.87.</p>
+  <p>Rozanova and Temerev say in <a href="https://arxiv.org/pdf/2608.17096#page=20">section 4.2 of their paper</a> that the boxes sit on a grid. They couldn’t find published instructions for drawing them. I tried rounding the edges in 400 pages of nonsense to steps of three. I got almost no difference when I left space at the end or spread it evenly. Putting the spare room before the last word made that gap bigger.</p>
+  <div class="data" data-src="data/tests/room-last.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-last.tsv" download>Download the scores</a> <a href="data/tests/code/room-last.py" download>Get room-last.py</a> <a href="data/tests/code/room-rail.py" download>room-rail.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/stack-frame.py" download>stack-frame.py</a> <a href="data/tests/code/room-edge.py" download>room-edge.py</a></p>
+
+  <h2 id="end-even">Do I get the same improvement on the even leaves?</h2>
+  <p>I kept <a href="#end-double">the same rule</a> and tried twelve fresh pairs of books on the even-numbered leaves in the working set. I had 435 places to check. In Zandbergen and Landini’s copy 16 ended in one letter and eight of those were <i>s</i>.</p>
+  <p>I got about eight one-letter endings in the usual books and 14 with the change. Eleven books got closer to the count for all letters and ten got closer on <i>s</i>. Five got worse on <i>r</i> and the rest stayed the same.</p>
+  <p>The average miss on the earlier tests went from 3.40 to 3.64. Six books did better and six did worse, just as on the odd leaves.</p>
+  <div class="data" data-src="data/tests/end-even.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-even.tsv" download>Download the scores</a> <a href="data/tests/code/end-even.py" download>Get end-even.py</a> <a href="data/tests/code/end-double.py" download>end-double.py</a> <a href="data/tests/code/maker-spread.py" download>maker-spread.py</a></p>
+
+  <h2 id="room-slots">Do the gaps look smaller in the ink?</h2>
+  <p>I could use 31 single scans from <a href="#room-last">the box test</a>. I measured in pixels on the originals from Yale. I looked near the middle of each gap for a stretch of at least two clear columns with dark marks on both sides. Its center had to be within half a typical sign. I tried the two darkness settings from <a href="#room-ink">the right edge test</a>.</p>
+  <p>At 25 I got both readings on 289 lines. I counted 23 pixels for the last gap and 28 for the one before on average. I got a smaller last gap on 26 pages. I gave each page equal weight. I tried swapping last and previous at random for each whole page. One try in ten thousand gave as big a drop.</p>
+  <p>I moved down by one sign width and tried again. I only got both readings on 151 lines. I still got a smaller last gap on 20 pages. This time I got as big a drop in 1,531 tries. Below a line I can pick up marks from other lines and drawings.</p>
+  <p>I checked the search with pairs of solid bars. I moved the place I started looking and made the gap between the boxes smaller for the last pair. It found the right distances in all 200 ties and all 200 cases with half the space, rounded down.</p>
+  <div class="data" data-src="data/tests/room-slots.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-slots.tsv" download>Download the scores</a> <a href="data/tests/code/room-slots.py" download>Get room-slots.py</a> <a href="data/tests/code/room-last.py" download>room-last.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/gap-blind.py" download>gap-blind.py</a></p>
+
+  <h2 id="room-eyes">Which looks smaller with the order hidden?</h2>
+  <p>I picked one line at random on each of the 31 pages before looking up <a href="#room-slots">its measurements</a>. I put the gaps side by side in random order with a tick over the middle of each view. Each showed 80 by 77 pixels at twice the size. I had the AI pick the smaller space or mark it unclear.</p>
+  <p>I put six pairs in again with the sides switched. All six answers stayed the same, including three marked unclear. The AI also picked the smaller gap in all eight pairs of simple drawings. For those rows the coordinates give the gap and how far I shifted the center. The side column gives left or right as <i>l</i> or <i>r</i> and unclear as <i>x</i>.</p>
+  <p>It picked the last gap ten times and the previous one seven times. Of those 17 it agreed with the darker setting 14 times. In some pictures the view was too narrow to see both sides of the gap.</p>
+  <div class="data" data-src="data/tests/room-eyes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-eyes.tsv" download>Download the scores</a> <a href="data/tests/code/room-eyes.py" download>Get room-eyes.py</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a> <a href="data/tests/room-slots.tsv" download>room-slots.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
