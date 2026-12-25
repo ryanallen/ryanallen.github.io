@@ -303,6 +303,11 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "prose-lines": ("prose-lines", "prose-lines.py", [
+        ("text", "Line lengths from", str), ("sample", "Sample", int),
+        ("source", "Words from", str), ("omitted", "Line left out", str),
+        ("pairs", "Comparisons", int), ("points", "Points", str),
+        ("percent", "Right (%)", str)], None),
     "recipe-lines": ("recipe-lines", "recipe-lines.py", [
         ("book", "Graz file", str), ("entries", "Entries", int), ("pages", "Pages", int),
         ("version", "Heading", str), ("skip", "First line left out", str),

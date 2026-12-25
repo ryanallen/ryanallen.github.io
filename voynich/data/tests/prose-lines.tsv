@@ -1,0 +1,1681 @@
+Line lengths from	Sample	Words from	Line left out	Comparisons	Points	Right (%)
+Voynich (ZL)	1	Original	Neither	9188	4892.0	53.243
+Voynich (ZL)	1	Original	First	5723	2764.0	48.296
+Voynich (ZL)	1	Original	Last	5590	3074.0	54.991
+Voynich (ZL)	1	Kafka, start	Neither	13570	7349.0	54.156
+Voynich (ZL)	1	Kafka, start	First	7235	3773.0	52.149
+Voynich (ZL)	1	Kafka, start	Last	9390	5092.0	54.228
+Voynich (ZL)	1	Kafka, end	Neither	11331	5976.0	52.740
+Voynich (ZL)	1	Kafka, end	First	6642	3520.5	53.004
+Voynich (ZL)	1	Kafka, end	Last	7717	4020.5	52.099
+Voynich (ZL)	1	Kafka, random passage	Neither	13272	6580.0	49.578
+Voynich (ZL)	1	Kafka, random passage	First	7198	3637.0	50.528
+Voynich (ZL)	1	Kafka, random passage	Last	9253	4572.5	49.416
+Voynich (ZL)	2	Original	Neither	10104	5434.0	53.781
+Voynich (ZL)	2	Original	First	6569	3343.5	50.898
+Voynich (ZL)	2	Original	Last	6520	3577.5	54.870
+Voynich (ZL)	2	Kafka, start	Neither	13457	7127.0	52.961
+Voynich (ZL)	2	Kafka, start	First	7720	3789.0	49.080
+Voynich (ZL)	2	Kafka, start	Last	9873	5567.5	56.391
+Voynich (ZL)	2	Kafka, end	Neither	13320	6874.5	51.610
+Voynich (ZL)	2	Kafka, end	First	7503	4021.5	53.599
+Voynich (ZL)	2	Kafka, end	Last	9418	4548.0	48.291
+Voynich (ZL)	2	Kafka, random passage	Neither	13874	6809.5	49.081
+Voynich (ZL)	2	Kafka, random passage	First	7989	4009.5	50.188
+Voynich (ZL)	2	Kafka, random passage	Last	9612	4697.5	48.871
+Voynich (ZL)	3	Original	Neither	7635	4179.0	54.735
+Voynich (ZL)	3	Original	First	4437	2116.5	47.701
+Voynich (ZL)	3	Original	Last	4325	2398.0	55.445
+Voynich (ZL)	3	Kafka, start	Neither	11590	6339.0	54.694
+Voynich (ZL)	3	Kafka, start	First	5661	2774.5	49.011
+Voynich (ZL)	3	Kafka, start	Last	7499	4144.0	55.261
+Voynich (ZL)	3	Kafka, end	Neither	9711	5168.0	53.218
+Voynich (ZL)	3	Kafka, end	First	4404	2270.0	51.544
+Voynich (ZL)	3	Kafka, end	Last	6239	3160.5	50.657
+Voynich (ZL)	3	Kafka, random passage	Neither	10656	5274.5	49.498
+Voynich (ZL)	3	Kafka, random passage	First	5599	2831.5	50.572
+Voynich (ZL)	3	Kafka, random passage	Last	6756	3427.0	50.725
+Voynich (ZL)	4	Original	Neither	6677	3690.0	55.264
+Voynich (ZL)	4	Original	First	3557	1764.5	49.606
+Voynich (ZL)	4	Original	Last	3667	1945.0	53.041
+Voynich (ZL)	4	Kafka, start	Neither	10545	5932.5	56.259
+Voynich (ZL)	4	Kafka, start	First	4714	2448.0	51.930
+Voynich (ZL)	4	Kafka, start	Last	6854	3839.5	56.018
+Voynich (ZL)	4	Kafka, end	Neither	9045	4580.0	50.636
+Voynich (ZL)	4	Kafka, end	First	4291	2274.0	52.995
+Voynich (ZL)	4	Kafka, end	Last	5437	2693.5	49.540
+Voynich (ZL)	4	Kafka, random passage	Neither	9757	5026.5	51.517
+Voynich (ZL)	4	Kafka, random passage	First	5004	2418.0	48.321
+Voynich (ZL)	4	Kafka, random passage	Last	6492	3187.0	49.091
+Voynich (ZL)	5	Original	Neither	9431	5148.5	54.591
+Voynich (ZL)	5	Original	First	5727	2895.5	50.559
+Voynich (ZL)	5	Original	Last	5915	3259.0	55.097
+Voynich (ZL)	5	Kafka, start	Neither	12300	6618.0	53.805
+Voynich (ZL)	5	Kafka, start	First	6651	3450.0	51.872
+Voynich (ZL)	5	Kafka, start	Last	8146	4253.5	52.216
+Voynich (ZL)	5	Kafka, end	Neither	10296	5462.5	53.055
+Voynich (ZL)	5	Kafka, end	First	5839	3022.0	51.755
+Voynich (ZL)	5	Kafka, end	Last	6594	3282.0	49.773
+Voynich (ZL)	5	Kafka, random passage	Neither	10774	5024.5	46.635
+Voynich (ZL)	5	Kafka, random passage	First	5712	2814.5	49.273
+Voynich (ZL)	5	Kafka, random passage	Last	7247	3546.0	48.931
+Voynich (ZL)	6	Original	Neither	8708	4587.5	52.681
+Voynich (ZL)	6	Original	First	5327	2525.0	47.400
+Voynich (ZL)	6	Original	Last	5165	2793.5	54.085
+Voynich (ZL)	6	Kafka, start	Neither	11613	6367.5	54.831
+Voynich (ZL)	6	Kafka, start	First	5684	2992.0	52.639
+Voynich (ZL)	6	Kafka, start	Last	7752	4074.5	52.561
+Voynich (ZL)	6	Kafka, end	Neither	10052	5388.5	53.606
+Voynich (ZL)	6	Kafka, end	First	5310	2834.5	53.380
+Voynich (ZL)	6	Kafka, end	Last	6347	3250.5	51.213
+Voynich (ZL)	6	Kafka, random passage	Neither	11321	5868.0	51.833
+Voynich (ZL)	6	Kafka, random passage	First	6375	3219.0	50.494
+Voynich (ZL)	6	Kafka, random passage	Last	7922	4084.5	51.559
+Voynich (ZL)	7	Original	Neither	7778	3965.0	50.977
+Voynich (ZL)	7	Original	First	4681	2310.0	49.348
+Voynich (ZL)	7	Original	Last	4638	2502.5	53.956
+Voynich (ZL)	7	Kafka, start	Neither	12436	6663.5	53.582
+Voynich (ZL)	7	Kafka, start	First	6812	3505.5	51.461
+Voynich (ZL)	7	Kafka, start	Last	8355	4528.5	54.201
+Voynich (ZL)	7	Kafka, end	Neither	10685	5585.5	52.274
+Voynich (ZL)	7	Kafka, end	First	5907	3114.0	52.717
+Voynich (ZL)	7	Kafka, end	Last	6980	3548.5	50.838
+Voynich (ZL)	7	Kafka, random passage	Neither	10527	5041.5	47.891
+Voynich (ZL)	7	Kafka, random passage	First	5668	2727.5	48.121
+Voynich (ZL)	7	Kafka, random passage	Last	7446	3760.0	50.497
+Voynich (ZL)	8	Original	Neither	10023	5157.0	51.452
+Voynich (ZL)	8	Original	First	6266	3013.0	48.085
+Voynich (ZL)	8	Original	Last	6481	3561.0	54.945
+Voynich (ZL)	8	Kafka, start	Neither	12900	6860.0	53.178
+Voynich (ZL)	8	Kafka, start	First	6355	3252.0	51.172
+Voynich (ZL)	8	Kafka, start	Last	9214	4662.5	50.602
+Voynich (ZL)	8	Kafka, end	Neither	11652	5954.0	51.099
+Voynich (ZL)	8	Kafka, end	First	6318	3290.0	52.073
+Voynich (ZL)	8	Kafka, end	Last	7934	3955.0	49.849
+Voynich (ZL)	8	Kafka, random passage	Neither	12535	5989.0	47.778
+Voynich (ZL)	8	Kafka, random passage	First	7395	3570.5	48.283
+Voynich (ZL)	8	Kafka, random passage	Last	8647	4317.5	49.931
+Voynich (ZL)	9	Original	Neither	9496	5166.5	54.407
+Voynich (ZL)	9	Original	First	6114	3033.5	49.616
+Voynich (ZL)	9	Original	Last	5996	3372.0	56.237
+Voynich (ZL)	9	Kafka, start	Neither	12857	7079.0	55.060
+Voynich (ZL)	9	Kafka, start	First	7036	3545.0	50.384
+Voynich (ZL)	9	Kafka, start	Last	9074	5141.0	56.656
+Voynich (ZL)	9	Kafka, end	Neither	12373	6603.0	53.366
+Voynich (ZL)	9	Kafka, end	First	6925	3540.5	51.126
+Voynich (ZL)	9	Kafka, end	Last	8607	4482.5	52.080
+Voynich (ZL)	9	Kafka, random passage	Neither	12655	6534.0	51.632
+Voynich (ZL)	9	Kafka, random passage	First	6820	3535.5	51.840
+Voynich (ZL)	9	Kafka, random passage	Last	8923	4668.5	52.320
+Voynich (ZL)	10	Original	Neither	7751	4165.5	53.741
+Voynich (ZL)	10	Original	First	4483	2173.5	48.483
+Voynich (ZL)	10	Original	Last	4349	2332.5	53.633
+Voynich (ZL)	10	Kafka, start	Neither	11846	6546.5	55.263
+Voynich (ZL)	10	Kafka, start	First	6563	3295.5	50.213
+Voynich (ZL)	10	Kafka, start	Last	7906	4300.0	54.389
+Voynich (ZL)	10	Kafka, end	Neither	10824	5552.5	51.298
+Voynich (ZL)	10	Kafka, end	First	6184	3067.0	49.596
+Voynich (ZL)	10	Kafka, end	Last	7439	3608.0	48.501
+Voynich (ZL)	10	Kafka, random passage	Neither	11315	5403.5	47.755
+Voynich (ZL)	10	Kafka, random passage	First	6018	2999.5	49.842
+Voynich (ZL)	10	Kafka, random passage	Last	7544	3657.5	48.482
+Voynich (ZL)	11	Original	Neither	8568	4650.5	54.278
+Voynich (ZL)	11	Original	First	5233	2497.0	47.716
+Voynich (ZL)	11	Original	Last	5164	2883.0	55.829
+Voynich (ZL)	11	Kafka, start	Neither	11899	6779.0	56.971
+Voynich (ZL)	11	Kafka, start	First	5818	3050.0	52.424
+Voynich (ZL)	11	Kafka, start	Last	7801	4339.0	55.621
+Voynich (ZL)	11	Kafka, end	Neither	11043	5951.0	53.889
+Voynich (ZL)	11	Kafka, end	First	6363	3591.5	56.444
+Voynich (ZL)	11	Kafka, end	Last	7090	3642.5	51.375
+Voynich (ZL)	11	Kafka, random passage	Neither	10212	5078.0	49.726
+Voynich (ZL)	11	Kafka, random passage	First	5460	2665.5	48.819
+Voynich (ZL)	11	Kafka, random passage	Last	6433	3194.5	49.658
+Voynich (ZL)	12	Original	Neither	8957	4830.5	53.930
+Voynich (ZL)	12	Original	First	5560	2781.0	50.018
+Voynich (ZL)	12	Original	Last	5368	2956.5	55.076
+Voynich (ZL)	12	Kafka, start	Neither	11658	6400.0	54.898
+Voynich (ZL)	12	Kafka, start	First	5896	3122.5	52.960
+Voynich (ZL)	12	Kafka, start	Last	8159	4488.0	55.007
+Voynich (ZL)	12	Kafka, end	Neither	11126	6017.5	54.085
+Voynich (ZL)	12	Kafka, end	First	5989	3195.5	53.356
+Voynich (ZL)	12	Kafka, end	Last	7319	3686.5	50.369
+Voynich (ZL)	12	Kafka, random passage	Neither	11472	5803.0	50.584
+Voynich (ZL)	12	Kafka, random passage	First	6373	3203.5	50.267
+Voynich (ZL)	12	Kafka, random passage	Last	7634	3949.5	51.736
+Voynich (ZL)	13	Original	Neither	8944	4852.5	54.254
+Voynich (ZL)	13	Original	First	5163	2590.0	50.165
+Voynich (ZL)	13	Original	Last	5442	2972.0	54.612
+Voynich (ZL)	13	Kafka, start	Neither	12236	6508.0	53.187
+Voynich (ZL)	13	Kafka, start	First	5949	2978.0	50.059
+Voynich (ZL)	13	Kafka, start	Last	7968	4472.5	56.131
+Voynich (ZL)	13	Kafka, end	Neither	10851	5711.5	52.636
+Voynich (ZL)	13	Kafka, end	First	5618	2943.0	52.385
+Voynich (ZL)	13	Kafka, end	Last	7178	3725.5	51.902
+Voynich (ZL)	13	Kafka, random passage	Neither	10045	5151.0	51.279
+Voynich (ZL)	13	Kafka, random passage	First	5661	2782.5	49.152
+Voynich (ZL)	13	Kafka, random passage	Last	6765	3331.5	49.246
+Voynich (ZL)	14	Original	Neither	8056	4459.0	55.350
+Voynich (ZL)	14	Original	First	4702	2375.5	50.521
+Voynich (ZL)	14	Original	Last	4653	2599.0	55.856
+Voynich (ZL)	14	Kafka, start	Neither	11460	6309.0	55.052
+Voynich (ZL)	14	Kafka, start	First	5731	2820.0	49.206
+Voynich (ZL)	14	Kafka, start	Last	7474	4113.0	55.031
+Voynich (ZL)	14	Kafka, end	Neither	10205	5471.0	53.611
+Voynich (ZL)	14	Kafka, end	First	5330	2873.0	53.902
+Voynich (ZL)	14	Kafka, end	Last	6846	3414.5	49.876
+Voynich (ZL)	14	Kafka, random passage	Neither	10869	5512.0	50.713
+Voynich (ZL)	14	Kafka, random passage	First	5700	2746.5	48.184
+Voynich (ZL)	14	Kafka, random passage	Last	6835	3381.0	49.466
+Voynich (ZL)	15	Original	Neither	9598	5157.5	53.735
+Voynich (ZL)	15	Original	First	6136	3067.5	49.992
+Voynich (ZL)	15	Original	Last	6072	3389.5	55.822
+Voynich (ZL)	15	Kafka, start	Neither	13606	7545.5	55.457
+Voynich (ZL)	15	Kafka, start	First	7283	3584.5	49.217
+Voynich (ZL)	15	Kafka, start	Last	9506	5458.5	57.422
+Voynich (ZL)	15	Kafka, end	Neither	12445	6222.0	49.996
+Voynich (ZL)	15	Kafka, end	First	6930	3471.5	50.094
+Voynich (ZL)	15	Kafka, end	Last	8197	4161.0	50.762
+Voynich (ZL)	15	Kafka, random passage	Neither	11387	5635.5	49.491
+Voynich (ZL)	15	Kafka, random passage	First	6527	3047.5	46.691
+Voynich (ZL)	15	Kafka, random passage	Last	8157	4158.5	50.981
+Voynich (ZL)	16	Original	Neither	8884	4825.0	54.311
+Voynich (ZL)	16	Original	First	5115	2572.0	50.283
+Voynich (ZL)	16	Original	Last	5451	3051.5	55.981
+Voynich (ZL)	16	Kafka, start	Neither	12018	6481.5	53.932
+Voynich (ZL)	16	Kafka, start	First	6285	3257.0	51.822
+Voynich (ZL)	16	Kafka, start	Last	8388	4564.5	54.417
+Voynich (ZL)	16	Kafka, end	Neither	10965	5955.5	54.314
+Voynich (ZL)	16	Kafka, end	First	5924	3138.0	52.971
+Voynich (ZL)	16	Kafka, end	Last	7610	4059.5	53.344
+Voynich (ZL)	16	Kafka, random passage	Neither	12018	6060.5	50.429
+Voynich (ZL)	16	Kafka, random passage	First	6717	3459.0	51.496
+Voynich (ZL)	16	Kafka, random passage	Last	7884	4008.5	50.843
+Voynich (ZL)	17	Original	Neither	7661	4080.5	53.263
+Voynich (ZL)	17	Original	First	4367	2245.5	51.420
+Voynich (ZL)	17	Original	Last	4352	2375.5	54.584
+Voynich (ZL)	17	Kafka, start	Neither	11146	6093.5	54.670
+Voynich (ZL)	17	Kafka, start	First	5349	2665.0	49.822
+Voynich (ZL)	17	Kafka, start	Last	7008	3814.5	54.431
+Voynich (ZL)	17	Kafka, end	Neither	10089	5213.0	51.670
+Voynich (ZL)	17	Kafka, end	First	5399	2781.5	51.519
+Voynich (ZL)	17	Kafka, end	Last	6326	3293.5	52.063
+Voynich (ZL)	17	Kafka, random passage	Neither	9042	4678.5	51.742
+Voynich (ZL)	17	Kafka, random passage	First	4855	2318.0	47.745
+Voynich (ZL)	17	Kafka, random passage	Last	6039	3225.5	53.411
+Voynich (ZL)	18	Original	Neither	8318	4464.0	53.667
+Voynich (ZL)	18	Original	First	5018	2460.0	49.024
+Voynich (ZL)	18	Original	Last	4836	2627.5	54.332
+Voynich (ZL)	18	Kafka, start	Neither	12172	6610.5	54.309
+Voynich (ZL)	18	Kafka, start	First	6314	3203.5	50.736
+Voynich (ZL)	18	Kafka, start	Last	8169	4313.5	52.803
+Voynich (ZL)	18	Kafka, end	Neither	9617	5159.5	53.650
+Voynich (ZL)	18	Kafka, end	First	5382	2830.5	52.592
+Voynich (ZL)	18	Kafka, end	Last	6183	3161.5	51.132
+Voynich (ZL)	18	Kafka, random passage	Neither	11705	5716.5	48.838
+Voynich (ZL)	18	Kafka, random passage	First	6472	3206.5	49.544
+Voynich (ZL)	18	Kafka, random passage	Last	7837	3922.0	50.045
+Voynich (ZL)	19	Original	Neither	9649	5097.0	52.824
+Voynich (ZL)	19	Original	First	6017	3079.0	51.172
+Voynich (ZL)	19	Original	Last	6054	3304.0	54.575
+Voynich (ZL)	19	Kafka, start	Neither	12940	6874.5	53.126
+Voynich (ZL)	19	Kafka, start	First	7024	3524.5	50.178
+Voynich (ZL)	19	Kafka, start	Last	8741	4755.0	54.399
+Voynich (ZL)	19	Kafka, end	Neither	10917	5780.0	52.945
+Voynich (ZL)	19	Kafka, end	First	6224	3348.5	53.800
+Voynich (ZL)	19	Kafka, end	Last	7080	3544.0	50.056
+Voynich (ZL)	19	Kafka, random passage	Neither	11864	5835.0	49.182
+Voynich (ZL)	19	Kafka, random passage	First	6722	3196.5	47.553
+Voynich (ZL)	19	Kafka, random passage	Last	7934	3946.0	49.735
+Voynich (ZL)	20	Original	Neither	7485	4011.0	53.587
+Voynich (ZL)	20	Original	First	4064	1971.0	48.499
+Voynich (ZL)	20	Original	Last	4135	2253.5	54.498
+Voynich (ZL)	20	Kafka, start	Neither	11243	5921.0	52.664
+Voynich (ZL)	20	Kafka, start	First	5548	2838.0	51.154
+Voynich (ZL)	20	Kafka, start	Last	7034	3965.5	56.376
+Voynich (ZL)	20	Kafka, end	Neither	10082	5081.0	50.397
+Voynich (ZL)	20	Kafka, end	First	4835	2517.0	52.058
+Voynich (ZL)	20	Kafka, end	Last	6466	3269.5	50.564
+Voynich (ZL)	20	Kafka, random passage	Neither	9727	4826.0	49.614
+Voynich (ZL)	20	Kafka, random passage	First	4892	2337.0	47.772
+Voynich (ZL)	20	Kafka, random passage	Last	5866	2811.0	47.920
+Voynich (IT)	1	Original	Neither	10250	5499.5	53.654
+Voynich (IT)	1	Original	First	6085	3087.0	50.731
+Voynich (IT)	1	Original	Last	5919	3223.0	54.452
+Voynich (IT)	1	Kafka, start	Neither	12860	7004.0	54.463
+Voynich (IT)	1	Kafka, start	First	6504	3260.5	50.131
+Voynich (IT)	1	Kafka, start	Last	8614	4713.0	54.713
+Voynich (IT)	1	Kafka, end	Neither	11612	5985.5	51.546
+Voynich (IT)	1	Kafka, end	First	6156	3313.0	53.817
+Voynich (IT)	1	Kafka, end	Last	7548	3625.0	48.026
+Voynich (IT)	1	Kafka, random passage	Neither	12079	5447.0	45.095
+Voynich (IT)	1	Kafka, random passage	First	6148	2828.0	45.999
+Voynich (IT)	1	Kafka, random passage	Last	8015	4000.0	49.906
+Voynich (IT)	2	Original	Neither	11936	6526.5	54.679
+Voynich (IT)	2	Original	First	7283	3660.0	50.254
+Voynich (IT)	2	Original	Last	7350	4224.5	57.476
+Voynich (IT)	2	Kafka, start	Neither	13196	7366.0	55.820
+Voynich (IT)	2	Kafka, start	First	6844	3568.5	52.141
+Voynich (IT)	2	Kafka, start	Last	8564	5042.5	58.880
+Voynich (IT)	2	Kafka, end	Neither	11472	5837.5	50.885
+Voynich (IT)	2	Kafka, end	First	6132	3136.0	51.142
+Voynich (IT)	2	Kafka, end	Last	7401	3835.0	51.817
+Voynich (IT)	2	Kafka, random passage	Neither	11190	5844.5	52.230
+Voynich (IT)	2	Kafka, random passage	First	6105	3004.5	49.214
+Voynich (IT)	2	Kafka, random passage	Last	7466	3805.5	50.971
+Voynich (IT)	3	Original	Neither	12171	6402.0	52.600
+Voynich (IT)	3	Original	First	7473	3563.5	47.685
+Voynich (IT)	3	Original	Last	7761	4189.0	53.975
+Voynich (IT)	3	Kafka, start	Neither	14129	7349.0	52.014
+Voynich (IT)	3	Kafka, start	First	7749	3909.0	50.445
+Voynich (IT)	3	Kafka, start	Last	9412	4947.0	52.561
+Voynich (IT)	3	Kafka, end	Neither	14106	7338.5	52.024
+Voynich (IT)	3	Kafka, end	First	8025	4168.5	51.944
+Voynich (IT)	3	Kafka, end	Last	9504	4690.0	49.348
+Voynich (IT)	3	Kafka, random passage	Neither	13515	6980.0	51.646
+Voynich (IT)	3	Kafka, random passage	First	7698	3941.5	51.202
+Voynich (IT)	3	Kafka, random passage	Last	8795	4559.0	51.836
+Voynich (IT)	4	Original	Neither	11356	6270.0	55.213
+Voynich (IT)	4	Original	First	6889	3547.5	51.495
+Voynich (IT)	4	Original	Last	7222	3940.0	54.556
+Voynich (IT)	4	Kafka, start	Neither	14254	7681.0	53.887
+Voynich (IT)	4	Kafka, start	First	8133	4075.5	50.111
+Voynich (IT)	4	Kafka, start	Last	10244	5547.0	54.149
+Voynich (IT)	4	Kafka, end	Neither	12904	6750.0	52.309
+Voynich (IT)	4	Kafka, end	First	8104	4124.5	50.895
+Voynich (IT)	4	Kafka, end	Last	8701	4264.0	49.006
+Voynich (IT)	4	Kafka, random passage	Neither	12867	6413.5	49.845
+Voynich (IT)	4	Kafka, random passage	First	7550	3734.0	49.457
+Voynich (IT)	4	Kafka, random passage	Last	8775	4474.5	50.991
+Voynich (IT)	5	Original	Neither	13037	6945.5	53.275
+Voynich (IT)	5	Original	First	8235	4190.0	50.880
+Voynich (IT)	5	Original	Last	8510	4623.5	54.330
+Voynich (IT)	5	Kafka, start	Neither	14677	7915.0	53.928
+Voynich (IT)	5	Kafka, start	First	7950	4000.0	50.314
+Voynich (IT)	5	Kafka, start	Last	10031	5621.0	56.036
+Voynich (IT)	5	Kafka, end	Neither	13633	7322.5	53.712
+Voynich (IT)	5	Kafka, end	First	7939	4218.5	53.136
+Voynich (IT)	5	Kafka, end	Last	9632	4884.5	50.711
+Voynich (IT)	5	Kafka, random passage	Neither	13628	6660.5	48.874
+Voynich (IT)	5	Kafka, random passage	First	7689	3789.0	49.278
+Voynich (IT)	5	Kafka, random passage	Last	9434	4547.0	48.198
+Voynich (IT)	6	Original	Neither	11150	6223.0	55.812
+Voynich (IT)	6	Original	First	6757	3414.5	50.533
+Voynich (IT)	6	Original	Last	6953	3982.0	57.270
+Voynich (IT)	6	Kafka, start	Neither	13288	7299.0	54.929
+Voynich (IT)	6	Kafka, start	First	6853	3359.5	49.022
+Voynich (IT)	6	Kafka, start	Last	8929	4886.5	54.726
+Voynich (IT)	6	Kafka, end	Neither	11739	6295.0	53.625
+Voynich (IT)	6	Kafka, end	First	6613	3564.0	53.894
+Voynich (IT)	6	Kafka, end	Last	7630	3893.5	51.029
+Voynich (IT)	6	Kafka, random passage	Neither	12210	5969.5	48.890
+Voynich (IT)	6	Kafka, random passage	First	6343	3139.5	49.496
+Voynich (IT)	6	Kafka, random passage	Last	8274	4038.5	48.810
+Voynich (IT)	7	Original	Neither	11427	6138.5	53.719
+Voynich (IT)	7	Original	First	7226	3630.5	50.242
+Voynich (IT)	7	Original	Last	7206	3857.0	53.525
+Voynich (IT)	7	Kafka, start	Neither	13720	7676.5	55.951
+Voynich (IT)	7	Kafka, start	First	7227	3753.0	51.930
+Voynich (IT)	7	Kafka, start	Last	9627	5412.0	56.217
+Voynich (IT)	7	Kafka, end	Neither	12330	6292.0	51.030
+Voynich (IT)	7	Kafka, end	First	6792	3454.0	50.854
+Voynich (IT)	7	Kafka, end	Last	8266	4211.0	50.944
+Voynich (IT)	7	Kafka, random passage	Neither	13022	6626.0	50.883
+Voynich (IT)	7	Kafka, random passage	First	7392	3794.0	51.326
+Voynich (IT)	7	Kafka, random passage	Last	8850	4387.0	49.571
+Voynich (IT)	8	Original	Neither	9672	5208.5	53.851
+Voynich (IT)	8	Original	First	5686	2756.5	48.479
+Voynich (IT)	8	Original	Last	5661	3094.0	54.655
+Voynich (IT)	8	Kafka, start	Neither	12128	6855.0	56.522
+Voynich (IT)	8	Kafka, start	First	5955	3111.0	52.242
+Voynich (IT)	8	Kafka, start	Last	8043	4600.5	57.199
+Voynich (IT)	8	Kafka, end	Neither	11629	6043.0	51.965
+Voynich (IT)	8	Kafka, end	First	6378	3222.5	50.525
+Voynich (IT)	8	Kafka, end	Last	7582	3850.5	50.785
+Voynich (IT)	8	Kafka, random passage	Neither	11757	5950.0	50.608
+Voynich (IT)	8	Kafka, random passage	First	6137	3062.0	49.894
+Voynich (IT)	8	Kafka, random passage	Last	7494	3750.5	50.047
+Voynich (IT)	9	Original	Neither	11198	6283.5	56.113
+Voynich (IT)	9	Original	First	6787	3587.0	52.851
+Voynich (IT)	9	Original	Last	6939	3926.5	56.586
+Voynich (IT)	9	Kafka, start	Neither	13460	7192.0	53.432
+Voynich (IT)	9	Kafka, start	First	6975	3428.5	49.154
+Voynich (IT)	9	Kafka, start	Last	9005	4858.0	53.948
+Voynich (IT)	9	Kafka, end	Neither	12091	6265.0	51.815
+Voynich (IT)	9	Kafka, end	First	6885	3588.5	52.121
+Voynich (IT)	9	Kafka, end	Last	7948	4205.5	52.913
+Voynich (IT)	9	Kafka, random passage	Neither	13147	6585.0	50.087
+Voynich (IT)	9	Kafka, random passage	First	7000	3444.5	49.207
+Voynich (IT)	9	Kafka, random passage	Last	8636	4385.5	50.782
+Voynich (IT)	10	Original	Neither	11571	6105.0	52.761
+Voynich (IT)	10	Original	First	7127	3413.0	47.888
+Voynich (IT)	10	Original	Last	7281	3928.5	53.956
+Voynich (IT)	10	Kafka, start	Neither	13314	7365.5	55.321
+Voynich (IT)	10	Kafka, start	First	6818	3379.5	49.567
+Voynich (IT)	10	Kafka, start	Last	9504	5226.5	54.993
+Voynich (IT)	10	Kafka, end	Neither	12744	6751.0	52.974
+Voynich (IT)	10	Kafka, end	First	7671	3972.0	51.779
+Voynich (IT)	10	Kafka, end	Last	8615	4351.0	50.505
+Voynich (IT)	10	Kafka, random passage	Neither	12530	6272.5	50.060
+Voynich (IT)	10	Kafka, random passage	First	6488	3262.0	50.277
+Voynich (IT)	10	Kafka, random passage	Last	8147	4114.5	50.503
+Voynich (IT)	11	Original	Neither	12533	6856.0	54.704
+Voynich (IT)	11	Original	First	7810	4077.5	52.209
+Voynich (IT)	11	Original	Last	8086	4557.5	56.363
+Voynich (IT)	11	Kafka, start	Neither	14216	7514.0	52.856
+Voynich (IT)	11	Kafka, start	First	7620	3643.0	47.808
+Voynich (IT)	11	Kafka, start	Last	9751	5314.5	54.502
+Voynich (IT)	11	Kafka, end	Neither	13795	7348.5	53.269
+Voynich (IT)	11	Kafka, end	First	8017	4224.5	52.694
+Voynich (IT)	11	Kafka, end	Last	9039	4613.0	51.034
+Voynich (IT)	11	Kafka, random passage	Neither	13790	6915.5	50.149
+Voynich (IT)	11	Kafka, random passage	First	7999	4077.0	50.969
+Voynich (IT)	11	Kafka, random passage	Last	9043	4512.5	49.900
+Voynich (IT)	12	Original	Neither	11128	6133.5	55.118
+Voynich (IT)	12	Original	First	6607	3415.0	51.688
+Voynich (IT)	12	Original	Last	7097	3893.5	54.861
+Voynich (IT)	12	Kafka, start	Neither	14910	8154.0	54.688
+Voynich (IT)	12	Kafka, start	First	7977	4268.0	53.504
+Voynich (IT)	12	Kafka, start	Last	10416	5589.0	53.658
+Voynich (IT)	12	Kafka, end	Neither	12503	6444.0	51.540
+Voynich (IT)	12	Kafka, end	First	7382	3932.5	53.271
+Voynich (IT)	12	Kafka, end	Last	8496	4235.5	49.853
+Voynich (IT)	12	Kafka, random passage	Neither	13470	6678.0	49.577
+Voynich (IT)	12	Kafka, random passage	First	7137	3710.5	51.990
+Voynich (IT)	12	Kafka, random passage	Last	8888	4488.5	50.501
+Voynich (IT)	13	Original	Neither	9112	5015.5	55.043
+Voynich (IT)	13	Original	First	5157	2618.5	50.776
+Voynich (IT)	13	Original	Last	5304	2963.5	55.873
+Voynich (IT)	13	Kafka, start	Neither	11736	6558.5	55.884
+Voynich (IT)	13	Kafka, start	First	5639	2850.5	50.550
+Voynich (IT)	13	Kafka, start	Last	7994	4375.5	54.735
+Voynich (IT)	13	Kafka, end	Neither	11498	6017.0	52.331
+Voynich (IT)	13	Kafka, end	First	5954	3062.0	51.428
+Voynich (IT)	13	Kafka, end	Last	7761	3820.5	49.227
+Voynich (IT)	13	Kafka, random passage	Neither	11318	5682.5	50.208
+Voynich (IT)	13	Kafka, random passage	First	6104	3151.5	51.630
+Voynich (IT)	13	Kafka, random passage	Last	7587	3753.5	49.473
+Voynich (IT)	14	Original	Neither	11598	6193.5	53.401
+Voynich (IT)	14	Original	First	7311	3436.5	47.005
+Voynich (IT)	14	Original	Last	7309	3994.5	54.652
+Voynich (IT)	14	Kafka, start	Neither	14500	7681.5	52.976
+Voynich (IT)	14	Kafka, start	First	7726	4029.0	52.149
+Voynich (IT)	14	Kafka, start	Last	9383	5055.5	53.879
+Voynich (IT)	14	Kafka, end	Neither	14117	7424.0	52.589
+Voynich (IT)	14	Kafka, end	First	8265	4285.0	51.845
+Voynich (IT)	14	Kafka, end	Last	9832	4950.5	50.351
+Voynich (IT)	14	Kafka, random passage	Neither	14367	6976.0	48.556
+Voynich (IT)	14	Kafka, random passage	First	8550	4191.0	49.018
+Voynich (IT)	14	Kafka, random passage	Last	9497	4594.5	48.378
+Voynich (IT)	15	Original	Neither	10288	5315.0	51.662
+Voynich (IT)	15	Original	First	6231	2901.0	46.558
+Voynich (IT)	15	Original	Last	5989	3276.5	54.709
+Voynich (IT)	15	Kafka, start	Neither	11892	6562.0	55.180
+Voynich (IT)	15	Kafka, start	First	6307	3217.0	51.007
+Voynich (IT)	15	Kafka, start	Last	7926	4306.5	54.334
+Voynich (IT)	15	Kafka, end	Neither	11201	5877.5	52.473
+Voynich (IT)	15	Kafka, end	First	5668	2966.0	52.329
+Voynich (IT)	15	Kafka, end	Last	6869	3540.0	51.536
+Voynich (IT)	15	Kafka, random passage	Neither	11450	5929.0	51.782
+Voynich (IT)	15	Kafka, random passage	First	6119	3113.5	50.882
+Voynich (IT)	15	Kafka, random passage	Last	7615	3903.0	51.254
+Voynich (IT)	16	Original	Neither	11094	5922.5	53.385
+Voynich (IT)	16	Original	First	6663	3257.0	48.882
+Voynich (IT)	16	Original	Last	6841	3678.5	53.771
+Voynich (IT)	16	Kafka, start	Neither	13374	7085.5	52.980
+Voynich (IT)	16	Kafka, start	First	6988	3575.0	51.159
+Voynich (IT)	16	Kafka, start	Last	9116	5113.0	56.088
+Voynich (IT)	16	Kafka, end	Neither	12125	6372.0	52.553
+Voynich (IT)	16	Kafka, end	First	6522	3401.0	52.147
+Voynich (IT)	16	Kafka, end	Last	8472	4276.5	50.478
+Voynich (IT)	16	Kafka, random passage	Neither	13387	6706.5	50.097
+Voynich (IT)	16	Kafka, random passage	First	7820	4039.5	51.656
+Voynich (IT)	16	Kafka, random passage	Last	9285	4472.5	48.169
+Voynich (IT)	17	Original	Neither	10863	5915.5	54.455
+Voynich (IT)	17	Original	First	6436	3197.0	49.674
+Voynich (IT)	17	Original	Last	6693	3692.5	55.170
+Voynich (IT)	17	Kafka, start	Neither	13653	7511.5	55.017
+Voynich (IT)	17	Kafka, start	First	7379	3899.5	52.846
+Voynich (IT)	17	Kafka, start	Last	9699	5256.0	54.191
+Voynich (IT)	17	Kafka, end	Neither	12045	6228.0	51.706
+Voynich (IT)	17	Kafka, end	First	7094	3596.0	50.691
+Voynich (IT)	17	Kafka, end	Last	7826	3882.5	49.610
+Voynich (IT)	17	Kafka, random passage	Neither	13535	6581.5	48.626
+Voynich (IT)	17	Kafka, random passage	First	7669	3891.0	50.737
+Voynich (IT)	17	Kafka, random passage	Last	9309	4598.5	49.398
+Voynich (IT)	18	Original	Neither	12470	6693.0	53.673
+Voynich (IT)	18	Original	First	7903	4022.5	50.898
+Voynich (IT)	18	Original	Last	7969	4342.0	54.486
+Voynich (IT)	18	Kafka, start	Neither	13400	7388.0	55.134
+Voynich (IT)	18	Kafka, start	First	7190	3672.5	51.078
+Voynich (IT)	18	Kafka, start	Last	8838	5188.5	58.707
+Voynich (IT)	18	Kafka, end	Neither	11932	6129.0	51.366
+Voynich (IT)	18	Kafka, end	First	6912	3480.0	50.347
+Voynich (IT)	18	Kafka, end	Last	8182	4244.0	51.870
+Voynich (IT)	18	Kafka, random passage	Neither	14103	6756.5	47.908
+Voynich (IT)	18	Kafka, random passage	First	7471	3745.5	50.134
+Voynich (IT)	18	Kafka, random passage	Last	9053	4474.0	49.420
+Voynich (IT)	19	Original	Neither	9509	5161.0	54.275
+Voynich (IT)	19	Original	First	5681	2763.0	48.636
+Voynich (IT)	19	Original	Last	5433	2986.5	54.970
+Voynich (IT)	19	Kafka, start	Neither	13257	7265.0	54.801
+Voynich (IT)	19	Kafka, start	First	6762	3335.0	49.320
+Voynich (IT)	19	Kafka, start	Last	8846	5011.0	56.647
+Voynich (IT)	19	Kafka, end	Neither	10638	5568.5	52.345
+Voynich (IT)	19	Kafka, end	First	5605	2896.5	51.677
+Voynich (IT)	19	Kafka, end	Last	7200	3655.5	50.771
+Voynich (IT)	19	Kafka, random passage	Neither	11879	6201.5	52.206
+Voynich (IT)	19	Kafka, random passage	First	6622	3323.0	50.181
+Voynich (IT)	19	Kafka, random passage	Last	7594	3755.5	49.454
+Voynich (IT)	20	Original	Neither	10893	5880.5	53.984
+Voynich (IT)	20	Original	First	6547	3126.0	47.747
+Voynich (IT)	20	Original	Last	6677	3688.5	55.242
+Voynich (IT)	20	Kafka, start	Neither	13333	7183.5	53.878
+Voynich (IT)	20	Kafka, start	First	7008	3699.5	52.790
+Voynich (IT)	20	Kafka, start	Last	8942	4763.5	53.271
+Voynich (IT)	20	Kafka, end	Neither	11757	6129.0	52.131
+Voynich (IT)	20	Kafka, end	First	6783	3634.0	53.575
+Voynich (IT)	20	Kafka, end	Last	7702	3900.5	50.643
+Voynich (IT)	20	Kafka, random passage	Neither	12883	6681.0	51.859
+Voynich (IT)	20	Kafka, random passage	First	7384	3549.5	48.070
+Voynich (IT)	20	Kafka, random passage	Last	8439	4020.0	47.636
+Quim Quadrada’s fake 1	1	Original	Neither	10670	5618.5	52.657
+Quim Quadrada’s fake 1	1	Original	First	6702	3378.5	50.410
+Quim Quadrada’s fake 1	1	Original	Last	7004	3606.5	51.492
+Quim Quadrada’s fake 1	1	Kafka, start	Neither	13179	7386.5	56.047
+Quim Quadrada’s fake 1	1	Kafka, start	First	7330	3723.5	50.798
+Quim Quadrada’s fake 1	1	Kafka, start	Last	9619	5347.5	55.593
+Quim Quadrada’s fake 1	1	Kafka, end	Neither	10772	5889.5	54.674
+Quim Quadrada’s fake 1	1	Kafka, end	First	6027	3263.0	54.140
+Quim Quadrada’s fake 1	1	Kafka, end	Last	7184	3763.5	52.387
+Quim Quadrada’s fake 1	1	Kafka, random passage	Neither	12183	6112.0	50.168
+Quim Quadrada’s fake 1	1	Kafka, random passage	First	7077	3684.0	52.056
+Quim Quadrada’s fake 1	1	Kafka, random passage	Last	8585	4263.5	49.662
+Quim Quadrada’s fake 1	2	Original	Neither	10090	5376.5	53.285
+Quim Quadrada’s fake 1	2	Original	First	6215	3256.5	52.397
+Quim Quadrada’s fake 1	2	Original	Last	6427	3359.5	52.272
+Quim Quadrada’s fake 1	2	Kafka, start	Neither	12424	7004.0	56.375
+Quim Quadrada’s fake 1	2	Kafka, start	First	6396	3184.5	49.789
+Quim Quadrada’s fake 1	2	Kafka, start	Last	8279	4461.0	53.883
+Quim Quadrada’s fake 1	2	Kafka, end	Neither	11346	5824.5	51.335
+Quim Quadrada’s fake 1	2	Kafka, end	First	5891	3144.0	53.370
+Quim Quadrada’s fake 1	2	Kafka, end	Last	7695	3864.0	50.214
+Quim Quadrada’s fake 1	2	Kafka, random passage	Neither	12613	6284.5	49.826
+Quim Quadrada’s fake 1	2	Kafka, random passage	First	6694	3272.5	48.887
+Quim Quadrada’s fake 1	2	Kafka, random passage	Last	9000	4679.5	51.994
+Quim Quadrada’s fake 1	3	Original	Neither	10671	5724.0	53.641
+Quim Quadrada’s fake 1	3	Original	First	6541	3359.0	51.353
+Quim Quadrada’s fake 1	3	Original	Last	6969	3628.5	52.066
+Quim Quadrada’s fake 1	3	Kafka, start	Neither	12459	6921.0	55.550
+Quim Quadrada’s fake 1	3	Kafka, start	First	6782	3424.0	50.487
+Quim Quadrada’s fake 1	3	Kafka, start	Last	8671	4899.0	56.499
+Quim Quadrada’s fake 1	3	Kafka, end	Neither	11066	5805.0	52.458
+Quim Quadrada’s fake 1	3	Kafka, end	First	6278	3324.0	52.947
+Quim Quadrada’s fake 1	3	Kafka, end	Last	7466	3666.5	49.109
+Quim Quadrada’s fake 1	3	Kafka, random passage	Neither	11630	5890.5	50.649
+Quim Quadrada’s fake 1	3	Kafka, random passage	First	6399	3181.0	49.711
+Quim Quadrada’s fake 1	3	Kafka, random passage	Last	8042	4179.5	51.971
+Quim Quadrada’s fake 1	4	Original	Neither	10182	5274.5	51.802
+Quim Quadrada’s fake 1	4	Original	First	6056	2948.0	48.679
+Quim Quadrada’s fake 1	4	Original	Last	6672	3512.0	52.638
+Quim Quadrada’s fake 1	4	Kafka, start	Neither	11924	6450.0	54.093
+Quim Quadrada’s fake 1	4	Kafka, start	First	6411	3329.0	51.926
+Quim Quadrada’s fake 1	4	Kafka, start	Last	8363	4578.5	54.747
+Quim Quadrada’s fake 1	4	Kafka, end	Neither	12072	6302.5	52.208
+Quim Quadrada’s fake 1	4	Kafka, end	First	6896	3649.5	52.922
+Quim Quadrada’s fake 1	4	Kafka, end	Last	8201	4341.5	52.939
+Quim Quadrada’s fake 1	4	Kafka, random passage	Neither	11511	5714.0	49.639
+Quim Quadrada’s fake 1	4	Kafka, random passage	First	6699	3368.5	50.284
+Quim Quadrada’s fake 1	4	Kafka, random passage	Last	7699	3935.5	51.117
+Quim Quadrada’s fake 1	5	Original	Neither	7932	4057.5	51.154
+Quim Quadrada’s fake 1	5	Original	First	4308	2179.5	50.592
+Quim Quadrada’s fake 1	5	Original	Last	4743	2187.0	46.110
+Quim Quadrada’s fake 1	5	Kafka, start	Neither	10743	5821.5	54.189
+Quim Quadrada’s fake 1	5	Kafka, start	First	5185	2719.5	52.449
+Quim Quadrada’s fake 1	5	Kafka, start	Last	7328	4006.0	54.667
+Quim Quadrada’s fake 1	5	Kafka, end	Neither	9437	5195.5	55.055
+Quim Quadrada’s fake 1	5	Kafka, end	First	4888	2727.5	55.800
+Quim Quadrada’s fake 1	5	Kafka, end	Last	6188	3066.5	49.556
+Quim Quadrada’s fake 1	5	Kafka, random passage	Neither	10559	5375.5	50.909
+Quim Quadrada’s fake 1	5	Kafka, random passage	First	5507	2751.5	49.964
+Quim Quadrada’s fake 1	5	Kafka, random passage	Last	6719	3402.5	50.640
+Quim Quadrada’s fake 1	6	Original	Neither	9493	5105.5	53.782
+Quim Quadrada’s fake 1	6	Original	First	5652	2835.0	50.159
+Quim Quadrada’s fake 1	6	Original	Last	6257	3157.0	50.455
+Quim Quadrada’s fake 1	6	Kafka, start	Neither	11542	6340.5	54.934
+Quim Quadrada’s fake 1	6	Kafka, start	First	5949	2985.0	50.177
+Quim Quadrada’s fake 1	6	Kafka, start	Last	7752	4190.0	54.051
+Quim Quadrada’s fake 1	6	Kafka, end	Neither	9589	5073.0	52.904
+Quim Quadrada’s fake 1	6	Kafka, end	First	5115	2765.5	54.066
+Quim Quadrada’s fake 1	6	Kafka, end	Last	6493	3430.5	52.834
+Quim Quadrada’s fake 1	6	Kafka, random passage	Neither	10827	5574.5	51.487
+Quim Quadrada’s fake 1	6	Kafka, random passage	First	5891	2977.5	50.543
+Quim Quadrada’s fake 1	6	Kafka, random passage	Last	7095	3577.5	50.423
+Quim Quadrada’s fake 1	7	Original	Neither	10649	5695.5	53.484
+Quim Quadrada’s fake 1	7	Original	First	6598	3255.0	49.333
+Quim Quadrada’s fake 1	7	Original	Last	7247	3852.0	53.153
+Quim Quadrada’s fake 1	7	Kafka, start	Neither	12093	6859.0	56.719
+Quim Quadrada’s fake 1	7	Kafka, start	First	6282	3168.0	50.430
+Quim Quadrada’s fake 1	7	Kafka, start	Last	8030	4665.0	58.095
+Quim Quadrada’s fake 1	7	Kafka, end	Neither	11291	5847.0	51.785
+Quim Quadrada’s fake 1	7	Kafka, end	First	6356	3229.0	50.802
+Quim Quadrada’s fake 1	7	Kafka, end	Last	7695	3780.0	49.123
+Quim Quadrada’s fake 1	7	Kafka, random passage	Neither	10902	5606.0	51.422
+Quim Quadrada’s fake 1	7	Kafka, random passage	First	5968	3001.0	50.285
+Quim Quadrada’s fake 1	7	Kafka, random passage	Last	7298	3726.0	51.055
+Quim Quadrada’s fake 1	8	Original	Neither	10360	5276.5	50.931
+Quim Quadrada’s fake 1	8	Original	First	6242	3279.0	52.531
+Quim Quadrada’s fake 1	8	Original	Last	6908	3450.5	49.949
+Quim Quadrada’s fake 1	8	Kafka, start	Neither	11820	6330.0	53.553
+Quim Quadrada’s fake 1	8	Kafka, start	First	6078	3055.0	50.263
+Quim Quadrada’s fake 1	8	Kafka, start	Last	7982	4283.5	53.664
+Quim Quadrada’s fake 1	8	Kafka, end	Neither	11870	6236.0	52.536
+Quim Quadrada’s fake 1	8	Kafka, end	First	6470	3380.5	52.249
+Quim Quadrada’s fake 1	8	Kafka, end	Last	7869	4125.0	52.421
+Quim Quadrada’s fake 1	8	Kafka, random passage	Neither	12221	6090.0	49.832
+Quim Quadrada’s fake 1	8	Kafka, random passage	First	6928	3428.0	49.480
+Quim Quadrada’s fake 1	8	Kafka, random passage	Last	8261	4158.0	50.333
+Quim Quadrada’s fake 1	9	Original	Neither	9724	5207.5	53.553
+Quim Quadrada’s fake 1	9	Original	First	5803	2958.0	50.974
+Quim Quadrada’s fake 1	9	Original	Last	6339	3277.5	51.704
+Quim Quadrada’s fake 1	9	Kafka, start	Neither	11901	6703.5	56.327
+Quim Quadrada’s fake 1	9	Kafka, start	First	5957	3127.0	52.493
+Quim Quadrada’s fake 1	9	Kafka, start	Last	7329	4140.5	56.495
+Quim Quadrada’s fake 1	9	Kafka, end	Neither	9939	5256.0	52.883
+Quim Quadrada’s fake 1	9	Kafka, end	First	5251	2840.0	54.085
+Quim Quadrada’s fake 1	9	Kafka, end	Last	6437	3415.0	53.053
+Quim Quadrada’s fake 1	9	Kafka, random passage	Neither	11366	5579.5	49.089
+Quim Quadrada’s fake 1	9	Kafka, random passage	First	6615	3309.0	50.023
+Quim Quadrada’s fake 1	9	Kafka, random passage	Last	8117	4085.5	50.333
+Quim Quadrada’s fake 1	10	Original	Neither	10849	5727.5	52.793
+Quim Quadrada’s fake 1	10	Original	First	6799	3483.5	51.235
+Quim Quadrada’s fake 1	10	Original	Last	7304	3769.0	51.602
+Quim Quadrada’s fake 1	10	Kafka, start	Neither	12751	6760.5	53.019
+Quim Quadrada’s fake 1	10	Kafka, start	First	6987	3599.0	51.510
+Quim Quadrada’s fake 1	10	Kafka, start	Last	8829	4636.0	52.509
+Quim Quadrada’s fake 1	10	Kafka, end	Neither	11138	5901.0	52.981
+Quim Quadrada’s fake 1	10	Kafka, end	First	6178	3323.5	53.796
+Quim Quadrada’s fake 1	10	Kafka, end	Last	7383	3869.0	52.404
+Quim Quadrada’s fake 1	10	Kafka, random passage	Neither	13521	6778.0	50.129
+Quim Quadrada’s fake 1	10	Kafka, random passage	First	7570	3873.5	51.169
+Quim Quadrada’s fake 1	10	Kafka, random passage	Last	9919	4894.5	49.345
+Quim Quadrada’s fake 1	11	Original	Neither	10365	5287.0	51.008
+Quim Quadrada’s fake 1	11	Original	First	6359	3242.5	50.991
+Quim Quadrada’s fake 1	11	Original	Last	6794	3531.0	51.972
+Quim Quadrada’s fake 1	11	Kafka, start	Neither	11561	6406.5	55.415
+Quim Quadrada’s fake 1	11	Kafka, start	First	5545	2848.5	51.371
+Quim Quadrada’s fake 1	11	Kafka, start	Last	7646	4432.0	57.965
+Quim Quadrada’s fake 1	11	Kafka, end	Neither	10088	5265.0	52.191
+Quim Quadrada’s fake 1	11	Kafka, end	First	5666	2952.0	52.100
+Quim Quadrada’s fake 1	11	Kafka, end	Last	6464	3257.0	50.387
+Quim Quadrada’s fake 1	11	Kafka, random passage	Neither	10856	5427.0	49.991
+Quim Quadrada’s fake 1	11	Kafka, random passage	First	5949	3073.0	51.656
+Quim Quadrada’s fake 1	11	Kafka, random passage	Last	6893	3523.0	51.110
+Quim Quadrada’s fake 1	12	Original	Neither	9772	5020.0	51.371
+Quim Quadrada’s fake 1	12	Original	First	5971	3001.5	50.268
+Quim Quadrada’s fake 1	12	Original	Last	6233	3209.0	51.484
+Quim Quadrada’s fake 1	12	Kafka, start	Neither	12505	7035.5	56.261
+Quim Quadrada’s fake 1	12	Kafka, start	First	6548	3415.0	52.153
+Quim Quadrada’s fake 1	12	Kafka, start	Last	8672	4435.0	51.142
+Quim Quadrada’s fake 1	12	Kafka, end	Neither	11118	5655.0	50.863
+Quim Quadrada’s fake 1	12	Kafka, end	First	6159	3000.0	48.709
+Quim Quadrada’s fake 1	12	Kafka, end	Last	7133	3408.5	47.785
+Quim Quadrada’s fake 1	12	Kafka, random passage	Neither	11153	5442.5	48.799
+Quim Quadrada’s fake 1	12	Kafka, random passage	First	6057	2970.5	49.042
+Quim Quadrada’s fake 1	12	Kafka, random passage	Last	7423	3670.0	49.441
+Quim Quadrada’s fake 1	13	Original	Neither	9519	4951.0	52.012
+Quim Quadrada’s fake 1	13	Original	First	5500	2833.5	51.518
+Quim Quadrada’s fake 1	13	Original	Last	6073	3072.5	50.593
+Quim Quadrada’s fake 1	13	Kafka, start	Neither	12115	6704.0	55.336
+Quim Quadrada’s fake 1	13	Kafka, start	First	6776	3287.5	48.517
+Quim Quadrada’s fake 1	13	Kafka, start	Last	8131	4625.0	56.881
+Quim Quadrada’s fake 1	13	Kafka, end	Neither	10374	5373.5	51.798
+Quim Quadrada’s fake 1	13	Kafka, end	First	5855	2781.0	47.498
+Quim Quadrada’s fake 1	13	Kafka, end	Last	6914	3478.0	50.304
+Quim Quadrada’s fake 1	13	Kafka, random passage	Neither	10957	5736.5	52.355
+Quim Quadrada’s fake 1	13	Kafka, random passage	First	5390	2819.0	52.301
+Quim Quadrada’s fake 1	13	Kafka, random passage	Last	7208	3692.0	51.221
+Quim Quadrada’s fake 1	14	Original	Neither	11004	5829.0	52.972
+Quim Quadrada’s fake 1	14	Original	First	6766	3491.0	51.596
+Quim Quadrada’s fake 1	14	Original	Last	7355	3850.5	52.352
+Quim Quadrada’s fake 1	14	Kafka, start	Neither	13896	7461.0	53.692
+Quim Quadrada’s fake 1	14	Kafka, start	First	7451	3849.5	51.664
+Quim Quadrada’s fake 1	14	Kafka, start	Last	9868	5323.0	53.942
+Quim Quadrada’s fake 1	14	Kafka, end	Neither	12003	6260.5	52.158
+Quim Quadrada’s fake 1	14	Kafka, end	First	7056	3711.5	52.601
+Quim Quadrada’s fake 1	14	Kafka, end	Last	7845	3898.0	49.688
+Quim Quadrada’s fake 1	14	Kafka, random passage	Neither	12978	6576.0	50.670
+Quim Quadrada’s fake 1	14	Kafka, random passage	First	7538	3703.0	49.124
+Quim Quadrada’s fake 1	14	Kafka, random passage	Last	9198	4549.0	49.456
+Quim Quadrada’s fake 1	15	Original	Neither	9598	5100.0	53.136
+Quim Quadrada’s fake 1	15	Original	First	5782	2941.0	50.865
+Quim Quadrada’s fake 1	15	Original	Last	6288	3315.5	52.727
+Quim Quadrada’s fake 1	15	Kafka, start	Neither	12220	6898.0	56.448
+Quim Quadrada’s fake 1	15	Kafka, start	First	6562	3444.0	52.484
+Quim Quadrada’s fake 1	15	Kafka, start	Last	8385	4694.0	55.981
+Quim Quadrada’s fake 1	15	Kafka, end	Neither	11353	6034.0	53.149
+Quim Quadrada’s fake 1	15	Kafka, end	First	5731	2906.5	50.715
+Quim Quadrada’s fake 1	15	Kafka, end	Last	7620	3774.5	49.534
+Quim Quadrada’s fake 1	15	Kafka, random passage	Neither	10990	5477.5	49.841
+Quim Quadrada’s fake 1	15	Kafka, random passage	First	6147	3095.5	50.358
+Quim Quadrada’s fake 1	15	Kafka, random passage	Last	7394	3555.0	48.080
+Quim Quadrada’s fake 1	16	Original	Neither	9032	4877.0	53.997
+Quim Quadrada’s fake 1	16	Original	First	5195	2717.0	52.300
+Quim Quadrada’s fake 1	16	Original	Last	5670	2959.5	52.196
+Quim Quadrada’s fake 1	16	Kafka, start	Neither	10688	6043.5	56.545
+Quim Quadrada’s fake 1	16	Kafka, start	First	5065	2491.0	49.181
+Quim Quadrada’s fake 1	16	Kafka, start	Last	7040	3886.5	55.206
+Quim Quadrada’s fake 1	16	Kafka, end	Neither	10633	5356.0	50.371
+Quim Quadrada’s fake 1	16	Kafka, end	First	5865	2961.5	50.494
+Quim Quadrada’s fake 1	16	Kafka, end	Last	6722	3317.0	49.345
+Quim Quadrada’s fake 1	16	Kafka, random passage	Neither	10298	5002.0	48.573
+Quim Quadrada’s fake 1	16	Kafka, random passage	First	5491	2644.5	48.161
+Quim Quadrada’s fake 1	16	Kafka, random passage	Last	6656	3179.5	47.769
+Quim Quadrada’s fake 1	17	Original	Neither	9787	5078.5	51.890
+Quim Quadrada’s fake 1	17	Original	First	5762	2916.0	50.607
+Quim Quadrada’s fake 1	17	Original	Last	6384	3273.5	51.277
+Quim Quadrada’s fake 1	17	Kafka, start	Neither	11896	6509.5	54.720
+Quim Quadrada’s fake 1	17	Kafka, start	First	6250	3135.0	50.160
+Quim Quadrada’s fake 1	17	Kafka, start	Last	8099	4433.0	54.735
+Quim Quadrada’s fake 1	17	Kafka, end	Neither	9874	5238.5	53.053
+Quim Quadrada’s fake 1	17	Kafka, end	First	5357	2890.0	53.948
+Quim Quadrada’s fake 1	17	Kafka, end	Last	6626	3375.0	50.936
+Quim Quadrada’s fake 1	17	Kafka, random passage	Neither	12043	5829.5	48.406
+Quim Quadrada’s fake 1	17	Kafka, random passage	First	6301	3098.0	49.167
+Quim Quadrada’s fake 1	17	Kafka, random passage	Last	7914	4037.5	51.017
+Quim Quadrada’s fake 1	18	Original	Neither	8935	4670.0	52.266
+Quim Quadrada’s fake 1	18	Original	First	5272	2739.0	51.954
+Quim Quadrada’s fake 1	18	Original	Last	5830	2912.5	49.957
+Quim Quadrada’s fake 1	18	Kafka, start	Neither	11684	6667.5	57.065
+Quim Quadrada’s fake 1	18	Kafka, start	First	5990	2974.5	49.658
+Quim Quadrada’s fake 1	18	Kafka, start	Last	7606	4515.5	59.368
+Quim Quadrada’s fake 1	18	Kafka, end	Neither	10146	5218.5	51.434
+Quim Quadrada’s fake 1	18	Kafka, end	First	5343	2863.0	53.584
+Quim Quadrada’s fake 1	18	Kafka, end	Last	6555	3173.0	48.406
+Quim Quadrada’s fake 1	18	Kafka, random passage	Neither	10978	5470.5	49.831
+Quim Quadrada’s fake 1	18	Kafka, random passage	First	5724	2754.0	48.113
+Quim Quadrada’s fake 1	18	Kafka, random passage	Last	7718	3818.0	49.469
+Quim Quadrada’s fake 1	19	Original	Neither	9520	5003.5	52.558
+Quim Quadrada’s fake 1	19	Original	First	5421	2822.5	52.066
+Quim Quadrada’s fake 1	19	Original	Last	6239	3114.5	49.920
+Quim Quadrada’s fake 1	19	Kafka, start	Neither	10964	6075.5	55.413
+Quim Quadrada’s fake 1	19	Kafka, start	First	5290	2740.5	51.805
+Quim Quadrada’s fake 1	19	Kafka, start	Last	7148	3964.0	55.456
+Quim Quadrada’s fake 1	19	Kafka, end	Neither	10614	5681.5	53.528
+Quim Quadrada’s fake 1	19	Kafka, end	First	5665	3121.0	55.093
+Quim Quadrada’s fake 1	19	Kafka, end	Last	7033	3676.5	52.275
+Quim Quadrada’s fake 1	19	Kafka, random passage	Neither	10972	5334.5	48.619
+Quim Quadrada’s fake 1	19	Kafka, random passage	First	5558	2909.0	52.339
+Quim Quadrada’s fake 1	19	Kafka, random passage	Last	7360	3719.5	50.537
+Quim Quadrada’s fake 1	20	Original	Neither	9292	4939.5	53.159
+Quim Quadrada’s fake 1	20	Original	First	5565	2828.0	50.818
+Quim Quadrada’s fake 1	20	Original	Last	6028	3175.0	52.671
+Quim Quadrada’s fake 1	20	Kafka, start	Neither	12529	6784.5	54.150
+Quim Quadrada’s fake 1	20	Kafka, start	First	6664	3619.5	54.314
+Quim Quadrada’s fake 1	20	Kafka, start	Last	8033	4434.0	55.197
+Quim Quadrada’s fake 1	20	Kafka, end	Neither	10577	5611.5	53.054
+Quim Quadrada’s fake 1	20	Kafka, end	First	5363	2842.5	53.002
+Quim Quadrada’s fake 1	20	Kafka, end	Last	7084	3417.5	48.243
+Quim Quadrada’s fake 1	20	Kafka, random passage	Neither	11302	5848.5	51.747
+Quim Quadrada’s fake 1	20	Kafka, random passage	First	5760	3145.0	54.601
+Quim Quadrada’s fake 1	20	Kafka, random passage	Last	7380	3652.5	49.492
+Quim Quadrada’s fake 2	1	Original	Neither	10229	5234.5	51.173
+Quim Quadrada’s fake 2	1	Original	First	6192	3127.5	50.509
+Quim Quadrada’s fake 2	1	Original	Last	6536	3387.0	51.821
+Quim Quadrada’s fake 2	1	Kafka, start	Neither	12708	6874.0	54.092
+Quim Quadrada’s fake 2	1	Kafka, start	First	6588	3473.0	52.717
+Quim Quadrada’s fake 2	1	Kafka, start	Last	8729	4745.0	54.359
+Quim Quadrada’s fake 2	1	Kafka, end	Neither	10988	5812.5	52.899
+Quim Quadrada’s fake 2	1	Kafka, end	First	5968	3085.0	51.692
+Quim Quadrada’s fake 2	1	Kafka, end	Last	7609	3890.5	51.130
+Quim Quadrada’s fake 2	1	Kafka, random passage	Neither	11419	5996.0	52.509
+Quim Quadrada’s fake 2	1	Kafka, random passage	First	6116	3264.0	53.368
+Quim Quadrada’s fake 2	1	Kafka, random passage	Last	8150	4270.5	52.399
+Quim Quadrada’s fake 2	2	Original	Neither	10185	5321.5	52.248
+Quim Quadrada’s fake 2	2	Original	First	6439	3223.5	50.062
+Quim Quadrada’s fake 2	2	Original	Last	6624	3440.0	51.932
+Quim Quadrada’s fake 2	2	Kafka, start	Neither	12628	6800.5	53.853
+Quim Quadrada’s fake 2	2	Kafka, start	First	6518	3354.0	51.458
+Quim Quadrada’s fake 2	2	Kafka, start	Last	7971	4321.5	54.215
+Quim Quadrada’s fake 2	2	Kafka, end	Neither	11548	6064.5	52.516
+Quim Quadrada’s fake 2	2	Kafka, end	First	6432	3333.0	51.819
+Quim Quadrada’s fake 2	2	Kafka, end	Last	7614	3866.0	50.775
+Quim Quadrada’s fake 2	2	Kafka, random passage	Neither	12376	6100.5	49.293
+Quim Quadrada’s fake 2	2	Kafka, random passage	First	6564	3248.0	49.482
+Quim Quadrada’s fake 2	2	Kafka, random passage	Last	8871	4407.5	49.684
+Quim Quadrada’s fake 2	3	Original	Neither	10909	5836.0	53.497
+Quim Quadrada’s fake 2	3	Original	First	7119	3663.0	51.454
+Quim Quadrada’s fake 2	3	Original	Last	7433	3863.5	51.978
+Quim Quadrada’s fake 2	3	Kafka, start	Neither	13845	7497.5	54.153
+Quim Quadrada’s fake 2	3	Kafka, start	First	7900	3870.5	48.994
+Quim Quadrada’s fake 2	3	Kafka, start	Last	9286	5188.0	55.869
+Quim Quadrada’s fake 2	3	Kafka, end	Neither	13204	7046.0	53.363
+Quim Quadrada’s fake 2	3	Kafka, end	First	7754	4146.0	53.469
+Quim Quadrada’s fake 2	3	Kafka, end	Last	8703	4411.0	50.684
+Quim Quadrada’s fake 2	3	Kafka, random passage	Neither	13461	6684.0	49.655
+Quim Quadrada’s fake 2	3	Kafka, random passage	First	8213	4235.0	51.565
+Quim Quadrada’s fake 2	3	Kafka, random passage	Last	8885	4404.0	49.567
+Quim Quadrada’s fake 2	4	Original	Neither	10159	5288.5	52.057
+Quim Quadrada’s fake 2	4	Original	First	6272	3148.5	50.199
+Quim Quadrada’s fake 2	4	Original	Last	6602	3292.5	49.871
+Quim Quadrada’s fake 2	4	Kafka, start	Neither	11724	6508.5	55.514
+Quim Quadrada’s fake 2	4	Kafka, start	First	6027	3078.0	51.070
+Quim Quadrada’s fake 2	4	Kafka, start	Last	7801	4265.0	54.672
+Quim Quadrada’s fake 2	4	Kafka, end	Neither	10919	5683.5	52.051
+Quim Quadrada’s fake 2	4	Kafka, end	First	5975	3154.5	52.795
+Quim Quadrada’s fake 2	4	Kafka, end	Last	7285	3819.0	52.423
+Quim Quadrada’s fake 2	4	Kafka, random passage	Neither	10484	5183.0	49.437
+Quim Quadrada’s fake 2	4	Kafka, random passage	First	6246	3121.5	49.976
+Quim Quadrada’s fake 2	4	Kafka, random passage	Last	7147	3523.0	49.293
+Quim Quadrada’s fake 2	5	Original	Neither	8648	4731.0	54.706
+Quim Quadrada’s fake 2	5	Original	First	4759	2474.5	51.996
+Quim Quadrada’s fake 2	5	Original	Last	5056	2638.5	52.186
+Quim Quadrada’s fake 2	5	Kafka, start	Neither	11799	6378.0	54.055
+Quim Quadrada’s fake 2	5	Kafka, start	First	5959	2952.5	49.547
+Quim Quadrada’s fake 2	5	Kafka, start	Last	7515	4130.0	54.957
+Quim Quadrada’s fake 2	5	Kafka, end	Neither	9312	5176.5	55.590
+Quim Quadrada’s fake 2	5	Kafka, end	First	5002	2758.5	55.148
+Quim Quadrada’s fake 2	5	Kafka, end	Last	5955	3115.5	52.317
+Quim Quadrada’s fake 2	5	Kafka, random passage	Neither	10549	5375.5	50.957
+Quim Quadrada’s fake 2	5	Kafka, random passage	First	6108	3118.5	51.056
+Quim Quadrada’s fake 2	5	Kafka, random passage	Last	6804	3448.0	50.676
+Quim Quadrada’s fake 2	6	Original	Neither	9215	4888.0	53.044
+Quim Quadrada’s fake 2	6	Original	First	5471	2717.0	49.662
+Quim Quadrada’s fake 2	6	Original	Last	5716	2972.0	51.994
+Quim Quadrada’s fake 2	6	Kafka, start	Neither	11956	6490.5	54.287
+Quim Quadrada’s fake 2	6	Kafka, start	First	6395	3337.0	52.181
+Quim Quadrada’s fake 2	6	Kafka, start	Last	7868	4303.0	54.690
+Quim Quadrada’s fake 2	6	Kafka, end	Neither	10354	5502.0	53.139
+Quim Quadrada’s fake 2	6	Kafka, end	First	5761	3019.0	52.404
+Quim Quadrada’s fake 2	6	Kafka, end	Last	6678	3319.0	49.701
+Quim Quadrada’s fake 2	6	Kafka, random passage	Neither	10437	5538.0	53.061
+Quim Quadrada’s fake 2	6	Kafka, random passage	First	5708	3060.5	53.618
+Quim Quadrada’s fake 2	6	Kafka, random passage	Last	6924	3544.5	51.192
+Quim Quadrada’s fake 2	7	Original	Neither	10878	5776.5	53.103
+Quim Quadrada’s fake 2	7	Original	First	6820	3540.5	51.913
+Quim Quadrada’s fake 2	7	Original	Last	6997	3672.0	52.480
+Quim Quadrada’s fake 2	7	Kafka, start	Neither	13609	7486.0	55.008
+Quim Quadrada’s fake 2	7	Kafka, start	First	7728	3964.0	51.294
+Quim Quadrada’s fake 2	7	Kafka, start	Last	9730	5161.5	53.047
+Quim Quadrada’s fake 2	7	Kafka, end	Neither	12454	6533.0	52.457
+Quim Quadrada’s fake 2	7	Kafka, end	First	6883	3482.5	50.596
+Quim Quadrada’s fake 2	7	Kafka, end	Last	8592	4451.0	51.804
+Quim Quadrada’s fake 2	7	Kafka, random passage	Neither	13236	6371.5	48.138
+Quim Quadrada’s fake 2	7	Kafka, random passage	First	7573	3699.0	48.845
+Quim Quadrada’s fake 2	7	Kafka, random passage	Last	9637	4857.0	50.400
+Quim Quadrada’s fake 2	8	Original	Neither	11138	5781.0	51.903
+Quim Quadrada’s fake 2	8	Original	First	7173	3720.0	51.861
+Quim Quadrada’s fake 2	8	Original	Last	7535	3889.0	51.612
+Quim Quadrada’s fake 2	8	Kafka, start	Neither	13524	7642.5	56.511
+Quim Quadrada’s fake 2	8	Kafka, start	First	7740	4079.5	52.707
+Quim Quadrada’s fake 2	8	Kafka, start	Last	9630	5272.0	54.746
+Quim Quadrada’s fake 2	8	Kafka, end	Neither	12278	6384.0	51.995
+Quim Quadrada’s fake 2	8	Kafka, end	First	7407	3937.0	53.152
+Quim Quadrada’s fake 2	8	Kafka, end	Last	8422	4229.5	50.220
+Quim Quadrada’s fake 2	8	Kafka, random passage	Neither	11922	5993.0	50.268
+Quim Quadrada’s fake 2	8	Kafka, random passage	First	6821	3375.5	49.487
+Quim Quadrada’s fake 2	8	Kafka, random passage	Last	8271	4244.0	51.312
+Quim Quadrada’s fake 2	9	Original	Neither	9098	4844.5	53.248
+Quim Quadrada’s fake 2	9	Original	First	5266	2659.5	50.503
+Quim Quadrada’s fake 2	9	Original	Last	5664	2854.5	50.397
+Quim Quadrada’s fake 2	9	Kafka, start	Neither	11526	6165.5	53.492
+Quim Quadrada’s fake 2	9	Kafka, start	First	5935	2899.0	48.846
+Quim Quadrada’s fake 2	9	Kafka, start	Last	7386	4169.5	56.451
+Quim Quadrada’s fake 2	9	Kafka, end	Neither	9522	5103.0	53.592
+Quim Quadrada’s fake 2	9	Kafka, end	First	5800	3151.0	54.328
+Quim Quadrada’s fake 2	9	Kafka, end	Last	6025	3218.0	53.411
+Quim Quadrada’s fake 2	9	Kafka, random passage	Neither	11630	5893.0	50.671
+Quim Quadrada’s fake 2	9	Kafka, random passage	First	6245	3012.0	48.231
+Quim Quadrada’s fake 2	9	Kafka, random passage	Last	7769	4108.0	52.877
+Quim Quadrada’s fake 2	10	Original	Neither	8726	4657.0	53.369
+Quim Quadrada’s fake 2	10	Original	First	5516	2868.5	52.003
+Quim Quadrada’s fake 2	10	Original	Last	5665	2926.5	51.659
+Quim Quadrada’s fake 2	10	Kafka, start	Neither	11996	6451.0	53.776
+Quim Quadrada’s fake 2	10	Kafka, start	First	6272	3122.5	49.785
+Quim Quadrada’s fake 2	10	Kafka, start	Last	8044	4477.5	55.663
+Quim Quadrada’s fake 2	10	Kafka, end	Neither	10797	5708.0	52.867
+Quim Quadrada’s fake 2	10	Kafka, end	First	5928	3244.0	54.723
+Quim Quadrada’s fake 2	10	Kafka, end	Last	6991	3451.5	49.371
+Quim Quadrada’s fake 2	10	Kafka, random passage	Neither	10218	5197.5	50.866
+Quim Quadrada’s fake 2	10	Kafka, random passage	First	5676	2805.5	49.427
+Quim Quadrada’s fake 2	10	Kafka, random passage	Last	6793	3334.5	49.087
+Quim Quadrada’s fake 2	11	Original	Neither	8009	4177.5	52.160
+Quim Quadrada’s fake 2	11	Original	First	4365	2190.0	50.172
+Quim Quadrada’s fake 2	11	Original	Last	4748	2375.0	50.021
+Quim Quadrada’s fake 2	11	Kafka, start	Neither	10279	5754.0	55.978
+Quim Quadrada’s fake 2	11	Kafka, start	First	4973	2428.0	48.824
+Quim Quadrada’s fake 2	11	Kafka, start	Last	6813	3854.5	56.576
+Quim Quadrada’s fake 2	11	Kafka, end	Neither	9651	5201.0	53.891
+Quim Quadrada’s fake 2	11	Kafka, end	First	5221	2737.0	52.423
+Quim Quadrada’s fake 2	11	Kafka, end	Last	5901	3085.0	52.279
+Quim Quadrada’s fake 2	11	Kafka, random passage	Neither	9553	4815.5	50.408
+Quim Quadrada’s fake 2	11	Kafka, random passage	First	4760	2483.0	52.164
+Quim Quadrada’s fake 2	11	Kafka, random passage	Last	5899	2919.0	49.483
+Quim Quadrada’s fake 2	12	Original	Neither	9265	4966.5	53.605
+Quim Quadrada’s fake 2	12	Original	First	5680	2893.5	50.942
+Quim Quadrada’s fake 2	12	Original	Last	5869	3107.5	52.948
+Quim Quadrada’s fake 2	12	Kafka, start	Neither	11878	6559.5	55.224
+Quim Quadrada’s fake 2	12	Kafka, start	First	6175	3287.5	53.239
+Quim Quadrada’s fake 2	12	Kafka, start	Last	7964	4482.0	56.278
+Quim Quadrada’s fake 2	12	Kafka, end	Neither	10602	5503.5	51.910
+Quim Quadrada’s fake 2	12	Kafka, end	First	5808	3100.0	53.375
+Quim Quadrada’s fake 2	12	Kafka, end	Last	6929	3506.0	50.599
+Quim Quadrada’s fake 2	12	Kafka, random passage	Neither	10789	5579.0	51.710
+Quim Quadrada’s fake 2	12	Kafka, random passage	First	6345	3266.0	51.474
+Quim Quadrada’s fake 2	12	Kafka, random passage	Last	7667	3955.0	51.585
+Quim Quadrada’s fake 2	13	Original	Neither	8523	4487.0	52.646
+Quim Quadrada’s fake 2	13	Original	First	5178	2590.5	50.029
+Quim Quadrada’s fake 2	13	Original	Last	5330	2769.5	51.961
+Quim Quadrada’s fake 2	13	Kafka, start	Neither	11807	6756.0	57.220
+Quim Quadrada’s fake 2	13	Kafka, start	First	6250	3203.5	51.256
+Quim Quadrada’s fake 2	13	Kafka, start	Last	8192	4650.0	56.763
+Quim Quadrada’s fake 2	13	Kafka, end	Neither	10375	5505.5	53.065
+Quim Quadrada’s fake 2	13	Kafka, end	First	5346	2875.0	53.779
+Quim Quadrada’s fake 2	13	Kafka, end	Last	6732	3506.0	52.080
+Quim Quadrada’s fake 2	13	Kafka, random passage	Neither	10666	5257.0	49.287
+Quim Quadrada’s fake 2	13	Kafka, random passage	First	6039	3042.0	50.373
+Quim Quadrada’s fake 2	13	Kafka, random passage	Last	7472	3841.0	51.405
+Quim Quadrada’s fake 2	14	Original	Neither	10521	5586.5	53.099
+Quim Quadrada’s fake 2	14	Original	First	6628	3353.0	50.588
+Quim Quadrada’s fake 2	14	Original	Last	7063	3585.0	50.757
+Quim Quadrada’s fake 2	14	Kafka, start	Neither	12266	6742.5	54.969
+Quim Quadrada’s fake 2	14	Kafka, start	First	6960	3315.0	47.629
+Quim Quadrada’s fake 2	14	Kafka, start	Last	8605	4650.5	54.044
+Quim Quadrada’s fake 2	14	Kafka, end	Neither	11637	6424.5	55.208
+Quim Quadrada’s fake 2	14	Kafka, end	First	6940	3729.5	53.739
+Quim Quadrada’s fake 2	14	Kafka, end	Last	7830	4239.0	54.138
+Quim Quadrada’s fake 2	14	Kafka, random passage	Neither	11489	5922.0	51.545
+Quim Quadrada’s fake 2	14	Kafka, random passage	First	6530	3357.5	51.417
+Quim Quadrada’s fake 2	14	Kafka, random passage	Last	7789	4088.0	52.484
+Quim Quadrada’s fake 2	15	Original	Neither	7687	4046.5	52.641
+Quim Quadrada’s fake 2	15	Original	First	4395	2224.0	50.603
+Quim Quadrada’s fake 2	15	Original	Last	4537	2410.5	53.130
+Quim Quadrada’s fake 2	15	Kafka, start	Neither	10720	5779.0	53.909
+Quim Quadrada’s fake 2	15	Kafka, start	First	5538	2812.0	50.776
+Quim Quadrada’s fake 2	15	Kafka, start	Last	7126	4066.0	57.059
+Quim Quadrada’s fake 2	15	Kafka, end	Neither	9717	4963.5	51.081
+Quim Quadrada’s fake 2	15	Kafka, end	First	5001	2610.5	52.200
+Quim Quadrada’s fake 2	15	Kafka, end	Last	6213	3172.0	51.054
+Quim Quadrada’s fake 2	15	Kafka, random passage	Neither	9119	4693.5	51.469
+Quim Quadrada’s fake 2	15	Kafka, random passage	First	4733	2472.0	52.229
+Quim Quadrada’s fake 2	15	Kafka, random passage	Last	5584	2918.5	52.265
+Quim Quadrada’s fake 2	16	Original	Neither	8073	4328.0	53.611
+Quim Quadrada’s fake 2	16	Original	First	4445	2211.0	49.741
+Quim Quadrada’s fake 2	16	Original	Last	4725	2444.0	51.725
+Quim Quadrada’s fake 2	16	Kafka, start	Neither	11389	6261.5	54.978
+Quim Quadrada’s fake 2	16	Kafka, start	First	5444	2748.5	50.487
+Quim Quadrada’s fake 2	16	Kafka, start	Last	7063	4081.5	57.787
+Quim Quadrada’s fake 2	16	Kafka, end	Neither	9176	4769.0	51.973
+Quim Quadrada’s fake 2	16	Kafka, end	First	4628	2449.5	52.928
+Quim Quadrada’s fake 2	16	Kafka, end	Last	5834	2968.5	50.883
+Quim Quadrada’s fake 2	16	Kafka, random passage	Neither	9279	4863.5	52.414
+Quim Quadrada’s fake 2	16	Kafka, random passage	First	5041	2580.0	51.180
+Quim Quadrada’s fake 2	16	Kafka, random passage	Last	6088	3158.5	51.881
+Quim Quadrada’s fake 2	17	Original	Neither	9244	5019.5	54.300
+Quim Quadrada’s fake 2	17	Original	First	5526	2835.0	51.303
+Quim Quadrada’s fake 2	17	Original	Last	5981	3188.0	53.302
+Quim Quadrada’s fake 2	17	Kafka, start	Neither	12808	6914.0	53.982
+Quim Quadrada’s fake 2	17	Kafka, start	First	7009	3608.0	51.477
+Quim Quadrada’s fake 2	17	Kafka, start	Last	8711	4652.5	53.409
+Quim Quadrada’s fake 2	17	Kafka, end	Neither	10587	5531.5	52.248
+Quim Quadrada’s fake 2	17	Kafka, end	First	5557	2862.5	51.512
+Quim Quadrada’s fake 2	17	Kafka, end	Last	7152	3628.0	50.727
+Quim Quadrada’s fake 2	17	Kafka, random passage	Neither	11237	5670.0	50.458
+Quim Quadrada’s fake 2	17	Kafka, random passage	First	6252	3171.5	50.728
+Quim Quadrada’s fake 2	17	Kafka, random passage	Last	7635	3716.0	48.671
+Quim Quadrada’s fake 2	18	Original	Neither	9912	5238.5	52.850
+Quim Quadrada’s fake 2	18	Original	First	6173	3195.0	51.758
+Quim Quadrada’s fake 2	18	Original	Last	6439	3326.0	51.654
+Quim Quadrada’s fake 2	18	Kafka, start	Neither	11845	6565.5	55.428
+Quim Quadrada’s fake 2	18	Kafka, start	First	6264	3346.5	53.424
+Quim Quadrada’s fake 2	18	Kafka, start	Last	7975	4482.5	56.207
+Quim Quadrada’s fake 2	18	Kafka, end	Neither	12496	6769.5	54.173
+Quim Quadrada’s fake 2	18	Kafka, end	First	7081	3847.5	54.336
+Quim Quadrada’s fake 2	18	Kafka, end	Last	8532	4418.5	51.787
+Quim Quadrada’s fake 2	18	Kafka, random passage	Neither	12140	5975.0	49.217
+Quim Quadrada’s fake 2	18	Kafka, random passage	First	7027	3547.5	50.484
+Quim Quadrada’s fake 2	18	Kafka, random passage	Last	8603	4185.0	48.646
+Quim Quadrada’s fake 2	19	Original	Neither	9822	5240.5	53.355
+Quim Quadrada’s fake 2	19	Original	First	6210	3139.0	50.548
+Quim Quadrada’s fake 2	19	Original	Last	6179	3299.5	53.399
+Quim Quadrada’s fake 2	19	Kafka, start	Neither	12162	6752.0	55.517
+Quim Quadrada’s fake 2	19	Kafka, start	First	6512	3295.5	50.607
+Quim Quadrada’s fake 2	19	Kafka, start	Last	8436	4700.0	55.714
+Quim Quadrada’s fake 2	19	Kafka, end	Neither	11632	6053.5	52.042
+Quim Quadrada’s fake 2	19	Kafka, end	First	6267	3358.0	53.582
+Quim Quadrada’s fake 2	19	Kafka, end	Last	8050	4011.0	49.826
+Quim Quadrada’s fake 2	19	Kafka, random passage	Neither	10565	4947.0	46.824
+Quim Quadrada’s fake 2	19	Kafka, random passage	First	5885	2720.5	46.228
+Quim Quadrada’s fake 2	19	Kafka, random passage	Last	7033	3476.0	49.424
+Quim Quadrada’s fake 2	20	Original	Neither	10159	5331.0	52.476
+Quim Quadrada’s fake 2	20	Original	First	6347	3265.0	51.442
+Quim Quadrada’s fake 2	20	Original	Last	6660	3487.5	52.365
+Quim Quadrada’s fake 2	20	Kafka, start	Neither	11814	6685.5	56.590
+Quim Quadrada’s fake 2	20	Kafka, start	First	6120	3146.0	51.405
+Quim Quadrada’s fake 2	20	Kafka, start	Last	7952	4451.0	55.973
+Quim Quadrada’s fake 2	20	Kafka, end	Neither	10915	5808.5	53.216
+Quim Quadrada’s fake 2	20	Kafka, end	First	6015	3293.5	54.755
+Quim Quadrada’s fake 2	20	Kafka, end	Last	7261	3703.5	51.005
+Quim Quadrada’s fake 2	20	Kafka, random passage	Neither	11420	5733.5	50.206
+Quim Quadrada’s fake 2	20	Kafka, random passage	First	6405	3323.5	51.889
+Quim Quadrada’s fake 2	20	Kafka, random passage	Last	7769	3693.0	47.535
+Quim Quadrada’s fake 3	1	Original	Neither	9635	5246.5	54.453
+Quim Quadrada’s fake 3	1	Original	First	5287	2756.0	52.128
+Quim Quadrada’s fake 3	1	Original	Last	6640	3466.5	52.206
+Quim Quadrada’s fake 3	1	Kafka, start	Neither	13805	7602.0	55.067
+Quim Quadrada’s fake 3	1	Kafka, start	First	7854	4147.0	52.801
+Quim Quadrada’s fake 3	1	Kafka, start	Last	9781	5419.5	55.408
+Quim Quadrada’s fake 3	1	Kafka, end	Neither	12396	6596.0	53.211
+Quim Quadrada’s fake 3	1	Kafka, end	First	6632	3672.0	55.368
+Quim Quadrada’s fake 3	1	Kafka, end	Last	8346	4260.0	51.042
+Quim Quadrada’s fake 3	1	Kafka, random passage	Neither	12440	6127.5	49.256
+Quim Quadrada’s fake 3	1	Kafka, random passage	First	7127	3361.0	47.159
+Quim Quadrada’s fake 3	1	Kafka, random passage	Last	8616	4368.5	50.702
+Quim Quadrada’s fake 3	2	Original	Neither	8794	4947.0	56.254
+Quim Quadrada’s fake 3	2	Original	First	4843	2429.5	50.165
+Quim Quadrada’s fake 3	2	Original	Last	6100	3358.5	55.057
+Quim Quadrada’s fake 3	2	Kafka, start	Neither	11758	6365.5	54.138
+Quim Quadrada’s fake 3	2	Kafka, start	First	6613	3499.5	52.918
+Quim Quadrada’s fake 3	2	Kafka, start	Last	8025	4234.0	52.760
+Quim Quadrada’s fake 3	2	Kafka, end	Neither	10551	5654.0	53.587
+Quim Quadrada’s fake 3	2	Kafka, end	First	5789	3175.5	54.854
+Quim Quadrada’s fake 3	2	Kafka, end	Last	7008	3640.0	51.941
+Quim Quadrada’s fake 3	2	Kafka, random passage	Neither	11392	5689.5	49.943
+Quim Quadrada’s fake 3	2	Kafka, random passage	First	6302	3123.5	49.564
+Quim Quadrada’s fake 3	2	Kafka, random passage	Last	7945	4148.5	52.215
+Quim Quadrada’s fake 3	3	Original	Neither	9788	5369.5	54.858
+Quim Quadrada’s fake 3	3	Original	First	5239	2665.5	50.878
+Quim Quadrada’s fake 3	3	Original	Last	6724	3565.0	53.019
+Quim Quadrada’s fake 3	3	Kafka, start	Neither	11831	6456.0	54.569
+Quim Quadrada’s fake 3	3	Kafka, start	First	6440	3471.5	53.905
+Quim Quadrada’s fake 3	3	Kafka, start	Last	8050	4514.0	56.075
+Quim Quadrada’s fake 3	3	Kafka, end	Neither	9996	5108.5	51.105
+Quim Quadrada’s fake 3	3	Kafka, end	First	5455	2963.5	54.326
+Quim Quadrada’s fake 3	3	Kafka, end	Last	6143	2868.5	46.695
+Quim Quadrada’s fake 3	3	Kafka, random passage	Neither	10784	5526.0	51.243
+Quim Quadrada’s fake 3	3	Kafka, random passage	First	5906	2923.5	49.501
+Quim Quadrada’s fake 3	3	Kafka, random passage	Last	6977	3446.5	49.398
+Quim Quadrada’s fake 3	4	Original	Neither	9952	5405.5	54.316
+Quim Quadrada’s fake 3	4	Original	First	5758	2963.0	51.459
+Quim Quadrada’s fake 3	4	Original	Last	7164	3788.5	52.882
+Quim Quadrada’s fake 3	4	Kafka, start	Neither	12047	6544.5	54.325
+Quim Quadrada’s fake 3	4	Kafka, start	First	6744	3396.5	50.363
+Quim Quadrada’s fake 3	4	Kafka, start	Last	8211	4346.0	52.929
+Quim Quadrada’s fake 3	4	Kafka, end	Neither	10924	5773.5	52.852
+Quim Quadrada’s fake 3	4	Kafka, end	First	6329	3265.0	51.588
+Quim Quadrada’s fake 3	4	Kafka, end	Last	7423	3873.0	52.176
+Quim Quadrada’s fake 3	4	Kafka, random passage	Neither	11334	5489.5	48.434
+Quim Quadrada’s fake 3	4	Kafka, random passage	First	6364	3174.5	49.882
+Quim Quadrada’s fake 3	4	Kafka, random passage	Last	7642	3714.0	48.600
+Quim Quadrada’s fake 3	5	Original	Neither	9911	5486.5	55.358
+Quim Quadrada’s fake 3	5	Original	First	5394	2595.5	48.118
+Quim Quadrada’s fake 3	5	Original	Last	6849	3745.0	54.680
+Quim Quadrada’s fake 3	5	Kafka, start	Neither	11932	6692.0	56.084
+Quim Quadrada’s fake 3	5	Kafka, start	First	6103	3337.5	54.686
+Quim Quadrada’s fake 3	5	Kafka, start	Last	8279	4599.0	55.550
+Quim Quadrada’s fake 3	5	Kafka, end	Neither	11193	5897.0	52.685
+Quim Quadrada’s fake 3	5	Kafka, end	First	6184	3189.0	51.569
+Quim Quadrada’s fake 3	5	Kafka, end	Last	7659	3821.0	49.889
+Quim Quadrada’s fake 3	5	Kafka, random passage	Neither	11764	5658.5	48.100
+Quim Quadrada’s fake 3	5	Kafka, random passage	First	6636	3393.0	51.130
+Quim Quadrada’s fake 3	5	Kafka, random passage	Last	7896	3935.5	49.842
+Quim Quadrada’s fake 3	6	Original	Neither	9236	5079.5	54.997
+Quim Quadrada’s fake 3	6	Original	First	4905	2480.0	50.561
+Quim Quadrada’s fake 3	6	Original	Last	6255	3254.0	52.022
+Quim Quadrada’s fake 3	6	Kafka, start	Neither	12029	6706.5	55.753
+Quim Quadrada’s fake 3	6	Kafka, start	First	6576	3314.5	50.403
+Quim Quadrada’s fake 3	6	Kafka, start	Last	8300	4701.5	56.645
+Quim Quadrada’s fake 3	6	Kafka, end	Neither	10067	5449.5	54.132
+Quim Quadrada’s fake 3	6	Kafka, end	First	5613	3040.0	54.160
+Quim Quadrada’s fake 3	6	Kafka, end	Last	6670	3407.5	51.087
+Quim Quadrada’s fake 3	6	Kafka, random passage	Neither	11106	5547.0	49.946
+Quim Quadrada’s fake 3	6	Kafka, random passage	First	6050	3118.5	51.545
+Quim Quadrada’s fake 3	6	Kafka, random passage	Last	7796	4041.5	51.841
+Quim Quadrada’s fake 3	7	Original	Neither	10343	5615.0	54.288
+Quim Quadrada’s fake 3	7	Original	First	5671	2816.5	49.665
+Quim Quadrada’s fake 3	7	Original	Last	7298	3804.5	52.131
+Quim Quadrada’s fake 3	7	Kafka, start	Neither	11515	6363.5	55.263
+Quim Quadrada’s fake 3	7	Kafka, start	First	6061	2974.0	49.068
+Quim Quadrada’s fake 3	7	Kafka, start	Last	7681	4301.5	56.002
+Quim Quadrada’s fake 3	7	Kafka, end	Neither	10720	5679.0	52.976
+Quim Quadrada’s fake 3	7	Kafka, end	First	6308	3117.0	49.413
+Quim Quadrada’s fake 3	7	Kafka, end	Last	7004	3711.5	52.991
+Quim Quadrada’s fake 3	7	Kafka, random passage	Neither	12351	6339.0	51.324
+Quim Quadrada’s fake 3	7	Kafka, random passage	First	6646	3446.5	51.858
+Quim Quadrada’s fake 3	7	Kafka, random passage	Last	8145	3937.5	48.343
+Quim Quadrada’s fake 3	8	Original	Neither	10671	5723.5	53.636
+Quim Quadrada’s fake 3	8	Original	First	5963	3019.5	50.637
+Quim Quadrada’s fake 3	8	Original	Last	7451	3810.0	51.134
+Quim Quadrada’s fake 3	8	Kafka, start	Neither	12703	7078.5	55.723
+Quim Quadrada’s fake 3	8	Kafka, start	First	6532	3239.0	49.587
+Quim Quadrada’s fake 3	8	Kafka, start	Last	8455	4859.5	57.475
+Quim Quadrada’s fake 3	8	Kafka, end	Neither	12120	6413.5	52.917
+Quim Quadrada’s fake 3	8	Kafka, end	First	6804	3487.0	51.249
+Quim Quadrada’s fake 3	8	Kafka, end	Last	8019	4012.0	50.031
+Quim Quadrada’s fake 3	8	Kafka, random passage	Neither	11378	5819.5	51.147
+Quim Quadrada’s fake 3	8	Kafka, random passage	First	6389	3188.5	49.906
+Quim Quadrada’s fake 3	8	Kafka, random passage	Last	7591	4002.0	52.720
+Quim Quadrada’s fake 3	9	Original	Neither	8324	4473.5	53.742
+Quim Quadrada’s fake 3	9	Original	First	4257	2199.0	51.656
+Quim Quadrada’s fake 3	9	Original	Last	5652	2937.5	51.973
+Quim Quadrada’s fake 3	9	Kafka, start	Neither	11742	6298.5	53.641
+Quim Quadrada’s fake 3	9	Kafka, start	First	6321	3173.0	50.198
+Quim Quadrada’s fake 3	9	Kafka, start	Last	8308	4450.0	53.563
+Quim Quadrada’s fake 3	9	Kafka, end	Neither	11432	6099.0	53.350
+Quim Quadrada’s fake 3	9	Kafka, end	First	6281	3378.0	53.781
+Quim Quadrada’s fake 3	9	Kafka, end	Last	7391	3653.5	49.432
+Quim Quadrada’s fake 3	9	Kafka, random passage	Neither	11186	5902.5	52.767
+Quim Quadrada’s fake 3	9	Kafka, random passage	First	6297	3355.0	53.279
+Quim Quadrada’s fake 3	9	Kafka, random passage	Last	7653	3949.5	51.607
+Quim Quadrada’s fake 3	10	Original	Neither	9446	5172.5	54.759
+Quim Quadrada’s fake 3	10	Original	First	5213	2720.5	52.187
+Quim Quadrada’s fake 3	10	Original	Last	6505	3388.0	52.083
+Quim Quadrada’s fake 3	10	Kafka, start	Neither	12670	6943.5	54.803
+Quim Quadrada’s fake 3	10	Kafka, start	First	6521	3304.5	50.675
+Quim Quadrada’s fake 3	10	Kafka, start	Last	9141	4841.5	52.965
+Quim Quadrada’s fake 3	10	Kafka, end	Neither	10973	5745.5	52.360
+Quim Quadrada’s fake 3	10	Kafka, end	First	6027	2971.0	49.295
+Quim Quadrada’s fake 3	10	Kafka, end	Last	7488	3783.5	50.528
+Quim Quadrada’s fake 3	10	Kafka, random passage	Neither	10923	5492.5	50.284
+Quim Quadrada’s fake 3	10	Kafka, random passage	First	5704	2772.5	48.606
+Quim Quadrada’s fake 3	10	Kafka, random passage	Last	7068	3546.5	50.177
+Quim Quadrada’s fake 3	11	Original	Neither	11348	6132.5	54.040
+Quim Quadrada’s fake 3	11	Original	First	6529	3310.0	50.697
+Quim Quadrada’s fake 3	11	Original	Last	8123	4148.0	51.065
+Quim Quadrada’s fake 3	11	Kafka, start	Neither	14063	7666.5	54.515
+Quim Quadrada’s fake 3	11	Kafka, start	First	7637	3995.5	52.318
+Quim Quadrada’s fake 3	11	Kafka, start	Last	9630	5199.5	53.993
+Quim Quadrada’s fake 3	11	Kafka, end	Neither	11869	6321.0	53.256
+Quim Quadrada’s fake 3	11	Kafka, end	First	6645	3470.0	52.220
+Quim Quadrada’s fake 3	11	Kafka, end	Last	7891	4055.0	51.388
+Quim Quadrada’s fake 3	11	Kafka, random passage	Neither	11854	5864.5	49.473
+Quim Quadrada’s fake 3	11	Kafka, random passage	First	6528	3246.0	49.724
+Quim Quadrada’s fake 3	11	Kafka, random passage	Last	8547	4231.5	49.509
+Quim Quadrada’s fake 3	12	Original	Neither	11502	6219.5	54.073
+Quim Quadrada’s fake 3	12	Original	First	6631	3298.5	49.744
+Quim Quadrada’s fake 3	12	Original	Last	8317	4409.0	53.012
+Quim Quadrada’s fake 3	12	Kafka, start	Neither	13104	7398.0	56.456
+Quim Quadrada’s fake 3	12	Kafka, start	First	7317	3727.5	50.943
+Quim Quadrada’s fake 3	12	Kafka, start	Last	9405	5315.0	56.512
+Quim Quadrada’s fake 3	12	Kafka, end	Neither	12037	6189.5	51.421
+Quim Quadrada’s fake 3	12	Kafka, end	First	6793	3780.5	55.653
+Quim Quadrada’s fake 3	12	Kafka, end	Last	8173	4206.5	51.468
+Quim Quadrada’s fake 3	12	Kafka, random passage	Neither	12962	6386.5	49.271
+Quim Quadrada’s fake 3	12	Kafka, random passage	First	7735	3785.0	48.933
+Quim Quadrada’s fake 3	12	Kafka, random passage	Last	9228	4545.0	49.252
+Quim Quadrada’s fake 3	13	Original	Neither	10478	5670.5	54.118
+Quim Quadrada’s fake 3	13	Original	First	6022	3019.0	50.133
+Quim Quadrada’s fake 3	13	Original	Last	7270	3766.5	51.809
+Quim Quadrada’s fake 3	13	Kafka, start	Neither	12516	6694.0	53.484
+Quim Quadrada’s fake 3	13	Kafka, start	First	7032	3641.0	51.778
+Quim Quadrada’s fake 3	13	Kafka, start	Last	8569	4440.5	51.821
+Quim Quadrada’s fake 3	13	Kafka, end	Neither	11123	5641.5	50.719
+Quim Quadrada’s fake 3	13	Kafka, end	First	6149	3101.0	50.431
+Quim Quadrada’s fake 3	13	Kafka, end	Last	7361	3614.0	49.097
+Quim Quadrada’s fake 3	13	Kafka, random passage	Neither	12668	6363.5	50.233
+Quim Quadrada’s fake 3	13	Kafka, random passage	First	7492	3891.0	51.935
+Quim Quadrada’s fake 3	13	Kafka, random passage	Last	8926	4245.0	47.558
+Quim Quadrada’s fake 3	14	Original	Neither	8340	4509.0	54.065
+Quim Quadrada’s fake 3	14	Original	First	4555	2321.0	50.955
+Quim Quadrada’s fake 3	14	Original	Last	5614	2951.0	52.565
+Quim Quadrada’s fake 3	14	Kafka, start	Neither	10613	5780.0	54.462
+Quim Quadrada’s fake 3	14	Kafka, start	First	5499	2668.0	48.518
+Quim Quadrada’s fake 3	14	Kafka, start	Last	7075	3983.0	56.297
+Quim Quadrada’s fake 3	14	Kafka, end	Neither	9363	5053.0	53.968
+Quim Quadrada’s fake 3	14	Kafka, end	First	4638	2309.5	49.795
+Quim Quadrada’s fake 3	14	Kafka, end	Last	6066	3119.0	51.418
+Quim Quadrada’s fake 3	14	Kafka, random passage	Neither	10495	5399.0	51.444
+Quim Quadrada’s fake 3	14	Kafka, random passage	First	5183	2584.5	49.865
+Quim Quadrada’s fake 3	14	Kafka, random passage	Last	6926	3480.5	50.253
+Quim Quadrada’s fake 3	15	Original	Neither	11739	6325.0	53.880
+Quim Quadrada’s fake 3	15	Original	First	7097	3574.0	50.359
+Quim Quadrada’s fake 3	15	Original	Last	8392	4422.5	52.699
+Quim Quadrada’s fake 3	15	Kafka, start	Neither	12996	6926.0	53.293
+Quim Quadrada’s fake 3	15	Kafka, start	First	7095	3581.0	50.472
+Quim Quadrada’s fake 3	15	Kafka, start	Last	9291	4928.5	53.046
+Quim Quadrada’s fake 3	15	Kafka, end	Neither	12339	6235.5	50.535
+Quim Quadrada’s fake 3	15	Kafka, end	First	6607	3470.0	52.520
+Quim Quadrada’s fake 3	15	Kafka, end	Last	8679	4256.5	49.044
+Quim Quadrada’s fake 3	15	Kafka, random passage	Neither	14143	7035.0	49.742
+Quim Quadrada’s fake 3	15	Kafka, random passage	First	7794	3781.5	48.518
+Quim Quadrada’s fake 3	15	Kafka, random passage	Last	10293	5021.5	48.786
+Quim Quadrada’s fake 3	16	Original	Neither	11516	6201.0	53.847
+Quim Quadrada’s fake 3	16	Original	First	6695	3315.0	49.515
+Quim Quadrada’s fake 3	16	Original	Last	8124	4223.0	51.982
+Quim Quadrada’s fake 3	16	Kafka, start	Neither	14059	7837.5	55.747
+Quim Quadrada’s fake 3	16	Kafka, start	First	7872	4153.0	52.757
+Quim Quadrada’s fake 3	16	Kafka, start	Last	9617	5207.5	54.149
+Quim Quadrada’s fake 3	16	Kafka, end	Neither	12779	6828.5	53.435
+Quim Quadrada’s fake 3	16	Kafka, end	First	7364	4041.0	54.875
+Quim Quadrada’s fake 3	16	Kafka, end	Last	8816	4514.5	51.208
+Quim Quadrada’s fake 3	16	Kafka, random passage	Neither	12783	6486.0	50.739
+Quim Quadrada’s fake 3	16	Kafka, random passage	First	7253	3539.0	48.794
+Quim Quadrada’s fake 3	16	Kafka, random passage	Last	8924	4750.5	53.233
+Quim Quadrada’s fake 3	17	Original	Neither	9908	5448.5	54.991
+Quim Quadrada’s fake 3	17	Original	First	5498	2890.0	52.565
+Quim Quadrada’s fake 3	17	Original	Last	6846	3677.0	53.710
+Quim Quadrada’s fake 3	17	Kafka, start	Neither	13549	7540.0	55.650
+Quim Quadrada’s fake 3	17	Kafka, start	First	8086	4176.5	51.651
+Quim Quadrada’s fake 3	17	Kafka, start	Last	9776	5317.5	54.393
+Quim Quadrada’s fake 3	17	Kafka, end	Neither	11891	6271.0	52.737
+Quim Quadrada’s fake 3	17	Kafka, end	First	6234	3133.0	50.257
+Quim Quadrada’s fake 3	17	Kafka, end	Last	8276	4204.5	50.804
+Quim Quadrada’s fake 3	17	Kafka, random passage	Neither	11525	5740.0	49.805
+Quim Quadrada’s fake 3	17	Kafka, random passage	First	6532	3265.0	49.985
+Quim Quadrada’s fake 3	17	Kafka, random passage	Last	8246	4302.5	52.177
+Quim Quadrada’s fake 3	18	Original	Neither	10512	5638.0	53.634
+Quim Quadrada’s fake 3	18	Original	First	6067	3081.5	50.791
+Quim Quadrada’s fake 3	18	Original	Last	7440	3895.0	52.352
+Quim Quadrada’s fake 3	18	Kafka, start	Neither	12730	6789.5	53.335
+Quim Quadrada’s fake 3	18	Kafka, start	First	6526	3338.0	51.149
+Quim Quadrada’s fake 3	18	Kafka, start	Last	8857	4641.0	52.399
+Quim Quadrada’s fake 3	18	Kafka, end	Neither	10569	5569.0	52.692
+Quim Quadrada’s fake 3	18	Kafka, end	First	6181	3186.0	51.545
+Quim Quadrada’s fake 3	18	Kafka, end	Last	6844	3540.5	51.731
+Quim Quadrada’s fake 3	18	Kafka, random passage	Neither	11237	5953.0	52.977
+Quim Quadrada’s fake 3	18	Kafka, random passage	First	6237	3159.5	50.657
+Quim Quadrada’s fake 3	18	Kafka, random passage	Last	7737	4086.0	52.811
+Quim Quadrada’s fake 3	19	Original	Neither	9836	5247.5	53.350
+Quim Quadrada’s fake 3	19	Original	First	5792	2878.5	49.698
+Quim Quadrada’s fake 3	19	Original	Last	6953	3633.5	52.258
+Quim Quadrada’s fake 3	19	Kafka, start	Neither	12241	6861.0	56.049
+Quim Quadrada’s fake 3	19	Kafka, start	First	6420	3454.0	53.801
+Quim Quadrada’s fake 3	19	Kafka, start	Last	8625	4798.5	55.635
+Quim Quadrada’s fake 3	19	Kafka, end	Neither	12306	6451.0	52.422
+Quim Quadrada’s fake 3	19	Kafka, end	First	6446	3412.5	52.940
+Quim Quadrada’s fake 3	19	Kafka, end	Last	8420	4224.0	50.166
+Quim Quadrada’s fake 3	19	Kafka, random passage	Neither	12178	6120.0	50.255
+Quim Quadrada’s fake 3	19	Kafka, random passage	First	7202	3599.0	49.972
+Quim Quadrada’s fake 3	19	Kafka, random passage	Last	8218	4048.0	49.258
+Quim Quadrada’s fake 3	20	Original	Neither	8371	4509.5	53.871
+Quim Quadrada’s fake 3	20	Original	First	4231	2156.5	50.969
+Quim Quadrada’s fake 3	20	Original	Last	5571	2899.5	52.046
+Quim Quadrada’s fake 3	20	Kafka, start	Neither	10324	5673.0	54.950
+Quim Quadrada’s fake 3	20	Kafka, start	First	4847	2395.5	49.422
+Quim Quadrada’s fake 3	20	Kafka, start	Last	7243	4002.5	55.260
+Quim Quadrada’s fake 3	20	Kafka, end	Neither	8601	4630.5	53.837
+Quim Quadrada’s fake 3	20	Kafka, end	First	4371	2439.0	55.800
+Quim Quadrada’s fake 3	20	Kafka, end	Last	5087	2550.5	50.138
+Quim Quadrada’s fake 3	20	Kafka, random passage	Neither	9499	5012.0	52.763
+Quim Quadrada’s fake 3	20	Kafka, random passage	First	4655	2307.5	49.570
+Quim Quadrada’s fake 3	20	Kafka, random passage	Last	6326	3282.5	51.889
+Quim Quadrada’s fake 4	1	Original	Neither	10122	5416.5	53.512
+Quim Quadrada’s fake 4	1	Original	First	5844	3025.5	51.771
+Quim Quadrada’s fake 4	1	Original	Last	7034	3795.0	53.952
+Quim Quadrada’s fake 4	1	Kafka, start	Neither	12698	6766.0	53.284
+Quim Quadrada’s fake 4	1	Kafka, start	First	6903	3332.0	48.269
+Quim Quadrada’s fake 4	1	Kafka, start	Last	8910	4985.5	55.954
+Quim Quadrada’s fake 4	1	Kafka, end	Neither	10714	5824.5	54.363
+Quim Quadrada’s fake 4	1	Kafka, end	First	5496	2864.0	52.111
+Quim Quadrada’s fake 4	1	Kafka, end	Last	6909	3710.0	53.698
+Quim Quadrada’s fake 4	1	Kafka, random passage	Neither	11240	5613.5	49.942
+Quim Quadrada’s fake 4	1	Kafka, random passage	First	6289	3122.0	49.642
+Quim Quadrada’s fake 4	1	Kafka, random passage	Last	7761	3880.5	50.000
+Quim Quadrada’s fake 4	2	Original	Neither	9654	5091.0	52.735
+Quim Quadrada’s fake 4	2	Original	First	5695	2640.5	46.365
+Quim Quadrada’s fake 4	2	Original	Last	6357	3466.0	54.523
+Quim Quadrada’s fake 4	2	Kafka, start	Neither	12220	6650.0	54.419
+Quim Quadrada’s fake 4	2	Kafka, start	First	6623	3377.5	50.997
+Quim Quadrada’s fake 4	2	Kafka, start	Last	7982	4517.0	56.590
+Quim Quadrada’s fake 4	2	Kafka, end	Neither	10507	5691.0	54.164
+Quim Quadrada’s fake 4	2	Kafka, end	First	5907	3239.0	54.833
+Quim Quadrada’s fake 4	2	Kafka, end	Last	7021	3687.0	52.514
+Quim Quadrada’s fake 4	2	Kafka, random passage	Neither	10665	5525.5	51.810
+Quim Quadrada’s fake 4	2	Kafka, random passage	First	5628	2832.0	50.320
+Quim Quadrada’s fake 4	2	Kafka, random passage	Last	7038	3626.0	51.520
+Quim Quadrada’s fake 4	3	Original	Neither	9445	5010.0	53.044
+Quim Quadrada’s fake 4	3	Original	First	5567	2723.0	48.913
+Quim Quadrada’s fake 4	3	Original	Last	6234	3404.5	54.612
+Quim Quadrada’s fake 4	3	Kafka, start	Neither	12541	7108.5	56.682
+Quim Quadrada’s fake 4	3	Kafka, start	First	6823	3502.5	51.334
+Quim Quadrada’s fake 4	3	Kafka, start	Last	8642	4846.0	56.075
+Quim Quadrada’s fake 4	3	Kafka, end	Neither	10551	5858.5	55.526
+Quim Quadrada’s fake 4	3	Kafka, end	First	5667	3036.5	53.582
+Quim Quadrada’s fake 4	3	Kafka, end	Last	6778	3667.5	54.109
+Quim Quadrada’s fake 4	3	Kafka, random passage	Neither	11357	5738.5	50.528
+Quim Quadrada’s fake 4	3	Kafka, random passage	First	6262	3221.0	51.437
+Quim Quadrada’s fake 4	3	Kafka, random passage	Last	7903	3850.5	48.722
+Quim Quadrada’s fake 4	4	Original	Neither	9078	4861.0	53.547
+Quim Quadrada’s fake 4	4	Original	First	5036	2458.0	48.809
+Quim Quadrada’s fake 4	4	Original	Last	5920	3118.5	52.677
+Quim Quadrada’s fake 4	4	Kafka, start	Neither	11845	6610.0	55.804
+Quim Quadrada’s fake 4	4	Kafka, start	First	6119	3260.5	53.285
+Quim Quadrada’s fake 4	4	Kafka, start	Last	8150	4731.5	58.055
+Quim Quadrada’s fake 4	4	Kafka, end	Neither	10032	5174.0	51.575
+Quim Quadrada’s fake 4	4	Kafka, end	First	5011	2668.0	53.243
+Quim Quadrada’s fake 4	4	Kafka, end	Last	6341	3181.0	50.166
+Quim Quadrada’s fake 4	4	Kafka, random passage	Neither	10773	5700.5	52.915
+Quim Quadrada’s fake 4	4	Kafka, random passage	First	6000	3072.5	51.208
+Quim Quadrada’s fake 4	4	Kafka, random passage	Last	7135	3698.0	51.829
+Quim Quadrada’s fake 4	5	Original	Neither	9256	4910.0	53.047
+Quim Quadrada’s fake 4	5	Original	First	5079	2430.5	47.854
+Quim Quadrada’s fake 4	5	Original	Last	6046	3302.5	54.623
+Quim Quadrada’s fake 4	5	Kafka, start	Neither	12429	6679.0	53.737
+Quim Quadrada’s fake 4	5	Kafka, start	First	6135	3213.0	52.372
+Quim Quadrada’s fake 4	5	Kafka, start	Last	8285	4521.0	54.568
+Quim Quadrada’s fake 4	5	Kafka, end	Neither	10327	5342.5	51.733
+Quim Quadrada’s fake 4	5	Kafka, end	First	5664	2945.0	51.995
+Quim Quadrada’s fake 4	5	Kafka, end	Last	6813	3441.0	50.506
+Quim Quadrada’s fake 4	5	Kafka, random passage	Neither	11681	5956.0	50.989
+Quim Quadrada’s fake 4	5	Kafka, random passage	First	6499	3241.0	49.869
+Quim Quadrada’s fake 4	5	Kafka, random passage	Last	7748	3798.0	49.019
+Quim Quadrada’s fake 4	6	Original	Neither	9614	5092.0	52.964
+Quim Quadrada’s fake 4	6	Original	First	5833	2867.0	49.151
+Quim Quadrada’s fake 4	6	Original	Last	6499	3658.5	56.293
+Quim Quadrada’s fake 4	6	Kafka, start	Neither	11430	6214.5	54.370
+Quim Quadrada’s fake 4	6	Kafka, start	First	5995	2875.5	47.965
+Quim Quadrada’s fake 4	6	Kafka, start	Last	7565	4204.5	55.578
+Quim Quadrada’s fake 4	6	Kafka, end	Neither	11438	5892.5	51.517
+Quim Quadrada’s fake 4	6	Kafka, end	First	6490	3398.0	52.357
+Quim Quadrada’s fake 4	6	Kafka, end	Last	7788	3914.0	50.257
+Quim Quadrada’s fake 4	6	Kafka, random passage	Neither	10390	5117.0	49.249
+Quim Quadrada’s fake 4	6	Kafka, random passage	First	5889	3183.5	54.058
+Quim Quadrada’s fake 4	6	Kafka, random passage	Last	6817	3397.5	49.839
+Quim Quadrada’s fake 4	7	Original	Neither	8425	4419.5	52.457
+Quim Quadrada’s fake 4	7	Original	First	4514	2129.0	47.164
+Quim Quadrada’s fake 4	7	Original	Last	5330	2843.5	53.349
+Quim Quadrada’s fake 4	7	Kafka, start	Neither	12085	6772.5	56.041
+Quim Quadrada’s fake 4	7	Kafka, start	First	5928	3085.0	52.041
+Quim Quadrada’s fake 4	7	Kafka, start	Last	8274	4593.0	55.511
+Quim Quadrada’s fake 4	7	Kafka, end	Neither	10517	5428.5	51.616
+Quim Quadrada’s fake 4	7	Kafka, end	First	5663	3011.5	53.179
+Quim Quadrada’s fake 4	7	Kafka, end	Last	6914	3449.5	49.892
+Quim Quadrada’s fake 4	7	Kafka, random passage	Neither	11196	5451.5	48.691
+Quim Quadrada’s fake 4	7	Kafka, random passage	First	6093	3234.0	53.077
+Quim Quadrada’s fake 4	7	Kafka, random passage	Last	7248	3427.0	47.282
+Quim Quadrada’s fake 4	8	Original	Neither	10454	5617.5	53.735
+Quim Quadrada’s fake 4	8	Original	First	6221	3099.5	49.823
+Quim Quadrada’s fake 4	8	Original	Last	7274	3902.0	53.643
+Quim Quadrada’s fake 4	8	Kafka, start	Neither	12326	6741.0	54.689
+Quim Quadrada’s fake 4	8	Kafka, start	First	6699	3390.0	50.605
+Quim Quadrada’s fake 4	8	Kafka, start	Last	8484	4703.5	55.440
+Quim Quadrada’s fake 4	8	Kafka, end	Neither	11020	6156.0	55.862
+Quim Quadrada’s fake 4	8	Kafka, end	First	6466	3535.5	54.678
+Quim Quadrada’s fake 4	8	Kafka, end	Last	7535	4047.0	53.709
+Quim Quadrada’s fake 4	8	Kafka, random passage	Neither	12496	6294.5	50.372
+Quim Quadrada’s fake 4	8	Kafka, random passage	First	6825	3385.0	49.597
+Quim Quadrada’s fake 4	8	Kafka, random passage	Last	9162	4601.5	50.224
+Quim Quadrada’s fake 4	9	Original	Neither	9030	4851.5	53.726
+Quim Quadrada’s fake 4	9	Original	First	5393	2702.5	50.111
+Quim Quadrada’s fake 4	9	Original	Last	5969	3263.0	54.666
+Quim Quadrada’s fake 4	9	Kafka, start	Neither	11635	6400.5	55.011
+Quim Quadrada’s fake 4	9	Kafka, start	First	6203	3087.5	49.774
+Quim Quadrada’s fake 4	9	Kafka, start	Last	8081	4547.0	56.268
+Quim Quadrada’s fake 4	9	Kafka, end	Neither	9925	5272.5	53.123
+Quim Quadrada’s fake 4	9	Kafka, end	First	5668	2918.5	51.491
+Quim Quadrada’s fake 4	9	Kafka, end	Last	6281	3197.5	50.907
+Quim Quadrada’s fake 4	9	Kafka, random passage	Neither	9574	4758.0	49.697
+Quim Quadrada’s fake 4	9	Kafka, random passage	First	5315	2721.5	51.204
+Quim Quadrada’s fake 4	9	Kafka, random passage	Last	6340	3031.5	47.815
+Quim Quadrada’s fake 4	10	Original	Neither	10680	5608.0	52.509
+Quim Quadrada’s fake 4	10	Original	First	6266	2995.0	47.798
+Quim Quadrada’s fake 4	10	Original	Last	7162	3797.0	53.016
+Quim Quadrada’s fake 4	10	Kafka, start	Neither	12982	7168.5	55.219
+Quim Quadrada’s fake 4	10	Kafka, start	First	7715	3895.5	50.493
+Quim Quadrada’s fake 4	10	Kafka, start	Last	8609	4888.5	56.784
+Quim Quadrada’s fake 4	10	Kafka, end	Neither	11258	5930.0	52.674
+Quim Quadrada’s fake 4	10	Kafka, end	First	6004	3272.5	54.505
+Quim Quadrada’s fake 4	10	Kafka, end	Last	7511	3771.5	50.213
+Quim Quadrada’s fake 4	10	Kafka, random passage	Neither	11315	5916.5	52.289
+Quim Quadrada’s fake 4	10	Kafka, random passage	First	6082	3089.0	50.789
+Quim Quadrada’s fake 4	10	Kafka, random passage	Last	7531	3891.0	51.666
+Quim Quadrada’s fake 4	11	Original	Neither	10001	5237.5	52.370
+Quim Quadrada’s fake 4	11	Original	First	5628	2786.0	49.502
+Quim Quadrada’s fake 4	11	Original	Last	6865	3594.5	52.360
+Quim Quadrada’s fake 4	11	Kafka, start	Neither	12279	6743.5	54.919
+Quim Quadrada’s fake 4	11	Kafka, start	First	6483	3385.5	52.221
+Quim Quadrada’s fake 4	11	Kafka, start	Last	8459	4761.0	56.283
+Quim Quadrada’s fake 4	11	Kafka, end	Neither	10855	5797.5	53.409
+Quim Quadrada’s fake 4	11	Kafka, end	First	5741	2944.5	51.289
+Quim Quadrada’s fake 4	11	Kafka, end	Last	7109	3670.0	51.625
+Quim Quadrada’s fake 4	11	Kafka, random passage	Neither	11618	5910.0	50.869
+Quim Quadrada’s fake 4	11	Kafka, random passage	First	6679	3333.0	49.903
+Quim Quadrada’s fake 4	11	Kafka, random passage	Last	7840	3912.5	49.904
+Quim Quadrada’s fake 4	12	Original	Neither	10287	5438.5	52.868
+Quim Quadrada’s fake 4	12	Original	First	5996	2914.5	48.607
+Quim Quadrada’s fake 4	12	Original	Last	6934	3776.5	54.464
+Quim Quadrada’s fake 4	12	Kafka, start	Neither	13261	7467.5	56.312
+Quim Quadrada’s fake 4	12	Kafka, start	First	7401	3782.5	51.108
+Quim Quadrada’s fake 4	12	Kafka, start	Last	9161	5050.0	55.125
+Quim Quadrada’s fake 4	12	Kafka, end	Neither	10977	5677.5	51.722
+Quim Quadrada’s fake 4	12	Kafka, end	First	6497	3359.0	51.701
+Quim Quadrada’s fake 4	12	Kafka, end	Last	7521	3821.5	50.811
+Quim Quadrada’s fake 4	12	Kafka, random passage	Neither	11511	5814.0	50.508
+Quim Quadrada’s fake 4	12	Kafka, random passage	First	6588	3251.5	49.355
+Quim Quadrada’s fake 4	12	Kafka, random passage	Last	7738	3830.5	49.502
+Quim Quadrada’s fake 4	13	Original	Neither	8147	4324.0	53.075
+Quim Quadrada’s fake 4	13	Original	First	4417	2155.0	48.789
+Quim Quadrada’s fake 4	13	Original	Last	5213	2785.5	53.434
+Quim Quadrada’s fake 4	13	Kafka, start	Neither	10732	5859.5	54.598
+Quim Quadrada’s fake 4	13	Kafka, start	First	5362	2658.0	49.571
+Quim Quadrada’s fake 4	13	Kafka, start	Last	7326	4041.0	55.160
+Quim Quadrada’s fake 4	13	Kafka, end	Neither	10335	5515.0	53.362
+Quim Quadrada’s fake 4	13	Kafka, end	First	5795	3015.5	52.036
+Quim Quadrada’s fake 4	13	Kafka, end	Last	7137	3817.5	53.489
+Quim Quadrada’s fake 4	13	Kafka, random passage	Neither	11009	5483.0	49.805
+Quim Quadrada’s fake 4	13	Kafka, random passage	First	5759	2860.0	49.661
+Quim Quadrada’s fake 4	13	Kafka, random passage	Last	7285	3450.0	47.358
+Quim Quadrada’s fake 4	14	Original	Neither	10742	5652.5	52.621
+Quim Quadrada’s fake 4	14	Original	First	6316	3054.0	48.353
+Quim Quadrada’s fake 4	14	Original	Last	7532	4009.5	53.233
+Quim Quadrada’s fake 4	14	Kafka, start	Neither	12771	7013.5	54.917
+Quim Quadrada’s fake 4	14	Kafka, start	First	6838	3481.0	50.907
+Quim Quadrada’s fake 4	14	Kafka, start	Last	8403	4587.5	54.594
+Quim Quadrada’s fake 4	14	Kafka, end	Neither	11241	6063.5	53.941
+Quim Quadrada’s fake 4	14	Kafka, end	First	6721	3687.0	54.858
+Quim Quadrada’s fake 4	14	Kafka, end	Last	7493	3819.5	50.974
+Quim Quadrada’s fake 4	14	Kafka, random passage	Neither	11985	5646.5	47.113
+Quim Quadrada’s fake 4	14	Kafka, random passage	First	6416	3047.0	47.491
+Quim Quadrada’s fake 4	14	Kafka, random passage	Last	8243	4079.5	49.490
+Quim Quadrada’s fake 4	15	Original	Neither	9686	5105.5	52.710
+Quim Quadrada’s fake 4	15	Original	First	5680	2691.5	47.386
+Quim Quadrada’s fake 4	15	Original	Last	6669	3528.0	52.901
+Quim Quadrada’s fake 4	15	Kafka, start	Neither	12460	6906.5	55.429
+Quim Quadrada’s fake 4	15	Kafka, start	First	6814	3684.5	54.072
+Quim Quadrada’s fake 4	15	Kafka, start	Last	8453	4658.0	55.105
+Quim Quadrada’s fake 4	15	Kafka, end	Neither	11280	5930.5	52.575
+Quim Quadrada’s fake 4	15	Kafka, end	First	6360	3330.0	52.358
+Quim Quadrada’s fake 4	15	Kafka, end	Last	7673	3816.0	49.733
+Quim Quadrada’s fake 4	15	Kafka, random passage	Neither	11072	5590.0	50.488
+Quim Quadrada’s fake 4	15	Kafka, random passage	First	6516	3258.0	50.000
+Quim Quadrada’s fake 4	15	Kafka, random passage	Last	7554	3660.5	48.458
+Quim Quadrada’s fake 4	16	Original	Neither	10820	5811.0	53.706
+Quim Quadrada’s fake 4	16	Original	First	6554	3263.0	49.786
+Quim Quadrada’s fake 4	16	Original	Last	7676	4083.0	53.192
+Quim Quadrada’s fake 4	16	Kafka, start	Neither	13788	7456.0	54.076
+Quim Quadrada’s fake 4	16	Kafka, start	First	7687	3961.0	51.529
+Quim Quadrada’s fake 4	16	Kafka, start	Last	9778	5345.5	54.669
+Quim Quadrada’s fake 4	16	Kafka, end	Neither	12267	6507.5	53.049
+Quim Quadrada’s fake 4	16	Kafka, end	First	6834	3643.0	53.307
+Quim Quadrada’s fake 4	16	Kafka, end	Last	8445	4351.0	51.522
+Quim Quadrada’s fake 4	16	Kafka, random passage	Neither	12397	6380.0	51.464
+Quim Quadrada’s fake 4	16	Kafka, random passage	First	7083	3542.5	50.014
+Quim Quadrada’s fake 4	16	Kafka, random passage	Last	8674	4439.0	51.176
+Quim Quadrada’s fake 4	17	Original	Neither	9530	5101.5	53.531
+Quim Quadrada’s fake 4	17	Original	First	5548	2655.0	47.855
+Quim Quadrada’s fake 4	17	Original	Last	6494	3431.0	52.833
+Quim Quadrada’s fake 4	17	Kafka, start	Neither	12161	6582.5	54.128
+Quim Quadrada’s fake 4	17	Kafka, start	First	6196	3018.5	48.717
+Quim Quadrada’s fake 4	17	Kafka, start	Last	8018	4340.5	54.134
+Quim Quadrada’s fake 4	17	Kafka, end	Neither	10383	5430.0	52.297
+Quim Quadrada’s fake 4	17	Kafka, end	First	6127	3209.0	52.375
+Quim Quadrada’s fake 4	17	Kafka, end	Last	6647	3315.0	49.872
+Quim Quadrada’s fake 4	17	Kafka, random passage	Neither	10790	5233.5	48.503
+Quim Quadrada’s fake 4	17	Kafka, random passage	First	6091	3121.5	51.248
+Quim Quadrada’s fake 4	17	Kafka, random passage	Last	7447	3566.5	47.892
+Quim Quadrada’s fake 4	18	Original	Neither	8178	4357.0	53.277
+Quim Quadrada’s fake 4	18	Original	First	4428	2144.0	48.419
+Quim Quadrada’s fake 4	18	Original	Last	5358	2956.5	55.179
+Quim Quadrada’s fake 4	18	Kafka, start	Neither	10258	5659.5	55.172
+Quim Quadrada’s fake 4	18	Kafka, start	First	4753	2431.5	51.157
+Quim Quadrada’s fake 4	18	Kafka, start	Last	7091	3842.5	54.188
+Quim Quadrada’s fake 4	18	Kafka, end	Neither	9190	4935.0	53.700
+Quim Quadrada’s fake 4	18	Kafka, end	First	4876	2701.5	55.404
+Quim Quadrada’s fake 4	18	Kafka, end	Last	5714	3078.5	53.876
+Quim Quadrada’s fake 4	18	Kafka, random passage	Neither	9540	4926.0	51.635
+Quim Quadrada’s fake 4	18	Kafka, random passage	First	4834	2428.0	50.228
+Quim Quadrada’s fake 4	18	Kafka, random passage	Last	5975	2917.0	48.820
+Quim Quadrada’s fake 4	19	Original	Neither	8792	4424.5	50.324
+Quim Quadrada’s fake 4	19	Original	First	5069	2487.0	49.063
+Quim Quadrada’s fake 4	19	Original	Last	5634	2943.5	52.245
+Quim Quadrada’s fake 4	19	Kafka, start	Neither	12235	6319.0	51.647
+Quim Quadrada’s fake 4	19	Kafka, start	First	6308	3105.5	49.231
+Quim Quadrada’s fake 4	19	Kafka, start	Last	7761	4085.0	52.635
+Quim Quadrada’s fake 4	19	Kafka, end	Neither	9769	5021.5	51.402
+Quim Quadrada’s fake 4	19	Kafka, end	First	5114	2636.0	51.545
+Quim Quadrada’s fake 4	19	Kafka, end	Last	6270	3144.0	50.144
+Quim Quadrada’s fake 4	19	Kafka, random passage	Neither	10128	5002.0	49.388
+Quim Quadrada’s fake 4	19	Kafka, random passage	First	5677	2801.0	49.339
+Quim Quadrada’s fake 4	19	Kafka, random passage	Last	6451	3236.0	50.163
+Quim Quadrada’s fake 4	20	Original	Neither	9898	5150.0	52.031
+Quim Quadrada’s fake 4	20	Original	First	5670	2768.0	48.818
+Quim Quadrada’s fake 4	20	Original	Last	6783	3514.5	51.813
+Quim Quadrada’s fake 4	20	Kafka, start	Neither	12002	6412.0	53.424
+Quim Quadrada’s fake 4	20	Kafka, start	First	6623	3321.0	50.143
+Quim Quadrada’s fake 4	20	Kafka, start	Last	8220	4438.5	53.996
+Quim Quadrada’s fake 4	20	Kafka, end	Neither	10551	5617.0	53.237
+Quim Quadrada’s fake 4	20	Kafka, end	First	5539	3016.5	54.459
+Quim Quadrada’s fake 4	20	Kafka, end	Last	6902	3532.0	51.174
+Quim Quadrada’s fake 4	20	Kafka, random passage	Neither	10505	5061.0	48.177
+Quim Quadrada’s fake 4	20	Kafka, random passage	First	5643	2738.0	48.520
+Quim Quadrada’s fake 4	20	Kafka, random passage	Last	6783	3374.5	49.749
+Quim Quadrada’s fake 5	1	Original	Neither	10734	5813.0	54.155
+Quim Quadrada’s fake 5	1	Original	First	6535	3307.0	50.604
+Quim Quadrada’s fake 5	1	Original	Last	7195	3890.0	54.065
+Quim Quadrada’s fake 5	1	Kafka, start	Neither	13219	7167.5	54.221
+Quim Quadrada’s fake 5	1	Kafka, start	First	7400	3798.5	51.331
+Quim Quadrada’s fake 5	1	Kafka, start	Last	9365	5079.0	54.234
+Quim Quadrada’s fake 5	1	Kafka, end	Neither	13344	7029.0	52.675
+Quim Quadrada’s fake 5	1	Kafka, end	First	8002	4202.5	52.518
+Quim Quadrada’s fake 5	1	Kafka, end	Last	9641	4841.0	50.213
+Quim Quadrada’s fake 5	1	Kafka, random passage	Neither	12984	6269.5	48.286
+Quim Quadrada’s fake 5	1	Kafka, random passage	First	7726	3866.5	50.045
+Quim Quadrada’s fake 5	1	Kafka, random passage	Last	9051	4396.0	48.569
+Quim Quadrada’s fake 5	2	Original	Neither	9061	4955.0	54.685
+Quim Quadrada’s fake 5	2	Original	First	5144	2640.0	51.322
+Quim Quadrada’s fake 5	2	Original	Last	5925	3102.5	52.363
+Quim Quadrada’s fake 5	2	Kafka, start	Neither	12484	6924.0	55.463
+Quim Quadrada’s fake 5	2	Kafka, start	First	7183	3672.0	51.121
+Quim Quadrada’s fake 5	2	Kafka, start	Last	8174	4557.0	55.750
+Quim Quadrada’s fake 5	2	Kafka, end	Neither	11397	5974.5	52.422
+Quim Quadrada’s fake 5	2	Kafka, end	First	6624	3426.0	51.721
+Quim Quadrada’s fake 5	2	Kafka, end	Last	7577	3889.0	51.326
+Quim Quadrada’s fake 5	2	Kafka, random passage	Neither	12077	6227.0	51.561
+Quim Quadrada’s fake 5	2	Kafka, random passage	First	6668	3539.0	53.074
+Quim Quadrada’s fake 5	2	Kafka, random passage	Last	8121	4090.0	50.363
+Quim Quadrada’s fake 5	3	Original	Neither	8815	4707.0	53.398
+Quim Quadrada’s fake 5	3	Original	First	5083	2475.0	48.692
+Quim Quadrada’s fake 5	3	Original	Last	5893	3188.0	54.098
+Quim Quadrada’s fake 5	3	Kafka, start	Neither	13338	7499.5	56.227
+Quim Quadrada’s fake 5	3	Kafka, start	First	7254	3776.0	52.054
+Quim Quadrada’s fake 5	3	Kafka, start	Last	8929	5080.5	56.899
+Quim Quadrada’s fake 5	3	Kafka, end	Neither	11022	5582.5	50.649
+Quim Quadrada’s fake 5	3	Kafka, end	First	6254	3193.5	51.063
+Quim Quadrada’s fake 5	3	Kafka, end	Last	7391	3674.5	49.716
+Quim Quadrada’s fake 5	3	Kafka, random passage	Neither	11334	5804.0	51.209
+Quim Quadrada’s fake 5	3	Kafka, random passage	First	6305	3296.0	52.276
+Quim Quadrada’s fake 5	3	Kafka, random passage	Last	7786	3900.0	50.090
+Quim Quadrada’s fake 5	4	Original	Neither	8241	4352.5	52.815
+Quim Quadrada’s fake 5	4	Original	First	4682	2326.0	49.680
+Quim Quadrada’s fake 5	4	Original	Last	5128	2705.5	52.759
+Quim Quadrada’s fake 5	4	Kafka, start	Neither	11652	6351.0	54.506
+Quim Quadrada’s fake 5	4	Kafka, start	First	6292	3312.0	52.638
+Quim Quadrada’s fake 5	4	Kafka, start	Last	8131	4479.0	55.085
+Quim Quadrada’s fake 5	4	Kafka, end	Neither	10872	5549.0	51.039
+Quim Quadrada’s fake 5	4	Kafka, end	First	5864	2994.0	51.057
+Quim Quadrada’s fake 5	4	Kafka, end	Last	7287	3699.5	50.768
+Quim Quadrada’s fake 5	4	Kafka, random passage	Neither	12167	6255.5	51.414
+Quim Quadrada’s fake 5	4	Kafka, random passage	First	6889	3369.0	48.904
+Quim Quadrada’s fake 5	4	Kafka, random passage	Last	8331	4249.5	51.008
+Quim Quadrada’s fake 5	5	Original	Neither	8782	4615.0	52.551
+Quim Quadrada’s fake 5	5	Original	First	4788	2394.0	50.000
+Quim Quadrada’s fake 5	5	Original	Last	5478	2939.0	53.651
+Quim Quadrada’s fake 5	5	Kafka, start	Neither	12038	6622.5	55.013
+Quim Quadrada’s fake 5	5	Kafka, start	First	6223	3133.5	50.354
+Quim Quadrada’s fake 5	5	Kafka, start	Last	8449	4646.0	54.989
+Quim Quadrada’s fake 5	5	Kafka, end	Neither	10742	5672.5	52.807
+Quim Quadrada’s fake 5	5	Kafka, end	First	5913	3068.5	51.894
+Quim Quadrada’s fake 5	5	Kafka, end	Last	7140	3574.0	50.056
+Quim Quadrada’s fake 5	5	Kafka, random passage	Neither	10525	5462.5	51.900
+Quim Quadrada’s fake 5	5	Kafka, random passage	First	5546	2690.5	48.512
+Quim Quadrada’s fake 5	5	Kafka, random passage	Last	6894	3469.5	50.326
+Quim Quadrada’s fake 5	6	Original	Neither	8536	4471.5	52.384
+Quim Quadrada’s fake 5	6	Original	First	4852	2343.0	48.289
+Quim Quadrada’s fake 5	6	Original	Last	5247	2820.5	53.755
+Quim Quadrada’s fake 5	6	Kafka, start	Neither	11711	6292.0	53.727
+Quim Quadrada’s fake 5	6	Kafka, start	First	5823	2875.5	49.382
+Quim Quadrada’s fake 5	6	Kafka, start	Last	8137	4361.0	53.595
+Quim Quadrada’s fake 5	6	Kafka, end	Neither	9318	4766.0	51.148
+Quim Quadrada’s fake 5	6	Kafka, end	First	4639	2396.0	51.649
+Quim Quadrada’s fake 5	6	Kafka, end	Last	6144	2866.5	46.655
+Quim Quadrada’s fake 5	6	Kafka, random passage	Neither	10045	4957.0	49.348
+Quim Quadrada’s fake 5	6	Kafka, random passage	First	5246	2635.5	50.238
+Quim Quadrada’s fake 5	6	Kafka, random passage	Last	6753	3359.0	49.741
+Quim Quadrada’s fake 5	7	Original	Neither	8284	4464.0	53.887
+Quim Quadrada’s fake 5	7	Original	First	4440	2152.5	48.480
+Quim Quadrada’s fake 5	7	Original	Last	5390	2950.5	54.740
+Quim Quadrada’s fake 5	7	Kafka, start	Neither	11154	6005.0	53.837
+Quim Quadrada’s fake 5	7	Kafka, start	First	5569	2878.0	51.679
+Quim Quadrada’s fake 5	7	Kafka, start	Last	7589	3936.0	51.865
+Quim Quadrada’s fake 5	7	Kafka, end	Neither	10568	5466.0	51.722
+Quim Quadrada’s fake 5	7	Kafka, end	First	5792	3121.0	53.885
+Quim Quadrada’s fake 5	7	Kafka, end	Last	7011	3581.5	51.084
+Quim Quadrada’s fake 5	7	Kafka, random passage	Neither	9504	4710.0	49.558
+Quim Quadrada’s fake 5	7	Kafka, random passage	First	4868	2532.5	52.023
+Quim Quadrada’s fake 5	7	Kafka, random passage	Last	6120	2995.5	48.946
+Quim Quadrada’s fake 5	8	Original	Neither	8483	4473.0	52.729
+Quim Quadrada’s fake 5	8	Original	First	4794	2350.5	49.030
+Quim Quadrada’s fake 5	8	Original	Last	5384	2824.5	52.461
+Quim Quadrada’s fake 5	8	Kafka, start	Neither	11516	6523.5	56.647
+Quim Quadrada’s fake 5	8	Kafka, start	First	5696	3007.5	52.800
+Quim Quadrada’s fake 5	8	Kafka, start	Last	8223	4578.5	55.679
+Quim Quadrada’s fake 5	8	Kafka, end	Neither	10714	5536.0	51.671
+Quim Quadrada’s fake 5	8	Kafka, end	First	5420	2811.5	51.873
+Quim Quadrada’s fake 5	8	Kafka, end	Last	7275	3579.0	49.196
+Quim Quadrada’s fake 5	8	Kafka, random passage	Neither	11175	5413.0	48.438
+Quim Quadrada’s fake 5	8	Kafka, random passage	First	6145	3055.0	49.715
+Quim Quadrada’s fake 5	8	Kafka, random passage	Last	7474	3755.0	50.241
+Quim Quadrada’s fake 5	9	Original	Neither	7958	4233.0	53.192
+Quim Quadrada’s fake 5	9	Original	First	4446	2101.5	47.267
+Quim Quadrada’s fake 5	9	Original	Last	5156	2801.0	54.325
+Quim Quadrada’s fake 5	9	Kafka, start	Neither	11331	6343.5	55.984
+Quim Quadrada’s fake 5	9	Kafka, start	First	5345	2746.0	51.375
+Quim Quadrada’s fake 5	9	Kafka, start	Last	7587	4233.0	55.793
+Quim Quadrada’s fake 5	9	Kafka, end	Neither	9490	5236.0	55.174
+Quim Quadrada’s fake 5	9	Kafka, end	First	5261	2913.0	55.370
+Quim Quadrada’s fake 5	9	Kafka, end	Last	5981	3083.5	51.555
+Quim Quadrada’s fake 5	9	Kafka, random passage	Neither	10897	5372.0	49.298
+Quim Quadrada’s fake 5	9	Kafka, random passage	First	5444	2837.0	52.112
+Quim Quadrada’s fake 5	9	Kafka, random passage	Last	7174	3633.0	50.641
+Quim Quadrada’s fake 5	10	Original	Neither	9962	5382.5	54.030
+Quim Quadrada’s fake 5	10	Original	First	6015	3024.0	50.274
+Quim Quadrada’s fake 5	10	Original	Last	6731	3657.5	54.338
+Quim Quadrada’s fake 5	10	Kafka, start	Neither	13784	7310.0	53.033
+Quim Quadrada’s fake 5	10	Kafka, start	First	7332	3686.0	50.273
+Quim Quadrada’s fake 5	10	Kafka, start	Last	9400	5080.5	54.048
+Quim Quadrada’s fake 5	10	Kafka, end	Neither	12277	6170.5	50.261
+Quim Quadrada’s fake 5	10	Kafka, end	First	6856	3570.0	52.071
+Quim Quadrada’s fake 5	10	Kafka, end	Last	8407	4243.5	50.476
+Quim Quadrada’s fake 5	10	Kafka, random passage	Neither	12828	6315.0	49.228
+Quim Quadrada’s fake 5	10	Kafka, random passage	First	7964	3847.5	48.311
+Quim Quadrada’s fake 5	10	Kafka, random passage	Last	8928	4395.0	49.227
+Quim Quadrada’s fake 5	11	Original	Neither	10268	5475.5	53.326
+Quim Quadrada’s fake 5	11	Original	First	6277	3030.5	48.279
+Quim Quadrada’s fake 5	11	Original	Last	6895	3706.0	53.749
+Quim Quadrada’s fake 5	11	Kafka, start	Neither	13046	6880.0	52.736
+Quim Quadrada’s fake 5	11	Kafka, start	First	7497	3644.5	48.613
+Quim Quadrada’s fake 5	11	Kafka, start	Last	9082	4860.5	53.518
+Quim Quadrada’s fake 5	11	Kafka, end	Neither	11747	6085.0	51.800
+Quim Quadrada’s fake 5	11	Kafka, end	First	6289	3132.0	49.801
+Quim Quadrada’s fake 5	11	Kafka, end	Last	7822	3847.5	49.188
+Quim Quadrada’s fake 5	11	Kafka, random passage	Neither	11692	5573.0	47.665
+Quim Quadrada’s fake 5	11	Kafka, random passage	First	6876	3295.5	47.928
+Quim Quadrada’s fake 5	11	Kafka, random passage	Last	8542	4200.5	49.175
+Quim Quadrada’s fake 5	12	Original	Neither	8003	4278.5	53.461
+Quim Quadrada’s fake 5	12	Original	First	4348	2138.0	49.172
+Quim Quadrada’s fake 5	12	Original	Last	4988	2739.0	54.912
+Quim Quadrada’s fake 5	12	Kafka, start	Neither	10716	5747.0	53.630
+Quim Quadrada’s fake 5	12	Kafka, start	First	5238	2539.5	48.482
+Quim Quadrada’s fake 5	12	Kafka, start	Last	7256	3927.5	54.128
+Quim Quadrada’s fake 5	12	Kafka, end	Neither	9933	5272.5	53.081
+Quim Quadrada’s fake 5	12	Kafka, end	First	5518	2983.5	54.069
+Quim Quadrada’s fake 5	12	Kafka, end	Last	6379	3248.5	50.925
+Quim Quadrada’s fake 5	12	Kafka, random passage	Neither	9633	4827.5	50.114
+Quim Quadrada’s fake 5	12	Kafka, random passage	First	4519	2274.0	50.321
+Quim Quadrada’s fake 5	12	Kafka, random passage	Last	6312	3106.0	49.208
+Quim Quadrada’s fake 5	13	Original	Neither	10027	5472.0	54.573
+Quim Quadrada’s fake 5	13	Original	First	5962	2937.0	49.262
+Quim Quadrada’s fake 5	13	Original	Last	6633	3658.5	55.156
+Quim Quadrada’s fake 5	13	Kafka, start	Neither	11862	6607.5	55.703
+Quim Quadrada’s fake 5	13	Kafka, start	First	6235	3196.5	51.267
+Quim Quadrada’s fake 5	13	Kafka, start	Last	8218	4650.5	56.589
+Quim Quadrada’s fake 5	13	Kafka, end	Neither	11811	6108.5	51.719
+Quim Quadrada’s fake 5	13	Kafka, end	First	6480	3303.5	50.980
+Quim Quadrada’s fake 5	13	Kafka, end	Last	8114	4251.5	52.397
+Quim Quadrada’s fake 5	13	Kafka, random passage	Neither	11195	5939.0	53.050
+Quim Quadrada’s fake 5	13	Kafka, random passage	First	6192	3270.5	52.818
+Quim Quadrada’s fake 5	13	Kafka, random passage	Last	7768	4078.0	52.497
+Quim Quadrada’s fake 5	14	Original	Neither	9397	5194.5	55.278
+Quim Quadrada’s fake 5	14	Original	First	5551	2834.0	51.054
+Quim Quadrada’s fake 5	14	Original	Last	6068	3325.5	54.804
+Quim Quadrada’s fake 5	14	Kafka, start	Neither	13051	7031.0	53.873
+Quim Quadrada’s fake 5	14	Kafka, start	First	6888	3417.5	49.615
+Quim Quadrada’s fake 5	14	Kafka, start	Last	9145	5007.5	54.757
+Quim Quadrada’s fake 5	14	Kafka, end	Neither	11288	6058.0	53.668
+Quim Quadrada’s fake 5	14	Kafka, end	First	6221	3225.5	51.849
+Quim Quadrada’s fake 5	14	Kafka, end	Last	7547	3907.5	51.776
+Quim Quadrada’s fake 5	14	Kafka, random passage	Neither	12584	6221.5	49.440
+Quim Quadrada’s fake 5	14	Kafka, random passage	First	6956	3482.0	50.058
+Quim Quadrada’s fake 5	14	Kafka, random passage	Last	8526	4213.5	49.419
+Quim Quadrada’s fake 5	15	Original	Neither	9847	5301.0	53.834
+Quim Quadrada’s fake 5	15	Original	First	5931	2873.0	48.440
+Quim Quadrada’s fake 5	15	Original	Last	6454	3503.0	54.276
+Quim Quadrada’s fake 5	15	Kafka, start	Neither	13597	7518.5	55.295
+Quim Quadrada’s fake 5	15	Kafka, start	First	7638	3978.5	52.088
+Quim Quadrada’s fake 5	15	Kafka, start	Last	9735	5326.0	54.710
+Quim Quadrada’s fake 5	15	Kafka, end	Neither	12474	6484.0	51.980
+Quim Quadrada’s fake 5	15	Kafka, end	First	7037	3534.0	50.220
+Quim Quadrada’s fake 5	15	Kafka, end	Last	8364	4361.0	52.140
+Quim Quadrada’s fake 5	15	Kafka, random passage	Neither	12128	6077.0	50.107
+Quim Quadrada’s fake 5	15	Kafka, random passage	First	7047	3483.5	49.432
+Quim Quadrada’s fake 5	15	Kafka, random passage	Last	8610	4330.0	50.290
+Quim Quadrada’s fake 5	16	Original	Neither	8747	4551.0	52.029
+Quim Quadrada’s fake 5	16	Original	First	5044	2380.0	47.185
+Quim Quadrada’s fake 5	16	Original	Last	5440	2904.0	53.382
+Quim Quadrada’s fake 5	16	Kafka, start	Neither	11216	6200.5	55.283
+Quim Quadrada’s fake 5	16	Kafka, start	First	5631	2937.0	52.158
+Quim Quadrada’s fake 5	16	Kafka, start	Last	7257	3964.0	54.623
+Quim Quadrada’s fake 5	16	Kafka, end	Neither	10093	5173.5	51.258
+Quim Quadrada’s fake 5	16	Kafka, end	First	5678	3020.0	53.188
+Quim Quadrada’s fake 5	16	Kafka, end	Last	6645	3410.5	51.324
+Quim Quadrada’s fake 5	16	Kafka, random passage	Neither	11130	5668.5	50.930
+Quim Quadrada’s fake 5	16	Kafka, random passage	First	5877	2932.0	49.889
+Quim Quadrada’s fake 5	16	Kafka, random passage	Last	7442	3845.0	51.666
+Quim Quadrada’s fake 5	17	Original	Neither	8227	4417.0	53.689
+Quim Quadrada’s fake 5	17	Original	First	4430	2171.5	49.018
+Quim Quadrada’s fake 5	17	Original	Last	5151	2783.0	54.028
+Quim Quadrada’s fake 5	17	Kafka, start	Neither	11990	6317.5	52.690
+Quim Quadrada’s fake 5	17	Kafka, start	First	6072	3071.0	50.576
+Quim Quadrada’s fake 5	17	Kafka, start	Last	7930	4184.5	52.768
+Quim Quadrada’s fake 5	17	Kafka, end	Neither	10548	5461.0	51.773
+Quim Quadrada’s fake 5	17	Kafka, end	First	5918	3085.5	52.138
+Quim Quadrada’s fake 5	17	Kafka, end	Last	6799	3364.5	49.485
+Quim Quadrada’s fake 5	17	Kafka, random passage	Neither	10311	5160.0	50.044
+Quim Quadrada’s fake 5	17	Kafka, random passage	First	5632	2985.0	53.001
+Quim Quadrada’s fake 5	17	Kafka, random passage	Last	7227	3528.5	48.824
+Quim Quadrada’s fake 5	18	Original	Neither	8704	4646.0	53.378
+Quim Quadrada’s fake 5	18	Original	First	4945	2365.5	47.836
+Quim Quadrada’s fake 5	18	Original	Last	5470	2960.0	54.113
+Quim Quadrada’s fake 5	18	Kafka, start	Neither	12194	6679.5	54.777
+Quim Quadrada’s fake 5	18	Kafka, start	First	6261	3370.0	53.825
+Quim Quadrada’s fake 5	18	Kafka, start	Last	8235	4287.0	52.058
+Quim Quadrada’s fake 5	18	Kafka, end	Neither	12114	6062.5	50.045
+Quim Quadrada’s fake 5	18	Kafka, end	First	6818	3473.0	50.939
+Quim Quadrada’s fake 5	18	Kafka, end	Last	8410	4130.5	49.114
+Quim Quadrada’s fake 5	18	Kafka, random passage	Neither	10277	5348.5	52.043
+Quim Quadrada’s fake 5	18	Kafka, random passage	First	5955	2977.0	49.992
+Quim Quadrada’s fake 5	18	Kafka, random passage	Last	7104	3548.5	49.951
+Quim Quadrada’s fake 5	19	Original	Neither	9531	5103.5	53.546
+Quim Quadrada’s fake 5	19	Original	First	5717	2894.5	50.630
+Quim Quadrada’s fake 5	19	Original	Last	6268	3425.5	54.651
+Quim Quadrada’s fake 5	19	Kafka, start	Neither	12572	6931.0	55.130
+Quim Quadrada’s fake 5	19	Kafka, start	First	6984	3612.5	51.725
+Quim Quadrada’s fake 5	19	Kafka, start	Last	8776	4920.0	56.062
+Quim Quadrada’s fake 5	19	Kafka, end	Neither	11491	5892.0	51.275
+Quim Quadrada’s fake 5	19	Kafka, end	First	6386	3490.5	54.659
+Quim Quadrada’s fake 5	19	Kafka, end	Last	7740	4084.0	52.765
+Quim Quadrada’s fake 5	19	Kafka, random passage	Neither	11097	5529.0	49.824
+Quim Quadrada’s fake 5	19	Kafka, random passage	First	6100	3048.5	49.975
+Quim Quadrada’s fake 5	19	Kafka, random passage	Last	7894	3909.5	49.525
+Quim Quadrada’s fake 5	20	Original	Neither	9921	5180.0	52.212
+Quim Quadrada’s fake 5	20	Original	First	6115	3047.0	49.828
+Quim Quadrada’s fake 5	20	Original	Last	6435	3477.0	54.033
+Quim Quadrada’s fake 5	20	Kafka, start	Neither	13610	7483.0	54.982
+Quim Quadrada’s fake 5	20	Kafka, start	First	7568	4050.5	53.521
+Quim Quadrada’s fake 5	20	Kafka, start	Last	9137	4978.5	54.487
+Quim Quadrada’s fake 5	20	Kafka, end	Neither	12841	6609.0	51.468
+Quim Quadrada’s fake 5	20	Kafka, end	First	7453	3779.5	50.711
+Quim Quadrada’s fake 5	20	Kafka, end	Last	8881	4734.5	53.310
+Quim Quadrada’s fake 5	20	Kafka, random passage	Neither	11611	5768.0	49.677
+Quim Quadrada’s fake 5	20	Kafka, random passage	First	6779	3374.0	49.771
+Quim Quadrada’s fake 5	20	Kafka, random passage	Last	7939	3958.0	49.855
