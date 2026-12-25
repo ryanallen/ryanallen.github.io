@@ -1748,6 +1748,21 @@
   <div class="data" data-src="data/tests/labels-baths.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-baths.tsv" download>Download the scores</a> <a href="data/tests/code/labels-baths.py" download>Get labels-baths.py</a> <a href="data/tests/labels-restart.tsv" download>labels-restart.tsv</a> <a href="data/tests/labels-choice.tsv" download>labels-choice.tsv</a></p>
 
+  <h2 id="labels-patches">How many patches share no words?</h2>
+  <p>I started a patch at the first place nine words had four close pairs. I skipped those nine words before I looked for the next patch. I checked 16 bath pages and used the paragraph breaks in the first copy for all three. The reference copy doesn’t mark them.</p>
+  <p>I mixed words on each line 5,000 times. I counted how often I got as many patches on that page, then how often I got as many on any page.</p>
+  <p>A page full of look-alikes gets a lot of chances. I put each page in order against its own mixes, counting ties. Then I checked how often any page came that high in its own list. The last column lets me pick whether to count identical pairs too.</p>
+  <p>I tried this because I’d seen the patches. Even that last column leaves out my choice of copy and the size of the patch.</p>
+  <div class="data" data-src="data/tests/labels-patches.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-patches.tsv" download>Download the scores</a> <a href="data/tests/code/labels-patches.py" download>Get labels-patches.py</a> <a href="data/tests/code/labels-baths.py" download>labels-baths.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="labels-spellings">Which word costs me a pair?</h2>
+  <p>I took the last five words on line 7 and the first four on line 8. On line 14 I started with the second word, then the third. These are the places I already knew about.</p>
+  <p>The eight numbers in each row give the changes it takes to get from one word to the next. I counted the ones. I tried taking a single word from a different copy and leaving everything else alone. I checked all 362,880 ways to order the words in each example.</p>
+  <p>On line 8 the reference copy uses <a href="#end-shapes">a numbered sign</a> twice where the other copies have <i>d</i>. Its neighbors still have <i>d</i>. That costs me two pairs.</p>
+  <div class="data" data-src="data/tests/labels-spellings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-spellings.tsv" download>Download the scores</a> <a href="data/tests/code/labels-spellings.py" download>Get labels-spellings.py</a> <a href="data/tests/code/labels-patches.py" download>labels-patches.py</a> <a href="data/tests/code/labels-baths.py" download>labels-baths.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
