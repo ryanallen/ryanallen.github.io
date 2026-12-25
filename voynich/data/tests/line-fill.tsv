@@ -95,3 +95,11 @@ my fake 5	first way	the first two words	966	0.41	4.14
 my fake 5	first way	in between	3536	0.90	4.14
 my fake 5	first way	the two before them	966	0.83	4.06
 my fake 5	first way	the last two words	966	0.72	4.40
+Old German prose, 31 manuscripts	as the scribe wrote the lines	the first two words	39914	1.13	4.02
+Old German prose, 31 manuscripts	as the scribe wrote the lines	in between	152925	1.03	4.00
+Old German prose, 31 manuscripts	as the scribe wrote the lines	the two before them	39914	1.13	3.99
+Old German prose, 31 manuscripts	as the scribe wrote the lines	the last two words	39914	0.73	4.84
+Old German verse, 38 manuscripts	as the scribe wrote the lines	the first two words	56884	1.03	4.07
+Old German verse, 38 manuscripts	as the scribe wrote the lines	in between	100482	0.74	3.70
+Old German verse, 38 manuscripts	as the scribe wrote the lines	the two before them	56884	0.73	4.34
+Old German verse, 38 manuscripts	as the scribe wrote the lines	the last two words	56884	0.26	5.00
