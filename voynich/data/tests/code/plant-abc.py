@@ -7,6 +7,10 @@ Leaves with a plant page on both sides, working pages only, by one writer. For e
 same on both sides, with and without the tall letter (k t p f) at the front, and are the first two letters the same? Beside that, the same
 count with the backs dealt out again at random among the same writer's leaves, 5,000 times. The same for a plant book in ABC order,
 the French Circa instans (Dorveaux 1913), as if it had two plants to a leaf.
+
+The star pages the same way: each paragraph's first word beside the next paragraph's on its page, against the paragraphs of that writer mixed up
+across the star pages, and against each page's own paragraphs mixed up. The second and third words of the paragraphs the same way, to see
+if the first word is special. For Circa instans, each entry beside the next.
 """
 import csv, pathlib, random, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -55,6 +59,35 @@ def voynich(name="ZL"):
     return leaves, words, hand
 
 
+def chain(items, groups, r):
+    """How many neighbors in ITEMS (lists, one a page) match; luck mixes the items up inside each of GROUPS (lists of page numbers)."""
+    count = lambda P: sum(a == b for q in P for a, b in zip(q, q[1:]))
+    real, luck = count(items), []
+    for _ in range(N):
+        n = 0
+        for g in groups:
+            flat = [x for i in g for x in items[i]]
+            r.shuffle(flat)
+            for i in g:
+                k = len(items[i])
+                n += sum(a == b for a, b in zip(flat[:k], flat[1:k]))
+                flat = flat[k:]
+        luck.append(n)
+    return sum(len(q) - 1 for q in items if q), real, sum(luck) / N, (sum(x >= real for x in luck) + 1) / (N + 1)
+
+
+def stars(name, k=0):
+    hand, out = {}, {}
+    with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
+        for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t"):
+            if q["section"] == "S" and q["set"] == "development":
+                hand[q["page"]] = q["hand"]
+    for l in T.copy(name):
+        if l["page"] in hand and l["start"] and len(l["w"]) > k:
+            out.setdefault(l["page"], []).append(l["w"][k])
+    return out, hand
+
+
 def french():
     out = []
     on = False
@@ -88,6 +121,20 @@ def main():
         for form, n in (("first letter", 1), ("first two letters", 2)):
             real, luck, p = score([(a[:n], b[:n]) for a, b in pairs], [list(range(len(pairs)))], r)
             rows.append((book, "plant name", form, len(pairs), real, f"{luck:.1f}", f"{p:.4f}"))
+    for copy in ("ZL", "IT"):
+        for k in range(3):
+            W, hand = stars(copy, k)
+            pp = list(W)
+            by = {}
+            for i, p in enumerate(pp):
+                by.setdefault(hand[p], []).append(i)
+            for form, f in FORMS.items():
+                items = [[f(eva(w)) for w in W[p]] for p in pp]
+                for how, g in (("mixed across pages", list(by.values())), ("mixed inside each page", [[i] for i in range(len(pp))])):
+                    n, real, luck, p = chain(items, g, r)
+                    rows.append((f"Voynich star pages ({copy})", f"word {k + 1} of a paragraph, {how}", form, n, real, f"{luck:.1f}", f"{p:.4f}"))
+    n, real, luck, p = chain([[w[:1] for w in french()]], [[0]], r)
+    rows.append(("Circa instans, French", "plant name, each beside the next", "first letter", n, real, f"{luck:.1f}", f"{p:.4f}"))
     (ROOT / "meaning/plant-abc.tsv").write_text("# written by tools/plant-abc.py\nbook\tword\twhat\tleaves\tsame\tluck\tp\n" + "\n".join("\t".join(map(str, q)) for q in rows) + "\n", encoding="utf-8", newline="\n")
     for q in rows:
         print(*q, sep=" | ")
