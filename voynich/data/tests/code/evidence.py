@@ -303,6 +303,12 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "note-so-nim": ("note-so-nim", "note-so-nim.py", [
+        ("opening", "Opening", str), ("total", "With that opening", int),
+        ("so", "Of those, then take", int), ("others", "Other openings", int),
+        ("other_so", "Of those, then take", int),
+        ("low", "Fewest with both after mixing", int),
+        ("high", "Most with both after mixing", int)], None),
     "note-initials": ("note-initials", "note-initials.py", [
         ("pair", "First letters", str), ("files", "Files checked", int),
         ("found", "Files with both spellings", int), ("hits", "Pairs", int),
