@@ -1117,6 +1117,26 @@
   <div class="data" data-src="data/tests/first-hands.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-hands.tsv" download>Download the scores</a> <a href="data/tests/code/first-hands.py" download>Get first-hands.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a> <a href="data/tests/code/first-books.py" download>first-books.py</a></p>
 
+  <h2 id="loop-readings">Which tall letters do the readers disagree on?</h2>
+  <p>I took the paragraph lines on the working pages where the two readings have the same number of words. I compared the same place in the same word, with all its other letters identical. I kept words with at least two letters and no uncertain or numbered signs. I counted a tall letter even when it falls between <i>c</i> and <i>h</i>.</p>
+  <p>For <i>tk</i> both readers have to give either <i>t</i> or <i>k</i>. Forward means the first gives <i>t</i> and the other <i>k</i>. Reverse is the other way around. The last column gives the line and the word number after a slash, counting from one. I ran it again asking the two readings to agree on the words either side wherever there was one.</p>
+  <p>I get <i>t</i> and <i>k</i> 44 times in 6,955 places in Zandbergen and Landini (ZL) and Takahashi (IT). I get <i>p</i> and <i>f</i> twelve times in 710. For the other four pairs I get three changes altogether. One place can qualify for more than one comparison when the copies agree. The reference copy (RF) draws on ZL.</p>
+  <div class="data" data-src="data/tests/loop-readings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/loop-readings.tsv" download>Download the scores</a> <a href="data/tests/code/loop-readings.py" download>Get loop-readings.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="loop-shuffle">Can I get the same two pairs by mixing the readings?</h2>
+  <p>I kept <a href="#loop-readings">the places where the two readers differ</a>. I moved the second reader’s answers around, keeping the number of each letter and requiring the two answers to stay different. I counted every possible way to do that. I counted how often I still got <i>t</i> with <i>k</i> or <i>p</i> with <i>f</i>.</p>
+  <p>I tried mixing within first lines of paragraphs and other lines separately, then keeping the next typed letter in the word the same, then both. The paragraph marks are Zandbergen and Landini’s. Finally I mixed within each page. A fixed group gives the same score however I mix it.</p>
+  <p>With both restrictions I got 56 or more in 327 of 17,390,496 arrangements of Takahashi’s answers. Keeping pages apart instead leaves just 16 arrangements. One gets 56.</p>
+  <div class="data" data-src="data/tests/loop-shuffle.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/loop-shuffle.tsv" download>Download the scores</a> <a href="data/tests/code/loop-shuffle.py" download>Get loop-shuffle.py</a> <a href="data/tests/code/loop-readings.py" download>loop-readings.py</a></p>
+
+  <h2 id="first-gaps">How big are the three doubtful spaces?</h2>
+  <p>I looked at all eight <a href="#first-hands">openings</a> in the scans at full size and twice full size. The table gives the top left corner of the enlarged view in original image pixels. I estimated the horizontal gaps between the main bodies of the signs by eye and rounded to the nearest original pixel. I left out tails below the writing and a small mark between the words on f112r. A comma marks a doubtful space.</p>
+  <p>On f80v and f83v I get 12 and 20 pixels between <i>s</i> and <i>o</i>. In the five openings with no doubtful gaps there I get four to ten. On f112r I get 16 between <i>l</i> and <i>k</i> against four to twelve in those five. I could easily be several pixels off. I knew where the doubtful gaps were. I need examples of the same two signs across clear word breaks.</p>
+  <div class="data" data-src="data/tests/first-gaps.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-gaps.tsv" download>Download the scores</a> <a href="data/tests/code/first-gaps.py" download>Get first-gaps.py</a> <a href="data/tests/code/first-neighbors.py" download>first-neighbors.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
