@@ -2,12 +2,25 @@
 Voynich: ZL, Takahashi (IT) and the reference copy (RF), development pages, paragraph text. FOLDER/ud2: Universal Dependencies, old
 languages; FOLDER/bible/x: Bible corpus; FOLDER/rem: German manuscripts with their real lines. Texts without lines are cut every 8 words
 and paged every 23 lines."""
-import collections, html, importlib, pathlib, re, sys, unicodedata
+import collections, html, importlib, mmap, pathlib, re, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import grid
 R = importlib.import_module("long-words-why").R
 DEV = {l["page"] for l in R}
 CUR = {l["page"]: l["currier"] for l in R}
+
+
+def working_lines(path, pages):
+    """Select only working page IDs before reading a line of the combined copy."""
+    if not pages or not pages <= DEV:
+        raise ValueError("Choose working pages only")
+    prefix = rb"(?m)^<(?:" + b"|".join(re.escape(p.encode()) for p in sorted(pages)) + rb")\.[^\r\n]*"
+    with path.open("rb") as f:
+        if not f.seek(0, 2):
+            return
+        with mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as data:
+            for m in re.finditer(prefix, data):
+                yield m[0].decode("utf-8", errors="replace")
 
 
 def copy(name):
@@ -16,7 +29,7 @@ def copy(name):
         return [{"page": l["page"], "w": l["w"], "start": l["start"], "end": l["end"]} for l in R]
     out = []
     f = {"IT": "IT2a-n.txt", "RF": "RF1b-e.txt"}[name]
-    for t in (grid.ROOT / "sources/voynich-nu/data" / f).read_text(encoding="utf-8", errors="replace").splitlines():
+    for t in working_lines(grid.ROOT / "sources/voynich-nu/data" / f, DEV):
         q = re.match(r"<([^.>]+)\.([^,>]+),([^>]*)>\s*(.*)", t)
         if q and q.group(1) in DEV and "P" in q.group(3)[:3]:
             w = [x for x in grid.words_of(grid.clean(q.group(4)), False) if x]

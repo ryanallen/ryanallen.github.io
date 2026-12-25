@@ -29,7 +29,31 @@ import grid, texts_all as T
 J, W, FL = (importlib.import_module(n) for n in ("joins", "long-words-why", "filler"))
 F = sys.argv[1]
 off = functools.lru_cache(None)(W.LW.off)
-VOY = {n: T.pages(T.copy(n)) for n in ("ZL", "IT", "RF")}
+from collections.abc import Mapping
+
+
+class WorkingCopies(Mapping):
+    """Load just the copy a test requests."""
+    names = ("ZL", "IT", "RF")
+
+    def __iter__(self):
+        return iter(self.names)
+
+    def __len__(self):
+        return len(self.names)
+
+    def __getitem__(self, name):
+        if name not in self.names:
+            raise KeyError(name)
+        return self.load(name)
+
+    @staticmethod
+    @functools.lru_cache(None)
+    def load(name):
+        return T.pages(T.copy(name))
+
+
+VOY = WorkingCopies()
 flat = lambda P: [w for p in P for l in p for w in l]
 
 
