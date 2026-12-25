@@ -520,6 +520,13 @@
   <div class="data" data-src="data/tests/star-doubt.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-doubt.tsv" download>Download the scores</a> <a href="data/tests/code/star-doubt.py" download>Get star-doubt.py</a> <a href="data/tests/code/star-spaces.py" download>star-spaces.py</a> <a href="data/tests/code/star-swap.py" download>star-swap.py</a></p>
 
+  <h2 id="which-first">Which neighbor comes first?</h2>
+  <p>I left off the first and last words of each line. For two different words side by side I looked for the same two together on other pages, in either order. If I found them I picked the order I saw more often. A tie earned half a point.</p>
+  <p>I tried again 100 times, trading words on the same page that start and end alike. That keeps every letter that touches the next word in place. It can change which pairs I get to count. The difference is how far the original score is above or below the average of the mixes.</p>
+  <p>I used the star pages in Zandbergen and Landini’s copy (ZL) and Takahashi’s (IT), and the same pages in Quim Quadrada’s five fakes. I took enough words from the start of Kafka’s <i>Der Prozess</i> and each long enough cookbook from Graz to fill the ZL lines. I left off the two ends of each line there too.</p>
+  <div class="data" data-src="data/tests/which-first.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/which-first.tsv" download>Download the scores</a> <a href="data/tests/code/which-first.py" download>Get which-first.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a> <a href="data/tests/code/prose-lines.py" download>prose-lines.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
