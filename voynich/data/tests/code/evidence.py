@@ -474,6 +474,15 @@ SAVED = {
         ("far_b", "B percent lined up farther down", str),
         ("error", "How far off on average", str),
     ], None),
+    "maker-rules": ("maker-rules", "maker-rules.py", [
+        ("rule", "What I counted", lambda v: "Three words that come back at least five places away in the list of pages" if v=="three_far" else RULE.get(v, v) if not v.startswith("same_") else "Neighboring words have similar counts of " + v[5:].replace("[ktpf]", "tall letters").replace("ch|sh", "ch or sh")),
+        ("target", "Voynich", str),
+        ("step", "Size of one step", str),
+        ("usual", "Usual maker", str),
+        ("old_error", "Usual error", str),
+        ("changed", "Copy more", str),
+        ("new_error", "Error copying more", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

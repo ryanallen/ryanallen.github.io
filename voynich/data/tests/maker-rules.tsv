@@ -1,0 +1,28 @@
+What I counted	Voynich	Size of one step	Usual maker	Usual error	Copy more	Error copying more
+How much the end of a word tells you about the next word	0.1517345	0.0060000	0.1522076	1.5899275	0.1441653	3.7560577
+The same, across the end of a line	0.0203606	0.0040000	0.0118503	7.0321800	0.0071475	14.8567345
+Words with and without q stay on the same pages	0.8629825	0.0300000	0.8123794	5.7079056	0.8068710	5.3489746
+Two words in a row that come back	1435.0000000	60.0000000	1515.5833333	6.4350231	1444.8333333	8.6072685
+Three words in a row that come back	52.0000000	8.0000000	29.9166667	9.6783854	29.2500000	11.8216146
+Three words that come back at least five places away in the list of pages	24.0000000	6.0000000	15.4166667	3.4004630	16.5833333	4.8125000
+Different words	4030.0000000	110.0000000	3846.5833333	3.4754339	3891.0833333	3.5096074
+Long words near long words	0.0897591	0.0080000	0.0801866	3.4667931	0.0835276	1.6243833
+Longer words near a look-alike	0.2828154	0.0120000	0.2657922	3.1202133	0.2642402	4.6015328
+How often you can guess the next letter	0.5284528	0.0040000	0.5385973	8.5856034	0.5386840	10.7367287
+Words found with and without a first letter	49.0000000	6.0000000	58.0833333	2.6921296	57.3333333	2.5324074
+Letters shared in the middle of words, next word	6.0953612	0.4000000	5.9577680	1.6775134	5.9139743	1.8027446
+Letters shared in the middle of words, 2 to 3 words on	3.9973691	0.4000000	4.0587639	2.4038429	4.3564461	1.8083345
+Letters shared in the middle of words, 4 or more words on	-0.3010877	0.4000000	-0.2779197	1.3404814	-0.4605165	1.0246165
+Letters shared in the middle of words, straight below	4.6866681	0.4000000	4.5240149	2.2737754	4.1133721	4.3313615
+Letters shared in the middle of words, line below, 1 or 2 across	3.3049769	0.4000000	3.2437086	0.7876789	3.2801329	1.1656762
+Letters shared in the middle of words, line below, 3 or more across	0.3703692	0.4000000	0.7252320	1.5939108	0.7703599	1.6822026
+Letters shared in the middle of words, 2 lines down	1.2013280	0.3000000	0.7270077	3.0883193	0.6430876	3.8587098
+Letters shared in the middle of words, 3 lines down	0.8352539	0.3000000	0.4233180	2.4894984	0.4837975	2.1626947
+Letters shared in the middle of words, 4 to 6 lines down	0.5427436	0.3000000	0.2684395	1.0533700	0.2162692	1.3423721
+Letters shared in the middle of words, 7 to 10 lines down	0.2452357	0.3000000	0.0829317	0.6107385	0.0041528	1.3396081
+Neighboring words have similar counts of e	0.0477676	0.0100000	0.0406036	0.9614179	0.0452354	0.7822030
+Neighboring words have similar counts of tall letters	0.0322599	0.0100000	0.0359968	0.6436501	0.0373148	0.7472405
+Neighboring words have similar counts of o	0.0286233	0.0100000	0.0205473	1.2883531	0.0202107	0.9448510
+Neighboring words have similar counts of d	0.0277522	0.0100000	0.0321651	1.0575175	0.0289608	1.0738439
+Neighboring words have similar counts of i	-0.0141613	0.0100000	-0.0025397	1.5133320	-0.0039638	1.2298039
+Neighboring words have similar counts of ch or sh	0.0000408	0.0100000	0.0079973	0.9277524	0.0127168	2.2776355
