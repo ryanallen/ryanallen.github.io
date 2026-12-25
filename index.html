@@ -642,6 +642,9 @@ function outlinePaths(ch, i, d, yFrom) {
   return outlineCache.get(key);
 }
 
+// Sets an attribute only when it changes. The browser repaints on every set, even to the same value.
+const put = (node, name, value) => { value = String(value); if (node.getAttribute(name) !== value) node.setAttribute(name, value); };
+
 // One scene. Every outline is drawn from its start in both directions at
 // once, so each closed line grows out from one point and closes on the far
 // side. Nothing shows until its own moment comes.
@@ -681,13 +684,14 @@ function scene(svg, { width = 0.9, yFrom = [496, -4] } = {}) {
       L[ch].lines.forEach(([fwd, back], i) => {
         const v = i === 0 ? u : clamp((u - 0.45) / 0.55);
         for (const p of [fwd, back]) {
-          p.style.visibility = v > 0 ? 'visible' : 'hidden';
-          p.setAttribute('stroke-dasharray', `${(v * 0.5).toFixed(4)} 2`);
+          const shown = v > 0 ? 'visible' : 'hidden';
+          if (p.style.visibility !== shown) p.style.visibility = shown;
+          put(p, 'stroke-dasharray', `${(v * 0.5).toFixed(4)} 2`);
         }
       });
     },
-    fade(ch, u) { for (const pair of L[ch].lines) for (const p of pair) p.setAttribute('stroke-opacity', 1 - u); },
-    ink(ch, u) { L[ch].fill.setAttribute('fill-opacity', u); L[ch].fill.setAttribute('stroke-opacity', u * .72); },
+    fade(ch, u) { for (const pair of L[ch].lines) for (const p of pair) put(p, 'stroke-opacity', 1 - u); },
+    ink(ch, u) { put(L[ch].fill, 'fill-opacity', u); put(L[ch].fill, 'stroke-opacity', u * .72); },
     // ink that rises up the letter from below instead of fading in
     risingInk(ch, from) {
       const id = 'r' + (uid++), l = L[ch];
@@ -696,9 +700,9 @@ function scene(svg, { width = 0.9, yFrom = [496, -4] } = {}) {
       l.fill.setAttribute('fill-opacity', 1);
       l.fill.setAttribute('stroke-opacity', .72);
       const top = Math.min(l.top, from) - 4;
-      return u => { const h = (from - top) * u; r.setAttribute('y', from - h); r.setAttribute('height', h); };
+      return u => { const h = (from - top) * u; put(r, 'y', from - h); put(r, 'height', h); };
     },
-    look(scale) { cam.setAttribute('transform', `translate(${C.x} ${C.y}) scale(${scale}) translate(${-C.x} ${-C.y})`); },
+    look(scale) { put(cam, 'transform', `translate(${C.x} ${C.y}) scale(${scale}) translate(${-C.x} ${-C.y})`); },
   };
 }
 

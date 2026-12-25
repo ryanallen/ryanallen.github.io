@@ -79,8 +79,8 @@
     while (flakes.length < count) flakes.push(flake(true));
   }
   function moveFlakes(dt, now) {
-    // Worked out from the layout, since measuring the tilted bar would force the page to lay out again.
-    const landing = heroSeen && ready, left = lockup.offsetLeft + barX - scrollX, line = lockup.offsetTop + barY - scrollY;
+    // Positions are kept from the last resize and scroll. Reading them here would force the page to lay out again.
+    const landing = heroSeen && ready, left = lockX + barX - rolledX, line = lockY + barY - rolledY;
     const stirring = now - mouse.at < 120, settle = 1 - Math.exp(-dt * 1.6);
     const wind = Math.sin(now / 7000) * 9;
     if (list && list.length !== flakes.length * 4) list = new Float32Array(flakes.length * 4);
@@ -115,7 +115,7 @@
 
   // ---- Snow on the bar. x runs 0 to W along it, y is 0 at the bar and negative above. ----
   const COL = 3;
-  let W = 0, barX = 0, barY = 0, H = [], caps = [], maxR = 0, filled = false;
+  let W = 0, barX = 0, barY = 0, lockX = 0, lockY = 0, rolledX = scrollX, rolledY = scrollY, H = [], caps = [], maxR = 0, filled = false;
   let ready = false, dirty = true, stir = 0, grown = 0;
   let stacks = [];  // standing: { x, base, balls: [bottom, ..., top] }
   let loose = [];   // falling: the same with y (center of the bottom ball) and vy
@@ -124,6 +124,7 @@
   function sizeBar() {
     const width = bar.offsetWidth;
     barX = bar.offsetLeft; barY = bar.offsetTop; dirty = true;
+    lockX = lockup.offsetLeft; lockY = lockup.offsetTop;
     if (!width || width === W) return;
     const scale = W ? width / W : 1, old = H;
     W = width; maxR = limit(W * .16, 24, 60);
@@ -501,7 +502,9 @@
   if (lockup.classList.contains('on')) begin();
   else new MutationObserver((_, o) => { if (lockup.classList.contains('on')) { o.disconnect(); begin(); } })
     .observe(lockup, { attributes: true, attributeFilter: ['class'] });
-  new ResizeObserver(() => { if (ready) sizeBar(); }).observe(lockup);
+  const resized = new ResizeObserver(() => { if (ready) sizeBar(); });
+  resized.observe(lockup); resized.observe(hero);
+  addEventListener('scroll', () => { rolledX = scrollX; rolledY = scrollY; }, { passive: true });
   addEventListener('resize', sizeSky);
   document.addEventListener('visibilitychange', sync);
   reducedMotion.addEventListener('change', sync);
