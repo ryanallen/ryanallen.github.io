@@ -1,0 +1,41 @@
+Reading	Uncertain gaps	Paragraph starts	Words	Word and page pairs	Neighboring matches	Shuffled average	As many in 20,000
+ZL	Join	Mix	All	144	12	13.1921	13595
+ZL	Join	Mix	Long	15	1	1.1987	14389
+ZL	Join	Mix	Rare	14	2	0.6049	2387
+ZL	Join	Mix	Long and rare	3	1	0.1226	2365
+ZL	Join	Keep	All	144	12	12.799	12789
+ZL	Join	Keep	Long	15	1	1.1221	13915
+ZL	Join	Keep	Rare	14	2	0.5249	1905
+ZL	Join	Keep	Long and rare	3	1	0.078	1535
+ZL	Split	Mix	All	171	13	16.4605	16974
+ZL	Split	Mix	Long	15	1	1.1854	14254
+ZL	Split	Mix	Rare	14	2	0.6023	2420
+ZL	Split	Mix	Long and rare	2	1	0.0807	1584
+ZL	Split	Keep	All	171	13	15.9439	16312
+ZL	Split	Keep	Long	15	1	1.1307	13915
+ZL	Split	Keep	Rare	14	2	0.4726	1581
+ZL	Split	Keep	Long and rare	2	1	0.0403	805
+IT	Join	Mix	All	162	13	15.0341	14943
+IT	Join	Mix	Long	15	1	1.1873	14152
+IT	Join	Mix	Rare	12	2	0.5143	1845
+IT	Join	Mix	Long and rare	3	1	0.1216	2322
+IT	Join	Keep	All	162	13	14.5634	14195
+IT	Join	Keep	Long	15	1	1.1678	14179
+IT	Join	Keep	Rare	12	2	0.4352	1319
+IT	Join	Keep	Long and rare	3	1	0.0795	1562
+IT	Split	Mix	All	162	13	15.0341	14943
+IT	Split	Mix	Long	15	1	1.1873	14152
+IT	Split	Mix	Rare	12	2	0.5143	1845
+IT	Split	Mix	Long and rare	3	1	0.1216	2322
+IT	Split	Keep	All	162	13	14.5634	14195
+IT	Split	Keep	Long	15	1	1.1678	14179
+IT	Split	Keep	Rare	12	2	0.4352	1319
+IT	Split	Keep	Long and rare	3	1	0.0795	1562
+RF	Join	Mix	All	137	9	12.4207	17681
+RF	Join	Mix	Long	9	1	0.8292	11817
+RF	Join	Mix	Rare	9	2	0.3852	1095
+RF	Join	Mix	Long and rare	1	1	0.0382	764
+RF	Split	Mix	All	141	9	13.2265	18489
+RF	Split	Mix	Long	9	1	0.8292	11817
+RF	Split	Mix	Rare	8	2	0.327	797
+RF	Split	Mix	Long and rare	1	1	0.0382	764

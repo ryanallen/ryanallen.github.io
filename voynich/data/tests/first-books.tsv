@@ -1,0 +1,104 @@
+Lines used	Text	Gaps or book	Pages	Lines	First words alike	Long rare repeats	Neighbors	Used 3 to 5 times	Always first	Long on two or more pages	Long and always first
+All	ZL	Join	68	1924	12	3	1	423	22	69	8
+All	ZL	Split	68	1924	13	2	1	405	18	52	4
+All	IT	Join	67	1913	13	3	1	409	21	56	8
+All	IT	Split	67	1913	13	3	1	409	21	56	8
+All	RF	Join	68	1924	9	1	1	361	23	47	4
+All	RF	Split	68	1924	9	1	1	360	24	45	4
+All	Usual B	18800	68	1923	7	1	0	396	23	68	5
+All	Another usual B	18800	68	1922	13	1	0	396	17	64	1
+All	Usual B	18801	68	1923	9	1	0	390	12	55	1
+All	Another usual B	18801	68	1923	21	1	0	385	19	53	3
+All	Usual B	18802	68	1923	11	1	0	420	15	61	2
+All	Another usual B	18802	68	1923	5	0	0	438	16	64	2
+All	Usual B	18803	68	1923	6	2	0	394	15	69	3
+All	Another usual B	18803	68	1923	5	2	0	406	20	69	7
+All	Usual B	18804	68	1923	7	0	0	482	26	54	3
+All	Another usual B	18804	68	1923	8	1	0	381	13	60	3
+All	Usual B	18805	68	1923	14	3	0	414	20	63	2
+All	Another usual B	18805	68	1923	6	0	0	426	12	73	0
+All	Usual B	18806	68	1923	5	2	1	432	12	62	0
+All	Another usual B	18806	68	1923	4	1	0	436	14	54	2
+All	Usual B	18807	68	1923	10	0	0	434	18	75	7
+All	Another usual B	18807	68	1923	8	1	0	427	23	59	5
+All	Usual B	18808	68	1923	7	0	0	438	19	65	3
+All	Another usual B	18808	68	1923	10	2	0	436	19	68	2
+All	Usual B	18809	68	1923	10	1	0	355	18	45	3
+All	Another usual B	18809	68	1923	7	2	0	457	16	71	4
+All	Usual B	18810	68	1923	7	1	0	394	18	50	1
+All	Another usual B	18810	68	1923	9	2	0	392	12	67	3
+All	Usual B	18811	68	1923	5	2	0	478	20	70	3
+All	Another usual B	18811	68	1922	2	0	0	437	14	62	1
+All	Usual B	18812	68	1923	6	1	0	408	24	61	7
+All	Another usual B	18812	68	1923	4	0	0	381	12	59	2
+All	Usual B	18813	68	1923	5	1	0	406	16	63	1
+All	Another usual B	18813	68	1922	5	0	0	429	14	66	2
+All	Usual B	18814	68	1922	4	1	0	380	9	68	3
+All	Another usual B	18814	68	1923	6	1	0	440	23	49	5
+All	Usual B	18815	68	1923	4	0	0	418	22	56	2
+All	Another usual B	18815	68	1923	6	0	0	393	11	59	1
+All	Usual B	18816	68	1923	2	0	0	400	17	60	4
+All	Another usual B	18816	68	1923	6	3	0	443	15	64	3
+All	Usual B	18817	68	1923	5	2	0	363	16	60	1
+All	Another usual B	18817	68	1923	6	1	0	456	11	61	1
+All	Usual B	18818	68	1923	4	0	0	397	12	66	4
+All	Another usual B	18818	68	1923	4	1	0	380	24	58	4
+All	Usual B	18819	68	1923	6	0	0	476	15	78	1
+All	Another usual B	18819	68	1923	8	0	0	428	17	66	4
+All	Usual B	18820	68	1923	11	3	0	394	19	63	4
+All	Another usual B	18820	68	1923	7	2	0	435	14	70	4
+All	Usual B	18821	68	1923	10	1	0	423	10	62	2
+All	Another usual B	18821	68	1923	7	1	0	404	9	57	2
+All	Usual B	18822	68	1923	11	2	0	362	19	51	3
+All	Another usual B	18822	68	1923	10	0	0	444	22	59	0
+All	Usual B	18823	68	1923	6	3	0	442	18	64	3
+All	Another usual B	18823	68	1923	7	4	0	430	19	63	3
+Shared	ZL	Join	68	1920	12	3	1	423	22	69	8
+Shared	Usual B	18800	68	1920	7	1	0	396	23	68	5
+Shared	Another usual B	18800	68	1920	13	1	0	396	17	64	1
+Shared	Usual B	18801	68	1920	9	0	0	390	12	55	1
+Shared	Another usual B	18801	68	1920	21	1	0	386	20	53	3
+Shared	Usual B	18802	68	1920	11	1	0	420	15	61	2
+Shared	Another usual B	18802	68	1920	5	0	0	438	16	64	2
+Shared	Usual B	18803	68	1920	6	2	0	394	15	69	3
+Shared	Another usual B	18803	68	1920	5	2	0	406	20	69	7
+Shared	Usual B	18804	68	1920	7	0	0	482	26	54	3
+Shared	Another usual B	18804	68	1920	8	1	0	381	13	60	3
+Shared	Usual B	18805	68	1920	14	3	0	414	20	63	2
+Shared	Another usual B	18805	68	1920	6	0	0	426	12	73	0
+Shared	Usual B	18806	68	1920	5	2	1	432	12	62	0
+Shared	Another usual B	18806	68	1920	4	1	0	436	14	54	2
+Shared	Usual B	18807	68	1920	10	0	0	434	18	75	7
+Shared	Another usual B	18807	68	1920	8	1	0	427	23	59	5
+Shared	Usual B	18808	68	1920	7	0	0	438	19	65	3
+Shared	Another usual B	18808	68	1920	10	2	0	436	19	68	2
+Shared	Usual B	18809	68	1920	10	1	0	354	18	45	3
+Shared	Another usual B	18809	68	1920	7	2	0	457	16	71	4
+Shared	Usual B	18810	68	1920	7	1	0	395	18	50	1
+Shared	Another usual B	18810	68	1920	9	1	0	392	12	67	3
+Shared	Usual B	18811	68	1920	5	1	0	478	20	70	3
+Shared	Another usual B	18811	68	1920	2	0	0	438	14	62	1
+Shared	Usual B	18812	68	1920	6	1	0	407	23	60	6
+Shared	Another usual B	18812	68	1920	4	0	0	380	11	59	2
+Shared	Usual B	18813	68	1920	5	1	0	406	16	63	1
+Shared	Another usual B	18813	68	1920	5	0	0	429	14	66	2
+Shared	Usual B	18814	68	1920	4	1	0	380	9	68	3
+Shared	Another usual B	18814	68	1920	6	1	0	440	23	49	5
+Shared	Usual B	18815	68	1920	4	0	0	418	22	56	2
+Shared	Another usual B	18815	68	1920	6	0	0	393	11	59	1
+Shared	Usual B	18816	68	1920	2	0	0	399	17	59	4
+Shared	Another usual B	18816	68	1920	6	3	0	443	15	64	3
+Shared	Usual B	18817	68	1920	5	2	0	363	16	60	1
+Shared	Another usual B	18817	68	1920	6	1	0	456	11	61	1
+Shared	Usual B	18818	68	1920	4	0	0	397	12	66	4
+Shared	Another usual B	18818	68	1920	4	1	0	380	24	58	4
+Shared	Usual B	18819	68	1920	6	0	0	476	15	78	1
+Shared	Another usual B	18819	68	1920	8	0	0	428	17	66	4
+Shared	Usual B	18820	68	1920	11	3	0	394	19	63	4
+Shared	Another usual B	18820	68	1920	7	2	0	435	14	70	4
+Shared	Usual B	18821	68	1920	10	1	0	423	10	62	2
+Shared	Another usual B	18821	68	1920	7	1	0	403	9	57	2
+Shared	Usual B	18822	68	1920	11	2	0	362	19	51	3
+Shared	Another usual B	18822	68	1920	10	0	0	444	22	59	0
+Shared	Usual B	18823	68	1920	6	3	0	442	18	64	3
+Shared	Another usual B	18823	68	1920	7	4	0	430	19	63	3

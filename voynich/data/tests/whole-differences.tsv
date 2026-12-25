@@ -1,0 +1,10 @@
+Reading	Line above	Before it	Word	Sign number	Line below	Before it below	Lower word	Sign number below	Same match
+ZL	f107v.43	polkeeeo kaiisr	qokeey	15	f107v.44	kaich olair arody	qokeey	15	Yes
+IT	f107v.43	pol keeeo kaiis	qokeey	14	f107v.44	kaiech ol air arody	qokeey	16	No
+RF	f107v.43	pol keeeo kaiiss	qokeey	15	f107v.44	kaich ol air arody	qokeey	15	Yes
+ZL	f78r.7	qokal otedy qokedy	qokedy	17	f78r.8	dshedy qokedy okar	qokedy	16	Yes
+IT	f78r.7	qokal otedy qokedy	qokedy	17	f78r.8	dshedy qokedy okar	qokedy	16	Yes
+RF	f78r.7	qokol ote@152y qokedy	qokedy	17	f78r.8	dshedy qokedy okar	qoke@152y	16	No
+ZL	f89r1.19	pshol sheo	qoaithy	8	f89r1.20	daim cheom	qoaithy	9	Yes
+IT	f89r1.19	pshol sheo	?oaithy	8	f89r1.20	daim cheom	qoaikhy	9	No
+RF	f89r1.19	pshol sheo	qoaithy	8	f89r1.20	daim cheom	qoaikhy	9	No
