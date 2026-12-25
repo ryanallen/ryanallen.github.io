@@ -740,6 +740,12 @@
   <div class="data" data-src="data/tests/labels-near.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-near.tsv" download>Download the scores</a> <a href="data/tests/code/labels-near.py" download>Get labels-near.py</a> </p>
 
+  <h2 id="labels-plant">How many matches could I miss?</h2>
+  <p>I made a thousand copies of the <a href="#labels-near">20 pages</a>. In each copy I mixed up the words on each page and shuffled the piles of labels within each group. I joined doubtful spaces. On pages picked at random I took a random label and put it in place of a word in the paragraph. I picked a word of the same length or the closest I could get.</p>
+  <p>I started with no changes to the jumbled words. Then I planted a word on one page, then a second, and so on. I counted a book as standing out if at most 5 in 100 arrangements of its labels gave as many matches or more. The last two columns count individual changes across all the trials. A word already on the page can’t give me another match for the same label.</p>
+  <div class="data" data-src="data/tests/labels-plant.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-plant.tsv" download>Download the scores</a> <a href="data/tests/code/labels-plant.py" download>Get labels-plant.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

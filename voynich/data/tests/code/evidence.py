@@ -785,6 +785,16 @@ SAVED = {
         ("other", "Expected elsewhere", str),
         ("percent", "Deals as good or better (%)", str),
     ], None),
+    "labels-plant": ("labels-plant", "labels-plant.py", [
+        ("pages", "Pages with a planted word", str),
+        ("trials", "Trials", str),
+        ("hits", "Average matches", str),
+        ("other", "Average on other pages", str),
+        ("low", "Trials with 17 or fewer", str),
+        ("flags", "Trials that stood out", str),
+        ("present", "Words already there", str),
+        ("diff", "Unequal lengths", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

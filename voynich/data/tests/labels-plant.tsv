@@ -1,0 +1,7 @@
+Pages with a planted word	Trials	Average matches	Average on other pages	Trials with 17 or fewer	Trials that stood out	Words already there	Unequal lengths
+0	1000	14.643	14.566	895	20	0	0
+1	1000	15.583	14.571	793	56	58	25
+2	1000	16.526	14.575	643	96	112	65
+4	1000	18.407	14.595	336	306	228	128
+8	1000	22.148	14.638	31	748	474	273
+20	1000	33.357	14.738	0	1000	1232	641
