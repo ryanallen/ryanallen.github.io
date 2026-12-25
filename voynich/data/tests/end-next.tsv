@@ -1,0 +1,1010 @@
+Leaves	Writer	Book	Next sign	Breaks	Lone ends	Lone starts	Both	Difference	Shuffle average	As far or farther	After a lone letter	After other words	Expected after a lone letter
+Odd	Manuscript	ZL	All	421	17	1	0	4.4904	4.4557	923	-	-	-
+Odd	Manuscript	ZL	?	-	-	-	-	-	-	-	0	2	0.1528
+Odd	Manuscript	ZL	@138	-	-	-	-	-	-	-	0	1	0.0909
+Odd	Manuscript	ZL	@201	-	-	-	-	-	-	-	1	0	0.125
+Odd	Manuscript	ZL	c	-	-	-	-	-	-	-	0	2	0.0909
+Odd	Manuscript	ZL	ch	-	-	-	-	-	-	-	0	19	0.1062
+Odd	Manuscript	ZL	cth	-	-	-	-	-	-	-	0	1	0.0909
+Odd	Manuscript	ZL	d	-	-	-	-	-	-	-	4	62	2.7466
+Odd	Manuscript	ZL	k	-	-	-	-	-	-	-	0	6	0.0645
+Odd	Manuscript	ZL	l	-	-	-	-	-	-	-	1	3	0.4395
+Odd	Manuscript	ZL	o	-	-	-	-	-	-	-	1	91	4.3303
+Odd	Manuscript	ZL	q	-	-	-	-	-	-	-	3	69	2.3362
+Odd	Manuscript	ZL	s	-	-	-	-	-	-	-	1	29	1.0955
+Odd	Manuscript	ZL	sh	-	-	-	-	-	-	-	1	32	1.4684
+Odd	Manuscript	ZL	t	-	-	-	-	-	-	-	1	14	0.7491
+Odd	Manuscript	ZL	y	-	-	-	-	-	-	-	4	73	3.1132
+Odd	Usual	18400	All	421	10	0	0	3.378	3.6049	1217	-	-	-
+Odd	Usual	18400	ch	-	-	-	-	-	-	-	2	22	1.0532
+Odd	Usual	18400	d	-	-	-	-	-	-	-	1	70	1.4163
+Odd	Usual	18400	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18400	k	-	-	-	-	-	-	-	1	4	0.1037
+Odd	Usual	18400	l	-	-	-	-	-	-	-	0	6	0.2823
+Odd	Usual	18400	o	-	-	-	-	-	-	-	3	79	1.83
+Odd	Usual	18400	p	-	-	-	-	-	-	-	0	4	0.3333
+Odd	Usual	18400	q	-	-	-	-	-	-	-	1	77	1.5662
+Odd	Usual	18400	s	-	-	-	-	-	-	-	0	33	0.7183
+Odd	Usual	18400	sh	-	-	-	-	-	-	-	0	29	0.4876
+Odd	Usual	18400	t	-	-	-	-	-	-	-	0	15	0.574
+Odd	Usual	18400	y	-	-	-	-	-	-	-	2	71	1.6351
+Odd	Double	18400	All	421	18	0	0	4.555	4.424	874	-	-	-
+Odd	Double	18400	cfh	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18400	ch	-	-	-	-	-	-	-	0	22	1.1785
+Odd	Double	18400	ckh	-	-	-	-	-	-	-	0	1	0.1818
+Odd	Double	18400	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18400	d	-	-	-	-	-	-	-	1	57	1.8868
+Odd	Double	18400	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18400	k	-	-	-	-	-	-	-	0	5	0.2652
+Odd	Double	18400	l	-	-	-	-	-	-	-	0	1	0.0714
+Odd	Double	18400	o	-	-	-	-	-	-	-	3	75	3.6473
+Odd	Double	18400	q	-	-	-	-	-	-	-	5	87	3.576
+Odd	Double	18400	s	-	-	-	-	-	-	-	4	34	1.5879
+Odd	Double	18400	sh	-	-	-	-	-	-	-	1	46	1.9736
+Odd	Double	18400	t	-	-	-	-	-	-	-	0	13	0.3505
+Odd	Double	18400	y	-	-	-	-	-	-	-	4	58	3.2811
+Odd	Just s	18400	All	421	12	0	0	4.7694	3.8574	317	-	-	-
+Odd	Just s	18400	ch	-	-	-	-	-	-	-	2	23	1.0259
+Odd	Just s	18400	d	-	-	-	-	-	-	-	1	68	1.28
+Odd	Just s	18400	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18400	k	-	-	-	-	-	-	-	0	3	0.0909
+Odd	Just s	18400	l	-	-	-	-	-	-	-	0	5	0.375
+Odd	Just s	18400	o	-	-	-	-	-	-	-	4	86	2.0937
+Odd	Just s	18400	p	-	-	-	-	-	-	-	0	4	0.5076
+Odd	Just s	18400	q	-	-	-	-	-	-	-	0	69	1.6977
+Odd	Just s	18400	s	-	-	-	-	-	-	-	0	33	1.3082
+Odd	Just s	18400	sh	-	-	-	-	-	-	-	1	25	0.579
+Odd	Just s	18400	t	-	-	-	-	-	-	-	0	14	0.51
+Odd	Just s	18400	y	-	-	-	-	-	-	-	4	78	2.5319
+Odd	Usual	18401	All	421	6	0	0	2.1374	2.5171	1397	-	-	-
+Odd	Usual	18401	cfh	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18401	ch	-	-	-	-	-	-	-	0	18	0.3512
+Odd	Usual	18401	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18401	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18401	d	-	-	-	-	-	-	-	2	62	1.0747
+Odd	Usual	18401	k	-	-	-	-	-	-	-	0	7	0.0909
+Odd	Usual	18401	l	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18401	o	-	-	-	-	-	-	-	0	75	1.0747
+Odd	Usual	18401	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18401	q	-	-	-	-	-	-	-	2	80	1.3306
+Odd	Usual	18401	s	-	-	-	-	-	-	-	1	32	0.6402
+Odd	Usual	18401	sh	-	-	-	-	-	-	-	0	36	0.2083
+Odd	Usual	18401	t	-	-	-	-	-	-	-	0	27	0.4123
+Odd	Usual	18401	y	-	-	-	-	-	-	-	1	71	0.8171
+Odd	Double	18401	All	421	11	0	0	1.6138	3.3113	1973	-	-	-
+Odd	Double	18401	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18401	ch	-	-	-	-	-	-	-	0	18	0.2083
+Odd	Double	18401	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18401	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18401	d	-	-	-	-	-	-	-	2	61	1.6274
+Odd	Double	18401	k	-	-	-	-	-	-	-	0	6	0.2338
+Odd	Double	18401	l	-	-	-	-	-	-	-	0	3	0.0323
+Odd	Double	18401	o	-	-	-	-	-	-	-	2	82	2.2135
+Odd	Double	18401	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18401	q	-	-	-	-	-	-	-	3	82	2.4938
+Odd	Double	18401	s	-	-	-	-	-	-	-	1	31	0.9855
+Odd	Double	18401	sh	-	-	-	-	-	-	-	1	34	0.8187
+Odd	Double	18401	t	-	-	-	-	-	-	-	0	27	0.9259
+Odd	Double	18401	y	-	-	-	-	-	-	-	2	62	1.4608
+Odd	Just s	18401	All	421	7	0	0	1.7388	2.8423	1953	-	-	-
+Odd	Just s	18401	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18401	ch	-	-	-	-	-	-	-	0	20	0.2728
+Odd	Just s	18401	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18401	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18401	d	-	-	-	-	-	-	-	2	66	1.3074
+Odd	Just s	18401	k	-	-	-	-	-	-	-	0	6	0.1623
+Odd	Just s	18401	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Just s	18401	o	-	-	-	-	-	-	-	1	81	1.3074
+Odd	Just s	18401	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18401	q	-	-	-	-	-	-	-	2	76	1.3813
+Odd	Just s	18401	s	-	-	-	-	-	-	-	1	30	0.6724
+Odd	Just s	18401	sh	-	-	-	-	-	-	-	0	36	0.4157
+Odd	Just s	18401	t	-	-	-	-	-	-	-	0	26	0.5805
+Odd	Just s	18401	y	-	-	-	-	-	-	-	1	66	0.9
+Odd	Usual	18402	All	421	8	0	0	2.4199	2.7682	1300	-	-	-
+Odd	Usual	18402	ch	-	-	-	-	-	-	-	0	24	0.7092
+Odd	Usual	18402	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18402	d	-	-	-	-	-	-	-	1	74	1.9372
+Odd	Usual	18402	k	-	-	-	-	-	-	-	0	7	0.0909
+Odd	Usual	18402	l	-	-	-	-	-	-	-	0	2	0.0714
+Odd	Usual	18402	o	-	-	-	-	-	-	-	1	77	1.1696
+Odd	Usual	18402	p	-	-	-	-	-	-	-	0	1	0.0909
+Odd	Usual	18402	q	-	-	-	-	-	-	-	1	62	1.0974
+Odd	Usual	18402	s	-	-	-	-	-	-	-	0	26	0.0909
+Odd	Usual	18402	sh	-	-	-	-	-	-	-	1	40	0.7208
+Odd	Usual	18402	t	-	-	-	-	-	-	-	0	18	0.1623
+Odd	Usual	18402	y	-	-	-	-	-	-	-	4	81	1.8593
+Odd	Double	18402	All	421	19	0	0	3.5309	4.5036	1598	-	-	-
+Odd	Double	18402	ch	-	-	-	-	-	-	-	1	23	1.4496
+Odd	Double	18402	d	-	-	-	-	-	-	-	5	67	4.0469
+Odd	Double	18402	k	-	-	-	-	-	-	-	0	8	0.2786
+Odd	Double	18402	l	-	-	-	-	-	-	-	0	5	0.2
+Odd	Double	18402	o	-	-	-	-	-	-	-	2	78	2.6997
+Odd	Double	18402	p	-	-	-	-	-	-	-	0	1	0.0909
+Odd	Double	18402	q	-	-	-	-	-	-	-	2	73	2.6145
+Odd	Double	18402	s	-	-	-	-	-	-	-	1	32	2.1726
+Odd	Double	18402	sh	-	-	-	-	-	-	-	1	32	1.025
+Odd	Double	18402	t	-	-	-	-	-	-	-	1	16	0.9345
+Odd	Double	18402	y	-	-	-	-	-	-	-	6	67	3.4877
+Odd	Just s	18402	All	421	12	1	0	3.1333	3.5221	1263	-	-	-
+Odd	Just s	18402	a	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18402	ch	-	-	-	-	-	-	-	1	25	1.2128
+Odd	Just s	18402	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18402	d	-	-	-	-	-	-	-	1	68	2.2039
+Odd	Just s	18402	k	-	-	-	-	-	-	-	0	7	0.0909
+Odd	Just s	18402	l	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18402	o	-	-	-	-	-	-	-	3	73	1.9826
+Odd	Just s	18402	p	-	-	-	-	-	-	-	0	1	0.0909
+Odd	Just s	18402	q	-	-	-	-	-	-	-	1	73	1.9105
+Odd	Just s	18402	s	-	-	-	-	-	-	-	0	26	0.6242
+Odd	Just s	18402	sh	-	-	-	-	-	-	-	1	36	0.5065
+Odd	Just s	18402	t	-	-	-	-	-	-	-	2	22	0.8338
+Odd	Just s	18402	y	-	-	-	-	-	-	-	3	75	2.5438
+Odd	Usual	18403	All	421	9	0	0	2.3701	2.7927	1353	-	-	-
+Odd	Usual	18403	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18403	ch	-	-	-	-	-	-	-	1	30	0.8689
+Odd	Usual	18403	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18403	d	-	-	-	-	-	-	-	2	69	1.2123
+Odd	Usual	18403	k	-	-	-	-	-	-	-	0	4	0.0
+Odd	Usual	18403	l	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18403	o	-	-	-	-	-	-	-	3	83	2.4641
+Odd	Usual	18403	p	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18403	q	-	-	-	-	-	-	-	2	74	1.5808
+Odd	Usual	18403	s	-	-	-	-	-	-	-	0	24	0.762
+Odd	Usual	18403	sh	-	-	-	-	-	-	-	1	26	0.5038
+Odd	Usual	18403	t	-	-	-	-	-	-	-	0	15	0.0
+Odd	Usual	18403	y	-	-	-	-	-	-	-	0	82	1.6081
+Odd	Double	18403	All	421	21	1	0	5.6648	4.9563	551	-	-	-
+Odd	Double	18403	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18403	ch	-	-	-	-	-	-	-	0	37	1.3849
+Odd	Double	18403	d	-	-	-	-	-	-	-	7	59	3.6942
+Odd	Double	18403	k	-	-	-	-	-	-	-	1	7	0.51
+Odd	Double	18403	l	-	-	-	-	-	-	-	0	6	0.2124
+Odd	Double	18403	o	-	-	-	-	-	-	-	3	77	4.2095
+Odd	Double	18403	p	-	-	-	-	-	-	-	0	1	0.1667
+Odd	Double	18403	q	-	-	-	-	-	-	-	2	69	1.4925
+Odd	Double	18403	s	-	-	-	-	-	-	-	1	26	1.3124
+Odd	Double	18403	sh	-	-	-	-	-	-	-	3	31	2.1794
+Odd	Double	18403	t	-	-	-	-	-	-	-	2	18	1.4592
+Odd	Double	18403	y	-	-	-	-	-	-	-	2	68	4.379
+Odd	Just s	18403	All	421	15	1	0	4.6048	3.9427	520	-	-	-
+Odd	Just s	18403	a	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18403	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18403	ch	-	-	-	-	-	-	-	0	20	0.8065
+Odd	Just s	18403	d	-	-	-	-	-	-	-	5	77	2.7528
+Odd	Just s	18403	k	-	-	-	-	-	-	-	0	2	0.0
+Odd	Just s	18403	l	-	-	-	-	-	-	-	1	3	0.3957
+Odd	Just s	18403	o	-	-	-	-	-	-	-	4	83	3.1132
+Odd	Just s	18403	q	-	-	-	-	-	-	-	3	69	2.5143
+Odd	Just s	18403	s	-	-	-	-	-	-	-	0	22	1.2446
+Odd	Just s	18403	sh	-	-	-	-	-	-	-	0	41	0.8528
+Odd	Just s	18403	t	-	-	-	-	-	-	-	1	21	0.6192
+Odd	Just s	18403	y	-	-	-	-	-	-	-	1	66	2.7008
+Odd	Usual	18404	All	421	2	0	0	1.0286	1.2823	1750	-	-	-
+Odd	Usual	18404	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18404	ch	-	-	-	-	-	-	-	0	28	0.1
+Odd	Usual	18404	d	-	-	-	-	-	-	-	1	63	0.3357
+Odd	Usual	18404	k	-	-	-	-	-	-	-	0	8	0.0
+Odd	Usual	18404	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Usual	18404	o	-	-	-	-	-	-	-	0	67	0.2929
+Odd	Usual	18404	q	-	-	-	-	-	-	-	1	83	0.6357
+Odd	Usual	18404	s	-	-	-	-	-	-	-	0	27	0.0
+Odd	Usual	18404	sh	-	-	-	-	-	-	-	0	31	0.1929
+Odd	Usual	18404	t	-	-	-	-	-	-	-	0	21	0.05
+Odd	Usual	18404	y	-	-	-	-	-	-	-	0	87	0.3929
+Odd	Double	18404	All	421	8	0	0	2.2331	2.8945	1658	-	-	-
+Odd	Double	18404	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18404	ch	-	-	-	-	-	-	-	0	24	0.5602
+Odd	Double	18404	ckh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18404	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18404	d	-	-	-	-	-	-	-	1	79	1.6089
+Odd	Double	18404	k	-	-	-	-	-	-	-	0	8	0.0645
+Odd	Double	18404	l	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18404	o	-	-	-	-	-	-	-	2	71	1.412
+Odd	Double	18404	p	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18404	q	-	-	-	-	-	-	-	2	72	1.2448
+Odd	Double	18404	s	-	-	-	-	-	-	-	0	22	0.2918
+Odd	Double	18404	sh	-	-	-	-	-	-	-	1	23	0.3487
+Odd	Double	18404	t	-	-	-	-	-	-	-	1	23	0.7613
+Odd	Double	18404	y	-	-	-	-	-	-	-	1	84	1.7077
+Odd	Just s	18404	All	421	2	0	0	1.0286	1.2823	1750	-	-	-
+Odd	Just s	18404	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18404	ch	-	-	-	-	-	-	-	0	28	0.1
+Odd	Just s	18404	d	-	-	-	-	-	-	-	1	63	0.3357
+Odd	Just s	18404	k	-	-	-	-	-	-	-	0	8	0.0
+Odd	Just s	18404	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Just s	18404	o	-	-	-	-	-	-	-	0	67	0.2929
+Odd	Just s	18404	q	-	-	-	-	-	-	-	1	83	0.6357
+Odd	Just s	18404	s	-	-	-	-	-	-	-	0	27	0.0
+Odd	Just s	18404	sh	-	-	-	-	-	-	-	0	31	0.1929
+Odd	Just s	18404	t	-	-	-	-	-	-	-	0	21	0.05
+Odd	Just s	18404	y	-	-	-	-	-	-	-	0	87	0.3929
+Odd	Usual	18405	All	421	10	1	0	3.2869	3.2404	904	-	-	-
+Odd	Usual	18405	ch	-	-	-	-	-	-	-	0	25	0.7403
+Odd	Usual	18405	d	-	-	-	-	-	-	-	2	81	2.1529
+Odd	Usual	18405	l	-	-	-	-	-	-	-	0	4	0.1111
+Odd	Usual	18405	o	-	-	-	-	-	-	-	3	76	1.8718
+Odd	Usual	18405	p	-	-	-	-	-	-	-	1	0	0.125
+Odd	Usual	18405	q	-	-	-	-	-	-	-	1	76	1.9015
+Odd	Usual	18405	s	-	-	-	-	-	-	-	0	39	1.0329
+Odd	Usual	18405	sh	-	-	-	-	-	-	-	0	30	0.2634
+Odd	Usual	18405	t	-	-	-	-	-	-	-	2	16	0.7163
+Odd	Usual	18405	y	-	-	-	-	-	-	-	1	64	1.0848
+Odd	Double	18405	All	421	17	1	0	2.9508	4.2376	1780	-	-	-
+Odd	Double	18405	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18405	ch	-	-	-	-	-	-	-	0	27	0.6138
+Odd	Double	18405	d	-	-	-	-	-	-	-	5	74	3.8155
+Odd	Double	18405	k	-	-	-	-	-	-	-	0	2	0.1429
+Odd	Double	18405	l	-	-	-	-	-	-	-	0	3	0.1434
+Odd	Double	18405	o	-	-	-	-	-	-	-	3	86	3.6254
+Odd	Double	18405	q	-	-	-	-	-	-	-	3	65	2.7915
+Odd	Double	18405	s	-	-	-	-	-	-	-	2	38	1.8571
+Odd	Double	18405	sh	-	-	-	-	-	-	-	1	30	0.6293
+Odd	Double	18405	t	-	-	-	-	-	-	-	2	11	0.9557
+Odd	Double	18405	y	-	-	-	-	-	-	-	1	67	2.4254
+Odd	Just s	18405	All	421	15	1	0	3.1417	3.8956	1511	-	-	-
+Odd	Just s	18405	ch	-	-	-	-	-	-	-	0	26	0.5943
+Odd	Just s	18405	d	-	-	-	-	-	-	-	5	77	3.445
+Odd	Just s	18405	k	-	-	-	-	-	-	-	0	2	0.0323
+Odd	Just s	18405	l	-	-	-	-	-	-	-	0	2	0.1111
+Odd	Just s	18405	o	-	-	-	-	-	-	-	4	78	2.97
+Odd	Just s	18405	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18405	q	-	-	-	-	-	-	-	2	77	2.6993
+Odd	Just s	18405	s	-	-	-	-	-	-	-	2	33	1.6049
+Odd	Just s	18405	sh	-	-	-	-	-	-	-	0	27	0.604
+Odd	Just s	18405	t	-	-	-	-	-	-	-	1	14	0.8384
+Odd	Just s	18405	y	-	-	-	-	-	-	-	1	69	2.1007
+Odd	Usual	18406	All	421	4	3	0	1.618	2.2344	1911	-	-	-
+Odd	Usual	18406	ch	-	-	-	-	-	-	-	0	25	0.287
+Odd	Usual	18406	ckh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18406	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18406	d	-	-	-	-	-	-	-	0	74	0.6515
+Odd	Usual	18406	k	-	-	-	-	-	-	-	0	8	0.1359
+Odd	Usual	18406	l	-	-	-	-	-	-	-	0	6	0.0
+Odd	Usual	18406	o	-	-	-	-	-	-	-	1	81	0.5745
+Odd	Usual	18406	q	-	-	-	-	-	-	-	1	61	0.8362
+Odd	Usual	18406	s	-	-	-	-	-	-	-	0	25	0.2801
+Odd	Usual	18406	sh	-	-	-	-	-	-	-	0	40	0.2634
+Odd	Usual	18406	t	-	-	-	-	-	-	-	1	22	0.5193
+Odd	Usual	18406	y	-	-	-	-	-	-	-	1	73	0.452
+Odd	Double	18406	All	421	8	1	0	4.2867	3.0264	79	-	-	-
+Odd	Double	18406	cfh	-	-	-	-	-	-	-	0	1	0.0714
+Odd	Double	18406	ch	-	-	-	-	-	-	-	0	25	0.6016
+Odd	Double	18406	ckh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18406	d	-	-	-	-	-	-	-	0	70	1.2578
+Odd	Double	18406	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18406	k	-	-	-	-	-	-	-	0	7	0.0909
+Odd	Double	18406	l	-	-	-	-	-	-	-	0	3	0.0645
+Odd	Double	18406	o	-	-	-	-	-	-	-	4	88	1.2906
+Odd	Double	18406	q	-	-	-	-	-	-	-	0	80	1.2026
+Odd	Double	18406	s	-	-	-	-	-	-	-	1	25	1.2531
+Odd	Double	18406	sh	-	-	-	-	-	-	-	2	22	0.4227
+Odd	Double	18406	t	-	-	-	-	-	-	-	0	19	0.3433
+Odd	Double	18406	y	-	-	-	-	-	-	-	1	71	1.4014
+Odd	Just s	18406	All	421	6	1	0	2.9444	2.4538	444	-	-	-
+Odd	Just s	18406	cfh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18406	ch	-	-	-	-	-	-	-	0	28	0.4611
+Odd	Just s	18406	ckh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18406	d	-	-	-	-	-	-	-	0	78	0.8917
+Odd	Just s	18406	k	-	-	-	-	-	-	-	0	4	0.0
+Odd	Just s	18406	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Just s	18406	o	-	-	-	-	-	-	-	1	76	0.6944
+Odd	Just s	18406	q	-	-	-	-	-	-	-	1	68	1.125
+Odd	Just s	18406	s	-	-	-	-	-	-	-	0	30	0.2611
+Odd	Just s	18406	sh	-	-	-	-	-	-	-	2	41	0.9833
+Odd	Just s	18406	t	-	-	-	-	-	-	-	2	22	0.3778
+Odd	Just s	18406	y	-	-	-	-	-	-	-	0	63	1.2056
+Odd	Usual	18407	All	421	6	1	0	2.4104	2.4919	1111	-	-	-
+Odd	Usual	18407	ch	-	-	-	-	-	-	-	1	28	0.6338
+Odd	Usual	18407	cth	-	-	-	-	-	-	-	0	2	0.0625
+Odd	Usual	18407	d	-	-	-	-	-	-	-	2	70	0.9031
+Odd	Usual	18407	k	-	-	-	-	-	-	-	0	6	0.05
+Odd	Usual	18407	l	-	-	-	-	-	-	-	0	6	0.05
+Odd	Usual	18407	o	-	-	-	-	-	-	-	0	80	0.93
+Odd	Usual	18407	q	-	-	-	-	-	-	-	1	69	1.1102
+Odd	Usual	18407	s	-	-	-	-	-	-	-	1	21	0.4391
+Odd	Usual	18407	sh	-	-	-	-	-	-	-	1	25	0.6136
+Odd	Usual	18407	t	-	-	-	-	-	-	-	0	23	0.1429
+Odd	Usual	18407	y	-	-	-	-	-	-	-	0	85	1.0648
+Odd	Double	18407	All	421	15	1	0	3.1992	3.833	1460	-	-	-
+Odd	Double	18407	ch	-	-	-	-	-	-	-	0	27	0.7754
+Odd	Double	18407	ckh	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18407	cth	-	-	-	-	-	-	-	0	3	0.125
+Odd	Double	18407	d	-	-	-	-	-	-	-	2	65	2.3601
+Odd	Double	18407	k	-	-	-	-	-	-	-	0	3	0.0
+Odd	Double	18407	l	-	-	-	-	-	-	-	0	4	0.0909
+Odd	Double	18407	o	-	-	-	-	-	-	-	4	68	2.7839
+Odd	Double	18407	q	-	-	-	-	-	-	-	3	69	2.5393
+Odd	Double	18407	s	-	-	-	-	-	-	-	2	26	0.5997
+Odd	Double	18407	sh	-	-	-	-	-	-	-	1	32	2.4675
+Odd	Double	18407	t	-	-	-	-	-	-	-	0	23	0.3802
+Odd	Double	18407	y	-	-	-	-	-	-	-	3	85	2.8778
+Odd	Just s	18407	All	421	12	0	0	2.2579	3.4816	1823	-	-	-
+Odd	Just s	18407	ch	-	-	-	-	-	-	-	0	24	0.8243
+Odd	Just s	18407	cth	-	-	-	-	-	-	-	0	3	0.1875
+Odd	Just s	18407	d	-	-	-	-	-	-	-	2	67	1.9914
+Odd	Just s	18407	k	-	-	-	-	-	-	-	0	7	0.1429
+Odd	Just s	18407	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Just s	18407	o	-	-	-	-	-	-	-	4	69	2.7806
+Odd	Just s	18407	q	-	-	-	-	-	-	-	3	76	2.6059
+Odd	Just s	18407	s	-	-	-	-	-	-	-	1	28	0.6615
+Odd	Just s	18407	sh	-	-	-	-	-	-	-	1	36	0.7027
+Odd	Just s	18407	t	-	-	-	-	-	-	-	0	23	0.2719
+Odd	Just s	18407	y	-	-	-	-	-	-	-	1	73	1.8314
+Odd	Usual	18408	All	421	10	1	0	3.1454	3.0873	890	-	-	-
+Odd	Usual	18408	ch	-	-	-	-	-	-	-	2	30	0.8732
+Odd	Usual	18408	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18408	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18408	d	-	-	-	-	-	-	-	1	76	2.2828
+Odd	Usual	18408	f	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18408	k	-	-	-	-	-	-	-	0	8	0.0
+Odd	Usual	18408	l	-	-	-	-	-	-	-	0	2	0.05
+Odd	Usual	18408	o	-	-	-	-	-	-	-	3	71	1.8163
+Odd	Usual	18408	p	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18408	q	-	-	-	-	-	-	-	2	64	1.4228
+Odd	Usual	18408	s	-	-	-	-	-	-	-	0	32	1.2458
+Odd	Usual	18408	sh	-	-	-	-	-	-	-	1	36	0.7422
+Odd	Usual	18408	t	-	-	-	-	-	-	-	0	15	0.3252
+Odd	Usual	18408	y	-	-	-	-	-	-	-	1	71	1.2416
+Odd	Double	18408	All	421	14	0	0	2.7344	3.8634	1734	-	-	-
+Odd	Double	18408	a	-	-	-	-	-	-	-	0	1	0.05
+Odd	Double	18408	ch	-	-	-	-	-	-	-	1	31	1.2246
+Odd	Double	18408	cph	-	-	-	-	-	-	-	0	2	0.0833
+Odd	Double	18408	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18408	d	-	-	-	-	-	-	-	3	66	2.0691
+Odd	Double	18408	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18408	k	-	-	-	-	-	-	-	0	3	0.05
+Odd	Double	18408	l	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18408	o	-	-	-	-	-	-	-	2	75	2.4655
+Odd	Double	18408	p	-	-	-	-	-	-	-	1	1	0.0968
+Odd	Double	18408	q	-	-	-	-	-	-	-	3	65	2.331
+Odd	Double	18408	s	-	-	-	-	-	-	-	1	21	0.9739
+Odd	Double	18408	sh	-	-	-	-	-	-	-	1	30	0.7948
+Odd	Double	18408	t	-	-	-	-	-	-	-	1	31	1.862
+Odd	Double	18408	y	-	-	-	-	-	-	-	1	77	1.9989
+Odd	Just s	18408	All	421	7	0	0	2.1652	2.8366	1670	-	-	-
+Odd	Just s	18408	a	-	-	-	-	-	-	-	0	2	0.05
+Odd	Just s	18408	ch	-	-	-	-	-	-	-	0	30	0.655
+Odd	Just s	18408	cph	-	-	-	-	-	-	-	0	2	0.0833
+Odd	Just s	18408	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18408	d	-	-	-	-	-	-	-	2	70	1.1463
+Odd	Just s	18408	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18408	k	-	-	-	-	-	-	-	0	3	0.05
+Odd	Just s	18408	l	-	-	-	-	-	-	-	0	3	0.0714
+Odd	Just s	18408	o	-	-	-	-	-	-	-	2	71	1.0619
+Odd	Just s	18408	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18408	q	-	-	-	-	-	-	-	1	61	1.1613
+Odd	Just s	18408	s	-	-	-	-	-	-	-	0	21	0.3835
+Odd	Just s	18408	sh	-	-	-	-	-	-	-	1	39	0.6266
+Odd	Just s	18408	t	-	-	-	-	-	-	-	0	22	0.6431
+Odd	Just s	18408	y	-	-	-	-	-	-	-	1	87	1.0675
+Odd	Usual	18409	All	421	10	1	0	3.3562	3.1075	719	-	-	-
+Odd	Usual	18409	ch	-	-	-	-	-	-	-	0	29	0.4699
+Odd	Usual	18409	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18409	d	-	-	-	-	-	-	-	3	58	1.8442
+Odd	Usual	18409	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18409	k	-	-	-	-	-	-	-	0	5	0.0323
+Odd	Usual	18409	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Usual	18409	o	-	-	-	-	-	-	-	2	77	1.3723
+Odd	Usual	18409	q	-	-	-	-	-	-	-	1	81	2.5477
+Odd	Usual	18409	s	-	-	-	-	-	-	-	0	26	0.7343
+Odd	Usual	18409	sh	-	-	-	-	-	-	-	1	28	0.4009
+Odd	Usual	18409	t	-	-	-	-	-	-	-	0	24	0.5721
+Odd	Usual	18409	y	-	-	-	-	-	-	-	3	78	2.0263
+Odd	Double	18409	All	421	18	2	0	2.969	4.5172	1850	-	-	-
+Odd	Double	18409	ch	-	-	-	-	-	-	-	1	32	2.0663
+Odd	Double	18409	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18409	d	-	-	-	-	-	-	-	3	59	2.6516
+Odd	Double	18409	f	-	-	-	-	-	-	-	0	2	0.2083
+Odd	Double	18409	k	-	-	-	-	-	-	-	0	2	0.1667
+Odd	Double	18409	l	-	-	-	-	-	-	-	0	6	0.2222
+Odd	Double	18409	o	-	-	-	-	-	-	-	3	74	3.1587
+Odd	Double	18409	p	-	-	-	-	-	-	-	0	2	0.1964
+Odd	Double	18409	q	-	-	-	-	-	-	-	5	74	3.6905
+Odd	Double	18409	s	-	-	-	-	-	-	-	1	28	0.6968
+Odd	Double	18409	sh	-	-	-	-	-	-	-	2	41	1.2532
+Odd	Double	18409	t	-	-	-	-	-	-	-	0	20	0.9504
+Odd	Double	18409	y	-	-	-	-	-	-	-	3	62	2.7389
+Odd	Just s	18409	All	421	11	0	0	1.3582	3.1898	1978	-	-	-
+Odd	Just s	18409	ch	-	-	-	-	-	-	-	0	26	0.4381
+Odd	Just s	18409	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18409	d	-	-	-	-	-	-	-	1	70	1.8784
+Odd	Just s	18409	f	-	-	-	-	-	-	-	0	1	0.0417
+Odd	Just s	18409	k	-	-	-	-	-	-	-	0	5	0.0
+Odd	Just s	18409	o	-	-	-	-	-	-	-	2	67	1.9937
+Odd	Just s	18409	q	-	-	-	-	-	-	-	3	80	2.5868
+Odd	Just s	18409	s	-	-	-	-	-	-	-	1	31	0.702
+Odd	Just s	18409	sh	-	-	-	-	-	-	-	1	30	0.8766
+Odd	Just s	18409	t	-	-	-	-	-	-	-	1	24	0.5512
+Odd	Just s	18409	y	-	-	-	-	-	-	-	2	75	1.9315
+Odd	Usual	18410	All	421	10	1	0	2.8308	3.3436	1456	-	-	-
+Odd	Usual	18410	ch	-	-	-	-	-	-	-	0	31	0.8097
+Odd	Usual	18410	d	-	-	-	-	-	-	-	2	56	1.7161
+Odd	Usual	18410	f	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18410	k	-	-	-	-	-	-	-	0	2	0.0
+Odd	Usual	18410	l	-	-	-	-	-	-	-	0	6	0.2198
+Odd	Usual	18410	o	-	-	-	-	-	-	-	3	84	2.0391
+Odd	Usual	18410	q	-	-	-	-	-	-	-	3	80	1.6503
+Odd	Usual	18410	s	-	-	-	-	-	-	-	0	31	0.6164
+Odd	Usual	18410	sh	-	-	-	-	-	-	-	0	19	0.5732
+Odd	Usual	18410	t	-	-	-	-	-	-	-	0	19	0.6117
+Odd	Usual	18410	y	-	-	-	-	-	-	-	2	82	1.7637
+Odd	Double	18410	All	421	19	1	0	3.2382	4.4056	1663	-	-	-
+Odd	Double	18410	ch	-	-	-	-	-	-	-	0	24	0.6845
+Odd	Double	18410	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18410	cth	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18410	d	-	-	-	-	-	-	-	3	67	3.8509
+Odd	Double	18410	k	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18410	l	-	-	-	-	-	-	-	0	2	0.25
+Odd	Double	18410	o	-	-	-	-	-	-	-	4	75	3.5638
+Odd	Double	18410	p	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18410	q	-	-	-	-	-	-	-	4	55	2.6292
+Odd	Double	18410	s	-	-	-	-	-	-	-	1	35	1.8217
+Odd	Double	18410	sh	-	-	-	-	-	-	-	1	29	1.6311
+Odd	Double	18410	t	-	-	-	-	-	-	-	1	24	0.7501
+Odd	Double	18410	y	-	-	-	-	-	-	-	5	86	3.8186
+Odd	Just s	18410	All	421	19	1	0	4.3909	4.4693	1012	-	-	-
+Odd	Just s	18410	ch	-	-	-	-	-	-	-	2	29	2.3023
+Odd	Just s	18410	d	-	-	-	-	-	-	-	2	56	2.8254
+Odd	Just s	18410	f	-	-	-	-	-	-	-	0	1	0.125
+Odd	Just s	18410	k	-	-	-	-	-	-	-	0	2	0.0
+Odd	Just s	18410	l	-	-	-	-	-	-	-	0	6	0.3145
+Odd	Just s	18410	o	-	-	-	-	-	-	-	5	82	3.6721
+Odd	Just s	18410	q	-	-	-	-	-	-	-	5	78	3.4143
+Odd	Just s	18410	s	-	-	-	-	-	-	-	0	31	1.1159
+Odd	Just s	18410	sh	-	-	-	-	-	-	-	0	19	0.9224
+Odd	Just s	18410	t	-	-	-	-	-	-	-	0	19	0.7854
+Odd	Just s	18410	y	-	-	-	-	-	-	-	5	79	3.5227
+Odd	Usual	18411	All	421	9	1	0	2.5949	3.0399	1374	-	-	-
+Odd	Usual	18411	a	-	-	-	-	-	-	-	0	1	0.0
+Odd	Usual	18411	ch	-	-	-	-	-	-	-	0	26	0.5554
+Odd	Usual	18411	d	-	-	-	-	-	-	-	1	65	1.7128
+Odd	Usual	18411	k	-	-	-	-	-	-	-	0	3	0.1111
+Odd	Usual	18411	l	-	-	-	-	-	-	-	0	3	0.0
+Odd	Usual	18411	o	-	-	-	-	-	-	-	2	77	2.171
+Odd	Usual	18411	p	-	-	-	-	-	-	-	0	3	0.125
+Odd	Usual	18411	q	-	-	-	-	-	-	-	3	87	1.9565
+Odd	Usual	18411	s	-	-	-	-	-	-	-	0	21	0.5949
+Odd	Usual	18411	sh	-	-	-	-	-	-	-	1	30	0.202
+Odd	Usual	18411	t	-	-	-	-	-	-	-	0	22	0.3247
+Odd	Usual	18411	y	-	-	-	-	-	-	-	2	74	1.2466
+Odd	Double	18411	All	421	16	1	0	5.3715	3.8917	199	-	-	-
+Odd	Double	18411	ch	-	-	-	-	-	-	-	0	26	1.0909
+Odd	Double	18411	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18411	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Double	18411	d	-	-	-	-	-	-	-	4	61	2.9898
+Odd	Double	18411	k	-	-	-	-	-	-	-	0	7	0.4333
+Odd	Double	18411	l	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18411	o	-	-	-	-	-	-	-	2	90	4.1451
+Odd	Double	18411	p	-	-	-	-	-	-	-	0	2	0.0
+Odd	Double	18411	q	-	-	-	-	-	-	-	5	63	2.3261
+Odd	Double	18411	s	-	-	-	-	-	-	-	2	25	0.9672
+Odd	Double	18411	sh	-	-	-	-	-	-	-	1	28	0.3455
+Odd	Double	18411	t	-	-	-	-	-	-	-	0	16	0.6076
+Odd	Double	18411	y	-	-	-	-	-	-	-	2	83	3.0946
+Odd	Just s	18411	All	421	16	1	0	5.3715	3.8917	199	-	-	-
+Odd	Just s	18411	ch	-	-	-	-	-	-	-	0	26	1.0909
+Odd	Just s	18411	cph	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18411	cth	-	-	-	-	-	-	-	0	1	0.0
+Odd	Just s	18411	d	-	-	-	-	-	-	-	4	61	2.9898
+Odd	Just s	18411	k	-	-	-	-	-	-	-	0	7	0.4333
+Odd	Just s	18411	l	-	-	-	-	-	-	-	0	2	0.0
+Odd	Just s	18411	o	-	-	-	-	-	-	-	2	90	4.1451
+Odd	Just s	18411	p	-	-	-	-	-	-	-	0	2	0.0
+Odd	Just s	18411	q	-	-	-	-	-	-	-	5	63	2.3261
+Odd	Just s	18411	s	-	-	-	-	-	-	-	2	25	0.9672
+Odd	Just s	18411	sh	-	-	-	-	-	-	-	1	28	0.3455
+Odd	Just s	18411	t	-	-	-	-	-	-	-	0	16	0.6076
+Odd	Just s	18411	y	-	-	-	-	-	-	-	2	83	3.0946
+Even	Manuscript	ZL	All	435	16	1	0	4.7046	4.1992	577	-	-	-
+Even	Manuscript	ZL	@135	-	-	-	-	-	-	-	0	2	0.0
+Even	Manuscript	ZL	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Manuscript	ZL	c	-	-	-	-	-	-	-	0	1	0.0909
+Even	Manuscript	ZL	ch	-	-	-	-	-	-	-	1	28	0.7989
+Even	Manuscript	ZL	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Manuscript	ZL	d	-	-	-	-	-	-	-	0	65	1.679
+Even	Manuscript	ZL	f	-	-	-	-	-	-	-	0	1	0.0769
+Even	Manuscript	ZL	k	-	-	-	-	-	-	-	0	7	0.0
+Even	Manuscript	ZL	l	-	-	-	-	-	-	-	0	5	0.1053
+Even	Manuscript	ZL	o	-	-	-	-	-	-	-	3	96	3.7112
+Even	Manuscript	ZL	p	-	-	-	-	-	-	-	0	1	0.1667
+Even	Manuscript	ZL	q	-	-	-	-	-	-	-	2	64	2.6159
+Even	Manuscript	ZL	s	-	-	-	-	-	-	-	1	31	1.6016
+Even	Manuscript	ZL	sh	-	-	-	-	-	-	-	4	34	1.2511
+Even	Manuscript	ZL	t	-	-	-	-	-	-	-	0	19	0.6571
+Even	Manuscript	ZL	y	-	-	-	-	-	-	-	5	63	3.2454
+Even	Usual	29500	All	435	5	2	0	2.0544	2.3903	1474	-	-	-
+Even	Usual	29500	ch	-	-	-	-	-	-	-	0	21	0.2053
+Even	Usual	29500	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29500	cth	-	-	-	-	-	-	-	0	1	0.2
+Even	Usual	29500	d	-	-	-	-	-	-	-	1	59	0.8719
+Even	Usual	29500	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29500	k	-	-	-	-	-	-	-	0	4	0.0526
+Even	Usual	29500	l	-	-	-	-	-	-	-	0	4	0.0
+Even	Usual	29500	o	-	-	-	-	-	-	-	2	76	1.1632
+Even	Usual	29500	p	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29500	q	-	-	-	-	-	-	-	1	70	0.5605
+Even	Usual	29500	s	-	-	-	-	-	-	-	1	39	0.35
+Even	Usual	29500	sh	-	-	-	-	-	-	-	0	34	0.336
+Even	Usual	29500	t	-	-	-	-	-	-	-	0	33	0.3553
+Even	Usual	29500	y	-	-	-	-	-	-	-	0	85	0.9053
+Even	Double	29500	All	435	11	1	0	2.7071	3.6698	1737	-	-	-
+Even	Double	29500	ch	-	-	-	-	-	-	-	0	22	0.8212
+Even	Double	29500	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29500	cph	-	-	-	-	-	-	-	0	1	0.1111
+Even	Double	29500	cth	-	-	-	-	-	-	-	0	1	0.2
+Even	Double	29500	d	-	-	-	-	-	-	-	2	61	1.6009
+Even	Double	29500	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29500	k	-	-	-	-	-	-	-	0	4	0.2442
+Even	Double	29500	l	-	-	-	-	-	-	-	0	3	0.0
+Even	Double	29500	o	-	-	-	-	-	-	-	4	91	2.6509
+Even	Double	29500	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29500	q	-	-	-	-	-	-	-	2	55	1.1692
+Even	Double	29500	s	-	-	-	-	-	-	-	0	39	0.5624
+Even	Double	29500	sh	-	-	-	-	-	-	-	1	32	0.8719
+Even	Double	29500	t	-	-	-	-	-	-	-	0	25	0.5409
+Even	Double	29500	y	-	-	-	-	-	-	-	2	87	2.2273
+Even	Just s	29500	All	435	11	1	0	3.1601	3.4252	1226	-	-	-
+Even	Just s	29500	ch	-	-	-	-	-	-	-	1	23	0.9244
+Even	Just s	29500	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29500	cth	-	-	-	-	-	-	-	0	1	0.2
+Even	Just s	29500	d	-	-	-	-	-	-	-	2	68	2.0312
+Even	Just s	29500	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29500	k	-	-	-	-	-	-	-	0	5	0.3037
+Even	Just s	29500	l	-	-	-	-	-	-	-	1	2	0.0833
+Even	Just s	29500	o	-	-	-	-	-	-	-	2	86	2.3497
+Even	Just s	29500	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29500	q	-	-	-	-	-	-	-	4	55	1.8322
+Even	Just s	29500	s	-	-	-	-	-	-	-	0	39	0.2667
+Even	Just s	29500	sh	-	-	-	-	-	-	-	0	31	0.5854
+Even	Just s	29500	t	-	-	-	-	-	-	-	0	26	0.4089
+Even	Just s	29500	y	-	-	-	-	-	-	-	1	85	2.0145
+Even	Usual	29501	All	435	10	0	0	4.2468	3.2612	254	-	-	-
+Even	Usual	29501	a	-	-	-	-	-	-	-	0	1	0.0714
+Even	Usual	29501	ch	-	-	-	-	-	-	-	2	25	0.6289
+Even	Usual	29501	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29501	cth	-	-	-	-	-	-	-	0	3	0.0
+Even	Usual	29501	d	-	-	-	-	-	-	-	0	71	1.9213
+Even	Usual	29501	k	-	-	-	-	-	-	-	0	6	0.0588
+Even	Usual	29501	l	-	-	-	-	-	-	-	0	4	0.0
+Even	Usual	29501	o	-	-	-	-	-	-	-	2	78	2.2165
+Even	Usual	29501	q	-	-	-	-	-	-	-	3	64	1.437
+Even	Usual	29501	s	-	-	-	-	-	-	-	0	35	0.6517
+Even	Usual	29501	sh	-	-	-	-	-	-	-	0	36	0.8319
+Even	Usual	29501	t	-	-	-	-	-	-	-	2	21	0.6874
+Even	Usual	29501	y	-	-	-	-	-	-	-	1	80	1.4951
+Even	Double	29501	All	435	13	0	0	2.9307	3.6667	1525	-	-	-
+Even	Double	29501	ch	-	-	-	-	-	-	-	0	23	0.5243
+Even	Double	29501	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29501	d	-	-	-	-	-	-	-	3	73	2.3764
+Even	Double	29501	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29501	k	-	-	-	-	-	-	-	0	2	0.125
+Even	Double	29501	l	-	-	-	-	-	-	-	0	3	0.0588
+Even	Double	29501	o	-	-	-	-	-	-	-	2	82	2.684
+Even	Double	29501	p	-	-	-	-	-	-	-	0	3	0.0714
+Even	Double	29501	q	-	-	-	-	-	-	-	5	87	2.7793
+Even	Double	29501	s	-	-	-	-	-	-	-	1	27	0.9136
+Even	Double	29501	sh	-	-	-	-	-	-	-	0	32	0.4072
+Even	Double	29501	t	-	-	-	-	-	-	-	0	19	0.7226
+Even	Double	29501	y	-	-	-	-	-	-	-	2	69	2.3373
+Even	Just s	29501	All	435	10	0	0	3.3246	3.2014	820	-	-	-
+Even	Just s	29501	ch	-	-	-	-	-	-	-	0	21	0.4998
+Even	Just s	29501	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29501	d	-	-	-	-	-	-	-	1	78	1.7609
+Even	Just s	29501	k	-	-	-	-	-	-	-	0	5	0.125
+Even	Just s	29501	l	-	-	-	-	-	-	-	0	2	0.0
+Even	Just s	29501	o	-	-	-	-	-	-	-	2	81	2.1777
+Even	Just s	29501	p	-	-	-	-	-	-	-	0	3	0.0
+Even	Just s	29501	q	-	-	-	-	-	-	-	5	82	1.7072
+Even	Just s	29501	s	-	-	-	-	-	-	-	0	30	0.6657
+Even	Just s	29501	sh	-	-	-	-	-	-	-	0	33	0.4905
+Even	Just s	29501	t	-	-	-	-	-	-	-	0	15	0.605
+Even	Just s	29501	y	-	-	-	-	-	-	-	2	74	1.9682
+Even	Usual	29502	All	435	7	1	0	3.1051	2.4713	375	-	-	-
+Even	Usual	29502	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29502	ch	-	-	-	-	-	-	-	0	25	0.4083
+Even	Usual	29502	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29502	d	-	-	-	-	-	-	-	0	69	0.8588
+Even	Usual	29502	k	-	-	-	-	-	-	-	0	7	0.0
+Even	Usual	29502	l	-	-	-	-	-	-	-	1	3	0.0909
+Even	Usual	29502	o	-	-	-	-	-	-	-	4	89	1.877
+Even	Usual	29502	q	-	-	-	-	-	-	-	1	66	0.927
+Even	Usual	29502	s	-	-	-	-	-	-	-	0	31	0.125
+Even	Usual	29502	sh	-	-	-	-	-	-	-	0	41	0.9917
+Even	Usual	29502	t	-	-	-	-	-	-	-	0	18	0.25
+Even	Usual	29502	y	-	-	-	-	-	-	-	1	76	1.4712
+Even	Double	29502	All	435	18	1	0	3.2991	4.1777	1516	-	-	-
+Even	Double	29502	a	-	-	-	-	-	-	-	0	1	0.0526
+Even	Double	29502	ch	-	-	-	-	-	-	-	1	24	1.0487
+Even	Double	29502	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29502	d	-	-	-	-	-	-	-	3	59	2.9014
+Even	Double	29502	k	-	-	-	-	-	-	-	0	3	0.0
+Even	Double	29502	l	-	-	-	-	-	-	-	1	3	0.0909
+Even	Double	29502	o	-	-	-	-	-	-	-	5	74	3.3508
+Even	Double	29502	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29502	q	-	-	-	-	-	-	-	2	65	2.8945
+Even	Double	29502	s	-	-	-	-	-	-	-	2	35	2.2081
+Even	Double	29502	sh	-	-	-	-	-	-	-	1	49	2.6598
+Even	Double	29502	t	-	-	-	-	-	-	-	0	15	0.4354
+Even	Double	29502	y	-	-	-	-	-	-	-	3	87	2.3578
+Even	Just s	29502	All	435	18	1	0	3.2226	4.2977	1652	-	-	-
+Even	Just s	29502	a	-	-	-	-	-	-	-	0	1	0.0526
+Even	Just s	29502	ch	-	-	-	-	-	-	-	0	28	1.2095
+Even	Just s	29502	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Just s	29502	d	-	-	-	-	-	-	-	2	62	3.2253
+Even	Just s	29502	k	-	-	-	-	-	-	-	0	4	0.1825
+Even	Just s	29502	l	-	-	-	-	-	-	-	1	4	0.1623
+Even	Just s	29502	o	-	-	-	-	-	-	-	5	74	3.3042
+Even	Just s	29502	q	-	-	-	-	-	-	-	2	63	2.1679
+Even	Just s	29502	s	-	-	-	-	-	-	-	1	25	0.9058
+Even	Just s	29502	sh	-	-	-	-	-	-	-	3	51	2.9799
+Even	Just s	29502	t	-	-	-	-	-	-	-	0	15	0.3848
+Even	Just s	29502	y	-	-	-	-	-	-	-	4	88	3.4252
+Even	Usual	29503	All	435	10	0	0	4.29	3.1992	195	-	-	-
+Even	Usual	29503	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29503	ch	-	-	-	-	-	-	-	0	40	0.4906
+Even	Usual	29503	d	-	-	-	-	-	-	-	0	66	1.9735
+Even	Usual	29503	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29503	k	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29503	l	-	-	-	-	-	-	-	0	6	0.2308
+Even	Usual	29503	o	-	-	-	-	-	-	-	5	72	1.6884
+Even	Usual	29503	p	-	-	-	-	-	-	-	0	3	0.0
+Even	Usual	29503	q	-	-	-	-	-	-	-	1	76	2.3278
+Even	Usual	29503	s	-	-	-	-	-	-	-	1	42	0.7105
+Even	Usual	29503	sh	-	-	-	-	-	-	-	1	23	0.5906
+Even	Usual	29503	t	-	-	-	-	-	-	-	0	14	0.2674
+Even	Usual	29503	y	-	-	-	-	-	-	-	2	79	1.7205
+Even	Double	29503	All	435	15	0	0	3.9781	4.0113	960	-	-	-
+Even	Double	29503	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29503	cfh	-	-	-	-	-	-	-	0	2	0.0
+Even	Double	29503	ch	-	-	-	-	-	-	-	0	26	0.9223
+Even	Double	29503	ckh	-	-	-	-	-	-	-	0	1	0.2
+Even	Double	29503	d	-	-	-	-	-	-	-	1	71	2.2955
+Even	Double	29503	k	-	-	-	-	-	-	-	0	4	0.4113
+Even	Double	29503	l	-	-	-	-	-	-	-	0	2	0.2308
+Even	Double	29503	o	-	-	-	-	-	-	-	4	87	3.0292
+Even	Double	29503	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29503	q	-	-	-	-	-	-	-	3	74	3.3037
+Even	Double	29503	s	-	-	-	-	-	-	-	0	37	0.6146
+Even	Double	29503	sh	-	-	-	-	-	-	-	1	22	0.8146
+Even	Double	29503	t	-	-	-	-	-	-	-	3	11	0.2479
+Even	Double	29503	y	-	-	-	-	-	-	-	3	81	2.9302
+Even	Just s	29503	All	435	14	0	0	5.9733	3.9013	61	-	-	-
+Even	Just s	29503	a	-	-	-	-	-	-	-	0	1	0.125
+Even	Just s	29503	ch	-	-	-	-	-	-	-	0	40	0.6822
+Even	Just s	29503	d	-	-	-	-	-	-	-	0	66	2.6068
+Even	Just s	29503	f	-	-	-	-	-	-	-	1	0	0.0833
+Even	Just s	29503	k	-	-	-	-	-	-	-	0	2	0.0
+Even	Just s	29503	l	-	-	-	-	-	-	-	0	6	0.2308
+Even	Just s	29503	o	-	-	-	-	-	-	-	6	71	2.5217
+Even	Just s	29503	p	-	-	-	-	-	-	-	0	3	0.0
+Even	Just s	29503	q	-	-	-	-	-	-	-	1	76	2.8944
+Even	Just s	29503	s	-	-	-	-	-	-	-	2	41	1.2022
+Even	Just s	29503	sh	-	-	-	-	-	-	-	1	23	0.7989
+Even	Just s	29503	t	-	-	-	-	-	-	-	0	14	0.434
+Even	Just s	29503	y	-	-	-	-	-	-	-	3	78	2.4205
+Even	Usual	29504	All	435	16	0	0	3.2079	3.9996	1522	-	-	-
+Even	Usual	29504	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29504	ch	-	-	-	-	-	-	-	1	24	0.8705
+Even	Usual	29504	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29504	d	-	-	-	-	-	-	-	3	74	2.8978
+Even	Usual	29504	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29504	k	-	-	-	-	-	-	-	1	5	0.2176
+Even	Usual	29504	l	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29504	o	-	-	-	-	-	-	-	1	85	3.4707
+Even	Usual	29504	p	-	-	-	-	-	-	-	0	1	0.0526
+Even	Usual	29504	q	-	-	-	-	-	-	-	2	57	2.1205
+Even	Usual	29504	s	-	-	-	-	-	-	-	1	23	0.7767
+Even	Usual	29504	sh	-	-	-	-	-	-	-	3	39	1.397
+Even	Usual	29504	t	-	-	-	-	-	-	-	1	18	0.6325
+Even	Usual	29504	y	-	-	-	-	-	-	-	3	89	3.5641
+Even	Double	29504	All	435	9	1	0	2.2845	3.3879	1897	-	-	-
+Even	Double	29504	ch	-	-	-	-	-	-	-	0	27	0.2115
+Even	Double	29504	cth	-	-	-	-	-	-	-	0	4	0.136
+Even	Double	29504	d	-	-	-	-	-	-	-	3	68	1.7726
+Even	Double	29504	k	-	-	-	-	-	-	-	0	8	0.2742
+Even	Double	29504	l	-	-	-	-	-	-	-	0	4	0.1714
+Even	Double	29504	o	-	-	-	-	-	-	-	1	79	1.3334
+Even	Double	29504	q	-	-	-	-	-	-	-	2	77	1.7396
+Even	Double	29504	s	-	-	-	-	-	-	-	0	27	0.5808
+Even	Double	29504	sh	-	-	-	-	-	-	-	0	37	0.5772
+Even	Double	29504	t	-	-	-	-	-	-	-	1	17	0.5503
+Even	Double	29504	y	-	-	-	-	-	-	-	2	78	1.653
+Even	Just s	29504	All	435	14	1	0	2.5983	3.8063	1812	-	-	-
+Even	Just s	29504	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29504	ch	-	-	-	-	-	-	-	2	20	0.6229
+Even	Just s	29504	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29504	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Just s	29504	d	-	-	-	-	-	-	-	3	67	2.5554
+Even	Just s	29504	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29504	k	-	-	-	-	-	-	-	0	7	0.4737
+Even	Just s	29504	l	-	-	-	-	-	-	-	0	3	0.0833
+Even	Just s	29504	o	-	-	-	-	-	-	-	3	84	2.9038
+Even	Just s	29504	p	-	-	-	-	-	-	-	0	1	0.0833
+Even	Just s	29504	q	-	-	-	-	-	-	-	4	84	3.389
+Even	Just s	29504	s	-	-	-	-	-	-	-	0	30	1.1822
+Even	Just s	29504	sh	-	-	-	-	-	-	-	1	34	0.9305
+Even	Just s	29504	t	-	-	-	-	-	-	-	0	15	0.2365
+Even	Just s	29504	y	-	-	-	-	-	-	-	1	71	1.5393
+Even	Usual	29505	All	435	5	0	0	2.388	2.2251	780	-	-	-
+Even	Usual	29505	ch	-	-	-	-	-	-	-	0	26	0.4272
+Even	Usual	29505	cth	-	-	-	-	-	-	-	0	3	0.0714
+Even	Usual	29505	d	-	-	-	-	-	-	-	2	70	0.8074
+Even	Usual	29505	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29505	k	-	-	-	-	-	-	-	0	6	0.0714
+Even	Usual	29505	l	-	-	-	-	-	-	-	0	5	0.0588
+Even	Usual	29505	o	-	-	-	-	-	-	-	1	72	0.8438
+Even	Usual	29505	q	-	-	-	-	-	-	-	0	82	1.1739
+Even	Usual	29505	s	-	-	-	-	-	-	-	0	22	0.2659
+Even	Usual	29505	sh	-	-	-	-	-	-	-	0	40	0.2479
+Even	Usual	29505	t	-	-	-	-	-	-	-	0	18	0.0714
+Even	Usual	29505	y	-	-	-	-	-	-	-	2	85	0.9608
+Even	Double	29505	All	435	12	2	1	2.7199	3.3486	1453	-	-	-
+Even	Double	29505	ch	-	-	-	-	-	-	-	1	22	0.6703
+Even	Double	29505	cph	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29505	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29505	d	-	-	-	-	-	-	-	2	71	2.3309
+Even	Double	29505	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29505	k	-	-	-	-	-	-	-	0	4	0.0667
+Even	Double	29505	l	-	-	-	-	-	-	-	0	3	0.0
+Even	Double	29505	o	-	-	-	-	-	-	-	3	87	2.5097
+Even	Double	29505	q	-	-	-	-	-	-	-	3	85	2.1403
+Even	Double	29505	s	-	-	-	-	-	-	-	0	32	1.0537
+Even	Double	29505	sh	-	-	-	-	-	-	-	0	27	0.9909
+Even	Double	29505	t	-	-	-	-	-	-	-	0	18	0.2778
+Even	Double	29505	y	-	-	-	-	-	-	-	3	71	1.9597
+Even	Just s	29505	All	435	8	2	0	2.4699	2.7965	1293	-	-	-
+Even	Just s	29505	ch	-	-	-	-	-	-	-	1	24	0.6037
+Even	Just s	29505	cph	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29505	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29505	d	-	-	-	-	-	-	-	1	70	1.4753
+Even	Just s	29505	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29505	k	-	-	-	-	-	-	-	0	4	0.0
+Even	Just s	29505	l	-	-	-	-	-	-	-	0	3	0.0
+Even	Just s	29505	o	-	-	-	-	-	-	-	3	84	1.7986
+Even	Just s	29505	q	-	-	-	-	-	-	-	2	90	1.3514
+Even	Just s	29505	s	-	-	-	-	-	-	-	0	32	0.9426
+Even	Just s	29505	sh	-	-	-	-	-	-	-	0	27	0.8409
+Even	Just s	29505	t	-	-	-	-	-	-	-	0	18	0.2111
+Even	Just s	29505	y	-	-	-	-	-	-	-	1	72	0.7764
+Even	Usual	29506	All	435	7	0	0	4.8913	2.8076	4	-	-	-
+Even	Usual	29506	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29506	cfh	-	-	-	-	-	-	-	0	2	0.0714
+Even	Usual	29506	ch	-	-	-	-	-	-	-	0	30	0.7992
+Even	Usual	29506	d	-	-	-	-	-	-	-	3	47	0.5659
+Even	Usual	29506	k	-	-	-	-	-	-	-	0	9	0.0
+Even	Usual	29506	l	-	-	-	-	-	-	-	1	4	0.0833
+Even	Usual	29506	o	-	-	-	-	-	-	-	0	89	1.3246
+Even	Usual	29506	q	-	-	-	-	-	-	-	0	96	1.5135
+Even	Usual	29506	s	-	-	-	-	-	-	-	0	39	0.5778
+Even	Usual	29506	sh	-	-	-	-	-	-	-	0	24	0.2667
+Even	Usual	29506	t	-	-	-	-	-	-	-	0	15	0.3381
+Even	Usual	29506	y	-	-	-	-	-	-	-	3	72	1.4595
+Even	Double	29506	All	435	13	0	0	5.1759	3.6273	127	-	-	-
+Even	Double	29506	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29506	cfh	-	-	-	-	-	-	-	0	1	0.0714
+Even	Double	29506	ch	-	-	-	-	-	-	-	0	33	1.1652
+Even	Double	29506	d	-	-	-	-	-	-	-	1	57	1.7762
+Even	Double	29506	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29506	k	-	-	-	-	-	-	-	0	7	0.1241
+Even	Double	29506	l	-	-	-	-	-	-	-	2	3	0.3667
+Even	Double	29506	o	-	-	-	-	-	-	-	2	89	2.97
+Even	Double	29506	q	-	-	-	-	-	-	-	2	84	2.8325
+Even	Double	29506	s	-	-	-	-	-	-	-	0	34	0.9983
+Even	Double	29506	sh	-	-	-	-	-	-	-	1	28	0.301
+Even	Double	29506	t	-	-	-	-	-	-	-	0	14	0.2381
+Even	Double	29506	y	-	-	-	-	-	-	-	5	70	2.1565
+Even	Just s	29506	All	435	10	0	0	4.8531	3.1349	71	-	-	-
+Even	Just s	29506	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29506	cfh	-	-	-	-	-	-	-	0	2	0.0714
+Even	Just s	29506	ch	-	-	-	-	-	-	-	0	30	1.0242
+Even	Just s	29506	d	-	-	-	-	-	-	-	3	47	1.0461
+Even	Just s	29506	k	-	-	-	-	-	-	-	0	9	0.0526
+Even	Just s	29506	l	-	-	-	-	-	-	-	1	4	0.1833
+Even	Just s	29506	o	-	-	-	-	-	-	-	1	88	2.0628
+Even	Just s	29506	q	-	-	-	-	-	-	-	1	95	2.0819
+Even	Just s	29506	s	-	-	-	-	-	-	-	0	39	0.9554
+Even	Just s	29506	sh	-	-	-	-	-	-	-	0	24	0.2667
+Even	Just s	29506	t	-	-	-	-	-	-	-	0	15	0.3381
+Even	Just s	29506	y	-	-	-	-	-	-	-	4	71	1.9174
+Even	Usual	29507	All	435	6	1	0	2.6564	2.4907	767	-	-	-
+Even	Usual	29507	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29507	ch	-	-	-	-	-	-	-	0	22	0.3246
+Even	Usual	29507	d	-	-	-	-	-	-	-	0	60	0.9164
+Even	Usual	29507	k	-	-	-	-	-	-	-	0	6	0.2526
+Even	Usual	29507	l	-	-	-	-	-	-	-	0	5	0.0
+Even	Usual	29507	o	-	-	-	-	-	-	-	1	89	1.3576
+Even	Usual	29507	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29507	q	-	-	-	-	-	-	-	4	71	1.4523
+Even	Usual	29507	s	-	-	-	-	-	-	-	0	28	0.0833
+Even	Usual	29507	sh	-	-	-	-	-	-	-	0	46	0.3026
+Even	Usual	29507	t	-	-	-	-	-	-	-	0	18	0.4193
+Even	Usual	29507	y	-	-	-	-	-	-	-	1	82	0.8912
+Even	Double	29507	All	435	14	0	0	3.425	3.7776	1255	-	-	-
+Even	Double	29507	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29507	ch	-	-	-	-	-	-	-	1	37	0.6876
+Even	Double	29507	d	-	-	-	-	-	-	-	1	68	2.0875
+Even	Double	29507	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29507	k	-	-	-	-	-	-	-	0	4	0.2637
+Even	Double	29507	o	-	-	-	-	-	-	-	2	84	3.5789
+Even	Double	29507	q	-	-	-	-	-	-	-	4	64	1.9237
+Even	Double	29507	s	-	-	-	-	-	-	-	2	28	1.2684
+Even	Double	29507	sh	-	-	-	-	-	-	-	1	33	0.802
+Even	Double	29507	t	-	-	-	-	-	-	-	1	24	0.8933
+Even	Double	29507	y	-	-	-	-	-	-	-	2	77	2.4948
+Even	Just s	29507	All	435	8	1	0	3.7436	2.891	258	-	-	-
+Even	Just s	29507	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29507	ch	-	-	-	-	-	-	-	0	22	0.3246
+Even	Just s	29507	d	-	-	-	-	-	-	-	0	60	1.0073
+Even	Just s	29507	k	-	-	-	-	-	-	-	0	6	0.2526
+Even	Just s	29507	l	-	-	-	-	-	-	-	0	5	0.0
+Even	Just s	29507	o	-	-	-	-	-	-	-	1	89	1.9712
+Even	Just s	29507	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29507	q	-	-	-	-	-	-	-	4	71	1.7592
+Even	Just s	29507	s	-	-	-	-	-	-	-	1	27	0.2652
+Even	Just s	29507	sh	-	-	-	-	-	-	-	0	46	0.6776
+Even	Just s	29507	t	-	-	-	-	-	-	-	0	18	0.5102
+Even	Just s	29507	y	-	-	-	-	-	-	-	2	81	1.2321
+Even	Usual	29508	All	435	7	1	0	2.9396	2.7561	712	-	-	-
+Even	Usual	29508	a	-	-	-	-	-	-	-	1	0	0.0714
+Even	Usual	29508	cfh	-	-	-	-	-	-	-	0	1	0.0714
+Even	Usual	29508	ch	-	-	-	-	-	-	-	0	32	0.4811
+Even	Usual	29508	d	-	-	-	-	-	-	-	1	74	1.7576
+Even	Usual	29508	f	-	-	-	-	-	-	-	0	1	0.1053
+Even	Usual	29508	k	-	-	-	-	-	-	-	0	6	0.1053
+Even	Usual	29508	l	-	-	-	-	-	-	-	1	5	0.1053
+Even	Usual	29508	o	-	-	-	-	-	-	-	1	88	1.5964
+Even	Usual	29508	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29508	q	-	-	-	-	-	-	-	0	68	0.4121
+Even	Usual	29508	s	-	-	-	-	-	-	-	1	33	0.8358
+Even	Usual	29508	sh	-	-	-	-	-	-	-	0	28	0.4105
+Even	Usual	29508	t	-	-	-	-	-	-	-	0	16	0.0
+Even	Usual	29508	y	-	-	-	-	-	-	-	2	75	1.0479
+Even	Double	29508	All	435	14	0	0	3.5674	3.3233	771	-	-	-
+Even	Double	29508	ch	-	-	-	-	-	-	-	1	35	0.905
+Even	Double	29508	d	-	-	-	-	-	-	-	2	69	1.7751
+Even	Double	29508	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29508	k	-	-	-	-	-	-	-	0	3	0.0
+Even	Double	29508	l	-	-	-	-	-	-	-	0	4	0.0
+Even	Double	29508	o	-	-	-	-	-	-	-	3	94	3.6317
+Even	Double	29508	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29508	q	-	-	-	-	-	-	-	1	80	2.4212
+Even	Double	29508	s	-	-	-	-	-	-	-	0	31	0.8883
+Even	Double	29508	sh	-	-	-	-	-	-	-	0	27	0.6263
+Even	Double	29508	t	-	-	-	-	-	-	-	2	10	0.802
+Even	Double	29508	y	-	-	-	-	-	-	-	5	66	2.9504
+Even	Just s	29508	All	435	12	0	0	2.4612	3.6579	1840	-	-	-
+Even	Just s	29508	ch	-	-	-	-	-	-	-	1	39	1.2398
+Even	Just s	29508	cph	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29508	cth	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29508	d	-	-	-	-	-	-	-	2	67	2.1256
+Even	Just s	29508	f	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29508	k	-	-	-	-	-	-	-	0	3	0.1429
+Even	Just s	29508	l	-	-	-	-	-	-	-	1	5	0.2262
+Even	Just s	29508	o	-	-	-	-	-	-	-	3	80	2.2129
+Even	Just s	29508	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29508	q	-	-	-	-	-	-	-	1	70	2.3117
+Even	Just s	29508	s	-	-	-	-	-	-	-	1	35	1.2453
+Even	Just s	29508	sh	-	-	-	-	-	-	-	0	29	0.3961
+Even	Just s	29508	t	-	-	-	-	-	-	-	1	18	0.6707
+Even	Just s	29508	y	-	-	-	-	-	-	-	2	73	1.429
+Even	Usual	29509	All	435	4	1	0	2.8711	2.138	102	-	-	-
+Even	Usual	29509	ch	-	-	-	-	-	-	-	0	31	0.4193
+Even	Usual	29509	d	-	-	-	-	-	-	-	0	63	0.3939
+Even	Usual	29509	k	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29509	l	-	-	-	-	-	-	-	0	2	0.0526
+Even	Usual	29509	o	-	-	-	-	-	-	-	2	84	0.8184
+Even	Usual	29509	p	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29509	q	-	-	-	-	-	-	-	0	68	0.7018
+Even	Usual	29509	s	-	-	-	-	-	-	-	0	32	0.2632
+Even	Usual	29509	sh	-	-	-	-	-	-	-	2	33	0.3105
+Even	Usual	29509	t	-	-	-	-	-	-	-	0	26	0.2412
+Even	Usual	29509	y	-	-	-	-	-	-	-	0	88	0.7991
+Even	Double	29509	All	435	13	1	0	3.145	3.6005	1310	-	-	-
+Even	Double	29509	ch	-	-	-	-	-	-	-	0	25	0.7598
+Even	Double	29509	cph	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29509	d	-	-	-	-	-	-	-	5	84	2.4279
+Even	Double	29509	f	-	-	-	-	-	-	-	0	1	0.1429
+Even	Double	29509	k	-	-	-	-	-	-	-	0	3	0.0
+Even	Double	29509	l	-	-	-	-	-	-	-	0	2	0.0714
+Even	Double	29509	o	-	-	-	-	-	-	-	3	72	2.8469
+Even	Double	29509	p	-	-	-	-	-	-	-	0	2	0.0833
+Even	Double	29509	q	-	-	-	-	-	-	-	3	70	2.9806
+Even	Double	29509	s	-	-	-	-	-	-	-	1	32	1.0787
+Even	Double	29509	sh	-	-	-	-	-	-	-	1	32	0.5995
+Even	Double	29509	t	-	-	-	-	-	-	-	0	19	0.26
+Even	Double	29509	y	-	-	-	-	-	-	-	0	79	1.749
+Even	Just s	29509	All	435	9	2	0	2.2679	2.9071	1612	-	-	-
+Even	Just s	29509	ch	-	-	-	-	-	-	-	0	20	0.3816
+Even	Just s	29509	cph	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29509	d	-	-	-	-	-	-	-	3	81	1.8354
+Even	Just s	29509	k	-	-	-	-	-	-	-	0	4	0.0833
+Even	Just s	29509	l	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29509	o	-	-	-	-	-	-	-	2	74	2.2292
+Even	Just s	29509	q	-	-	-	-	-	-	-	1	76	2.0353
+Even	Just s	29509	s	-	-	-	-	-	-	-	1	31	0.4029
+Even	Just s	29509	sh	-	-	-	-	-	-	-	1	36	0.4938
+Even	Just s	29509	t	-	-	-	-	-	-	-	0	24	0.2719
+Even	Just s	29509	y	-	-	-	-	-	-	-	1	78	1.2665
+Even	Usual	29510	All	435	8	1	0	2.5863	2.8311	1221	-	-	-
+Even	Usual	29510	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29510	ch	-	-	-	-	-	-	-	1	30	0.4501
+Even	Usual	29510	cth	-	-	-	-	-	-	-	0	1	0.0588
+Even	Usual	29510	d	-	-	-	-	-	-	-	3	70	1.8079
+Even	Usual	29510	k	-	-	-	-	-	-	-	0	7	0.1296
+Even	Usual	29510	l	-	-	-	-	-	-	-	0	5	0.0
+Even	Usual	29510	o	-	-	-	-	-	-	-	0	84	1.2065
+Even	Usual	29510	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29510	q	-	-	-	-	-	-	-	1	61	0.76
+Even	Usual	29510	s	-	-	-	-	-	-	-	1	21	0.3958
+Even	Usual	29510	sh	-	-	-	-	-	-	-	0	32	0.3414
+Even	Usual	29510	t	-	-	-	-	-	-	-	0	17	0.4241
+Even	Usual	29510	y	-	-	-	-	-	-	-	2	97	2.426
+Even	Double	29510	All	435	13	1	1	3.3395	3.5514	1118	-	-	-
+Even	Double	29510	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29510	ch	-	-	-	-	-	-	-	1	30	0.5334
+Even	Double	29510	cth	-	-	-	-	-	-	-	0	1	0.0588
+Even	Double	29510	d	-	-	-	-	-	-	-	4	69	3.0337
+Even	Double	29510	k	-	-	-	-	-	-	-	0	7	0.1296
+Even	Double	29510	l	-	-	-	-	-	-	-	1	4	0.1422
+Even	Double	29510	o	-	-	-	-	-	-	-	1	83	1.8108
+Even	Double	29510	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29510	q	-	-	-	-	-	-	-	2	60	1.3174
+Even	Double	29510	s	-	-	-	-	-	-	-	1	21	0.6339
+Even	Double	29510	sh	-	-	-	-	-	-	-	0	32	0.7145
+Even	Double	29510	t	-	-	-	-	-	-	-	0	17	0.5955
+Even	Double	29510	y	-	-	-	-	-	-	-	3	96	4.0303
+Even	Just s	29510	All	435	11	1	0	2.5316	3.2893	1633	-	-	-
+Even	Just s	29510	a	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29510	ch	-	-	-	-	-	-	-	1	30	0.4501
+Even	Just s	29510	cth	-	-	-	-	-	-	-	0	1	0.0588
+Even	Just s	29510	d	-	-	-	-	-	-	-	3	70	2.4003
+Even	Just s	29510	k	-	-	-	-	-	-	-	0	7	0.1296
+Even	Just s	29510	l	-	-	-	-	-	-	-	0	5	0.0588
+Even	Just s	29510	o	-	-	-	-	-	-	-	1	83	1.7275
+Even	Just s	29510	p	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29510	q	-	-	-	-	-	-	-	2	60	1.1508
+Even	Just s	29510	s	-	-	-	-	-	-	-	1	21	0.4672
+Even	Just s	29510	sh	-	-	-	-	-	-	-	0	32	0.6145
+Even	Just s	29510	t	-	-	-	-	-	-	-	0	17	0.4955
+Even	Just s	29510	y	-	-	-	-	-	-	-	3	96	3.447
+Even	Usual	29511	All	435	9	0	0	3.5117	3.2797	712	-	-	-
+Even	Usual	29511	ch	-	-	-	-	-	-	-	0	23	1.1625
+Even	Usual	29511	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Usual	29511	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Usual	29511	d	-	-	-	-	-	-	-	1	74	1.3771
+Even	Usual	29511	k	-	-	-	-	-	-	-	0	11	0.265
+Even	Usual	29511	l	-	-	-	-	-	-	-	1	6	0.4156
+Even	Usual	29511	o	-	-	-	-	-	-	-	1	80	1.0595
+Even	Usual	29511	q	-	-	-	-	-	-	-	2	82	1.5313
+Even	Usual	29511	s	-	-	-	-	-	-	-	3	26	1.1784
+Even	Usual	29511	sh	-	-	-	-	-	-	-	1	24	0.3631
+Even	Usual	29511	t	-	-	-	-	-	-	-	0	25	0.3075
+Even	Usual	29511	y	-	-	-	-	-	-	-	0	72	1.34
+Even	Double	29511	All	435	19	0	0	4.5932	4.5003	891	-	-	-
+Even	Double	29511	ch	-	-	-	-	-	-	-	0	26	1.5027
+Even	Double	29511	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Double	29511	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Double	29511	d	-	-	-	-	-	-	-	3	71	3.9287
+Even	Double	29511	k	-	-	-	-	-	-	-	1	9	0.3357
+Even	Double	29511	l	-	-	-	-	-	-	-	1	1	0.2727
+Even	Double	29511	o	-	-	-	-	-	-	-	4	84	3.2443
+Even	Double	29511	q	-	-	-	-	-	-	-	5	71	3.2541
+Even	Double	29511	s	-	-	-	-	-	-	-	1	26	1.3749
+Even	Double	29511	sh	-	-	-	-	-	-	-	0	38	1.3143
+Even	Double	29511	t	-	-	-	-	-	-	-	0	16	0.4726
+Even	Double	29511	y	-	-	-	-	-	-	-	4	71	3.2999
+Even	Just s	29511	All	435	13	2	0	3.0222	3.6805	1502	-	-	-
+Even	Just s	29511	cfh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29511	ch	-	-	-	-	-	-	-	0	23	0.9482
+Even	Just s	29511	ckh	-	-	-	-	-	-	-	0	1	0.0
+Even	Just s	29511	cth	-	-	-	-	-	-	-	0	2	0.0
+Even	Just s	29511	d	-	-	-	-	-	-	-	3	78	2.7482
+Even	Just s	29511	k	-	-	-	-	-	-	-	0	9	0.2538
+Even	Just s	29511	l	-	-	-	-	-	-	-	1	3	0.2727
+Even	Just s	29511	o	-	-	-	-	-	-	-	3	77	2.1099
+Even	Just s	29511	q	-	-	-	-	-	-	-	1	71	2.0702
+Even	Just s	29511	s	-	-	-	-	-	-	-	1	25	0.9371
+Even	Just s	29511	sh	-	-	-	-	-	-	-	0	28	0.75
+Even	Just s	29511	t	-	-	-	-	-	-	-	1	25	0.4444
+Even	Just s	29511	y	-	-	-	-	-	-	-	3	79	2.4654

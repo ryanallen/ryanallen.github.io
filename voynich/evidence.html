@@ -1484,6 +1484,23 @@
   <div class="data" data-src="data/tests/room-cluster.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-cluster.tsv" download>Download the scores</a> <a href="data/tests/code/room-cluster.py" download>Get room-cluster.py</a> <a href="data/tests/code/room-slots.py" download>room-slots.py</a> <a href="data/tests/code/room-marks.py" download>room-marks.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a></p>
 
+  <h2 id="end-next">What starts the next line?</h2>
+  <p>I took the <a href="#end-write">same lines</a> and checked how the next line started. I skipped 24 where the line numbers jumped. On the odd leaves that gave me 17 lines ending in a one-letter word. On the even leaves I had 16.</p>
+  <p>I mixed up the starts on each page. I compared the count for each first sign after those little endings to what I’d expect from mixing. I added up how far off I was and divided by two since moving a start out of one pile puts it in another.</p>
+  <p>Out of 1,999 mixes I got at least as big a difference 923 times on the odd leaves and 577 on the even ones. I counted <i>ch</i> and <i>sh</i> as one sign apiece.</p>
+  <p>Each half had only one line that started with a one-letter word in this check. Favoring a final <i>s</i> in the fake got me closer to that count about as often as it took me farther away.</p>
+  <div class="data" data-src="data/tests/end-next.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-next.tsv" download>Download the scores</a> <a href="data/tests/code/end-next.py" download>Get end-next.py</a> <a href="data/tests/code/end-write.py" download>end-write.py</a> <a href="data/tests/end-write.tsv" download>end-write.tsv</a> <a href="data/tests/code/end-double.py" download>end-double.py</a></p>
+
+  <h2 id="room-ruler">Where do I think the ink stops?</h2>
+  <p>I put a little ruler under a strip of each scan and hid all three guesses. I read off where I thought the writing stopped on the middle line. A computer did the looking here too. I’d like another pair of eyes on it.</p>
+  <p>I took a line at random on each page, leaving out <a href="#room-marks">the one I’d picked for a bad miss</a>. I got five drawn ends right and left two blanks alone. I saw six strips twice with the ruler moved. One repeat cut off the writing. The other five readings came within three pixels of each other.</p>
+  <p>I could call 30 of the 31 lines. The box came within five pixels of my reading nine times. The last dark mark did it 19 times and the <a href="#room-cluster">last group of marks</a> did it 22 times.</p>
+  <p>Give them 35 pixels and the box wins, 27 to 26 to 25.</p>
+  <p>The left and top give the corner of a strip 640 pixels wide and 152 high in the Yale scan. My reading counts from the left of that strip. The last three columns say how far each guess missed by in pixels.</p>
+  <div class="data" data-src="data/tests/room-ruler.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-ruler.tsv" download>Download the scores</a> <a href="data/tests/code/room-ruler.py" download>Get room-ruler.py</a> <a href="data/tests/code/room-cluster.py" download>room-cluster.py</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-ink.tsv" download>room-ink.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
