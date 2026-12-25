@@ -17,7 +17,7 @@ PAGE = r"116v|pox|leber|last page|marginalia|michiton"
 SPELLINGS = [
     ("third", "umen", r"\bumen\b", None), ("third", "umon", r"\bumon\b", None), ("third", "vinen", r"\b[vu]inen\b", None),
     ("third", "vinon", r"\b[vu]inon\b", None), ("third", "pinen", r"\bpinen\b", None), ("third", "vinnen (cysts in meat)", r"\b[vp]f?innen\b", "vinne"),
-    ("third", "winen", r"\bwinen\b", None),
+    ("third", "winen", r"\bwinen\b", None), ("third", "innen", r"\binnen\b", None),
     ("fourth", "putrifer", r"\bputrifer\b", None), ("fourth", "putriter", r"\bputriter\b", None), ("fourth", "pulfer (powder)", r"\bpul[fv]er\b", "pulfer"),
     ("fourth", "Lucifer, Lutzifer, putzifer", r"\b[lp]u(c|tz|z)ifer\b", None), ("fourth", "nutzifer", r"\bnutzifer\b", None),
     ("fourth", "kupfer, kutpfer (copper)", r"\bku(t?p)fer\b", "kupfer"),
