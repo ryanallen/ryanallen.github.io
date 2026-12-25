@@ -19,13 +19,49 @@
     c.className = name; c.setAttribute('aria-hidden', 'true'); parent.appendChild(c);
     return c;
   };
-  const sky = canvas('snow-sky', document.body), skyCx = sky.getContext('2d');
+  const sky = canvas('snow-sky', document.body);
   const play = canvas('snow-play', lockup), cx = play.getContext('2d');
   const TAU = Math.PI * 2, between = (a, b) => a + Math.random() * (b - a);
   const limit = (v, a, b) => Math.max(a, Math.min(b, v));
 
+  // ---- Drawing the flakes ----
+  // Four numbers a flake: x, y, radius and turn. This also runs inside the worker, so it uses nothing from outside.
+  function drawFlakes(cx, list, vw, vh, w, h) {
+    const c = cx.canvas;
+    if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+    cx.setTransform(w / vw, 0, 0, h / vh, 0, 0);
+    cx.clearRect(0, 0, vw, vh);
+    cx.fillStyle = 'rgba(242,241,237,.72)';
+    cx.beginPath();
+    for (let i = 0; i < list.length; i += 4) {
+      cx.moveTo(list[i] + list[i + 2], list[i + 1]);
+      cx.ellipse(list[i], list[i + 1], list[i + 2] * 1.15, list[i + 2] * .85, list[i + 3], 0, Math.PI * 2);
+    }
+    cx.fill();
+  }
+  // Without a GPU, painting a canvas as big as the window holds up everything else on the page. A
+  // worker paints it on its own thread. Browsers that can't do that paint it here.
+  let painter = null, skyCx = null, list = new Float32Array(0);
+  try {
+    if (sky.transferControlToOffscreen) {
+      const url = URL.createObjectURL(new Blob([`${drawFlakes}
+        let cx;
+        onmessage = ({ data }) => {
+          if (data.canvas) { cx = data.canvas.getContext('2d'); return; }
+          drawFlakes(cx, ...data);
+          postMessage(data[0], [data[0].buffer]);
+        };`], { type: 'text/javascript' }));
+      const worker = new Worker(url), off = sky.transferControlToOffscreen();
+      worker.postMessage({ canvas: off }, [off]);
+      // The list comes back when its drawing is done, so drawings never queue up.
+      worker.onmessage = e => { list = e.data; };
+      painter = worker;
+    }
+  } catch { /* Painted here instead. */ }
+  if (!painter) skyCx = sky.getContext('2d');
+
   // ---- Falling flakes, in window coordinates ----
-  let vw = 0, vh = 0, density = 0, flakes = [];
+  let vw = 0, vh = 0, skyW = 0, skyH = 0, density = 0, flakes = [];
   const mouse = { x: -9999, y: -9999, vx: 0, vy: 0, at: 0 };
   const flake = (anywhere = false) => {
     const near = Math.random();
@@ -37,8 +73,7 @@
     // One canvas pixel per screen pixel, or per 2x2 block on dense screens. Any other scale makes
     // browsers without a GPU resample the whole window every time the flakes move.
     const ratio = density = devicePixelRatio || 1, d = ratio >= 2 ? ratio / 2 : ratio;
-    sky.width = Math.round(vw * d); sky.height = Math.round(vh * d);
-    skyCx.setTransform(sky.width / vw, 0, 0, sky.height / vh, 0, 0);
+    skyW = Math.round(vw * d); skyH = Math.round(vh * d);
     const count = Math.round(limit(vw * vh / 9500, 40, 170));
     flakes = flakes.filter(f => f.x < vw + 20 && f.y < vh).slice(0, count);
     while (flakes.length < count) flakes.push(flake(true));
@@ -48,9 +83,7 @@
     const landing = heroSeen && ready, left = lockup.offsetLeft + barX - scrollX, line = lockup.offsetTop + barY - scrollY;
     const stirring = now - mouse.at < 120, settle = 1 - Math.exp(-dt * 1.6);
     const wind = Math.sin(now / 7000) * 9;
-    skyCx.clearRect(0, 0, vw, vh);
-    skyCx.fillStyle = 'rgba(242,241,237,.72)';
-    skyCx.beginPath();
+    if (list && list.length !== flakes.length * 4) list = new Float32Array(flakes.length * 4);
     for (let i = 0; i < flakes.length; i++) {
       let f = flakes[i];
       if (stirring) {
@@ -74,10 +107,10 @@
         }
       }
       if (f.y > vh + 6 || f.x < -40 || f.x > vw + 40) f = flakes[i] = flake();
-      skyCx.moveTo(f.x + f.r, f.y);
-      skyCx.ellipse(f.x, f.y, f.r * 1.15, f.r * .85, f.sway, 0, TAU);
+      if (list) { list[i * 4] = f.x; list[i * 4 + 1] = f.y; list[i * 4 + 2] = f.r; list[i * 4 + 3] = f.sway; }
     }
-    skyCx.fill();
+    if (!painter) drawFlakes(skyCx, list, vw, vh, skyW, skyH);
+    else if (list) { painter.postMessage([list, vw, vh, skyW, skyH], [list.buffer]); list = null; }
   }
 
   // ---- Snow on the bar. x runs 0 to W along it, y is 0 at the bar and negative above. ----
