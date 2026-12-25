@@ -209,6 +209,31 @@ dec = lambda v: f"{float(v):.3f}" if v else ""
 kind = lambda v: KIND.get(v, v)
 copy = lambda v: {"ZL": "Voynich", "IT": "Voynich, second typed copy"}.get(v, plain(v))
 # table: (file in meaning/, or folder/file, its program, [(column there, name a stranger can read, how to write it)], which rows)
+def maker_measure(key):
+    names = {
+        "joining": "Word endings and beginnings",
+        "over_line": "Link across a line break",
+        "q_partner": "With and without q on the same pages",
+        "two": "Repeated pairs of words",
+        "three": "Repeated groups of three words",
+        "three_far": "Three words repeated far apart",
+        "different": "Different words",
+        "long": "Lengths of neighboring words",
+        "look": "One letter off a recent word",
+        "guess": "Guessing the next letter",
+        "front": "Frequent with and without o",
+    }
+    if key.startswith("near"):
+        places = ["next word", "2 or 3 words on", "4 or more words on", "straight below",
+                  "one line down and 1 or 2 words across", "one line down and 3 or more words across",
+                  "2 lines down", "3 lines down", "4 to 6 lines down", "7 to 10 lines down"]
+        return "Letters in common in the middle, " + places[int(key[4:])]
+    if key.startswith("same_"):
+        letter = key[5:].replace("[ktpf]", "tall letters").replace("ch|sh", "ch or sh")
+        return "Neighbors with similar counts of " + letter
+    return names[key]
+
+
 SAVED = {
     "made-up": ("measures", "meaning.py", [("text", "Text", plain), ("kind", "Kind", kind), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct)], None),
     "languages": ("languages", "meaning-languages.py", [("text", "Bible text", str), ("p_madeup", "How made up it looks (0 to 1)", dec), ("compression", "How repetitive (lower is more)", dec), ("repeated_words", "Same word twice in a row (%)", pct),
@@ -1188,6 +1213,51 @@ SAVED = {
         ("chance", "Expected second", str),
         ("low", "As few in 10,000", str),
         ("high", "As many in 10,000", str),
+    ], None),
+    "maker-overlap": ("maker-overlap", "maker-overlap.py", [
+        ("version", "Writer", str),
+        ("kind", "Which repeats", str),
+        ("runs", "Repeats", str),
+        ("hit", "Cross a copy", str),
+        ("same", "Word kept", str),
+        ("changed", "Word changed", str),
+        ("both", "Both kinds", str),
+        ("word", "One word copied", str),
+        ("memory", "Word remembered", str),
+        ("offset", "Same place in word", str),
+        ("shift", "One word over", str),
+        ("two", "Two words over", str),
+    ], None),
+    "maker-spread": ("maker-spread", "maker-spread.py", [
+        ("seed", "Book number", str),
+        ("setting", "Writer", str),
+        ("test", "Test", maker_measure),
+        ("target", "Manuscript", str),
+        ("score", "Made up", str),
+        ("diff", "Difference in steps", str),
+        ("capped", "Squared with limit", str),
+        ("open", "Squared without limit", str),
+    ], None),
+    "maker-reach": ("maker-reach", "maker-reach.py", [
+        ("seed", "Book", str),
+        ("version", "Writer", str),
+        ("kind", "Repeats", str),
+        ("runs", "Count", str),
+        ("direct", "At least one sign", str),
+        ("entire", "All six signs", str),
+        ("signs", "Signs in copies", str),
+        ("indirect", "Shared source", str),
+        ("moved", "At least one if shifted", str),
+        ("allmoved", "All six if shifted", str),
+    ], None),
+    "maker-wrap": ("maker-wrap", "maker-wrap.py", [
+        ("seed", "Book", str),
+        ("paragraphs", "Paragraphs changed", str),
+        ("test", "Test", maker_measure),
+        ("old", "Usual score", str),
+        ("new", "Moved breaks", str),
+        ("before", "Squared miss before", str),
+        ("after", "Squared miss after", str),
     ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),

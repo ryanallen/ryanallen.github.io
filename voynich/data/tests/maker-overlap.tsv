@@ -1,0 +1,9 @@
+Writer	Which repeats	Repeats	Cross a copy	Word kept	Word changed	Both kinds	One word copied	Word remembered	Same place in word	One word over	Two words over
+Usual B	all	41715	1138	806	332	0	1115	26	1045	85	60
+Usual B	aligned	3204	135	104	31	0	135	0	128	7	5
+No single word copies	all	39445	29	27	2	0	0	29	29	2	1
+No single word copies	aligned	2921	2	2	0	0	0	2	2	0	0
+Favor the line above	all	40026	1486	1091	396	1	1457	32	1373	98	98
+Favor the line above	aligned	3071	220	162	58	0	217	3	202	6	2
+Another usual B	all	38713	1156	839	318	1	1126	32	1070	73	66
+Another usual B	aligned	2991	149	118	31	0	146	5	137	11	4

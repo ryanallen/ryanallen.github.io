@@ -990,6 +990,32 @@
   <div class="data" data-src="data/tests/joins-second.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-second.tsv" download>Download the scores</a> <a href="data/tests/code/joins-second.py" download>Get joins-second.py</a> <a href="data/tests/code/joins-tall.py" download>joins-tall.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
 
+  <h2 id="maker-overlap">Does the repeat go through the word I know was copied?</h2>
+  <p>I wrote the <a href="#maker-pair">same 96 fakes</a> again and checked that every file came out identical. I kept a note of which word the writer picked whenever it copied one or remembered what word came next. I used the B pages and checked that I had the very same repeats as before.</p>
+  <p>I took the first six signs of each repeat on neighboring lines. At the same step along both stretches, is the lower sign in a word taken from the upper word? I counted that repeat once if I found even one such step. A repeat can cross two words. I also counted cases where the sign has the same place in both words.</p>
+  <p>For the last two columns I moved the recorded source one or two words to the right, going back to the beginning if I ran out of line. I skipped lines too short to move it. I called a repeat lined up if its two starts are at most one sign apart counting from the left.</p>
+  <div class="data" data-src="data/tests/maker-overlap.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-overlap.tsv" download>Download the scores</a> <a href="data/tests/code/maker-overlap.py" download>Get maker-overlap.py</a> <a href="data/tests/code/maker-pair.py" download>maker-pair.py</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a> <a href="data/tests/code/maker-try.py" download>maker-try.py</a> <a href="data/tests/code/maker-lines.py" download>maker-lines.py</a></p>
+
+  <h2 id="maker-spread">Which scores change most from book to book?</h2>
+  <p>I took the <a href="#maker-split">36 books on the odd leaves</a> and checked that I could reproduce the scores. The steps are the sizes I used to compare different tests when I built the writer. For each test I took the standard deviation in steps for the twelve books with each setting. I averaged those three numbers.</p>
+  <p>I also looked at the difference between the highest and lowest of the three averages for each test. None was bigger than the spread I got from book to book. That leaves room for a smaller difference that shows up over many books.</p>
+  <p>The score stops counting at 60 for any one squared miss. I tried taking the limit off. None of the 972 misses reached it.</p>
+  <div class="data" data-src="data/tests/maker-spread.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-spread.tsv" download>Download the scores</a> <a href="data/tests/code/maker-spread.py" download>Get maker-spread.py</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a> <a href="data/tests/code/drift-tune.py" download>drift-tune.py</a></p>
+
+  <h2 id="maker-reach">How much of a repeat did the writer copy?</h2>
+  <p>I went through <a href="#maker-overlap">the records of the choices</a> again. This time I only counted a sign if the whole word stayed the same and the sign was in the same place in both words. I checked all six places. A shift moves the recorded source one word to the right on its line and wraps around at the end.</p>
+  <p>I also looked for words on neighboring lines where both were taken unchanged from one earlier word on the same page. I counted that as a shared source if even one sign met the rule.</p>
+  <div class="data" data-src="data/tests/maker-reach.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-reach.tsv" download>Download the scores</a> <a href="data/tests/code/maker-reach.py" download>Get maker-reach.py</a> <a href="data/tests/code/maker-overlap.py" download>maker-overlap.py</a> <a href="data/tests/code/maker-pair.py" download>maker-pair.py</a></p>
+
+  <h2 id="maker-wrap">What happens if all I move is the line break?</h2>
+  <p>I used the twelve usual books from the <a href="#maker-spread">test of how much scores vary</a>. I gave each paragraph the width of its longest line, counting a space as one sign. When the next word wouldn’t fit I started a new line. I checked that every word stayed in the same order in the same paragraph.</p>
+  <p>I used the same steps and the same limit of 60 on a squared miss. The number of paragraphs that changed is for that book. It’s the same on every row for the book.</p>
+  <div class="data" data-src="data/tests/maker-wrap.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-wrap.tsv" download>Download the scores</a> <a href="data/tests/code/maker-wrap.py" download>Get maker-wrap.py</a> <a href="data/tests/code/maker-spread.py" download>maker-spread.py</a> <a href="data/tests/code/drift-tune.py" download>drift-tune.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

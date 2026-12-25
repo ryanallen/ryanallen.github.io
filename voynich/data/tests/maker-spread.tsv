@@ -1,0 +1,973 @@
+Book number	Writer	Test	Manuscript	Made up	Difference in steps	Squared with limit	Squared without limit
+18400	Usual	Word endings and beginnings	0.15470691	0.14385351	-1.808901	3.272124	3.272124
+18400	Usual	Link across a line break	0.00289995	-0.00311982	-1.504942	2.264851	2.264851
+18400	Usual	With and without q on the same pages	0.85236873	0.80098568	-1.712768	2.933575	2.933575
+18400	Usual	Repeated pairs of words	1415.00000000	1478.00000000	1.050000	1.102500	1.102500
+18400	Usual	Repeated groups of three words	31.00000000	76.00000000	5.625000	31.640625	31.640625
+18400	Usual	Three words repeated far apart	12.00000000	25.00000000	2.166667	4.694444	4.694444
+18400	Usual	Different words	4043.00000000	3807.00000000	-2.145455	4.602975	4.602975
+18400	Usual	Lengths of neighboring words	0.08431924	0.07094902	-1.671277	2.793166	2.793166
+18400	Usual	One letter off a recent word	0.27374354	0.27796174	0.351516	0.123564	0.123564
+18400	Usual	Guessing the next letter	0.52969114	0.55181968	5.532135	30.604518	30.604518
+18400	Usual	Frequent with and without o	57.00000000	58.00000000	0.166667	0.027778	0.027778
+18400	Usual	Letters in common in the middle, next word	5.84445794	4.92393975	-2.301295	5.295961	5.295961
+18400	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.19440224	-2.306313	5.319080	5.319080
+18400	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-0.41119661	-0.857122	0.734659	0.734659
+18400	Usual	Letters in common in the middle, straight below	4.24420027	3.12015605	-2.810111	7.896721	7.896721
+18400	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.45536427	-0.505028	0.255053	0.255053
+18400	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.71579859	0.174532	0.030461	0.030461
+18400	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.10306829	-1.883213	3.546492	3.546492
+18400	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.23692207	-2.686469	7.217115	7.217115
+18400	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.03359001	-1.048727	1.099828	1.099828
+18400	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.32056038	-1.766162	3.119330	3.119330
+18400	Usual	Neighbors with similar counts of e	0.04957160	0.03265144	-1.692016	2.862919	2.862919
+18400	Usual	Neighbors with similar counts of tall letters	0.01699562	0.02069339	0.369777	0.136735	0.136735
+18400	Usual	Neighbors with similar counts of o	0.02559101	0.02602123	0.043022	0.001851	0.001851
+18400	Usual	Neighbors with similar counts of d	0.03069541	0.02545961	-0.523580	0.274136	0.274136
+18400	Usual	Neighbors with similar counts of i	-0.00659625	0.00045428	0.705053	0.497100	0.497100
+18400	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.00667943	0.469791	0.220703	0.220703
+18401	Usual	Word endings and beginnings	0.15470691	0.13788153	-2.804230	7.863707	7.863707
+18401	Usual	Link across a line break	0.00289995	-0.00588195	-2.195477	4.820120	4.820120
+18401	Usual	With and without q on the same pages	0.85236873	0.85813975	0.192367	0.037005	0.037005
+18401	Usual	Repeated pairs of words	1415.00000000	1440.00000000	0.416667	0.173611	0.173611
+18401	Usual	Repeated groups of three words	31.00000000	28.00000000	-0.375000	0.140625	0.140625
+18401	Usual	Three words repeated far apart	12.00000000	16.00000000	0.666667	0.444444	0.444444
+18401	Usual	Different words	4043.00000000	3958.00000000	-0.772727	0.597107	0.597107
+18401	Usual	Lengths of neighboring words	0.08431924	0.08722853	0.363662	0.132250	0.132250
+18401	Usual	One letter off a recent word	0.27374354	0.25919358	-1.212497	1.470149	1.470149
+18401	Usual	Guessing the next letter	0.52969114	0.53352501	0.958467	0.918658	0.918658
+18401	Usual	Frequent with and without o	57.00000000	57.00000000	0.000000	0.000000	0.000000
+18401	Usual	Letters in common in the middle, next word	5.84445794	7.05272264	3.020662	9.124397	9.124397
+18401	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.43123653	0.785773	0.617439	0.617439
+18401	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	0.73163204	1.999949	3.999797	3.999797
+18401	Usual	Letters in common in the middle, straight below	4.24420027	3.90451268	-0.849219	0.721173	0.721173
+18401	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.74666508	0.223224	0.049829	0.049829
+18401	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.48862798	-0.393394	0.154759	0.154759
+18401	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.76316298	0.317102	0.100554	0.100554
+18401	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.44388076	-1.996607	3.986438	3.986438
+18401	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.15752294	-0.635617	0.404009	0.404009
+18401	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.48030972	0.903405	0.816140	0.816140
+18401	Usual	Neighbors with similar counts of e	0.04957160	0.05987878	1.030718	1.062379	1.062379
+18401	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04222676	2.523114	6.366104	6.366104
+18401	Usual	Neighbors with similar counts of o	0.02559101	0.01774158	-0.784943	0.616136	0.616136
+18401	Usual	Neighbors with similar counts of d	0.03069541	0.02109865	-0.959675	0.920976	0.920976
+18401	Usual	Neighbors with similar counts of i	-0.00659625	0.00612799	1.272424	1.619063	1.619063
+18401	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.01178535	0.980383	0.961151	0.961151
+18402	Usual	Word endings and beginnings	0.15470691	0.15106249	-0.607405	0.368940	0.368940
+18402	Usual	Link across a line break	0.00289995	-0.00324125	-1.535301	2.357149	2.357149
+18402	Usual	With and without q on the same pages	0.85236873	0.81021714	-1.405053	1.974174	1.974174
+18402	Usual	Repeated pairs of words	1415.00000000	1342.00000000	-1.216667	1.480278	1.480278
+18402	Usual	Repeated groups of three words	31.00000000	32.00000000	0.125000	0.015625	0.015625
+18402	Usual	Three words repeated far apart	12.00000000	22.00000000	1.666667	2.777778	2.777778
+18402	Usual	Different words	4043.00000000	3907.00000000	-1.236364	1.528595	1.528595
+18402	Usual	Lengths of neighboring words	0.08431924	0.07294262	-1.422077	2.022302	2.022302
+18402	Usual	One letter off a recent word	0.27374354	0.24755427	-2.182439	4.763041	4.763041
+18402	Usual	Guessing the next letter	0.52969114	0.52639154	-0.824900	0.680460	0.680460
+18402	Usual	Frequent with and without o	57.00000000	52.00000000	-0.833333	0.694444	0.694444
+18402	Usual	Letters in common in the middle, next word	5.84445794	5.68828400	-0.390435	0.152439	0.152439
+18402	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.86583808	-0.627723	0.394037	0.394037
+18402	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	0.46109423	1.323605	1.751930	1.751930
+18402	Usual	Letters in common in the middle, straight below	4.24420027	4.95614520	1.779862	3.167910	3.167910
+18402	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.64743447	2.475148	6.126356	6.126356
+18402	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.90001607	0.635076	0.403321	0.403321
+18402	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.44935052	-0.728939	0.531352	0.531352
+18402	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.32920254	-2.378867	5.659010	5.659010
+18402	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.22588558	-0.407742	0.166253	0.166253
+18402	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.12975331	-0.265117	0.070287	0.070287
+18402	Usual	Neighbors with similar counts of e	0.04957160	0.03803537	-1.153623	1.330846	1.330846
+18402	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04208290	2.508729	6.293719	6.293719
+18402	Usual	Neighbors with similar counts of o	0.02559101	0.03466993	0.907892	0.824267	0.824267
+18402	Usual	Neighbors with similar counts of d	0.03069541	0.02067056	-1.002485	1.004976	1.004976
+18402	Usual	Neighbors with similar counts of i	-0.00659625	-0.00354189	0.305436	0.093291	0.093291
+18402	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.02124749	1.926597	3.711775	3.711775
+18403	Usual	Word endings and beginnings	0.15470691	0.15331600	-0.231820	0.053740	0.053740
+18403	Usual	Link across a line break	0.00289995	0.00890664	1.501673	2.255021	2.255021
+18403	Usual	With and without q on the same pages	0.85236873	0.79104304	-2.044190	4.178711	4.178711
+18403	Usual	Repeated pairs of words	1415.00000000	1457.00000000	0.700000	0.490000	0.490000
+18403	Usual	Repeated groups of three words	31.00000000	36.00000000	0.625000	0.390625	0.390625
+18403	Usual	Three words repeated far apart	12.00000000	22.00000000	1.666667	2.777778	2.777778
+18403	Usual	Different words	4043.00000000	3757.00000000	-2.600000	6.760000	6.760000
+18403	Usual	Lengths of neighboring words	0.08431924	0.05952320	-3.099504	9.606928	9.606928
+18403	Usual	One letter off a recent word	0.27374354	0.27140730	-0.194687	0.037903	0.037903
+18403	Usual	Guessing the next letter	0.52969114	0.53690715	1.804002	3.254423	3.254423
+18403	Usual	Frequent with and without o	57.00000000	44.00000000	-2.166667	4.694444	4.694444
+18403	Usual	Letters in common in the middle, next word	5.84445794	5.98207759	0.344049	0.118370	0.118370
+18403	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.46965661	0.881823	0.777612	0.777612
+18403	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-1.09410799	-2.564401	6.576151	6.576151
+18403	Usual	Letters in common in the middle, straight below	4.24420027	4.33586179	0.229154	0.052511	0.052511
+18403	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.12353917	1.165410	1.358179	1.358179
+18403	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.56134680	-0.211597	0.044773	0.044773
+18403	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.47566349	-0.641229	0.411175	0.411175
+18403	Usual	Letters in common in the middle, 3 lines down	1.04286274	-0.13434596	-3.924029	15.398004	15.398004
+18403	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.13838672	-1.621983	2.630828	2.630828
+18403	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.04108626	-0.560674	0.314355	0.314355
+18403	Usual	Neighbors with similar counts of e	0.04957160	0.04685855	-0.271305	0.073606	0.073606
+18403	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04769830	3.070268	9.426545	9.426545
+18403	Usual	Neighbors with similar counts of o	0.02559101	0.02440979	-0.118123	0.013953	0.013953
+18403	Usual	Neighbors with similar counts of d	0.03069541	0.03019364	-0.050176	0.002518	0.002518
+18403	Usual	Neighbors with similar counts of i	-0.00659625	-0.00617487	0.042138	0.001776	0.001776
+18403	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.00333997	0.135845	0.018454	0.018454
+18404	Usual	Word endings and beginnings	0.15470691	0.14648473	-1.370365	1.877900	1.877900
+18404	Usual	Link across a line break	0.00289995	-0.00356924	-1.617298	2.615652	2.615652
+18404	Usual	With and without q on the same pages	0.85236873	0.81724201	-1.170891	1.370985	1.370985
+18404	Usual	Repeated pairs of words	1415.00000000	1390.00000000	-0.416667	0.173611	0.173611
+18404	Usual	Repeated groups of three words	31.00000000	24.00000000	-0.875000	0.765625	0.765625
+18404	Usual	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18404	Usual	Different words	4043.00000000	3885.00000000	-1.436364	2.063140	2.063140
+18404	Usual	Lengths of neighboring words	0.08431924	0.09093725	0.827251	0.684344	0.684344
+18404	Usual	One letter off a recent word	0.27374354	0.26444526	-0.774856	0.600402	0.600402
+18404	Usual	Guessing the next letter	0.52969114	0.53488722	1.299021	1.687456	1.687456
+18404	Usual	Frequent with and without o	57.00000000	54.00000000	-0.500000	0.250000	0.250000
+18404	Usual	Letters in common in the middle, next word	5.84445794	6.47963185	1.587935	2.521537	2.521537
+18404	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.10758063	-2.523367	6.367381	6.367381
+18404	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-0.52006182	-1.129285	1.275285	1.275285
+18404	Usual	Letters in common in the middle, straight below	4.24420027	3.80192966	-1.105677	1.222521	1.222521
+18404	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.12015024	1.156937	1.338504	1.338504
+18404	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.62729540	-0.046726	0.002183	0.002183
+18404	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.52365575	-0.481255	0.231606	0.231606
+18404	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.37329347	-2.231898	4.981367	4.981367
+18404	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.30193560	-0.154242	0.023790	0.023790
+18404	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.09158766	-1.002920	1.005848	1.005848
+18404	Usual	Neighbors with similar counts of e	0.04957160	0.03821969	-1.135191	1.288660	1.288660
+18404	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04850599	3.151037	9.929034	9.929034
+18404	Usual	Neighbors with similar counts of o	0.02559101	0.02578295	0.019194	0.000368	0.000368
+18404	Usual	Neighbors with similar counts of d	0.03069541	0.02123980	-0.945560	0.894084	0.894084
+18404	Usual	Neighbors with similar counts of i	-0.00659625	0.00061031	0.720656	0.519345	0.519345
+18404	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.02298970	2.100818	4.413436	4.413436
+18405	Usual	Word endings and beginnings	0.15470691	0.13958624	-2.520113	6.350968	6.350968
+18405	Usual	Link across a line break	0.00289995	0.01882168	3.980433	15.843844	15.843844
+18405	Usual	With and without q on the same pages	0.85236873	0.78083340	-2.384511	5.685892	5.685892
+18405	Usual	Repeated pairs of words	1415.00000000	1349.00000000	-1.100000	1.210000	1.210000
+18405	Usual	Repeated groups of three words	31.00000000	34.00000000	0.375000	0.140625	0.140625
+18405	Usual	Three words repeated far apart	12.00000000	22.00000000	1.666667	2.777778	2.777778
+18405	Usual	Different words	4043.00000000	3878.00000000	-1.500000	2.250000	2.250000
+18405	Usual	Lengths of neighboring words	0.08431924	0.07019137	-1.765984	3.118698	3.118698
+18405	Usual	One letter off a recent word	0.27374354	0.25640546	-1.444840	2.087563	2.087563
+18405	Usual	Guessing the next letter	0.52969114	0.53583623	1.536272	2.360133	2.360133
+18405	Usual	Frequent with and without o	57.00000000	58.00000000	0.166667	0.027778	0.027778
+18405	Usual	Letters in common in the middle, next word	5.84445794	5.70364026	-0.352044	0.123935	0.123935
+18405	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.23192080	0.287483	0.082647	0.082647
+18405	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-0.03107081	0.093192	0.008685	0.008685
+18405	Usual	Letters in common in the middle, straight below	4.24420027	3.92705244	-0.792870	0.628642	0.628642
+18405	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.12868840	1.178283	1.388350	1.388350
+18405	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.15998719	-1.214996	1.476216	1.476216
+18405	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.52082815	-0.490680	0.240767	0.240767
+18405	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.86592328	-0.589798	0.347862	0.347862
+18405	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.47243275	0.414082	0.171464	0.171464
+18405	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.37035972	-1.932160	3.733243	3.733243
+18405	Usual	Neighbors with similar counts of e	0.04957160	0.05749551	0.792391	0.627884	0.627884
+18405	Usual	Neighbors with similar counts of tall letters	0.01699562	0.02919850	1.220288	1.489103	1.489103
+18405	Usual	Neighbors with similar counts of o	0.02559101	0.02616763	0.057662	0.003325	0.003325
+18405	Usual	Neighbors with similar counts of d	0.03069541	0.02067617	-1.001924	1.003851	1.003851
+18405	Usual	Neighbors with similar counts of i	-0.00659625	-0.00589102	0.070523	0.004974	0.004974
+18405	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.01583036	1.384883	1.917902	1.917902
+18406	Usual	Word endings and beginnings	0.15470691	0.15226760	-0.406553	0.165285	0.165285
+18406	Usual	Link across a line break	0.00289995	-0.00209583	-1.248945	1.559864	1.559864
+18406	Usual	With and without q on the same pages	0.85236873	0.79016303	-2.073523	4.299498	4.299498
+18406	Usual	Repeated pairs of words	1415.00000000	1740.00000000	5.416667	29.340278	29.340278
+18406	Usual	Repeated groups of three words	31.00000000	54.00000000	2.875000	8.265625	8.265625
+18406	Usual	Three words repeated far apart	12.00000000	33.00000000	3.500000	12.250000	12.250000
+18406	Usual	Different words	4043.00000000	3624.00000000	-3.809091	14.509174	14.509174
+18406	Usual	Lengths of neighboring words	0.08431924	0.09135122	0.878998	0.772637	0.772637
+18406	Usual	One letter off a recent word	0.27374354	0.29571732	1.831149	3.353105	3.353105
+18406	Usual	Guessing the next letter	0.52969114	0.55118865	5.374377	28.883928	28.883928
+18406	Usual	Frequent with and without o	57.00000000	54.00000000	-0.500000	0.250000	0.250000
+18406	Usual	Letters in common in the middle, next word	5.84445794	7.09856662	3.135272	9.829929	9.829929
+18406	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.21220132	0.238185	0.056732	0.056732
+18406	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-0.59777150	-1.323560	1.751810	1.751810
+18406	Usual	Letters in common in the middle, straight below	4.24420027	4.69817226	1.134930	1.288066	1.288066
+18406	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.10044480	1.107674	1.226941	1.226941
+18406	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	-0.20235168	-2.120844	4.497978	4.497978
+18406	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.49189487	-0.587125	0.344715	0.344715
+18406	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.26813153	-2.582437	6.668983	6.668983
+18406	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.21653704	-0.438903	0.192636	0.192636
+18406	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.09370448	-1.009976	1.020052	1.020052
+18406	Usual	Neighbors with similar counts of e	0.04957160	0.05165529	0.208369	0.043418	0.043418
+18406	Usual	Neighbors with similar counts of tall letters	0.01699562	0.03191792	1.492230	2.226750	2.226750
+18406	Usual	Neighbors with similar counts of o	0.02559101	0.01460490	-1.098611	1.206946	1.206946
+18406	Usual	Neighbors with similar counts of d	0.03069541	0.03064369	-0.005171	0.000027	0.000027
+18406	Usual	Neighbors with similar counts of i	-0.00659625	0.00322424	0.982049	0.964420	0.964420
+18406	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.01294735	1.096583	1.202493	1.202493
+18407	Usual	Word endings and beginnings	0.15470691	0.14217275	-2.089027	4.364035	4.364035
+18407	Usual	Link across a line break	0.00289995	0.00244891	-0.112761	0.012715	0.012715
+18407	Usual	With and without q on the same pages	0.85236873	0.72485434	-4.250480	18.066577	18.066577
+18407	Usual	Repeated pairs of words	1415.00000000	1347.00000000	-1.133333	1.284444	1.284444
+18407	Usual	Repeated groups of three words	31.00000000	47.00000000	2.000000	4.000000	4.000000
+18407	Usual	Three words repeated far apart	12.00000000	25.00000000	2.166667	4.694444	4.694444
+18407	Usual	Different words	4043.00000000	3854.00000000	-1.718182	2.952149	2.952149
+18407	Usual	Lengths of neighboring words	0.08431924	0.08932211	0.625359	0.391073	0.391073
+18407	Usual	One letter off a recent word	0.27374354	0.25723800	-1.375462	1.891896	1.891896
+18407	Usual	Guessing the next letter	0.52969114	0.53719946	1.877079	3.523426	3.523426
+18407	Usual	Frequent with and without o	57.00000000	52.00000000	-0.833333	0.694444	0.694444
+18407	Usual	Letters in common in the middle, next word	5.84445794	7.33993333	3.738688	13.977792	13.977792
+18407	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.61771478	-1.248032	1.557583	1.557583
+18407	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-1.16947358	-2.752815	7.577989	7.577989
+18407	Usual	Letters in common in the middle, straight below	4.24420027	5.55941983	3.288049	10.811266	10.811266
+18407	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.13361254	1.190593	1.417512	1.417512
+18407	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.70537520	0.148474	0.022044	0.022044
+18407	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.27405587	-1.313255	1.724638	1.724638
+18407	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.30974218	-2.443735	5.971842	5.971842
+18407	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.17108633	-1.730981	2.996296	2.996296
+18407	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.07618070	-0.951563	0.905473	0.905473
+18407	Usual	Neighbors with similar counts of e	0.04957160	0.04092933	-0.864227	0.746889	0.746889
+18407	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04349363	2.649801	7.021447	7.021447
+18407	Usual	Neighbors with similar counts of o	0.02559101	0.02526073	-0.033028	0.001091	0.001091
+18407	Usual	Neighbors with similar counts of d	0.03069541	0.05690534	2.620994	6.869608	6.869608
+18407	Usual	Neighbors with similar counts of i	-0.00659625	-0.00326019	0.333606	0.111293	0.111293
+18407	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.02708763	2.510611	6.303166	6.303166
+18408	Usual	Word endings and beginnings	0.15470691	0.14619349	-1.418904	2.013287	2.013287
+18408	Usual	Link across a line break	0.00289995	0.00051346	-0.596625	0.355961	0.355961
+18408	Usual	With and without q on the same pages	0.85236873	0.80797358	-1.479838	2.189921	2.189921
+18408	Usual	Repeated pairs of words	1415.00000000	1579.00000000	2.733333	7.471111	7.471111
+18408	Usual	Repeated groups of three words	31.00000000	52.00000000	2.625000	6.890625	6.890625
+18408	Usual	Three words repeated far apart	12.00000000	19.00000000	1.166667	1.361111	1.361111
+18408	Usual	Different words	4043.00000000	3759.00000000	-2.581818	6.665785	6.665785
+18408	Usual	Lengths of neighboring words	0.08431924	0.09392538	1.200768	1.441844	1.441844
+18408	Usual	One letter off a recent word	0.27374354	0.28226624	0.710225	0.504419	0.504419
+18408	Usual	Guessing the next letter	0.52969114	0.53900247	2.327833	5.418805	5.418805
+18408	Usual	Frequent with and without o	57.00000000	56.00000000	-0.166667	0.027778	0.027778
+18408	Usual	Letters in common in the middle, next word	5.84445794	6.50113290	1.641687	2.695138	2.695138
+18408	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.12342644	-2.483753	6.169026	6.169026
+18408	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	-0.71364070	-1.613233	2.602519	2.602519
+18408	Usual	Letters in common in the middle, straight below	4.24420027	3.80441930	-1.099452	1.208796	1.208796
+18408	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.39150759	-0.664669	0.441785	0.441785
+18408	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	-0.21273781	-2.146809	4.608789	4.608789
+18408	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.30757744	-1.201516	1.443641	1.443641
+18408	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.60945202	-1.444702	2.087165	2.087165
+18408	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.05298634	-1.337315	1.788411	1.788411
+18408	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.05881939	-0.893692	0.798686	0.798686
+18408	Usual	Neighbors with similar counts of e	0.04957160	0.04248395	-0.708765	0.502348	0.502348
+18408	Usual	Neighbors with similar counts of tall letters	0.01699562	0.02968012	1.268450	1.608966	1.608966
+18408	Usual	Neighbors with similar counts of o	0.02559101	0.02073054	-0.486047	0.236242	0.236242
+18408	Usual	Neighbors with similar counts of d	0.03069541	0.03086161	0.016620	0.000276	0.000276
+18408	Usual	Neighbors with similar counts of i	-0.00659625	-0.00333621	0.326004	0.106279	0.106279
+18408	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.00547194	0.349042	0.121830	0.121830
+18409	Usual	Word endings and beginnings	0.15470691	0.13938650	-2.553403	6.519865	6.519865
+18409	Usual	Link across a line break	0.00289995	0.00256008	-0.084969	0.007220	0.007220
+18409	Usual	With and without q on the same pages	0.85236873	0.82555333	-0.893846	0.798961	0.798961
+18409	Usual	Repeated pairs of words	1415.00000000	1467.00000000	0.866667	0.751111	0.751111
+18409	Usual	Repeated groups of three words	31.00000000	29.00000000	-0.250000	0.062500	0.062500
+18409	Usual	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18409	Usual	Different words	4043.00000000	3675.00000000	-3.345455	11.192066	11.192066
+18409	Usual	Lengths of neighboring words	0.08431924	0.06553777	-2.347683	5.511616	5.511616
+18409	Usual	One letter off a recent word	0.27374354	0.26177182	-0.997643	0.995292	0.995292
+18409	Usual	Guessing the next letter	0.52969114	0.53428453	1.148348	1.318704	1.318704
+18409	Usual	Frequent with and without o	57.00000000	57.00000000	0.000000	0.000000	0.000000
+18409	Usual	Letters in common in the middle, next word	5.84445794	5.10341877	-1.852598	3.432119	3.432119
+18409	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	3.15939301	-2.393836	5.730451	5.730451
+18409	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	0.00919116	0.193847	0.037577	0.037577
+18409	Usual	Letters in common in the middle, straight below	4.24420027	3.96519551	-0.697512	0.486523	0.486523
+18409	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.60112382	-0.140629	0.019776	0.019776
+18409	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.67899352	0.082519	0.006809	0.006809
+18409	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.31789511	-1.167124	1.362178	1.362178
+18409	Usual	Letters in common in the middle, 3 lines down	1.04286274	-0.27870479	-4.405225	19.406008	19.406008
+18409	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.08402353	-0.880615	0.775483	0.775483
+18409	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.20221842	-0.023566	0.000555	0.000555
+18409	Usual	Neighbors with similar counts of e	0.04957160	0.05613604	0.656444	0.430919	0.430919
+18409	Usual	Neighbors with similar counts of tall letters	0.01699562	0.03369885	1.670323	2.789979	2.789979
+18409	Usual	Neighbors with similar counts of o	0.02559101	0.00857102	-1.701999	2.896802	2.896802
+18409	Usual	Neighbors with similar counts of d	0.03069541	0.01681933	-1.387607	1.925454	1.925454
+18409	Usual	Neighbors with similar counts of i	-0.00659625	0.00536376	1.196001	1.430419	1.430419
+18409	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.01089173	0.891021	0.793918	0.793918
+18410	Usual	Word endings and beginnings	0.15470691	0.15235204	-0.392480	0.154040	0.154040
+18410	Usual	Link across a line break	0.00289995	0.00950986	1.652476	2.730677	2.730677
+18410	Usual	With and without q on the same pages	0.85236873	0.84995391	-0.080494	0.006479	0.006479
+18410	Usual	Repeated pairs of words	1415.00000000	1345.00000000	-1.166667	1.361111	1.361111
+18410	Usual	Repeated groups of three words	31.00000000	14.00000000	-2.125000	4.515625	4.515625
+18410	Usual	Three words repeated far apart	12.00000000	6.00000000	-1.000000	1.000000	1.000000
+18410	Usual	Different words	4043.00000000	3968.00000000	-0.681818	0.464876	0.464876
+18410	Usual	Lengths of neighboring words	0.08431924	0.10267612	2.294611	5.265240	5.265240
+18410	Usual	One letter off a recent word	0.27374354	0.24624849	-2.291255	5.249848	5.249848
+18410	Usual	Guessing the next letter	0.52969114	0.52575279	-0.984587	0.969412	0.969412
+18410	Usual	Frequent with and without o	57.00000000	57.00000000	0.000000	0.000000	0.000000
+18410	Usual	Letters in common in the middle, next word	5.84445794	6.53493400	1.726190	2.979732	2.979732
+18410	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.51885605	1.004822	1.009666	1.009666
+18410	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	0.01283929	0.202967	0.041196	0.041196
+18410	Usual	Letters in common in the middle, straight below	4.24420027	4.79146906	1.368172	1.871895	1.871895
+18410	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.85394186	2.991416	8.948571	8.948571
+18410	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.73684187	0.227140	0.051593	0.051593
+18410	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.29114744	-1.256283	1.578246	1.578246
+18410	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.02333726	-3.398418	11.549247	11.549247
+18410	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.18934120	-1.791831	3.210658	3.210658
+18410	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.14397703	-0.217704	0.047395	0.047395
+18410	Usual	Neighbors with similar counts of e	0.04957160	0.05301011	0.343851	0.118233	0.118233
+18410	Usual	Neighbors with similar counts of tall letters	0.01699562	0.05751474	4.051912	16.417994	16.417994
+18410	Usual	Neighbors with similar counts of o	0.02559101	0.02291659	-0.267442	0.071525	0.071525
+18410	Usual	Neighbors with similar counts of d	0.03069541	0.02774747	-0.294793	0.086903	0.086903
+18410	Usual	Neighbors with similar counts of i	-0.00659625	0.00378020	1.037645	1.076707	1.076707
+18410	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.01177446	0.979294	0.959017	0.959017
+18411	Usual	Word endings and beginnings	0.15470691	0.16816634	2.243238	5.032115	5.032115
+18411	Usual	Link across a line break	0.00289995	0.01037477	1.868704	3.492056	3.492056
+18411	Usual	With and without q on the same pages	0.85236873	0.86985085	0.582737	0.339583	0.339583
+18411	Usual	Repeated pairs of words	1415.00000000	1455.00000000	0.666667	0.444444	0.444444
+18411	Usual	Repeated groups of three words	31.00000000	32.00000000	0.125000	0.015625	0.015625
+18411	Usual	Three words repeated far apart	12.00000000	18.00000000	1.000000	1.000000	1.000000
+18411	Usual	Different words	4043.00000000	3796.00000000	-2.245455	5.042066	5.042066
+18411	Usual	Lengths of neighboring words	0.08431924	0.10532371	2.625559	6.893560	6.893560
+18411	Usual	One letter off a recent word	0.27374354	0.25763908	-1.342038	1.801067	1.801067
+18411	Usual	Guessing the next letter	0.52969114	0.53609080	1.599915	2.559727	2.559727
+18411	Usual	Frequent with and without o	57.00000000	56.00000000	-0.166667	0.027778	0.027778
+18411	Usual	Letters in common in the middle, next word	5.84445794	7.45600656	4.028872	16.231806	16.231806
+18411	Usual	Letters in common in the middle, 2 or 3 words on	4.11692744	4.17706162	0.150335	0.022601	0.022601
+18411	Usual	Letters in common in the middle, 4 or more words on	-0.06834767	0.05496547	0.308283	0.095038	0.095038
+18411	Usual	Letters in common in the middle, straight below	4.24420027	4.06259190	-0.454021	0.206135	0.206135
+18411	Usual	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.91224284	0.637169	0.405984	0.405984
+18411	Usual	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.32520716	-0.801947	0.643118	0.643118
+18411	Usual	Letters in common in the middle, 2 lines down	0.66803224	0.28901302	-1.263397	1.596173	1.596173
+18411	Usual	Letters in common in the middle, 3 lines down	1.04286274	0.26871754	-2.580484	6.658898	6.658898
+18411	Usual	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.06599825	-0.940699	0.884915	0.884915
+18411	Usual	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.17311816	-1.274688	1.624830	1.624830
+18411	Usual	Neighbors with similar counts of e	0.04957160	0.05940322	0.983162	0.966607	0.966607
+18411	Usual	Neighbors with similar counts of tall letters	0.01699562	0.04389945	2.690383	7.238161	7.238161
+18411	Usual	Neighbors with similar counts of o	0.02559101	0.03022435	0.463333	0.214678	0.214678
+18411	Usual	Neighbors with similar counts of d	0.03069541	0.04068576	0.999036	0.998072	0.998072
+18411	Usual	Neighbors with similar counts of i	-0.00659625	-0.00214828	0.444797	0.197845	0.197845
+18411	Usual	Neighbors with similar counts of ch or sh	0.00198152	0.02111229	1.913077	3.659863	3.659863
+18400	Separate	Word endings and beginnings	0.15470691	0.15326896	-0.239659	0.057436	0.057436
+18400	Separate	Link across a line break	0.00289995	0.01121060	2.077662	4.316679	4.316679
+18400	Separate	With and without q on the same pages	0.85236873	0.75053063	-3.394603	11.523330	11.523330
+18400	Separate	Repeated pairs of words	1415.00000000	1624.00000000	3.483333	12.133611	12.133611
+18400	Separate	Repeated groups of three words	31.00000000	51.00000000	2.500000	6.250000	6.250000
+18400	Separate	Three words repeated far apart	12.00000000	26.00000000	2.333333	5.444444	5.444444
+18400	Separate	Different words	4043.00000000	3638.00000000	-3.681818	13.555785	13.555785
+18400	Separate	Lengths of neighboring words	0.08431924	0.08004528	-0.534244	0.285417	0.285417
+18400	Separate	One letter off a recent word	0.27374354	0.27796958	0.352170	0.124024	0.124024
+18400	Separate	Guessing the next letter	0.52969114	0.54457224	3.720276	13.840456	13.840456
+18400	Separate	Frequent with and without o	57.00000000	45.00000000	-2.000000	4.000000	4.000000
+18400	Separate	Letters in common in the middle, next word	5.84445794	6.27349527	1.072593	1.150456	1.150456
+18400	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.22082684	0.259748	0.067469	0.067469
+18400	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-1.34782119	-3.198684	10.231578	10.231578
+18400	Separate	Letters in common in the middle, straight below	4.24420027	4.60781883	0.909046	0.826365	0.826365
+18400	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.06022646	1.007128	1.014306	1.014306
+18400	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	-0.11280073	-1.896966	3.598481	3.598481
+18400	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.45566918	-0.707877	0.501090	0.501090
+18400	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.24243189	-2.668103	7.118773	7.118773
+18400	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.15196995	-0.654127	0.427882	0.427882
+18400	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.04050431	-0.832642	0.693293	0.693293
+18400	Separate	Neighbors with similar counts of e	0.04957160	0.05584665	0.627505	0.393762	0.393762
+18400	Separate	Neighbors with similar counts of tall letters	0.01699562	0.03544703	1.845142	3.404547	3.404547
+18400	Separate	Neighbors with similar counts of o	0.02559101	0.01007831	-1.551271	2.406441	2.406441
+18400	Separate	Neighbors with similar counts of d	0.03069541	0.02728911	-0.340630	0.116029	0.116029
+18400	Separate	Neighbors with similar counts of i	-0.00659625	-0.00263904	0.395721	0.156595	0.156595
+18400	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.00540532	0.342379	0.117223	0.117223
+18401	Separate	Word endings and beginnings	0.15470691	0.14504085	-1.611010	2.595354	2.595354
+18401	Separate	Link across a line break	0.00289995	0.00582277	0.730704	0.533929	0.533929
+18401	Separate	With and without q on the same pages	0.85236873	0.70804857	-4.810672	23.142564	23.142564
+18401	Separate	Repeated pairs of words	1415.00000000	1340.00000000	-1.250000	1.562500	1.562500
+18401	Separate	Repeated groups of three words	31.00000000	33.00000000	0.250000	0.062500	0.062500
+18401	Separate	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18401	Separate	Different words	4043.00000000	3988.00000000	-0.500000	0.250000	0.250000
+18401	Separate	Lengths of neighboring words	0.08431924	0.07132600	-1.624155	2.637879	2.637879
+18401	Separate	One letter off a recent word	0.27374354	0.25714022	-1.383610	1.914378	1.914378
+18401	Separate	Guessing the next letter	0.52969114	0.53640606	1.678729	2.818131	2.818131
+18401	Separate	Frequent with and without o	57.00000000	46.00000000	-1.833333	3.361111	3.361111
+18401	Separate	Letters in common in the middle, next word	5.84445794	6.27152557	1.067669	1.139917	1.139917
+18401	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.21476043	0.244582	0.059821	0.059821
+18401	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-0.47774300	-1.023488	1.047528	1.047528
+18401	Separate	Letters in common in the middle, straight below	4.24420027	3.81172059	-1.081199	1.168992	1.168992
+18401	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.19173818	1.335907	1.784648	1.784648
+18401	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	-0.33084268	-2.442071	5.963711	5.963711
+18401	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.64805569	-0.066588	0.004434	0.004434
+18401	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.42056309	-2.074332	4.302854	4.302854
+18401	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.06179854	-0.954698	0.911449	0.911449
+18401	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.32743103	-1.789065	3.200752	3.200752
+18401	Separate	Neighbors with similar counts of e	0.04957160	0.04481161	-0.475999	0.226575	0.226575
+18401	Separate	Neighbors with similar counts of tall letters	0.01699562	0.03358607	1.659045	2.752432	2.752432
+18401	Separate	Neighbors with similar counts of o	0.02559101	0.01894689	-0.664412	0.441443	0.441443
+18401	Separate	Neighbors with similar counts of d	0.03069541	0.01994584	-1.074956	1.155531	1.155531
+18401	Separate	Neighbors with similar counts of i	-0.00659625	-0.00778916	-0.119291	0.014230	0.014230
+18401	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.00653046	0.454893	0.206928	0.206928
+18402	Separate	Word endings and beginnings	0.15470691	0.14834040	-1.061085	1.125902	1.125902
+18402	Separate	Link across a line break	0.00289995	0.01232626	2.356577	5.553454	5.553454
+18402	Separate	With and without q on the same pages	0.85236873	0.72355103	-4.293923	18.437778	18.437778
+18402	Separate	Repeated pairs of words	1415.00000000	1292.00000000	-2.050000	4.202500	4.202500
+18402	Separate	Repeated groups of three words	31.00000000	18.00000000	-1.625000	2.640625	2.640625
+18402	Separate	Three words repeated far apart	12.00000000	8.00000000	-0.666667	0.444444	0.444444
+18402	Separate	Different words	4043.00000000	3886.00000000	-1.427273	2.037107	2.037107
+18402	Separate	Lengths of neighboring words	0.08431924	0.08352514	-0.099263	0.009853	0.009853
+18402	Separate	One letter off a recent word	0.27374354	0.24500555	-2.394833	5.735224	5.735224
+18402	Separate	Guessing the next letter	0.52969114	0.53139361	0.425619	0.181151	0.181151
+18402	Separate	Frequent with and without o	57.00000000	57.00000000	0.000000	0.000000	0.000000
+18402	Separate	Letters in common in the middle, next word	5.84445794	6.15897710	0.786298	0.618264	0.618264
+18402	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.39923197	0.705761	0.498099	0.498099
+18402	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-0.14749337	-0.197864	0.039150	0.039150
+18402	Separate	Letters in common in the middle, straight below	4.24420027	5.04604713	2.004617	4.018490	4.018490
+18402	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.06505625	1.019202	1.038773	1.038773
+18402	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.63669853	-0.023218	0.000539	0.000539
+18402	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.47622012	-0.639374	0.408799	0.408799
+18402	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.19150047	-2.837874	8.053530	8.053530
+18402	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.48727766	0.463565	0.214893	0.214893
+18402	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.05721234	-0.888336	0.789140	0.789140
+18402	Separate	Neighbors with similar counts of e	0.04957160	0.05639319	0.682159	0.465341	0.465341
+18402	Separate	Neighbors with similar counts of tall letters	0.01699562	0.03674898	1.975336	3.901952	3.901952
+18402	Separate	Neighbors with similar counts of o	0.02559101	0.02054547	-0.504555	0.254575	0.254575
+18402	Separate	Neighbors with similar counts of d	0.03069541	0.03113026	0.043485	0.001891	0.001891
+18402	Separate	Neighbors with similar counts of i	-0.00659625	0.00108137	0.767762	0.589458	0.589458
+18402	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01058114	0.859961	0.739533	0.739533
+18403	Separate	Word endings and beginnings	0.15470691	0.15516288	0.075994	0.005775	0.005775
+18403	Separate	Link across a line break	0.00289995	0.00876508	1.466282	2.149983	2.149983
+18403	Separate	With and without q on the same pages	0.85236873	0.82042131	-1.064914	1.134041	1.134041
+18403	Separate	Repeated pairs of words	1415.00000000	1505.00000000	1.500000	2.250000	2.250000
+18403	Separate	Repeated groups of three words	31.00000000	42.00000000	1.375000	1.890625	1.890625
+18403	Separate	Three words repeated far apart	12.00000000	24.00000000	2.000000	4.000000	4.000000
+18403	Separate	Different words	4043.00000000	3757.00000000	-2.600000	6.760000	6.760000
+18403	Separate	Lengths of neighboring words	0.08431924	0.08378649	-0.066593	0.004435	0.004435
+18403	Separate	One letter off a recent word	0.27374354	0.26308997	-0.887798	0.788185	0.788185
+18403	Separate	Guessing the next letter	0.52969114	0.53803636	2.086304	4.352666	4.352666
+18403	Separate	Frequent with and without o	57.00000000	52.00000000	-0.833333	0.694444	0.694444
+18403	Separate	Letters in common in the middle, next word	5.84445794	6.63115757	1.966749	3.868102	3.868102
+18403	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.68875058	1.429558	2.043636	2.043636
+18403	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	0.79119207	2.148849	4.617554	4.617554
+18403	Separate	Letters in common in the middle, straight below	4.24420027	4.42447879	0.450696	0.203127	0.203127
+18403	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.08128918	1.059785	1.123143	1.123143
+18403	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.55117412	-0.237029	0.056183	0.056183
+18403	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.34249496	-1.085124	1.177495	1.177495
+18403	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.18228830	-2.868581	8.228760	8.228760
+18403	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.03412111	-1.046957	1.096118	1.096118
+18403	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.09157820	-0.392367	0.153952	0.153952
+18403	Separate	Neighbors with similar counts of e	0.04957160	0.05197916	0.240756	0.057964	0.057964
+18403	Separate	Neighbors with similar counts of tall letters	0.01699562	0.03601157	1.901595	3.616063	3.616063
+18403	Separate	Neighbors with similar counts of o	0.02559101	0.03406340	0.847239	0.717813	0.717813
+18403	Separate	Neighbors with similar counts of d	0.03069541	0.03466431	0.396890	0.157522	0.157522
+18403	Separate	Neighbors with similar counts of i	-0.00659625	0.00120322	0.779947	0.608317	0.608317
+18403	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01815350	1.617197	2.615327	2.615327
+18404	Separate	Word endings and beginnings	0.15470691	0.13790530	-2.800269	7.841505	7.841505
+18404	Separate	Link across a line break	0.00289995	0.00399625	0.274073	0.075116	0.075116
+18404	Separate	With and without q on the same pages	0.85236873	0.82591164	-0.881903	0.777753	0.777753
+18404	Separate	Repeated pairs of words	1415.00000000	1308.00000000	-1.783333	3.180278	3.180278
+18404	Separate	Repeated groups of three words	31.00000000	26.00000000	-0.625000	0.390625	0.390625
+18404	Separate	Three words repeated far apart	12.00000000	18.00000000	1.000000	1.000000	1.000000
+18404	Separate	Different words	4043.00000000	3879.00000000	-1.490909	2.222810	2.222810
+18404	Separate	Lengths of neighboring words	0.08431924	0.08210947	-0.276221	0.076298	0.076298
+18404	Separate	One letter off a recent word	0.27374354	0.26134600	-1.033129	1.067355	1.067355
+18404	Separate	Guessing the next letter	0.52969114	0.53390310	1.052990	1.108788	1.108788
+18404	Separate	Frequent with and without o	57.00000000	61.00000000	0.666667	0.444444	0.444444
+18404	Separate	Letters in common in the middle, next word	5.84445794	6.07999932	0.588853	0.346748	0.346748
+18404	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.22788638	0.277397	0.076949	0.076949
+18404	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-0.55098317	-1.206589	1.455856	1.455856
+18404	Separate	Letters in common in the middle, straight below	4.24420027	4.12496767	-0.298081	0.088853	0.088853
+18404	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.21611668	1.396853	1.951199	1.951199
+18404	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.65389601	0.019776	0.000391	0.000391
+18404	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.45266555	-0.717889	0.515365	0.515365
+18404	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.18242510	-2.868125	8.226144	8.226144
+18404	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.36933570	0.070425	0.004960	0.004960
+18404	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.42967665	-2.129883	4.536403	4.536403
+18404	Separate	Neighbors with similar counts of e	0.04957160	0.03648740	-1.308420	1.711963	1.711963
+18404	Separate	Neighbors with similar counts of tall letters	0.01699562	0.05040016	3.340454	11.158634	11.158634
+18404	Separate	Neighbors with similar counts of o	0.02559101	0.01122767	-1.436334	2.063056	2.063056
+18404	Separate	Neighbors with similar counts of d	0.03069541	0.02601743	-0.467797	0.218834	0.218834
+18404	Separate	Neighbors with similar counts of i	-0.00659625	0.00364398	1.024023	1.048624	1.048624
+18404	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01642866	1.444713	2.087196	2.087196
+18405	Separate	Word endings and beginnings	0.15470691	0.14712462	-1.263716	1.596977	1.596977
+18405	Separate	Link across a line break	0.00289995	0.00813462	1.308667	1.712608	1.712608
+18405	Separate	With and without q on the same pages	0.85236873	0.87246865	0.669998	0.448897	0.448897
+18405	Separate	Repeated pairs of words	1415.00000000	1255.00000000	-2.666667	7.111111	7.111111
+18405	Separate	Repeated groups of three words	31.00000000	26.00000000	-0.625000	0.390625	0.390625
+18405	Separate	Three words repeated far apart	12.00000000	14.00000000	0.333333	0.111111	0.111111
+18405	Separate	Different words	4043.00000000	3917.00000000	-1.145455	1.312066	1.312066
+18405	Separate	Lengths of neighboring words	0.08431924	0.06490731	-2.426491	5.887861	5.887861
+18405	Separate	One letter off a recent word	0.27374354	0.25332349	-1.701671	2.895685	2.895685
+18405	Separate	Guessing the next letter	0.52969114	0.53869588	2.251185	5.067835	5.067835
+18405	Separate	Frequent with and without o	57.00000000	56.00000000	-0.166667	0.027778	0.027778
+18405	Separate	Letters in common in the middle, next word	5.84445794	5.58374653	-0.651779	0.424815	0.424815
+18405	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	3.22352177	-2.233514	4.988586	4.988586
+18405	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	0.07022824	0.346440	0.120021	0.120021
+18405	Separate	Letters in common in the middle, straight below	4.24420027	3.63498718	-1.523033	2.319629	2.319629
+18405	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.73496749	0.193980	0.037628	0.037628
+18405	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.08649803	-1.398719	1.956416	1.956416
+18405	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.18520961	-1.609409	2.590197	2.590197
+18405	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.16725690	-2.918686	8.518729	8.518729
+18405	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.50245680	0.514162	0.264363	0.264363
+18405	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.10120792	-0.360268	0.129793	0.129793
+18405	Separate	Neighbors with similar counts of e	0.04957160	0.04378940	-0.578220	0.334338	0.334338
+18405	Separate	Neighbors with similar counts of tall letters	0.01699562	0.03520802	1.821240	3.316915	3.316915
+18405	Separate	Neighbors with similar counts of o	0.02559101	0.03312694	0.753593	0.567902	0.567902
+18405	Separate	Neighbors with similar counts of d	0.03069541	0.03374376	0.304835	0.092924	0.092924
+18405	Separate	Neighbors with similar counts of i	-0.00659625	-0.00169069	0.490556	0.240645	0.240645
+18405	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.00815265	0.617113	0.380828	0.380828
+18406	Separate	Word endings and beginnings	0.15470691	0.13537895	-3.221327	10.376948	10.376948
+18406	Separate	Link across a line break	0.00289995	0.01306422	2.541067	6.457021	6.457021
+18406	Separate	With and without q on the same pages	0.85236873	0.81899539	-1.112444	1.237533	1.237533
+18406	Separate	Repeated pairs of words	1415.00000000	1295.00000000	-2.000000	4.000000	4.000000
+18406	Separate	Repeated groups of three words	31.00000000	25.00000000	-0.750000	0.562500	0.562500
+18406	Separate	Three words repeated far apart	12.00000000	19.00000000	1.166667	1.361111	1.361111
+18406	Separate	Different words	4043.00000000	3853.00000000	-1.727273	2.983471	2.983471
+18406	Separate	Lengths of neighboring words	0.08431924	0.08709318	0.346743	0.120231	0.120231
+18406	Separate	One letter off a recent word	0.27374354	0.24988418	-1.988280	3.953256	3.953256
+18406	Separate	Guessing the next letter	0.52969114	0.52737704	-0.578525	0.334691	0.334691
+18406	Separate	Frequent with and without o	57.00000000	61.00000000	0.666667	0.444444	0.444444
+18406	Separate	Letters in common in the middle, next word	5.84445794	6.17778238	0.833311	0.694407	0.694407
+18406	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	3.41089721	-1.765076	3.115492	3.115492
+18406	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-0.59702378	-1.321690	1.746865	1.746865
+18406	Separate	Letters in common in the middle, straight below	4.24420027	4.31636527	0.180412	0.032549	0.032549
+18406	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.42633517	-0.577600	0.333622	0.333622
+18406	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	1.09377463	1.119472	1.253218	1.253218
+18406	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.61576098	-0.174238	0.030359	0.030359
+18406	Separate	Letters in common in the middle, 3 lines down	1.04286274	-0.08476738	-3.758767	14.128330	14.128330
+18406	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.06210062	-1.367696	1.870591	1.870591
+18406	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.22427199	-1.445201	2.088606	2.088606
+18406	Separate	Neighbors with similar counts of e	0.04957160	0.03996047	-0.961113	0.923739	0.923739
+18406	Separate	Neighbors with similar counts of tall letters	0.01699562	0.04119532	2.419970	5.856253	5.856253
+18406	Separate	Neighbors with similar counts of o	0.02559101	0.02445884	-0.113218	0.012818	0.012818
+18406	Separate	Neighbors with similar counts of d	0.03069541	0.02890038	-0.179502	0.032221	0.032221
+18406	Separate	Neighbors with similar counts of i	-0.00659625	-0.00367382	0.292243	0.085406	0.085406
+18406	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01357444	1.159292	1.343957	1.343957
+18407	Separate	Word endings and beginnings	0.15470691	0.13962420	-2.513785	6.319115	6.319115
+18407	Separate	Link across a line break	0.00289995	0.00425762	0.339417	0.115204	0.115204
+18407	Separate	With and without q on the same pages	0.85236873	0.86731665	0.498264	0.248267	0.248267
+18407	Separate	Repeated pairs of words	1415.00000000	1373.00000000	-0.700000	0.490000	0.490000
+18407	Separate	Repeated groups of three words	31.00000000	23.00000000	-1.000000	1.000000	1.000000
+18407	Separate	Three words repeated far apart	12.00000000	17.00000000	0.833333	0.694444	0.694444
+18407	Separate	Different words	4043.00000000	3857.00000000	-1.690909	2.859174	2.859174
+18407	Separate	Lengths of neighboring words	0.08431924	0.10068078	2.045192	4.182812	4.182812
+18407	Separate	One letter off a recent word	0.27374354	0.28003337	0.524152	0.274736	0.274736
+18407	Separate	Guessing the next letter	0.52969114	0.53466233	1.242799	1.544549	1.544549
+18407	Separate	Frequent with and without o	57.00000000	55.00000000	-0.333333	0.111111	0.111111
+18407	Separate	Letters in common in the middle, next word	5.84445794	5.64602767	-0.496076	0.246091	0.246091
+18407	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	3.92826733	-0.471650	0.222454	0.222454
+18407	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	0.34489817	1.033115	1.067326	1.067326
+18407	Separate	Letters in common in the middle, straight below	4.24420027	4.43327295	0.472682	0.223428	0.223428
+18407	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.94415604	0.716952	0.514020	0.514020
+18407	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.75451438	0.271322	0.073615	0.073615
+18407	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.09666941	-1.904543	3.627283	3.627283
+18407	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.33229673	-2.368553	5.610045	5.610045
+18407	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.10505262	-0.810518	0.656940	0.656940
+18407	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.06850252	-0.469286	0.220229	0.220229
+18407	Separate	Neighbors with similar counts of e	0.04957160	0.02814266	-2.142894	4.591995	4.591995
+18407	Separate	Neighbors with similar counts of tall letters	0.01699562	0.02298704	0.599142	0.358971	0.358971
+18407	Separate	Neighbors with similar counts of o	0.02559101	0.02722123	0.163021	0.026576	0.026576
+18407	Separate	Neighbors with similar counts of d	0.03069541	0.03825648	0.756107	0.571698	0.571698
+18407	Separate	Neighbors with similar counts of i	-0.00659625	-0.01255580	-0.595955	0.355162	0.355162
+18407	Separate	Neighbors with similar counts of ch or sh	0.00198152	-0.00483555	-0.681707	0.464725	0.464725
+18408	Separate	Word endings and beginnings	0.15470691	0.15913345	0.737756	0.544284	0.544284
+18408	Separate	Link across a line break	0.00289995	0.02165255	4.688150	21.978752	21.978752
+18408	Separate	With and without q on the same pages	0.85236873	0.74170232	-3.688880	13.607837	13.607837
+18408	Separate	Repeated pairs of words	1415.00000000	1530.00000000	1.916667	3.673611	3.673611
+18408	Separate	Repeated groups of three words	31.00000000	46.00000000	1.875000	3.515625	3.515625
+18408	Separate	Three words repeated far apart	12.00000000	28.00000000	2.666667	7.111111	7.111111
+18408	Separate	Different words	4043.00000000	3813.00000000	-2.090909	4.371901	4.371901
+18408	Separate	Lengths of neighboring words	0.08431924	0.08001048	-0.538594	0.290084	0.290084
+18408	Separate	One letter off a recent word	0.27374354	0.27275237	-0.082598	0.006822	0.006822
+18408	Separate	Guessing the next letter	0.52969114	0.54406876	3.594405	12.919750	12.919750
+18408	Separate	Frequent with and without o	57.00000000	52.00000000	-0.833333	0.694444	0.694444
+18408	Separate	Letters in common in the middle, next word	5.84445794	4.69787158	-2.866466	8.216627	8.216627
+18408	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	3.17697434	-2.349883	5.521949	5.521949
+18408	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-1.38201989	-3.284181	10.785842	10.785842
+18408	Separate	Letters in common in the middle, straight below	4.24420027	3.80935947	-1.087102	1.181791	1.181791
+18408	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.24684522	-1.026325	1.053344	1.053344
+18408	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.61199763	-0.084970	0.007220	0.007220
+18408	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.43320441	-0.782759	0.612712	0.612712
+18408	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.39653992	-2.154409	4.641480	4.641480
+18408	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.28939948	-0.196029	0.038427	0.038427
+18408	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.00757186	-0.672388	0.452106	0.452106
+18408	Separate	Neighbors with similar counts of e	0.04957160	0.03562459	-1.394701	1.945190	1.945190
+18408	Separate	Neighbors with similar counts of tall letters	0.01699562	0.02763765	1.064203	1.132529	1.132529
+18408	Separate	Neighbors with similar counts of o	0.02559101	0.02696930	0.137829	0.018997	0.018997
+18408	Separate	Neighbors with similar counts of d	0.03069541	0.02917323	-0.152217	0.023170	0.023170
+18408	Separate	Neighbors with similar counts of i	-0.00659625	0.00403995	1.063620	1.131288	1.131288
+18408	Separate	Neighbors with similar counts of ch or sh	0.00198152	-0.00399236	-0.597388	0.356873	0.356873
+18409	Separate	Word endings and beginnings	0.15470691	0.14109449	-2.268737	5.147170	5.147170
+18409	Separate	Link across a line break	0.00289995	0.01725126	3.587827	12.872504	12.872504
+18409	Separate	With and without q on the same pages	0.85236873	0.85536018	0.099715	0.009943	0.009943
+18409	Separate	Repeated pairs of words	1415.00000000	1448.00000000	0.550000	0.302500	0.302500
+18409	Separate	Repeated groups of three words	31.00000000	31.00000000	0.000000	0.000000	0.000000
+18409	Separate	Three words repeated far apart	12.00000000	16.00000000	0.666667	0.444444	0.444444
+18409	Separate	Different words	4043.00000000	3799.00000000	-2.218182	4.920331	4.920331
+18409	Separate	Lengths of neighboring words	0.08431924	0.09046380	0.768070	0.589932	0.589932
+18409	Separate	One letter off a recent word	0.27374354	0.26785550	-0.490670	0.240757	0.240757
+18409	Separate	Guessing the next letter	0.52969114	0.54624364	4.138125	17.124079	17.124079
+18409	Separate	Frequent with and without o	57.00000000	49.00000000	-1.333333	1.777778	1.777778
+18409	Separate	Letters in common in the middle, next word	5.84445794	6.61493213	1.926185	3.710191	3.710191
+18409	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	3.78229516	-0.836581	0.699867	0.699867
+18409	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	0.07525669	0.359011	0.128889	0.128889
+18409	Separate	Letters in common in the middle, straight below	4.24420027	4.48158149	0.593453	0.352187	0.352187
+18409	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.90043836	0.607657	0.369248	0.369248
+18409	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.52818597	-0.294499	0.086730	0.086730
+18409	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.85220534	0.613910	0.376886	0.376886
+18409	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.23893914	-2.679745	7.181035	7.181035
+18409	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.01239169	-1.201999	1.444802	1.444802
+18409	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.03911981	-0.567228	0.321748	0.321748
+18409	Separate	Neighbors with similar counts of e	0.04957160	0.05901074	0.943914	0.890974	0.890974
+18409	Separate	Neighbors with similar counts of tall letters	0.01699562	0.05712037	4.012475	16.099954	16.099954
+18409	Separate	Neighbors with similar counts of o	0.02559101	0.02041017	-0.518085	0.268412	0.268412
+18409	Separate	Neighbors with similar counts of d	0.03069541	0.02746944	-0.322597	0.104069	0.104069
+18409	Separate	Neighbors with similar counts of i	-0.00659625	0.00507452	1.167077	1.362069	1.362069
+18409	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01835966	1.637813	2.682433	2.682433
+18410	Separate	Word endings and beginnings	0.15470691	0.16159684	1.148321	1.318641	1.318641
+18410	Separate	Link across a line break	0.00289995	0.00087796	-0.505498	0.255528	0.255528
+18410	Separate	With and without q on the same pages	0.85236873	0.76443462	-2.931137	8.591564	8.591564
+18410	Separate	Repeated pairs of words	1415.00000000	1389.00000000	-0.433333	0.187778	0.187778
+18410	Separate	Repeated groups of three words	31.00000000	30.00000000	-0.125000	0.015625	0.015625
+18410	Separate	Three words repeated far apart	12.00000000	8.00000000	-0.666667	0.444444	0.444444
+18410	Separate	Different words	4043.00000000	3831.00000000	-1.927273	3.714380	3.714380
+18410	Separate	Lengths of neighboring words	0.08431924	0.07957577	-0.592933	0.351569	0.351569
+18410	Separate	One letter off a recent word	0.27374354	0.25067436	-1.922432	3.695745	3.695745
+18410	Separate	Guessing the next letter	0.52969114	0.52907373	-0.154351	0.023824	0.023824
+18410	Separate	Frequent with and without o	57.00000000	54.00000000	-0.500000	0.250000	0.250000
+18410	Separate	Letters in common in the middle, next word	5.84445794	6.06073012	0.540680	0.292335	0.292335
+18410	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.26032609	0.358497	0.128520	0.128520
+18410	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	-0.60989568	-1.353870	1.832964	1.832964
+18410	Separate	Letters in common in the middle, straight below	4.24420027	3.88688366	-0.893292	0.797970	0.797970
+18410	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.47929176	2.054791	4.222166	4.222166
+18410	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.20214183	-1.109610	1.231234	1.231234
+18410	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.81086476	0.476108	0.226679	0.226679
+18410	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.35880937	-2.280178	5.199211	5.199211
+18410	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.22218815	-0.420066	0.176456	0.176456
+18410	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.13265940	-0.255430	0.065244	0.065244
+18410	Separate	Neighbors with similar counts of e	0.04957160	0.05369069	0.411908	0.169669	0.169669
+18410	Separate	Neighbors with similar counts of tall letters	0.01699562	0.04750305	3.050743	9.307033	9.307033
+18410	Separate	Neighbors with similar counts of o	0.02559101	0.01767665	-0.791436	0.626372	0.626372
+18410	Separate	Neighbors with similar counts of d	0.03069541	0.03569785	0.500244	0.250244	0.250244
+18410	Separate	Neighbors with similar counts of i	-0.00659625	-0.00398855	0.260770	0.068001	0.068001
+18410	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.00416868	0.218715	0.047836	0.047836
+18411	Separate	Word endings and beginnings	0.15470691	0.16155482	1.141318	1.302606	1.302606
+18411	Separate	Link across a line break	0.00289995	0.00699998	1.025008	1.050641	1.050641
+18411	Separate	With and without q on the same pages	0.85236873	0.76093686	-3.047729	9.288652	9.288652
+18411	Separate	Repeated pairs of words	1415.00000000	1408.00000000	-0.116667	0.013611	0.013611
+18411	Separate	Repeated groups of three words	31.00000000	22.00000000	-1.125000	1.265625	1.265625
+18411	Separate	Three words repeated far apart	12.00000000	16.00000000	0.666667	0.444444	0.444444
+18411	Separate	Different words	4043.00000000	3878.00000000	-1.500000	2.250000	2.250000
+18411	Separate	Lengths of neighboring words	0.08431924	0.08405103	-0.033526	0.001124	0.001124
+18411	Separate	One letter off a recent word	0.27374354	0.25749395	-1.354133	1.833675	1.833675
+18411	Separate	Guessing the next letter	0.52969114	0.53687731	1.796542	3.227563	3.227563
+18411	Separate	Frequent with and without o	57.00000000	51.00000000	-1.000000	1.000000	1.000000
+18411	Separate	Letters in common in the middle, next word	5.84445794	6.28941490	1.112392	1.237417	1.237417
+18411	Separate	Letters in common in the middle, 2 or 3 words on	4.11692744	4.31554951	0.496555	0.246567	0.246567
+18411	Separate	Letters in common in the middle, 4 or more words on	-0.06834767	0.39001199	1.145899	1.313085	1.313085
+18411	Separate	Letters in common in the middle, straight below	4.24420027	3.92021631	-0.809960	0.656035	0.656035
+18411	Separate	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	4.04360619	3.465577	12.010224	12.010224
+18411	Separate	Letters in common in the middle, one line down and 3 or more words across	0.64598577	1.03736466	0.978447	0.957359	0.957359
+18411	Separate	Letters in common in the middle, 2 lines down	0.66803224	0.49518134	-0.576170	0.331972	0.331972
+18411	Separate	Letters in common in the middle, 3 lines down	1.04286274	0.28251526	-2.534492	6.423648	6.423648
+18411	Separate	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.15878876	-1.689989	2.856064	2.856064
+18411	Separate	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.07167300	-0.458718	0.210422	0.210422
+18411	Separate	Neighbors with similar counts of e	0.04957160	0.05409449	0.452289	0.204565	0.204565
+18411	Separate	Neighbors with similar counts of tall letters	0.01699562	0.04453493	2.753931	7.584138	7.584138
+18411	Separate	Neighbors with similar counts of o	0.02559101	0.04082601	1.523500	2.321052	2.321052
+18411	Separate	Neighbors with similar counts of d	0.03069541	0.03667051	0.597511	0.357019	0.357019
+18411	Separate	Neighbors with similar counts of i	-0.00659625	-0.00673087	-0.013462	0.000181	0.000181
+18411	Separate	Neighbors with similar counts of ch or sh	0.00198152	0.01742877	1.544724	2.386173	2.386173
+18400	Separate and favor B	Word endings and beginnings	0.15470691	0.13987500	-2.471986	6.110712	6.110712
+18400	Separate and favor B	Link across a line break	0.00289995	0.01546200	3.140511	9.862812	9.862812
+18400	Separate and favor B	With and without q on the same pages	0.85236873	0.81972991	-1.087961	1.183658	1.183658
+18400	Separate and favor B	Repeated pairs of words	1415.00000000	1381.00000000	-0.566667	0.321111	0.321111
+18400	Separate and favor B	Repeated groups of three words	31.00000000	38.00000000	0.875000	0.765625	0.765625
+18400	Separate and favor B	Three words repeated far apart	12.00000000	22.00000000	1.666667	2.777778	2.777778
+18400	Separate and favor B	Different words	4043.00000000	3812.00000000	-2.100000	4.410000	4.410000
+18400	Separate and favor B	Lengths of neighboring words	0.08431924	0.07692091	-0.924791	0.855239	0.855239
+18400	Separate and favor B	One letter off a recent word	0.27374354	0.26509259	-0.720912	0.519715	0.519715
+18400	Separate and favor B	Guessing the next letter	0.52969114	0.53303331	0.835542	0.698130	0.698130
+18400	Separate and favor B	Frequent with and without o	57.00000000	55.00000000	-0.333333	0.111111	0.111111
+18400	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.54369170	1.748084	3.055799	3.055799
+18400	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.96699860	-0.374822	0.140492	0.140492
+18400	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.67278444	-1.511092	2.283399	2.283399
+18400	Separate and favor B	Letters in common in the middle, straight below	4.24420027	5.01512151	1.927303	3.714497	3.714497
+18400	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.94684825	0.723682	0.523716	0.523716
+18400	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.83530348	0.473294	0.224007	0.224007
+18400	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.29234979	-1.252275	1.568192	1.568192
+18400	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.64949255	-1.311234	1.719335	1.719335
+18400	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.27931344	-0.229649	0.052739	0.052739
+18400	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.17215438	-1.271476	1.616651	1.616651
+18400	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.04804412	-0.152748	0.023332	0.023332
+18400	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03786120	2.086558	4.353725	4.353725
+18400	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.01069369	-1.489732	2.219301	2.219301
+18400	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03700873	0.631332	0.398580	0.398580
+18400	Separate and favor B	Neighbors with similar counts of i	-0.00659625	-0.00744240	-0.084615	0.007160	0.007160
+18400	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00990733	0.792581	0.628184	0.628184
+18401	Separate and favor B	Word endings and beginnings	0.15470691	0.14873333	-0.995597	0.991212	0.991212
+18401	Separate and favor B	Link across a line break	0.00289995	-0.00021788	-0.779458	0.607554	0.607554
+18401	Separate and favor B	With and without q on the same pages	0.85236873	0.75708368	-3.176168	10.088045	10.088045
+18401	Separate and favor B	Repeated pairs of words	1415.00000000	1134.00000000	-4.683333	21.933611	21.933611
+18401	Separate and favor B	Repeated groups of three words	31.00000000	16.00000000	-1.875000	3.515625	3.515625
+18401	Separate and favor B	Three words repeated far apart	12.00000000	8.00000000	-0.666667	0.444444	0.444444
+18401	Separate and favor B	Different words	4043.00000000	4072.00000000	0.263636	0.069504	0.069504
+18401	Separate and favor B	Lengths of neighboring words	0.08431924	0.07213417	-1.523134	2.319937	2.319937
+18401	Separate and favor B	One letter off a recent word	0.27374354	0.24933321	-2.034194	4.137946	4.137946
+18401	Separate and favor B	Guessing the next letter	0.52969114	0.53280360	0.778114	0.605461	0.605461
+18401	Separate and favor B	Frequent with and without o	57.00000000	55.00000000	-0.333333	0.111111	0.111111
+18401	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.79849034	2.385081	5.688611	5.688611
+18401	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.15775080	0.102058	0.010416	0.010416
+18401	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	0.25522455	0.808931	0.654369	0.654369
+18401	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.48549510	0.603237	0.363895	0.363895
+18401	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.14001898	1.206609	1.455905	1.455905
+18401	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.58107815	-0.162269	0.026331	0.026331
+18401	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.91342292	0.817969	0.669073	0.669073
+18401	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.42712180	-2.052470	4.212632	4.212632
+18401	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.27922972	-0.229928	0.052867	0.052867
+18401	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.27348627	0.213993	0.045793	0.045793
+18401	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.04441618	-0.515542	0.265783	0.265783
+18401	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03490808	1.791246	3.208561	3.208561
+18401	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.01733367	-0.825734	0.681836	0.681836
+18401	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.04432644	1.363104	1.858051	1.858051
+18401	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00048291	0.707916	0.501146	0.501146
+18401	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.01828667	1.630515	2.658579	2.658579
+18402	Separate and favor B	Word endings and beginnings	0.15470691	0.15195527	-0.458607	0.210320	0.210320
+18402	Separate and favor B	Link across a line break	0.00289995	0.00543591	0.633990	0.401943	0.401943
+18402	Separate and favor B	With and without q on the same pages	0.85236873	0.80647048	-1.529942	2.340721	2.340721
+18402	Separate and favor B	Repeated pairs of words	1415.00000000	1344.00000000	-1.183333	1.400278	1.400278
+18402	Separate and favor B	Repeated groups of three words	31.00000000	20.00000000	-1.375000	1.890625	1.890625
+18402	Separate and favor B	Three words repeated far apart	12.00000000	4.00000000	-1.333333	1.777778	1.777778
+18402	Separate and favor B	Different words	4043.00000000	3986.00000000	-0.518182	0.268512	0.268512
+18402	Separate and favor B	Lengths of neighboring words	0.08431924	0.07922264	-0.637074	0.405863	0.405863
+18402	Separate and favor B	One letter off a recent word	0.27374354	0.25266740	-1.756345	3.084747	3.084747
+18402	Separate and favor B	Guessing the next letter	0.52969114	0.53268304	0.747976	0.559468	0.559468
+18402	Separate and favor B	Frequent with and without o	57.00000000	43.00000000	-2.333333	5.444444	5.444444
+18402	Separate and favor B	Letters in common in the middle, next word	5.84445794	5.44183518	-1.006557	1.013157	1.013157
+18402	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.63362310	-1.208261	1.459894	1.459894
+18402	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.71216492	-1.609543	2.590629	2.590629
+18402	Separate and favor B	Letters in common in the middle, straight below	4.24420027	5.33835255	2.735381	7.482308	7.482308
+18402	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.48197542	-0.438500	0.192282	0.192282
+18402	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	-0.19553563	-2.103803	4.425989	4.425989
+18402	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.48710174	-0.603102	0.363732	0.363732
+18402	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	-0.18755080	-4.101378	16.821306	16.821306
+18402	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.40925465	0.203489	0.041408	0.041408
+18402	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.18461264	-0.082252	0.006765	0.006765
+18402	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.05404334	0.447174	0.199965	0.199965
+18402	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03556027	1.856465	3.446462	3.446462
+18402	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.01517632	-1.041470	1.084659	1.084659
+18402	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.02615884	-0.453657	0.205805	0.205805
+18402	Separate and favor B	Neighbors with similar counts of i	-0.00659625	-0.00258332	0.401293	0.161036	0.161036
+18402	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.02018281	1.820128	3.312867	3.312867
+18403	Separate and favor B	Word endings and beginnings	0.15470691	0.15881233	0.684236	0.468179	0.468179
+18403	Separate and favor B	Link across a line break	0.00289995	0.01136119	2.115309	4.474534	4.474534
+18403	Separate and favor B	With and without q on the same pages	0.85236873	0.83537890	-0.566327	0.320727	0.320727
+18403	Separate and favor B	Repeated pairs of words	1415.00000000	1485.00000000	1.166667	1.361111	1.361111
+18403	Separate and favor B	Repeated groups of three words	31.00000000	32.00000000	0.125000	0.015625	0.015625
+18403	Separate and favor B	Three words repeated far apart	12.00000000	20.00000000	1.333333	1.777778	1.777778
+18403	Separate and favor B	Different words	4043.00000000	3781.00000000	-2.381818	5.673058	5.673058
+18403	Separate and favor B	Lengths of neighboring words	0.08431924	0.07911723	-0.650251	0.422827	0.422827
+18403	Separate and favor B	One letter off a recent word	0.27374354	0.27414272	0.033265	0.001107	0.001107
+18403	Separate and favor B	Guessing the next letter	0.52969114	0.53349695	0.951454	0.905264	0.905264
+18403	Separate and favor B	Frequent with and without o	57.00000000	53.00000000	-0.666667	0.444444	0.444444
+18403	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.35377555	1.273294	1.621278	1.621278
+18403	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.73681506	1.549719	2.401629	2.401629
+18403	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.12574290	-0.143488	0.020589	0.020589
+18403	Separate and favor B	Letters in common in the middle, straight below	4.24420027	3.86566284	-0.946344	0.895566	0.895566
+18403	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.90076003	0.608462	0.370226	0.370226
+18403	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.37441255	-0.678933	0.460950	0.460950
+18403	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.35911349	-1.029729	1.060342	1.060342
+18403	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	-0.19897179	-4.139448	17.135034	17.135034
+18403	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.13178745	-0.721402	0.520421	0.520421
+18403	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.04841251	-0.536253	0.287567	0.287567
+18403	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.05111612	0.154452	0.023856	0.023856
+18403	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03017194	1.317632	1.736155	1.736155
+18403	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.02744120	0.185018	0.034232	0.034232
+18403	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03512672	0.443132	0.196366	0.196366
+18403	Separate and favor B	Neighbors with similar counts of i	-0.00659625	-0.00694284	-0.034659	0.001201	0.001201
+18403	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.01274144	1.075991	1.157757	1.157757
+18404	Separate and favor B	Word endings and beginnings	0.15470691	0.14693752	-1.294900	1.676765	1.676765
+18404	Separate and favor B	Link across a line break	0.00289995	-0.00442755	-1.831876	3.355768	3.355768
+18404	Separate and favor B	With and without q on the same pages	0.85236873	0.88504697	1.089275	1.186520	1.186520
+18404	Separate and favor B	Repeated pairs of words	1415.00000000	1432.00000000	0.283333	0.080278	0.080278
+18404	Separate and favor B	Repeated groups of three words	31.00000000	22.00000000	-1.125000	1.265625	1.265625
+18404	Separate and favor B	Three words repeated far apart	12.00000000	12.00000000	0.000000	0.000000	0.000000
+18404	Separate and favor B	Different words	4043.00000000	3776.00000000	-2.427273	5.891653	5.891653
+18404	Separate and favor B	Lengths of neighboring words	0.08431924	0.08110884	-0.401300	0.161042	0.161042
+18404	Separate and favor B	One letter off a recent word	0.27374354	0.27823437	0.374236	0.140052	0.140052
+18404	Separate and favor B	Guessing the next letter	0.52969114	0.54234063	3.162372	10.000597	10.000597
+18404	Separate and favor B	Frequent with and without o	57.00000000	54.00000000	-0.500000	0.250000	0.250000
+18404	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.90465717	2.650498	7.025140	7.025140
+18404	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.39865441	-1.795683	3.224476	3.224476
+18404	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.10444019	-0.090231	0.008142	0.008142
+18404	Separate and favor B	Letters in common in the middle, straight below	4.24420027	3.00130627	-3.107235	9.654909	9.654909
+18404	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.28926761	-0.920269	0.846896	0.846896
+18404	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.73503404	0.222621	0.049560	0.049560
+18404	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.53912270	-0.429698	0.184641	0.184641
+18404	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.15714889	-2.952380	8.716545	8.716545
+18404	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.27376773	-0.248134	0.061571	0.061571
+18404	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.04391655	-0.844016	0.712364	0.712364
+18404	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.05759624	0.802464	0.643948	0.643948
+18404	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.04295665	2.596103	6.739750	6.739750
+18404	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.02391980	-0.167121	0.027929	0.027929
+18404	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03734079	0.664538	0.441611	0.441611
+18404	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00448791	1.108416	1.228586	1.228586
+18404	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.01229935	1.031783	1.064576	1.064576
+18405	Separate and favor B	Word endings and beginnings	0.15470691	0.15874573	0.673136	0.453112	0.453112
+18405	Separate and favor B	Link across a line break	0.00289995	0.00032219	-0.644441	0.415304	0.415304
+18405	Separate and favor B	With and without q on the same pages	0.85236873	0.86425490	0.396206	0.156979	0.156979
+18405	Separate and favor B	Repeated pairs of words	1415.00000000	1381.00000000	-0.566667	0.321111	0.321111
+18405	Separate and favor B	Repeated groups of three words	31.00000000	30.00000000	-0.125000	0.015625	0.015625
+18405	Separate and favor B	Three words repeated far apart	12.00000000	18.00000000	1.000000	1.000000	1.000000
+18405	Separate and favor B	Different words	4043.00000000	3795.00000000	-2.254545	5.082975	5.082975
+18405	Separate and favor B	Lengths of neighboring words	0.08431924	0.08279164	-0.190950	0.036462	0.036462
+18405	Separate and favor B	One letter off a recent word	0.27374354	0.25798663	-1.313076	1.724169	1.724169
+18405	Separate and favor B	Guessing the next letter	0.52969114	0.53441424	1.180776	1.394233	1.394233
+18405	Separate and favor B	Frequent with and without o	57.00000000	53.00000000	-0.666667	0.444444	0.444444
+18405	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.59737452	1.882291	3.543021	3.543021
+18405	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.39659624	0.699172	0.488841	0.488841
+18405	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	0.25699716	0.813362	0.661558	0.661558
+18405	Separate and favor B	Letters in common in the middle, straight below	4.24420027	3.93277079	-0.778574	0.606177	0.606177
+18405	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.81285539	0.388700	0.151088	0.151088
+18405	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.81224438	0.415647	0.172762	0.172762
+18405	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.41159293	-0.854798	0.730679	0.730679
+18405	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.43045718	-2.041352	4.167118	4.167118
+18405	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.37268873	0.081602	0.006659	0.006659
+18405	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.09532550	-1.015379	1.030995	1.030995
+18405	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.05054170	0.097010	0.009411	0.009411
+18405	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.04743374	3.043812	9.264790	9.264790
+18405	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.02383230	-0.175871	0.030931	0.030931
+18405	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03040083	-0.029457	0.000868	0.000868
+18405	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00412860	1.072485	1.150223	1.150223
+18405	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00865777	0.667624	0.445722	0.445722
+18406	Separate and favor B	Word endings and beginnings	0.15470691	0.15065229	-0.675771	0.456667	0.456667
+18406	Separate and favor B	Link across a line break	0.00289995	-0.00535764	-2.064399	4.261745	4.261745
+18406	Separate and favor B	With and without q on the same pages	0.85236873	0.86780769	0.514632	0.264846	0.264846
+18406	Separate and favor B	Repeated pairs of words	1415.00000000	1480.00000000	1.083333	1.173611	1.173611
+18406	Separate and favor B	Repeated groups of three words	31.00000000	54.00000000	2.875000	8.265625	8.265625
+18406	Separate and favor B	Three words repeated far apart	12.00000000	30.00000000	3.000000	9.000000	9.000000
+18406	Separate and favor B	Different words	4043.00000000	3774.00000000	-2.445455	5.980248	5.980248
+18406	Separate and favor B	Lengths of neighboring words	0.08431924	0.07797951	-0.792466	0.628003	0.628003
+18406	Separate and favor B	One letter off a recent word	0.27374354	0.28031846	0.547910	0.300205	0.300205
+18406	Separate and favor B	Guessing the next letter	0.52969114	0.54160240	2.977814	8.867376	8.867376
+18406	Separate and favor B	Frequent with and without o	57.00000000	50.00000000	-1.166667	1.361111	1.361111
+18406	Separate and favor B	Letters in common in the middle, next word	5.84445794	5.01107152	-2.083466	4.340831	4.340831
+18406	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.99376247	-0.307912	0.094810	0.094810
+18406	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.16950305	-0.252888	0.063953	0.063953
+18406	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.45878157	0.536453	0.287782	0.287782
+18406	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.19261960	-1.161889	1.349987	1.349987
+18406	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.26324910	-0.956842	0.915546	0.915546
+18406	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.78211265	0.380268	0.144604	0.144604
+18406	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.03427992	-3.361943	11.302659	11.302659
+18406	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	-0.07405230	-1.407535	1.981154	1.981154
+18406	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.11522116	-0.313557	0.098318	0.098318
+18406	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.04246788	-0.710372	0.504628	0.504628
+18406	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.02569435	0.869873	0.756679	0.756679
+18406	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.01829458	-0.729643	0.532380	0.532380
+18406	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.02886663	-0.182878	0.033444	0.033444
+18406	Separate and favor B	Neighbors with similar counts of i	-0.00659625	-0.00579316	0.080309	0.006450	0.006450
+18406	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	-0.00192417	-0.390569	0.152544	0.152544
+18407	Separate and favor B	Word endings and beginnings	0.15470691	0.15222440	-0.413753	0.171191	0.171191
+18407	Separate and favor B	Link across a line break	0.00289995	-0.00210004	-1.249998	1.562495	1.562495
+18407	Separate and favor B	With and without q on the same pages	0.85236873	0.78538788	-2.232695	4.984927	4.984927
+18407	Separate and favor B	Repeated pairs of words	1415.00000000	1128.00000000	-4.783333	22.880278	22.880278
+18407	Separate and favor B	Repeated groups of three words	31.00000000	29.00000000	-0.250000	0.062500	0.062500
+18407	Separate and favor B	Three words repeated far apart	12.00000000	20.00000000	1.333333	1.777778	1.777778
+18407	Separate and favor B	Different words	4043.00000000	4079.00000000	0.327273	0.107107	0.107107
+18407	Separate and favor B	Lengths of neighboring words	0.08431924	0.09310778	1.098568	1.206851	1.206851
+18407	Separate and favor B	One letter off a recent word	0.27374354	0.23492647	-3.234756	10.463646	10.463646
+18407	Separate and favor B	Guessing the next letter	0.52969114	0.52767605	-0.503773	0.253787	0.253787
+18407	Separate and favor B	Frequent with and without o	57.00000000	51.00000000	-1.000000	1.000000	1.000000
+18407	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.14556863	0.752777	0.566673	0.566673
+18407	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.80079501	-0.790331	0.624623	0.624623
+18407	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.25591362	-0.468915	0.219881	0.219881
+18407	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.31477444	0.176435	0.031129	0.031129
+18407	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.47530934	-0.455165	0.207175	0.207175
+18407	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.68586610	0.099701	0.009940	0.009940
+18407	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	-0.33408774	-3.340400	11.158272	11.158272
+18407	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.24576029	-2.657008	7.059692	7.059692
+18407	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.21693595	-0.437574	0.191471	0.191471
+18407	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.07256287	-0.939504	0.882668	0.882668
+18407	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.02284434	-2.672726	7.143465	7.143465
+18407	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03188878	1.489316	2.218061	2.218061
+18407	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.03214450	0.655349	0.429482	0.429482
+18407	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03445365	0.375824	0.141244	0.141244
+18407	Separate and favor B	Neighbors with similar counts of i	-0.00659625	-0.00967926	-0.308301	0.095050	0.095050
+18407	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00031369	-0.166784	0.027817	0.027817
+18408	Separate and favor B	Word endings and beginnings	0.15470691	0.13143830	-3.878103	15.039682	15.039682
+18408	Separate and favor B	Link across a line break	0.00289995	0.01476339	2.965858	8.796315	8.796315
+18408	Separate and favor B	With and without q on the same pages	0.85236873	0.83897109	-0.446588	0.199441	0.199441
+18408	Separate and favor B	Repeated pairs of words	1415.00000000	1431.00000000	0.266667	0.071111	0.071111
+18408	Separate and favor B	Repeated groups of three words	31.00000000	14.00000000	-2.125000	4.515625	4.515625
+18408	Separate and favor B	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18408	Separate and favor B	Different words	4043.00000000	3925.00000000	-1.072727	1.150744	1.150744
+18408	Separate and favor B	Lengths of neighboring words	0.08431924	0.07445526	-1.232997	1.520281	1.520281
+18408	Separate and favor B	One letter off a recent word	0.27374354	0.25553710	-1.517204	2.301907	2.301907
+18408	Separate and favor B	Guessing the next letter	0.52969114	0.53660255	1.727853	2.985476	2.985476
+18408	Separate and favor B	Frequent with and without o	57.00000000	52.00000000	-0.833333	0.694444	0.694444
+18408	Separate and favor B	Letters in common in the middle, next word	5.84445794	5.39349762	-1.127401	1.271033	1.271033
+18408	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	3.67245590	-1.111179	1.234718	1.234718
+18408	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-1.12880377	-2.651140	7.028545	7.028545
+18408	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.21096249	-0.083094	0.006905	0.006905
+18408	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.40532645	-0.630122	0.397054	0.397054
+18408	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.25721593	-0.971925	0.944637	0.944637
+18408	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.71079990	0.142559	0.020323	0.020323
+18408	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	1.11959452	0.255773	0.065420	0.065420
+18408	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.04749414	-1.002380	1.004765	1.004765
+18408	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.10936898	-0.333065	0.110932	0.110932
+18408	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.04409826	-0.547334	0.299574	0.299574
+18408	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.04229028	2.529466	6.398199	6.398199
+18408	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.03643509	1.084408	1.175940	1.175940
+18408	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03048720	-0.020821	0.000434	0.000434
+18408	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00172630	0.832255	0.692648	0.692648
+18408	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00717533	0.519381	0.269756	0.269756
+18409	Separate and favor B	Word endings and beginnings	0.15470691	0.15879434	0.681237	0.464084	0.464084
+18409	Separate and favor B	Link across a line break	0.00289995	0.01523920	3.084811	9.516057	9.516057
+18409	Separate and favor B	With and without q on the same pages	0.85236873	0.85195469	-0.013801	0.000190	0.000190
+18409	Separate and favor B	Repeated pairs of words	1415.00000000	1721.00000000	5.100000	26.010000	26.010000
+18409	Separate and favor B	Repeated groups of three words	31.00000000	59.00000000	3.500000	12.250000	12.250000
+18409	Separate and favor B	Three words repeated far apart	12.00000000	27.00000000	2.500000	6.250000	6.250000
+18409	Separate and favor B	Different words	4043.00000000	3512.00000000	-4.827273	23.302562	23.302562
+18409	Separate and favor B	Lengths of neighboring words	0.08431924	0.08919291	0.609210	0.371136	0.371136
+18409	Separate and favor B	One letter off a recent word	0.27374354	0.29014214	1.366550	1.867458	1.867458
+18409	Separate and favor B	Guessing the next letter	0.52969114	0.54999098	5.074960	25.755218	25.755218
+18409	Separate and favor B	Frequent with and without o	57.00000000	47.00000000	-1.666667	2.777778	2.777778
+18409	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.44289254	1.496087	2.238275	2.238275
+18409	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.68753998	1.426531	2.034992	2.034992
+18409	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.47101575	-1.006670	1.013385	1.013385
+18409	Separate and favor B	Letters in common in the middle, straight below	4.24420027	3.74916764	-1.237582	1.531608	1.531608
+18409	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.91857872	0.653008	0.426420	0.426420
+18409	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.86860595	0.556550	0.309748	0.309748
+18409	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.50454649	-0.544953	0.296973	0.296973
+18409	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.27066983	-2.573976	6.625354	6.625354
+18409	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.05794148	-0.967555	0.936163	0.936163
+18409	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.11865338	-0.302117	0.091274	0.091274
+18409	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.06783957	1.826797	3.337188	3.337188
+18409	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.02652133	0.952571	0.907392	0.907392
+18409	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.02063203	-0.495899	0.245916	0.245916
+18409	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03533877	0.464337	0.215608	0.215608
+18409	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00255695	0.915320	0.837811	0.837811
+18409	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.01604337	1.406185	1.977356	1.977356
+18410	Separate and favor B	Word endings and beginnings	0.15470691	0.14428252	-1.737398	3.018553	3.018553
+18410	Separate and favor B	Link across a line break	0.00289995	0.00433724	0.359322	0.129112	0.129112
+18410	Separate and favor B	With and without q on the same pages	0.85236873	0.82263218	-0.991218	0.982514	0.982514
+18410	Separate and favor B	Repeated pairs of words	1415.00000000	1462.00000000	0.783333	0.613611	0.613611
+18410	Separate and favor B	Repeated groups of three words	31.00000000	22.00000000	-1.125000	1.265625	1.265625
+18410	Separate and favor B	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18410	Separate and favor B	Different words	4043.00000000	3824.00000000	-1.990909	3.963719	3.963719
+18410	Separate and favor B	Lengths of neighboring words	0.08431924	0.07825206	-0.758397	0.575166	0.575166
+18410	Separate and favor B	One letter off a recent word	0.27374354	0.26953852	-0.350419	0.122793	0.122793
+18410	Separate and favor B	Guessing the next letter	0.52969114	0.53583248	1.535336	2.357255	2.357255
+18410	Separate and favor B	Frequent with and without o	57.00000000	58.00000000	0.166667	0.027778	0.027778
+18410	Separate and favor B	Letters in common in the middle, next word	5.84445794	6.85547493	2.527542	6.388471	6.388471
+18410	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.66870536	1.379445	1.902868	1.902868
+18410	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	0.33350209	1.004624	1.009270	1.009270
+18410	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.18754522	-0.141638	0.020061	0.020061
+18410	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	2.90890720	0.628830	0.395427	0.395427
+18410	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.56771702	-0.195672	0.038287	0.038287
+18410	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.45837318	-0.698864	0.488410	0.488410
+18410	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.28816455	-2.515661	6.328549	6.328549
+18410	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.08672246	-0.871619	0.759719	0.759719
+18410	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	0.26096400	0.172252	0.029671	0.029671
+18410	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.05586123	0.628963	0.395594	0.395594
+18410	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.03939747	2.240185	5.018430	5.018430
+18410	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.01240115	-1.318987	1.739726	1.739726
+18410	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.03311136	0.241595	0.058368	0.058368
+18410	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00267729	0.927354	0.859985	0.859985
+18410	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00152269	-0.045884	0.002105	0.002105
+18411	Separate and favor B	Word endings and beginnings	0.15470691	0.15129935	-0.567927	0.322541	0.322541
+18411	Separate and favor B	Link across a line break	0.00289995	0.02338952	5.122393	26.238905	26.238905
+18411	Separate and favor B	With and without q on the same pages	0.85236873	0.82867864	-0.789670	0.623578	0.623578
+18411	Separate and favor B	Repeated pairs of words	1415.00000000	1071.00000000	-5.733333	32.871111	32.871111
+18411	Separate and favor B	Repeated groups of three words	31.00000000	12.00000000	-2.375000	5.640625	5.640625
+18411	Separate and favor B	Three words repeated far apart	12.00000000	10.00000000	-0.333333	0.111111	0.111111
+18411	Separate and favor B	Different words	4043.00000000	4182.00000000	1.263636	1.596777	1.596777
+18411	Separate and favor B	Lengths of neighboring words	0.08431924	0.06178861	-2.816328	7.931703	7.931703
+18411	Separate and favor B	One letter off a recent word	0.27374354	0.23087570	-3.572320	12.761469	12.761469
+18411	Separate and favor B	Guessing the next letter	0.52969114	0.52020496	-2.371544	5.624222	5.624222
+18411	Separate and favor B	Frequent with and without o	57.00000000	56.00000000	-0.166667	0.027778	0.027778
+18411	Separate and favor B	Letters in common in the middle, next word	5.84445794	5.51339760	-0.827651	0.685006	0.685006
+18411	Separate and favor B	Letters in common in the middle, 2 or 3 words on	4.11692744	4.41862642	0.754247	0.568889	0.568889
+18411	Separate and favor B	Letters in common in the middle, 4 or more words on	-0.06834767	-0.29167295	-0.558313	0.311714	0.311714
+18411	Separate and favor B	Letters in common in the middle, straight below	4.24420027	4.29720829	0.132520	0.017562	0.017562
+18411	Separate and favor B	Letters in common in the middle, one line down and 1 or 2 words across	2.65737537	3.41781059	1.901088	3.614136	3.614136
+18411	Separate and favor B	Letters in common in the middle, one line down and 3 or more words across	0.64598577	0.27682144	-0.922911	0.851764	0.851764
+18411	Separate and favor B	Letters in common in the middle, 2 lines down	0.66803224	0.71484393	0.156039	0.024348	0.024348
+18411	Separate and favor B	Letters in common in the middle, 3 lines down	1.04286274	0.24005999	-2.676009	7.161025	7.161025
+18411	Separate and favor B	Letters in common in the middle, 4 to 6 lines down	0.34820807	0.09796237	-0.834152	0.695810	0.695810
+18411	Separate and favor B	Letters in common in the middle, 7 to 10 lines down	0.20928834	-0.21954870	-1.429457	2.043347	2.043347
+18411	Separate and favor B	Neighbors with similar counts of e	0.04957160	0.04813441	-0.143719	0.020655	0.020655
+18411	Separate and favor B	Neighbors with similar counts of tall letters	0.01699562	0.04091724	2.392162	5.722440	5.722440
+18411	Separate and favor B	Neighbors with similar counts of o	0.02559101	0.03750462	1.191360	1.419339	1.419339
+18411	Separate and favor B	Neighbors with similar counts of d	0.03069541	0.02020987	-1.048554	1.099465	1.099465
+18411	Separate and favor B	Neighbors with similar counts of i	-0.00659625	0.00289093	0.948718	0.900066	0.900066
+18411	Separate and favor B	Neighbors with similar counts of ch or sh	0.00198152	0.00793390	0.595238	0.354308	0.354308
