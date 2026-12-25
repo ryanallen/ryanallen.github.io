@@ -1,0 +1,4 @@
+Matches kept	Labels	On first lines	Expected from random lines	As many or more (%)	Expected from mixed words	As many or more in 2,000
+All	17	8	4.618	5.194	5.073	154
+Leave out two	15	6	4.225	20.953	4.635	575
+All three copies	12	4	3.891	58.090	3.991	1229

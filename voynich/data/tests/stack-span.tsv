@@ -1,0 +1,25 @@
+Writing	Widths within this many letters	Lines apart	Pairs of lines	Repeats inside	In line inside	Repeated starts	In line at the start
+Voynich A	1	Adjacent	209	4	0	0	0
+Voynich A	1	Two to five	365	11	2	1	1
+Voynich A	3	Adjacent	318	8	1	0	0
+Voynich A	3	Two to five	697	15	2	1	1
+Voynich B	1	Adjacent	278	74	4	2	2
+Voynich B	1	Two to five	757	200	9	2	2
+Voynich B	3	Adjacent	440	118	5	4	4
+Voynich B	3	Two to five	1443	355	16	4	4
+German	1	Adjacent	7925	407	52	33	33
+German	1	Two to five	27618	1070	136	76	76
+German	3	Adjacent	21949	1111	116	72	72
+German	3	Two to five	77036	2836	323	209	209
+Random letters	1	Adjacent	2300	2	0	0	0
+Random letters	1	Two to five	8200	5	0	0	0
+Random letters	3	Adjacent	2300	2	0	0	0
+Random letters	3	Two to five	8200	5	0	0	0
+Fixed opening	1	Adjacent	2300	2	0	2300	2300
+Fixed opening	1	Two to five	8200	5	2	8200	8200
+Fixed opening	3	Adjacent	2300	2	0	2300	2300
+Fixed opening	3	Two to five	8200	5	2	8200	8200
+Copy from above	1	Adjacent	2300	1398	730	0	0
+Copy from above	1	Two to five	8200	6	0	0	0
+Copy from above	3	Adjacent	2300	1398	730	0	0
+Copy from above	3	Two to five	8200	6	0	0	0
