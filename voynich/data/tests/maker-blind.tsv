@@ -1,0 +1,901 @@
+Book	Width %	Learned from	Tried on	Letters	Choices	Right	Ties	Wrong	Right %
+18400	100	Writer	Writer	Last	313	163	76	74	64.217
+18400	100	Writer	Writer	First	313	221	39	53	76.837
+18400	100	Writer	Writer	Separate	313	249	9	55	80.99
+18400	100	Writer	Writer	Pair	313	258	9	46	83.866
+18400	100	Writer	Writer	Pair divided by separate	313	168	9	136	55.112
+18401	100	Writer	Writer	Last	323	175	80	68	66.563
+18401	100	Writer	Writer	First	323	222	30	71	73.375
+18401	100	Writer	Writer	Separate	323	251	7	65	78.793
+18401	100	Writer	Writer	Pair	323	255	7	61	80.031
+18401	100	Writer	Writer	Pair divided by separate	323	174	7	142	54.954
+18402	100	Writer	Writer	Last	306	157	83	66	64.869
+18402	100	Writer	Writer	First	306	210	37	59	74.673
+18402	100	Writer	Writer	Separate	306	236	10	60	78.758
+18402	100	Writer	Writer	Pair	306	247	10	49	82.353
+18402	100	Writer	Writer	Pair divided by separate	306	165	10	131	55.556
+18403	100	Writer	Writer	Last	331	167	83	81	62.991
+18403	100	Writer	Writer	First	331	210	54	67	71.601
+18403	100	Writer	Writer	Separate	331	239	16	76	74.622
+18403	100	Writer	Writer	Pair	331	252	16	63	78.55
+18403	100	Writer	Writer	Pair divided by separate	331	187	16	128	58.912
+18404	100	Writer	Writer	Last	318	166	83	69	65.252
+18404	100	Writer	Writer	First	318	221	37	60	75.314
+18404	100	Writer	Writer	Separate	318	254	12	52	81.761
+18404	100	Writer	Writer	Pair	318	255	14	49	82.39
+18404	100	Writer	Writer	Pair divided by separate	318	164	12	142	53.459
+18405	100	Writer	Writer	Last	325	171	80	74	64.923
+18405	100	Writer	Writer	First	325	225	31	69	74.0
+18405	100	Writer	Writer	Separate	325	253	8	64	79.077
+18405	100	Writer	Writer	Pair	325	253	8	64	79.077
+18405	100	Writer	Writer	Pair divided by separate	325	168	8	149	52.923
+18406	100	Writer	Writer	Last	302	158	66	78	63.245
+18406	100	Writer	Writer	First	302	204	38	60	73.841
+18406	100	Writer	Writer	Separate	302	234	10	58	79.139
+18406	100	Writer	Writer	Pair	302	234	10	58	79.139
+18406	100	Writer	Writer	Pair divided by separate	302	138	10	154	47.351
+18407	100	Writer	Writer	Last	325	181	74	70	67.077
+18407	100	Writer	Writer	First	325	226	32	67	74.462
+18407	100	Writer	Writer	Separate	325	260	10	55	81.538
+18407	100	Writer	Writer	Pair	325	262	10	53	82.154
+18407	100	Writer	Writer	Pair divided by separate	325	162	10	153	51.385
+18408	100	Writer	Writer	Last	291	150	79	62	65.12
+18408	100	Writer	Writer	First	291	198	46	47	75.945
+18408	100	Writer	Writer	Separate	291	225	15	51	79.897
+18408	100	Writer	Writer	Pair	291	226	15	50	80.241
+18408	100	Writer	Writer	Pair divided by separate	291	153	15	123	55.155
+18409	100	Writer	Writer	Last	281	141	77	63	63.879
+18409	100	Writer	Writer	First	281	186	31	64	71.708
+18409	100	Writer	Writer	Separate	281	209	10	62	76.157
+18409	100	Writer	Writer	Pair	281	218	10	53	79.359
+18409	100	Writer	Writer	Pair divided by separate	281	152	10	119	55.872
+18410	100	Writer	Writer	Last	306	170	71	65	67.157
+18410	100	Writer	Writer	First	306	200	45	61	72.712
+18410	100	Writer	Writer	Separate	306	247	6	53	81.699
+18410	100	Writer	Writer	Pair	306	243	6	57	80.392
+18410	100	Writer	Writer	Pair divided by separate	306	172	6	128	57.19
+18411	100	Writer	Writer	Last	316	164	73	79	63.449
+18411	100	Writer	Writer	First	316	211	47	58	74.209
+18411	100	Writer	Writer	Separate	316	244	15	57	79.589
+18411	100	Writer	Writer	Pair	316	245	15	56	79.905
+18411	100	Writer	Writer	Pair divided by separate	316	180	15	121	59.335
+18400	100	Writer	Random old	Last	123	40	33	50	45.935
+18400	100	Writer	Random old	First	123	50	27	46	51.626
+18400	100	Writer	Random old	Separate	123	57	11	55	50.813
+18400	100	Writer	Random old	Pair	123	58	11	54	51.626
+18400	100	Writer	Random old	Pair divided by separate	123	58	11	54	51.626
+18401	100	Writer	Random old	Last	100	44	22	34	55.0
+18401	100	Writer	Random old	First	100	43	13	44	49.5
+18401	100	Writer	Random old	Separate	100	45	3	52	46.5
+18401	100	Writer	Random old	Pair	100	55	3	42	56.5
+18401	100	Writer	Random old	Pair divided by separate	100	60	3	37	61.5
+18402	100	Writer	Random old	Last	140	52	40	48	51.429
+18402	100	Writer	Random old	First	140	55	26	59	48.571
+18402	100	Writer	Random old	Separate	140	61	10	69	47.143
+18402	100	Writer	Random old	Pair	140	55	10	75	42.857
+18402	100	Writer	Random old	Pair divided by separate	140	62	10	68	47.857
+18403	100	Writer	Random old	Last	118	35	34	49	44.068
+18403	100	Writer	Random old	First	118	42	21	55	44.492
+18403	100	Writer	Random old	Separate	118	46	10	62	43.22
+18403	100	Writer	Random old	Pair	118	58	10	50	53.39
+18403	100	Writer	Random old	Pair divided by separate	118	66	10	42	60.169
+18404	100	Writer	Random old	Last	114	42	29	43	49.561
+18404	100	Writer	Random old	First	114	46	17	51	47.807
+18404	100	Writer	Random old	Separate	114	49	9	56	46.93
+18404	100	Writer	Random old	Pair	114	51	10	53	49.123
+18404	100	Writer	Random old	Pair divided by separate	114	46	9	59	44.298
+18405	100	Writer	Random old	Last	119	39	36	44	47.899
+18405	100	Writer	Random old	First	119	41	20	58	42.857
+18405	100	Writer	Random old	Separate	119	47	8	64	42.857
+18405	100	Writer	Random old	Pair	119	48	8	63	43.697
+18405	100	Writer	Random old	Pair divided by separate	119	63	8	48	56.303
+18406	100	Writer	Random old	Last	114	32	40	42	45.614
+18406	100	Writer	Random old	First	114	45	14	55	45.614
+18406	100	Writer	Random old	Separate	114	50	7	57	46.93
+18406	100	Writer	Random old	Pair	114	49	7	58	46.053
+18406	100	Writer	Random old	Pair divided by separate	114	41	7	66	39.035
+18407	100	Writer	Random old	Last	115	45	27	43	50.87
+18407	100	Writer	Random old	First	115	43	19	53	45.652
+18407	100	Writer	Random old	Separate	115	58	3	54	51.739
+18407	100	Writer	Random old	Pair	115	55	3	57	49.13
+18407	100	Writer	Random old	Pair divided by separate	115	46	3	66	41.304
+18408	100	Writer	Random old	Last	109	34	43	32	50.917
+18408	100	Writer	Random old	First	109	47	20	42	52.294
+18408	100	Writer	Random old	Separate	109	52	10	47	52.294
+18408	100	Writer	Random old	Pair	109	46	10	53	46.789
+18408	100	Writer	Random old	Pair divided by separate	109	45	10	54	45.872
+18409	100	Writer	Random old	Last	114	43	32	39	51.754
+18409	100	Writer	Random old	First	114	48	22	44	51.754
+18409	100	Writer	Random old	Separate	114	57	7	50	53.07
+18409	100	Writer	Random old	Pair	114	57	7	50	53.07
+18409	100	Writer	Random old	Pair divided by separate	114	48	7	59	45.175
+18410	100	Writer	Random old	Last	108	41	32	35	52.778
+18410	100	Writer	Random old	First	108	45	18	45	50.0
+18410	100	Writer	Random old	Separate	108	51	9	48	51.389
+18410	100	Writer	Random old	Pair	108	49	9	50	49.537
+18410	100	Writer	Random old	Pair divided by separate	108	45	9	54	45.833
+18411	100	Writer	Random old	Last	118	37	42	39	49.153
+18411	100	Writer	Random old	First	118	55	13	50	52.119
+18411	100	Writer	Random old	Separate	118	61	7	50	54.661
+18411	100	Writer	Random old	Pair	118	56	7	55	50.424
+18411	100	Writer	Random old	Pair divided by separate	118	51	7	60	46.186
+18400	100	Random old	Random old	Last	123	43	33	47	48.374
+18400	100	Random old	Random old	First	123	49	27	47	50.813
+18400	100	Random old	Random old	Separate	123	54	11	58	48.374
+18400	100	Random old	Random old	Pair	123	58	11	54	51.626
+18400	100	Random old	Random old	Pair divided by separate	123	61	11	51	54.065
+18401	100	Random old	Random old	Last	100	39	22	39	50.0
+18401	100	Random old	Random old	First	100	46	13	41	52.5
+18401	100	Random old	Random old	Separate	100	50	3	47	51.5
+18401	100	Random old	Random old	Pair	100	43	5	52	45.5
+18401	100	Random old	Random old	Pair divided by separate	100	48	3	49	49.5
+18402	100	Random old	Random old	Last	140	53	40	47	52.143
+18402	100	Random old	Random old	First	140	61	26	53	52.857
+18402	100	Random old	Random old	Separate	140	70	10	60	53.571
+18402	100	Random old	Random old	Pair	140	64	11	65	49.643
+18402	100	Random old	Random old	Pair divided by separate	140	63	10	67	48.571
+18403	100	Random old	Random old	Last	118	42	34	42	50.0
+18403	100	Random old	Random old	First	118	44	21	53	46.186
+18403	100	Random old	Random old	Separate	118	53	10	55	49.153
+18403	100	Random old	Random old	Pair	118	46	14	58	44.915
+18403	100	Random old	Random old	Pair divided by separate	118	54	10	54	50.0
+18404	100	Random old	Random old	Last	114	40	29	45	47.807
+18404	100	Random old	Random old	First	114	48	17	49	49.561
+18404	100	Random old	Random old	Separate	114	43	9	62	41.667
+18404	100	Random old	Random old	Pair	114	53	10	51	50.877
+18404	100	Random old	Random old	Pair divided by separate	114	56	9	49	53.07
+18405	100	Random old	Random old	Last	119	35	36	48	44.538
+18405	100	Random old	Random old	First	119	54	20	45	53.782
+18405	100	Random old	Random old	Separate	119	58	8	53	52.101
+18405	100	Random old	Random old	Pair	119	60	8	51	53.782
+18405	100	Random old	Random old	Pair divided by separate	119	60	8	51	53.782
+18406	100	Random old	Random old	Last	114	34	40	40	47.368
+18406	100	Random old	Random old	First	114	67	14	33	64.912
+18406	100	Random old	Random old	Separate	114	69	7	38	63.596
+18406	100	Random old	Random old	Pair	114	56	7	51	52.193
+18406	100	Random old	Random old	Pair divided by separate	114	48	7	59	45.175
+18407	100	Random old	Random old	Last	115	43	27	45	49.13
+18407	100	Random old	Random old	First	115	43	19	53	45.652
+18407	100	Random old	Random old	Separate	115	55	3	57	49.13
+18407	100	Random old	Random old	Pair	115	57	3	55	50.87
+18407	100	Random old	Random old	Pair divided by separate	115	54	3	58	48.261
+18408	100	Random old	Random old	Last	109	39	43	27	55.505
+18408	100	Random old	Random old	First	109	42	20	47	47.706
+18408	100	Random old	Random old	Separate	109	57	10	42	56.881
+18408	100	Random old	Random old	Pair	109	51	10	48	51.376
+18408	100	Random old	Random old	Pair divided by separate	109	49	10	50	49.541
+18409	100	Random old	Random old	Last	114	42	32	40	50.877
+18409	100	Random old	Random old	First	114	47	22	45	50.877
+18409	100	Random old	Random old	Separate	114	53	7	54	49.561
+18409	100	Random old	Random old	Pair	114	52	8	54	49.123
+18409	100	Random old	Random old	Pair divided by separate	114	55	7	52	51.316
+18410	100	Random old	Random old	Last	108	40	32	36	51.852
+18410	100	Random old	Random old	First	108	45	18	45	50.0
+18410	100	Random old	Random old	Separate	108	53	9	46	53.241
+18410	100	Random old	Random old	Pair	108	50	11	47	51.389
+18410	100	Random old	Random old	Pair divided by separate	108	48	9	51	48.611
+18411	100	Random old	Random old	Last	118	42	42	34	53.39
+18411	100	Random old	Random old	First	118	60	13	45	56.356
+18411	100	Random old	Random old	Separate	118	60	7	51	53.814
+18411	100	Random old	Random old	Pair	118	58	7	53	52.119
+18411	100	Random old	Random old	Pair divided by separate	118	69	7	42	61.441
+18400	100	Writer	Both random	Last	237	72	75	90	46.203
+18400	100	Writer	Both random	First	237	102	50	85	53.586
+18400	100	Writer	Both random	Separate	237	114	18	105	51.899
+18400	100	Writer	Both random	Pair	237	118	18	101	53.586
+18400	100	Writer	Both random	Pair divided by separate	237	103	18	116	47.257
+18401	100	Writer	Both random	Last	235	77	79	79	49.574
+18401	100	Writer	Both random	First	235	95	44	96	49.787
+18401	100	Writer	Both random	Separate	235	105	16	114	48.085
+18401	100	Writer	Both random	Pair	235	114	16	105	51.915
+18401	100	Writer	Both random	Pair divided by separate	235	123	16	96	55.745
+18402	100	Writer	Both random	Last	242	87	67	88	49.793
+18402	100	Writer	Both random	First	242	105	50	87	53.719
+18402	100	Writer	Both random	Separate	242	118	16	108	52.066
+18402	100	Writer	Both random	Pair	242	122	17	103	53.926
+18402	100	Writer	Both random	Pair divided by separate	242	107	16	119	47.521
+18403	100	Writer	Both random	Last	219	74	65	80	48.63
+18403	100	Writer	Both random	First	219	82	40	97	46.575
+18403	100	Writer	Both random	Separate	219	93	10	116	44.749
+18403	100	Writer	Both random	Pair	219	92	10	117	44.292
+18403	100	Writer	Both random	Pair divided by separate	219	94	10	115	45.205
+18404	100	Writer	Both random	Last	252	93	64	95	49.603
+18404	100	Writer	Both random	First	252	91	48	113	45.635
+18404	100	Writer	Both random	Separate	252	111	16	125	47.222
+18404	100	Writer	Both random	Pair	252	103	16	133	44.048
+18404	100	Writer	Both random	Pair divided by separate	252	106	16	130	45.238
+18405	100	Writer	Both random	Last	229	90	74	65	55.459
+18405	100	Writer	Both random	First	229	105	42	82	55.022
+18405	100	Writer	Both random	Separate	229	120	14	95	55.459
+18405	100	Writer	Both random	Pair	229	123	14	92	56.769
+18405	100	Writer	Both random	Pair divided by separate	229	112	14	103	51.965
+18406	100	Writer	Both random	Last	255	85	77	93	48.431
+18406	100	Writer	Both random	First	255	96	54	105	48.235
+18406	100	Writer	Both random	Separate	255	115	15	125	48.039
+18406	100	Writer	Both random	Pair	255	106	15	134	44.51
+18406	100	Writer	Both random	Pair divided by separate	255	103	15	137	43.333
+18407	100	Writer	Both random	Last	256	104	71	81	54.492
+18407	100	Writer	Both random	First	256	114	44	98	53.125
+18407	100	Writer	Both random	Separate	256	124	14	118	51.172
+18407	100	Writer	Both random	Pair	256	121	15	120	50.195
+18407	100	Writer	Both random	Pair divided by separate	256	128	14	114	52.734
+18408	100	Writer	Both random	Last	215	77	59	79	49.535
+18408	100	Writer	Both random	First	215	93	28	94	49.767
+18408	100	Writer	Both random	Separate	215	96	6	113	46.047
+18408	100	Writer	Both random	Pair	215	99	6	110	47.442
+18408	100	Writer	Both random	Pair divided by separate	215	103	6	106	49.302
+18409	100	Writer	Both random	Last	232	83	68	81	50.431
+18409	100	Writer	Both random	First	232	103	45	84	54.095
+18409	100	Writer	Both random	Separate	232	116	17	99	53.664
+18409	100	Writer	Both random	Pair	232	117	17	98	54.095
+18409	100	Writer	Both random	Pair divided by separate	232	96	17	119	45.043
+18410	100	Writer	Both random	Last	222	86	62	74	52.703
+18410	100	Writer	Both random	First	222	96	33	93	50.676
+18410	100	Writer	Both random	Separate	222	113	10	99	53.153
+18410	100	Writer	Both random	Pair	222	111	10	101	52.252
+18410	100	Writer	Both random	Pair divided by separate	222	97	10	115	45.946
+18411	100	Writer	Both random	Last	248	88	67	93	48.992
+18411	100	Writer	Both random	First	248	104	42	102	50.403
+18411	100	Writer	Both random	Separate	248	116	13	119	49.395
+18411	100	Writer	Both random	Pair	248	117	13	118	49.798
+18411	100	Writer	Both random	Pair divided by separate	248	118	13	117	50.202
+18400	100	Both random	Both random	Last	237	79	75	83	49.156
+18400	100	Both random	Both random	First	237	93	50	94	49.789
+18400	100	Both random	Both random	Separate	237	115	18	104	52.321
+18400	100	Both random	Both random	Pair	237	112	21	104	51.688
+18400	100	Both random	Both random	Pair divided by separate	237	109	18	110	49.789
+18401	100	Both random	Both random	Last	235	71	79	85	47.021
+18401	100	Both random	Both random	First	235	89	44	102	47.234
+18401	100	Both random	Both random	Separate	235	97	16	122	44.681
+18401	100	Both random	Both random	Pair	235	105	17	113	48.298
+18401	100	Both random	Both random	Pair divided by separate	235	115	16	104	52.34
+18402	100	Both random	Both random	Last	242	82	67	93	47.727
+18402	100	Both random	Both random	First	242	89	50	103	47.107
+18402	100	Both random	Both random	Separate	242	104	16	122	46.281
+18402	100	Both random	Both random	Pair	242	119	16	107	52.479
+18402	100	Both random	Both random	Pair divided by separate	242	112	16	114	49.587
+18403	100	Both random	Both random	Last	219	71	65	83	47.26
+18403	100	Both random	Both random	First	219	88	40	91	49.315
+18403	100	Both random	Both random	Separate	219	99	10	110	47.489
+18403	100	Both random	Both random	Pair	219	107	12	100	51.598
+18403	100	Both random	Both random	Pair divided by separate	219	118	10	91	56.164
+18404	100	Both random	Both random	Last	252	91	64	97	48.81
+18404	100	Both random	Both random	First	252	100	48	104	49.206
+18404	100	Both random	Both random	Separate	252	107	16	129	45.635
+18404	100	Both random	Both random	Pair	252	124	17	111	52.579
+18404	100	Both random	Both random	Pair divided by separate	252	119	16	117	50.397
+18405	100	Both random	Both random	Last	229	76	75	78	49.563
+18405	100	Both random	Both random	First	229	103	42	84	54.148
+18405	100	Both random	Both random	Separate	229	106	14	109	49.345
+18405	100	Both random	Both random	Pair	229	106	14	109	49.345
+18405	100	Both random	Both random	Pair divided by separate	229	111	14	104	51.528
+18406	100	Both random	Both random	Last	255	79	77	99	46.078
+18406	100	Both random	Both random	First	255	102	54	99	50.588
+18406	100	Both random	Both random	Separate	255	114	15	126	47.647
+18406	100	Both random	Both random	Pair	255	112	16	127	47.059
+18406	100	Both random	Both random	Pair divided by separate	255	119	15	121	49.608
+18407	100	Both random	Both random	Last	256	85	71	100	47.07
+18407	100	Both random	Both random	First	256	115	44	97	53.516
+18407	100	Both random	Both random	Separate	256	115	14	127	47.656
+18407	100	Both random	Both random	Pair	256	124	17	115	51.758
+18407	100	Both random	Both random	Pair divided by separate	256	125	14	117	51.562
+18408	100	Both random	Both random	Last	215	68	59	88	45.349
+18408	100	Both random	Both random	First	215	97	28	90	51.628
+18408	100	Both random	Both random	Separate	215	90	6	119	43.256
+18408	100	Both random	Both random	Pair	215	104	6	105	49.767
+18408	100	Both random	Both random	Pair divided by separate	215	104	6	105	49.767
+18409	100	Both random	Both random	Last	232	85	68	79	51.293
+18409	100	Both random	Both random	First	232	101	45	86	53.233
+18409	100	Both random	Both random	Separate	232	121	17	94	55.819
+18409	100	Both random	Both random	Pair	232	112	17	103	51.94
+18409	100	Both random	Both random	Pair divided by separate	232	102	17	113	47.629
+18410	100	Both random	Both random	Last	222	73	62	87	46.847
+18410	100	Both random	Both random	First	222	100	33	89	52.477
+18410	100	Both random	Both random	Separate	222	110	10	102	51.802
+18410	100	Both random	Both random	Pair	222	115	12	95	54.505
+18410	100	Both random	Both random	Pair divided by separate	222	118	10	94	55.405
+18411	100	Both random	Both random	Last	248	89	67	92	49.395
+18411	100	Both random	Both random	First	248	104	42	102	50.403
+18411	100	Both random	Both random	Separate	248	117	13	118	49.798
+18411	100	Both random	Both random	Pair	248	124	13	111	52.621
+18411	100	Both random	Both random	Pair divided by separate	248	117	13	118	49.798
+18400	90	Writer	Writer	Last	434	234	97	103	65.092
+18400	90	Writer	Writer	First	434	291	60	83	73.963
+18400	90	Writer	Writer	Separate	434	328	16	90	77.419
+18400	90	Writer	Writer	Pair	434	346	16	72	81.567
+18400	90	Writer	Writer	Pair divided by separate	434	225	16	193	53.687
+18401	90	Writer	Writer	Last	401	215	99	87	65.96
+18401	90	Writer	Writer	First	401	269	50	82	73.317
+18401	90	Writer	Writer	Separate	401	303	14	84	77.307
+18401	90	Writer	Writer	Pair	401	313	14	74	79.8
+18401	90	Writer	Writer	Pair divided by separate	401	205	14	182	52.868
+18402	90	Writer	Writer	Last	422	240	103	79	69.076
+18402	90	Writer	Writer	First	422	273	62	87	72.038
+18402	90	Writer	Writer	Separate	422	337	14	71	81.517
+18402	90	Writer	Writer	Pair	422	341	14	67	82.464
+18402	90	Writer	Writer	Pair divided by separate	422	211	14	197	51.659
+18403	90	Writer	Writer	Last	436	231	117	88	66.399
+18403	90	Writer	Writer	First	436	303	52	81	75.459
+18403	90	Writer	Writer	Separate	436	335	19	82	79.014
+18403	90	Writer	Writer	Pair	436	340	19	77	80.161
+18403	90	Writer	Writer	Pair divided by separate	436	209	19	208	50.115
+18404	90	Writer	Writer	Last	442	241	114	87	67.421
+18404	90	Writer	Writer	First	442	311	52	79	76.244
+18404	90	Writer	Writer	Separate	442	355	16	71	82.127
+18404	90	Writer	Writer	Pair	442	356	16	70	82.353
+18404	90	Writer	Writer	Pair divided by separate	442	232	16	194	54.299
+18405	90	Writer	Writer	Last	433	211	119	103	62.471
+18405	90	Writer	Writer	First	433	279	63	91	71.709
+18405	90	Writer	Writer	Separate	433	319	22	92	76.212
+18405	90	Writer	Writer	Pair	433	324	22	87	77.367
+18405	90	Writer	Writer	Pair divided by separate	433	202	22	209	49.192
+18406	90	Writer	Writer	Last	450	232	109	109	63.667
+18406	90	Writer	Writer	First	450	296	61	93	72.556
+18406	90	Writer	Writer	Separate	450	344	19	87	78.556
+18406	90	Writer	Writer	Pair	450	344	19	87	78.556
+18406	90	Writer	Writer	Pair divided by separate	450	221	19	210	51.222
+18407	90	Writer	Writer	Last	446	250	88	108	65.919
+18407	90	Writer	Writer	First	446	294	74	78	74.215
+18407	90	Writer	Writer	Separate	446	350	16	80	80.269
+18407	90	Writer	Writer	Pair	446	356	16	74	81.614
+18407	90	Writer	Writer	Pair divided by separate	446	225	16	205	52.242
+18408	90	Writer	Writer	Last	409	235	90	84	68.46
+18408	90	Writer	Writer	First	409	264	59	86	71.76
+18408	90	Writer	Writer	Separate	409	314	15	80	78.606
+18408	90	Writer	Writer	Pair	409	305	15	89	76.406
+18408	90	Writer	Writer	Pair divided by separate	409	214	15	180	54.156
+18409	90	Writer	Writer	Last	458	241	121	96	65.83
+18409	90	Writer	Writer	First	458	306	47	105	71.943
+18409	90	Writer	Writer	Separate	458	348	16	94	77.729
+18409	90	Writer	Writer	Pair	458	358	16	84	79.913
+18409	90	Writer	Writer	Pair divided by separate	458	243	16	199	54.803
+18410	90	Writer	Writer	Last	418	215	107	96	64.234
+18410	90	Writer	Writer	First	418	270	53	95	70.933
+18410	90	Writer	Writer	Separate	418	315	6	97	76.077
+18410	90	Writer	Writer	Pair	418	320	6	92	77.273
+18410	90	Writer	Writer	Pair divided by separate	418	219	6	193	53.11
+18411	90	Writer	Writer	Last	475	261	110	104	66.526
+18411	90	Writer	Writer	First	475	302	66	107	70.526
+18411	90	Writer	Writer	Separate	475	361	15	99	77.579
+18411	90	Writer	Writer	Pair	475	372	15	88	79.895
+18411	90	Writer	Writer	Pair divided by separate	475	239	15	221	51.895
+18400	90	Writer	Random old	Last	146	51	39	56	48.288
+18400	90	Writer	Random old	First	146	62	18	66	48.63
+18400	90	Writer	Random old	Separate	146	68	4	74	47.945
+18400	90	Writer	Random old	Pair	146	65	4	77	45.89
+18400	90	Writer	Random old	Pair divided by separate	146	79	4	63	55.479
+18401	90	Writer	Random old	Last	145	43	40	62	43.448
+18401	90	Writer	Random old	First	145	51	30	64	45.517
+18401	90	Writer	Random old	Separate	145	56	6	83	40.69
+18401	90	Writer	Random old	Pair	145	59	6	80	42.759
+18401	90	Writer	Random old	Pair divided by separate	145	67	6	72	48.276
+18402	90	Writer	Random old	Last	126	55	27	44	54.365
+18402	90	Writer	Random old	First	126	51	19	56	48.016
+18402	90	Writer	Random old	Separate	126	62	4	60	50.794
+18402	90	Writer	Random old	Pair	126	60	4	62	49.206
+18402	90	Writer	Random old	Pair divided by separate	126	56	4	66	46.032
+18403	90	Writer	Random old	Last	130	46	40	44	50.769
+18403	90	Writer	Random old	First	130	63	21	46	56.538
+18403	90	Writer	Random old	Separate	130	71	3	56	55.769
+18403	90	Writer	Random old	Pair	130	71	3	56	55.769
+18403	90	Writer	Random old	Pair divided by separate	130	64	3	63	50.385
+18404	90	Writer	Random old	Last	118	45	25	48	48.729
+18404	90	Writer	Random old	First	118	45	23	50	47.881
+18404	90	Writer	Random old	Separate	118	55	3	60	47.881
+18404	90	Writer	Random old	Pair	118	55	3	60	47.881
+18404	90	Writer	Random old	Pair divided by separate	118	56	3	59	48.729
+18405	90	Writer	Random old	Last	148	47	44	57	46.622
+18405	90	Writer	Random old	First	148	55	27	66	46.284
+18405	90	Writer	Random old	Separate	148	63	12	73	46.622
+18405	90	Writer	Random old	Pair	148	69	12	67	50.676
+18405	90	Writer	Random old	Pair divided by separate	148	72	12	64	52.703
+18406	90	Writer	Random old	Last	147	55	46	46	53.061
+18406	90	Writer	Random old	First	147	53	28	66	45.578
+18406	90	Writer	Random old	Separate	147	63	13	71	47.279
+18406	90	Writer	Random old	Pair	147	62	13	72	46.599
+18406	90	Writer	Random old	Pair divided by separate	147	64	13	70	47.959
+18407	90	Writer	Random old	Last	148	54	40	54	50.0
+18407	90	Writer	Random old	First	148	51	28	69	43.919
+18407	90	Writer	Random old	Separate	148	55	12	81	41.216
+18407	90	Writer	Random old	Pair	148	58	12	78	43.243
+18407	90	Writer	Random old	Pair divided by separate	148	68	12	68	50.0
+18408	90	Writer	Random old	Last	145	65	37	43	57.586
+18408	90	Writer	Random old	First	145	59	22	64	48.276
+18408	90	Writer	Random old	Separate	145	70	5	70	50.0
+18408	90	Writer	Random old	Pair	145	74	5	66	52.759
+18408	90	Writer	Random old	Pair divided by separate	145	70	5	70	50.0
+18409	90	Writer	Random old	Last	141	57	38	46	53.901
+18409	90	Writer	Random old	First	141	58	26	57	50.355
+18409	90	Writer	Random old	Separate	141	72	6	63	53.191
+18409	90	Writer	Random old	Pair	141	62	6	73	46.099
+18409	90	Writer	Random old	Pair divided by separate	141	59	6	76	43.972
+18410	90	Writer	Random old	Last	133	39	36	58	42.857
+18410	90	Writer	Random old	First	133	62	21	50	54.511
+18410	90	Writer	Random old	Separate	133	67	4	62	51.88
+18410	90	Writer	Random old	Pair	133	65	4	64	50.376
+18410	90	Writer	Random old	Pair divided by separate	133	67	4	62	51.88
+18411	90	Writer	Random old	Last	139	48	41	50	49.281
+18411	90	Writer	Random old	First	139	48	28	63	44.604
+18411	90	Writer	Random old	Separate	139	61	10	68	47.482
+18411	90	Writer	Random old	Pair	139	63	10	66	48.921
+18411	90	Writer	Random old	Pair divided by separate	139	60	10	69	46.763
+18400	90	Random old	Random old	Last	146	66	39	41	58.562
+18400	90	Random old	Random old	First	146	63	18	65	49.315
+18400	90	Random old	Random old	Separate	146	72	4	70	50.685
+18400	90	Random old	Random old	Pair	146	71	6	69	50.685
+18400	90	Random old	Random old	Pair divided by separate	146	70	4	72	49.315
+18401	90	Random old	Random old	Last	145	62	40	43	56.552
+18401	90	Random old	Random old	First	145	68	30	47	57.241
+18401	90	Random old	Random old	Separate	145	85	6	54	60.69
+18401	90	Random old	Random old	Pair	145	75	6	64	53.793
+18401	90	Random old	Random old	Pair divided by separate	145	66	6	73	47.586
+18402	90	Random old	Random old	Last	126	50	27	49	50.397
+18402	90	Random old	Random old	First	126	55	19	52	51.19
+18402	90	Random old	Random old	Separate	126	65	4	57	53.175
+18402	90	Random old	Random old	Pair	126	79	5	42	64.683
+18402	90	Random old	Random old	Pair divided by separate	126	79	4	43	64.286
+18403	90	Random old	Random old	Last	130	38	40	52	44.615
+18403	90	Random old	Random old	First	130	53	21	56	48.846
+18403	90	Random old	Random old	Separate	130	61	3	66	48.077
+18403	90	Random old	Random old	Pair	130	72	3	55	56.538
+18403	90	Random old	Random old	Pair divided by separate	130	70	3	57	55.0
+18404	90	Random old	Random old	Last	118	51	25	42	53.814
+18404	90	Random old	Random old	First	118	51	23	44	52.966
+18404	90	Random old	Random old	Separate	118	62	3	53	53.814
+18404	90	Random old	Random old	Pair	118	63	4	51	55.085
+18404	90	Random old	Random old	Pair divided by separate	118	56	3	59	48.729
+18405	90	Random old	Random old	Last	148	57	44	47	53.378
+18405	90	Random old	Random old	First	148	62	27	59	51.014
+18405	90	Random old	Random old	Separate	148	74	12	62	54.054
+18405	90	Random old	Random old	Pair	148	72	12	64	52.703
+18405	90	Random old	Random old	Pair divided by separate	148	69	12	67	50.676
+18406	90	Random old	Random old	Last	147	49	46	52	48.98
+18406	90	Random old	Random old	First	147	61	28	58	51.02
+18406	90	Random old	Random old	Separate	147	70	13	64	52.041
+18406	90	Random old	Random old	Pair	147	64	15	68	48.639
+18406	90	Random old	Random old	Pair divided by separate	147	63	13	71	47.279
+18407	90	Random old	Random old	Last	148	63	40	45	56.081
+18407	90	Random old	Random old	First	148	70	28	50	56.757
+18407	90	Random old	Random old	Separate	148	83	12	53	60.135
+18407	90	Random old	Random old	Pair	148	83	12	53	60.135
+18407	90	Random old	Random old	Pair divided by separate	148	71	12	65	52.027
+18408	90	Random old	Random old	Last	145	56	37	52	51.379
+18408	90	Random old	Random old	First	145	67	22	56	53.793
+18408	90	Random old	Random old	Separate	145	76	5	64	54.138
+18408	90	Random old	Random old	Pair	145	76	5	64	54.138
+18408	90	Random old	Random old	Pair divided by separate	145	78	5	62	55.517
+18409	90	Random old	Random old	Last	141	56	38	47	53.191
+18409	90	Random old	Random old	First	141	65	26	50	55.319
+18409	90	Random old	Random old	Separate	141	78	6	57	57.447
+18409	90	Random old	Random old	Pair	141	67	6	68	49.645
+18409	90	Random old	Random old	Pair divided by separate	141	62	6	73	46.099
+18410	90	Random old	Random old	Last	133	56	36	41	55.639
+18410	90	Random old	Random old	First	133	51	21	61	46.241
+18410	90	Random old	Random old	Separate	133	65	4	64	50.376
+18410	90	Random old	Random old	Pair	133	66	4	63	51.128
+18410	90	Random old	Random old	Pair divided by separate	133	61	4	68	47.368
+18411	90	Random old	Random old	Last	139	54	41	44	53.597
+18411	90	Random old	Random old	First	139	55	28	56	49.64
+18411	90	Random old	Random old	Separate	139	69	10	60	53.237
+18411	90	Random old	Random old	Pair	139	66	10	63	51.079
+18411	90	Random old	Random old	Pair divided by separate	139	70	10	59	53.957
+18400	90	Writer	Both random	Last	266	96	80	90	51.128
+18400	90	Writer	Both random	First	266	116	42	108	51.504
+18400	90	Writer	Both random	Separate	266	128	14	124	50.752
+18400	90	Writer	Both random	Pair	266	135	14	117	53.383
+18400	90	Writer	Both random	Pair divided by separate	266	120	14	132	47.744
+18401	90	Writer	Both random	Last	277	104	73	100	50.722
+18401	90	Writer	Both random	First	277	112	41	124	47.834
+18401	90	Writer	Both random	Separate	277	132	12	133	49.819
+18401	90	Writer	Both random	Pair	277	132	12	133	49.819
+18401	90	Writer	Both random	Pair divided by separate	277	151	12	114	56.679
+18402	90	Writer	Both random	Last	276	112	74	90	53.986
+18402	90	Writer	Both random	First	276	108	54	114	48.913
+18402	90	Writer	Both random	Separate	276	136	16	124	52.174
+18402	90	Writer	Both random	Pair	276	132	16	128	50.725
+18402	90	Writer	Both random	Pair divided by separate	276	137	16	123	52.536
+18403	90	Writer	Both random	Last	255	102	71	82	53.922
+18403	90	Writer	Both random	First	255	88	43	124	42.941
+18403	90	Writer	Both random	Separate	255	111	15	129	46.471
+18403	90	Writer	Both random	Pair	255	119	15	121	49.608
+18403	90	Writer	Both random	Pair divided by separate	255	131	15	109	54.314
+18404	90	Writer	Both random	Last	272	97	68	107	48.162
+18404	90	Writer	Both random	First	272	107	41	124	46.875
+18404	90	Writer	Both random	Separate	272	117	18	137	46.324
+18404	90	Writer	Both random	Pair	272	116	18	138	45.956
+18404	90	Writer	Both random	Pair divided by separate	272	119	18	135	47.059
+18405	90	Writer	Both random	Last	271	94	79	98	49.262
+18405	90	Writer	Both random	First	271	120	37	114	51.107
+18405	90	Writer	Both random	Separate	271	128	12	131	49.446
+18405	90	Writer	Both random	Pair	271	132	12	127	50.923
+18405	90	Writer	Both random	Pair divided by separate	271	131	12	128	50.554
+18406	90	Writer	Both random	Last	273	104	81	88	52.93
+18406	90	Writer	Both random	First	273	108	52	113	49.084
+18406	90	Writer	Both random	Separate	273	126	22	125	50.183
+18406	90	Writer	Both random	Pair	273	124	22	127	49.451
+18406	90	Writer	Both random	Pair divided by separate	273	139	22	112	54.945
+18407	90	Writer	Both random	Last	291	106	81	104	50.344
+18407	90	Writer	Both random	First	291	107	51	133	45.533
+18407	90	Writer	Both random	Separate	291	131	23	137	48.969
+18407	90	Writer	Both random	Pair	291	136	23	132	50.687
+18407	90	Writer	Both random	Pair divided by separate	291	128	23	140	47.938
+18408	90	Writer	Both random	Last	280	108	79	93	52.679
+18408	90	Writer	Both random	First	280	129	45	106	54.107
+18408	90	Writer	Both random	Separate	280	145	20	115	55.357
+18408	90	Writer	Both random	Pair	280	140	20	120	53.571
+18408	90	Writer	Both random	Pair divided by separate	280	125	20	135	48.214
+18409	90	Writer	Both random	Last	257	84	85	88	49.222
+18409	90	Writer	Both random	First	257	119	50	88	56.031
+18409	90	Writer	Both random	Separate	257	130	21	106	54.669
+18409	90	Writer	Both random	Pair	257	131	21	105	55.058
+18409	90	Writer	Both random	Pair divided by separate	257	127	21	109	53.502
+18410	90	Writer	Both random	Last	255	90	82	83	51.373
+18410	90	Writer	Both random	First	255	112	48	95	53.333
+18410	90	Writer	Both random	Separate	255	129	16	110	53.725
+18410	90	Writer	Both random	Pair	255	137	16	102	56.863
+18410	90	Writer	Both random	Pair divided by separate	255	118	16	121	49.412
+18411	90	Writer	Both random	Last	276	98	77	101	49.457
+18411	90	Writer	Both random	First	276	104	54	118	47.464
+18411	90	Writer	Both random	Separate	276	126	17	133	48.732
+18411	90	Writer	Both random	Pair	276	127	17	132	49.094
+18411	90	Writer	Both random	Pair divided by separate	276	137	17	122	52.717
+18400	90	Both random	Both random	Last	266	100	80	86	52.632
+18400	90	Both random	Both random	First	266	106	42	118	47.744
+18400	90	Both random	Both random	Separate	266	125	14	127	49.624
+18400	90	Both random	Both random	Pair	266	122	14	130	48.496
+18400	90	Both random	Both random	Pair divided by separate	266	130	14	122	51.504
+18401	90	Both random	Both random	Last	277	99	73	105	48.917
+18401	90	Both random	Both random	First	277	117	41	119	49.639
+18401	90	Both random	Both random	Separate	277	127	12	138	48.014
+18401	90	Both random	Both random	Pair	277	135	12	130	50.903
+18401	90	Both random	Both random	Pair divided by separate	277	124	12	141	46.931
+18402	90	Both random	Both random	Last	276	101	74	101	50.0
+18402	90	Both random	Both random	First	276	113	54	109	50.725
+18402	90	Both random	Both random	Separate	276	131	16	129	50.362
+18402	90	Both random	Both random	Pair	276	133	16	127	51.087
+18402	90	Both random	Both random	Pair divided by separate	276	133	16	127	51.087
+18403	90	Both random	Both random	Last	255	103	71	81	54.314
+18403	90	Both random	Both random	First	255	104	43	108	49.216
+18403	90	Both random	Both random	Separate	255	121	15	119	50.392
+18403	90	Both random	Both random	Pair	255	131	16	108	54.51
+18403	90	Both random	Both random	Pair divided by separate	255	131	15	109	54.314
+18404	90	Both random	Both random	Last	272	112	68	92	53.676
+18404	90	Both random	Both random	First	272	121	41	110	52.022
+18404	90	Both random	Both random	Separate	272	131	18	123	51.471
+18404	90	Both random	Both random	Pair	272	125	20	127	49.632
+18404	90	Both random	Both random	Pair divided by separate	272	127	18	127	50.0
+18405	90	Both random	Both random	Last	271	84	79	108	45.572
+18405	90	Both random	Both random	First	271	113	37	121	48.524
+18405	90	Both random	Both random	Separate	271	117	12	142	45.387
+18405	90	Both random	Both random	Pair	271	110	12	149	42.804
+18405	90	Both random	Both random	Pair divided by separate	271	122	12	137	47.232
+18406	90	Both random	Both random	Last	273	102	81	90	52.198
+18406	90	Both random	Both random	First	273	130	52	91	57.143
+18406	90	Both random	Both random	Separate	273	139	22	112	54.945
+18406	90	Both random	Both random	Pair	273	125	22	126	49.817
+18406	90	Both random	Both random	Pair divided by separate	273	116	22	135	46.52
+18407	90	Both random	Both random	Last	291	104	81	106	49.656
+18407	90	Both random	Both random	First	291	125	51	115	51.718
+18407	90	Both random	Both random	Separate	291	150	23	118	55.498
+18407	90	Both random	Both random	Pair	291	139	26	126	52.234
+18407	90	Both random	Both random	Pair divided by separate	291	137	23	131	51.031
+18408	90	Both random	Both random	Last	280	109	79	92	53.036
+18408	90	Both random	Both random	First	280	116	45	119	49.464
+18408	90	Both random	Both random	Separate	280	127	20	133	48.929
+18408	90	Both random	Both random	Pair	280	128	21	131	49.464
+18408	90	Both random	Both random	Pair divided by separate	280	137	20	123	52.5
+18409	90	Both random	Both random	Last	257	77	85	95	46.498
+18409	90	Both random	Both random	First	257	98	50	109	47.86
+18409	90	Both random	Both random	Separate	257	104	21	132	44.553
+18409	90	Both random	Both random	Pair	257	114	21	122	48.444
+18409	90	Both random	Both random	Pair divided by separate	257	115	21	121	48.833
+18410	90	Both random	Both random	Last	255	87	82	86	50.196
+18410	90	Both random	Both random	First	255	106	48	101	50.98
+18410	90	Both random	Both random	Separate	255	117	16	122	49.02
+18410	90	Both random	Both random	Pair	255	118	16	121	49.412
+18410	90	Both random	Both random	Pair divided by separate	255	119	16	120	49.804
+18411	90	Both random	Both random	Last	276	97	77	102	49.094
+18411	90	Both random	Both random	First	276	108	54	114	48.913
+18411	90	Both random	Both random	Separate	276	132	17	127	50.906
+18411	90	Both random	Both random	Pair	276	131	17	128	50.543
+18411	90	Both random	Both random	Pair divided by separate	276	124	17	135	48.007
+18400	80	Writer	Writer	Last	429	233	99	97	65.851
+18400	80	Writer	Writer	First	429	279	49	101	70.746
+18400	80	Writer	Writer	Separate	429	329	13	87	78.205
+18400	80	Writer	Writer	Pair	429	339	14	76	80.653
+18400	80	Writer	Writer	Pair divided by separate	429	200	13	216	48.135
+18401	80	Writer	Writer	Last	411	218	101	92	65.328
+18401	80	Writer	Writer	First	411	288	57	66	77.007
+18401	80	Writer	Writer	Separate	411	335	19	57	83.82
+18401	80	Writer	Writer	Pair	411	330	20	61	82.725
+18401	80	Writer	Writer	Pair divided by separate	411	194	19	198	49.513
+18402	80	Writer	Writer	Last	423	213	108	102	63.121
+18402	80	Writer	Writer	First	423	277	68	78	73.522
+18402	80	Writer	Writer	Separate	423	321	21	81	78.369
+18402	80	Writer	Writer	Pair	423	322	21	80	78.605
+18402	80	Writer	Writer	Pair divided by separate	423	192	21	210	47.872
+18403	80	Writer	Writer	Last	412	221	97	94	65.413
+18403	80	Writer	Writer	First	412	266	64	82	72.33
+18403	80	Writer	Writer	Separate	412	312	16	84	77.67
+18403	80	Writer	Writer	Pair	412	313	16	83	77.913
+18403	80	Writer	Writer	Pair divided by separate	412	196	16	200	49.515
+18404	80	Writer	Writer	Last	433	210	116	107	61.894
+18404	80	Writer	Writer	First	433	297	56	80	75.058
+18404	80	Writer	Writer	Separate	433	327	19	87	77.714
+18404	80	Writer	Writer	Pair	433	340	19	74	80.716
+18404	80	Writer	Writer	Pair divided by separate	433	216	19	198	52.079
+18405	80	Writer	Writer	Last	423	224	102	97	65.012
+18405	80	Writer	Writer	First	423	284	55	84	73.641
+18405	80	Writer	Writer	Separate	423	322	15	86	77.896
+18405	80	Writer	Writer	Pair	423	331	15	77	80.024
+18405	80	Writer	Writer	Pair divided by separate	423	214	15	194	52.364
+18406	80	Writer	Writer	Last	446	234	110	102	64.798
+18406	80	Writer	Writer	First	446	301	56	89	73.767
+18406	80	Writer	Writer	Separate	446	338	12	96	77.13
+18406	80	Writer	Writer	Pair	446	345	12	89	78.7
+18406	80	Writer	Writer	Pair divided by separate	446	224	12	210	51.57
+18407	80	Writer	Writer	Last	453	248	109	96	66.777
+18407	80	Writer	Writer	First	453	311	59	83	75.166
+18407	80	Writer	Writer	Separate	453	361	20	72	81.898
+18407	80	Writer	Writer	Pair	453	364	20	69	82.561
+18407	80	Writer	Writer	Pair divided by separate	453	215	20	218	49.669
+18408	80	Writer	Writer	Last	448	251	108	89	68.08
+18408	80	Writer	Writer	First	448	309	43	96	73.772
+18408	80	Writer	Writer	Separate	448	347	13	88	78.906
+18408	80	Writer	Writer	Pair	448	353	13	82	80.246
+18408	80	Writer	Writer	Pair divided by separate	448	222	13	213	51.004
+18409	80	Writer	Writer	Last	454	234	119	101	64.648
+18409	80	Writer	Writer	First	454	297	61	96	72.137
+18409	80	Writer	Writer	Separate	454	350	16	88	78.855
+18409	80	Writer	Writer	Pair	454	351	16	87	79.075
+18409	80	Writer	Writer	Pair divided by separate	454	226	16	212	51.542
+18410	80	Writer	Writer	Last	425	220	105	100	64.118
+18410	80	Writer	Writer	First	425	280	52	93	72.0
+18410	80	Writer	Writer	Separate	425	325	16	84	78.353
+18410	80	Writer	Writer	Pair	425	329	16	80	79.294
+18410	80	Writer	Writer	Pair divided by separate	425	201	16	208	49.176
+18411	80	Writer	Writer	Last	432	225	110	97	64.815
+18411	80	Writer	Writer	First	432	285	48	99	71.528
+18411	80	Writer	Writer	Separate	432	327	17	88	77.662
+18411	80	Writer	Writer	Pair	432	338	17	77	80.208
+18411	80	Writer	Writer	Pair divided by separate	432	203	17	212	48.958
+18400	80	Writer	Random old	Last	163	46	57	60	45.706
+18400	80	Writer	Random old	First	163	61	30	72	46.626
+18400	80	Writer	Random old	Separate	163	66	15	82	45.092
+18400	80	Writer	Random old	Pair	163	70	15	78	47.546
+18400	80	Writer	Random old	Pair divided by separate	163	77	15	71	51.84
+18401	80	Writer	Random old	Last	152	57	49	46	53.618
+18401	80	Writer	Random old	First	152	75	26	51	57.895
+18401	80	Writer	Random old	Separate	152	85	8	59	58.553
+18401	80	Writer	Random old	Pair	152	85	8	59	58.553
+18401	80	Writer	Random old	Pair divided by separate	152	64	8	80	44.737
+18402	80	Writer	Random old	Last	168	49	51	68	44.345
+18402	80	Writer	Random old	First	168	69	31	68	50.298
+18402	80	Writer	Random old	Separate	168	74	11	83	47.321
+18402	80	Writer	Random old	Pair	168	79	11	78	50.298
+18402	80	Writer	Random old	Pair divided by separate	168	76	11	81	48.512
+18403	80	Writer	Random old	Last	153	47	51	55	47.386
+18403	80	Writer	Random old	First	153	60	28	65	48.366
+18403	80	Writer	Random old	Separate	153	67	9	77	46.732
+18403	80	Writer	Random old	Pair	153	66	9	78	46.078
+18403	80	Writer	Random old	Pair divided by separate	153	69	9	75	48.039
+18404	80	Writer	Random old	Last	149	50	43	56	47.987
+18404	80	Writer	Random old	First	149	61	26	62	49.664
+18404	80	Writer	Random old	Separate	149	71	9	69	50.671
+18404	80	Writer	Random old	Pair	149	73	9	67	52.013
+18404	80	Writer	Random old	Pair divided by separate	149	66	9	74	47.315
+18405	80	Writer	Random old	Last	170	49	66	55	48.235
+18405	80	Writer	Random old	First	170	72	26	72	50.0
+18405	80	Writer	Random old	Separate	170	73	12	85	46.471
+18405	80	Writer	Random old	Pair	170	77	12	81	48.824
+18405	80	Writer	Random old	Pair divided by separate	170	81	12	77	51.176
+18406	80	Writer	Random old	Last	181	63	49	69	48.343
+18406	80	Writer	Random old	First	181	66	38	77	46.961
+18406	80	Writer	Random old	Separate	181	76	10	95	44.751
+18406	80	Writer	Random old	Pair	181	69	10	102	40.884
+18406	80	Writer	Random old	Pair divided by separate	181	94	10	77	54.696
+18407	80	Writer	Random old	Last	168	63	53	52	53.274
+18407	80	Writer	Random old	First	168	65	31	72	47.917
+18407	80	Writer	Random old	Separate	168	77	14	77	50.0
+18407	80	Writer	Random old	Pair	168	81	14	73	52.381
+18407	80	Writer	Random old	Pair divided by separate	168	85	14	69	54.762
+18408	80	Writer	Random old	Last	146	53	38	55	49.315
+18408	80	Writer	Random old	First	146	61	32	53	52.74
+18408	80	Writer	Random old	Separate	146	73	9	64	53.082
+18408	80	Writer	Random old	Pair	146	73	9	64	53.082
+18408	80	Writer	Random old	Pair divided by separate	146	66	9	71	48.288
+18409	80	Writer	Random old	Last	167	58	51	58	50.0
+18409	80	Writer	Random old	First	167	68	26	73	48.503
+18409	80	Writer	Random old	Separate	167	79	8	80	49.701
+18409	80	Writer	Random old	Pair	167	75	8	84	47.305
+18409	80	Writer	Random old	Pair divided by separate	167	72	8	87	45.509
+18410	80	Writer	Random old	Last	178	53	48	77	43.258
+18410	80	Writer	Random old	First	178	77	25	76	50.281
+18410	80	Writer	Random old	Separate	178	83	5	90	48.034
+18410	80	Writer	Random old	Pair	178	81	5	92	46.91
+18410	80	Writer	Random old	Pair divided by separate	178	86	5	87	49.719
+18411	80	Writer	Random old	Last	141	43	37	61	43.617
+18411	80	Writer	Random old	First	141	59	27	55	51.418
+18411	80	Writer	Random old	Separate	141	66	6	69	48.936
+18411	80	Writer	Random old	Pair	141	64	6	71	47.518
+18411	80	Writer	Random old	Pair divided by separate	141	60	6	75	44.681
+18400	80	Random old	Random old	Last	163	59	57	47	53.681
+18400	80	Random old	Random old	First	163	64	30	69	48.466
+18400	80	Random old	Random old	Separate	163	68	15	80	46.319
+18400	80	Random old	Random old	Pair	163	69	16	78	47.239
+18400	80	Random old	Random old	Pair divided by separate	163	71	15	77	48.16
+18401	80	Random old	Random old	Last	152	51	49	52	49.671
+18401	80	Random old	Random old	First	152	60	26	66	48.026
+18401	80	Random old	Random old	Separate	152	75	8	69	51.974
+18401	80	Random old	Random old	Pair	152	69	9	74	48.355
+18401	80	Random old	Random old	Pair divided by separate	152	76	8	68	52.632
+18402	80	Random old	Random old	Last	168	67	51	50	55.06
+18402	80	Random old	Random old	First	168	65	32	71	48.214
+18402	80	Random old	Random old	Separate	168	80	11	77	50.893
+18402	80	Random old	Random old	Pair	168	81	11	76	51.488
+18402	80	Random old	Random old	Pair divided by separate	168	79	11	78	50.298
+18403	80	Random old	Random old	Last	153	52	51	50	50.654
+18403	80	Random old	Random old	First	153	76	28	49	58.824
+18403	80	Random old	Random old	Separate	153	81	9	63	55.882
+18403	80	Random old	Random old	Pair	153	68	9	76	47.386
+18403	80	Random old	Random old	Pair divided by separate	153	56	9	88	39.542
+18404	80	Random old	Random old	Last	149	58	43	48	53.356
+18404	80	Random old	Random old	First	149	71	26	52	56.376
+18404	80	Random old	Random old	Separate	149	76	9	64	54.027
+18404	80	Random old	Random old	Pair	149	74	9	66	52.685
+18404	80	Random old	Random old	Pair divided by separate	149	69	9	71	49.329
+18405	80	Random old	Random old	Last	170	50	66	54	48.824
+18405	80	Random old	Random old	First	170	82	26	62	55.882
+18405	80	Random old	Random old	Separate	170	87	12	71	54.706
+18405	80	Random old	Random old	Pair	170	86	14	70	54.706
+18405	80	Random old	Random old	Pair divided by separate	170	85	12	73	53.529
+18406	80	Random old	Random old	Last	181	63	49	69	48.343
+18406	80	Random old	Random old	First	181	63	38	80	45.304
+18406	80	Random old	Random old	Separate	181	82	10	89	48.066
+18406	80	Random old	Random old	Pair	181	86	10	85	50.276
+18406	80	Random old	Random old	Pair divided by separate	181	82	10	89	48.066
+18407	80	Random old	Random old	Last	168	50	53	65	45.536
+18407	80	Random old	Random old	First	168	71	31	66	51.488
+18407	80	Random old	Random old	Separate	168	70	14	84	45.833
+18407	80	Random old	Random old	Pair	168	73	15	80	47.917
+18407	80	Random old	Random old	Pair divided by separate	168	81	14	73	52.381
+18408	80	Random old	Random old	Last	146	65	38	43	57.534
+18408	80	Random old	Random old	First	146	63	32	51	54.11
+18408	80	Random old	Random old	Separate	146	72	9	65	52.397
+18408	80	Random old	Random old	Pair	146	75	9	62	54.452
+18408	80	Random old	Random old	Pair divided by separate	146	61	9	76	44.863
+18409	80	Random old	Random old	Last	167	54	51	62	47.605
+18409	80	Random old	Random old	First	167	65	26	76	46.707
+18409	80	Random old	Random old	Separate	167	78	8	81	49.102
+18409	80	Random old	Random old	Pair	167	89	8	70	55.689
+18409	80	Random old	Random old	Pair divided by separate	167	84	8	75	52.695
+18410	80	Random old	Random old	Last	178	80	48	50	58.427
+18410	80	Random old	Random old	First	178	79	25	74	51.404
+18410	80	Random old	Random old	Separate	178	100	5	73	57.584
+18410	80	Random old	Random old	Pair	178	98	7	73	57.022
+18410	80	Random old	Random old	Pair divided by separate	178	101	5	72	58.146
+18411	80	Random old	Random old	Last	141	55	37	49	52.128
+18411	80	Random old	Random old	First	141	58	27	56	50.709
+18411	80	Random old	Random old	Separate	141	75	6	60	55.319
+18411	80	Random old	Random old	Pair	141	74	6	61	54.61
+18411	80	Random old	Random old	Pair divided by separate	141	78	6	57	57.447
+18400	80	Writer	Both random	Last	315	116	82	117	49.841
+18400	80	Writer	Both random	First	315	122	55	138	47.46
+18400	80	Writer	Both random	Separate	315	135	22	158	46.349
+18400	80	Writer	Both random	Pair	315	141	22	152	48.254
+18400	80	Writer	Both random	Pair divided by separate	315	146	22	147	49.841
+18401	80	Writer	Both random	Last	299	113	79	107	51.003
+18401	80	Writer	Both random	First	299	121	55	123	49.666
+18401	80	Writer	Both random	Separate	299	138	14	147	48.495
+18401	80	Writer	Both random	Pair	299	141	14	144	49.498
+18401	80	Writer	Both random	Pair divided by separate	299	148	14	137	51.839
+18402	80	Writer	Both random	Last	306	111	91	104	51.144
+18402	80	Writer	Both random	First	306	116	52	138	46.405
+18402	80	Writer	Both random	Separate	306	134	21	151	47.222
+18402	80	Writer	Both random	Pair	306	136	21	149	47.876
+18402	80	Writer	Both random	Pair divided by separate	306	146	21	139	51.144
+18403	80	Writer	Both random	Last	330	112	100	118	49.091
+18403	80	Writer	Both random	First	330	124	56	150	46.061
+18403	80	Writer	Both random	Separate	330	142	21	167	46.212
+18403	80	Writer	Both random	Pair	330	149	21	160	48.333
+18403	80	Writer	Both random	Pair divided by separate	330	159	21	150	51.364
+18404	80	Writer	Both random	Last	332	120	107	105	52.259
+18404	80	Writer	Both random	First	332	139	47	146	48.946
+18404	80	Writer	Both random	Separate	332	157	19	156	50.151
+18404	80	Writer	Both random	Pair	332	154	19	159	49.247
+18404	80	Writer	Both random	Pair divided by separate	332	155	19	158	49.548
+18405	80	Writer	Both random	Last	288	102	76	110	48.611
+18405	80	Writer	Both random	First	288	110	51	127	47.049
+18405	80	Writer	Both random	Separate	288	134	23	131	50.521
+18405	80	Writer	Both random	Pair	288	134	23	131	50.521
+18405	80	Writer	Both random	Pair divided by separate	288	142	23	123	53.299
+18406	80	Writer	Both random	Last	333	122	93	118	50.601
+18406	80	Writer	Both random	First	333	129	60	144	47.748
+18406	80	Writer	Both random	Separate	333	147	11	175	45.796
+18406	80	Writer	Both random	Pair	333	162	11	160	50.3
+18406	80	Writer	Both random	Pair divided by separate	333	151	11	171	46.997
+18407	80	Writer	Both random	Last	306	103	91	112	48.529
+18407	80	Writer	Both random	First	306	128	52	126	50.327
+18407	80	Writer	Both random	Separate	306	149	21	136	52.124
+18407	80	Writer	Both random	Pair	306	157	21	128	54.739
+18407	80	Writer	Both random	Pair divided by separate	306	138	21	147	48.529
+18408	80	Writer	Both random	Last	305	118	97	90	54.59
+18408	80	Writer	Both random	First	305	117	60	128	48.197
+18408	80	Writer	Both random	Separate	305	141	19	145	49.344
+18408	80	Writer	Both random	Pair	305	139	19	147	48.689
+18408	80	Writer	Both random	Pair divided by separate	305	147	19	139	51.311
+18409	80	Writer	Both random	Last	306	112	89	105	51.144
+18409	80	Writer	Both random	First	306	117	59	130	47.876
+18409	80	Writer	Both random	Separate	306	142	16	148	49.02
+18409	80	Writer	Both random	Pair	306	132	16	158	45.752
+18409	80	Writer	Both random	Pair divided by separate	306	139	16	151	48.039
+18410	80	Writer	Both random	Last	281	98	93	90	51.423
+18410	80	Writer	Both random	First	281	122	47	112	51.779
+18410	80	Writer	Both random	Separate	281	137	18	126	51.957
+18410	80	Writer	Both random	Pair	281	136	18	127	51.601
+18410	80	Writer	Both random	Pair divided by separate	281	148	18	115	55.872
+18411	80	Writer	Both random	Last	302	101	92	109	48.675
+18411	80	Writer	Both random	First	302	117	59	126	48.51
+18411	80	Writer	Both random	Separate	302	141	18	143	49.669
+18411	80	Writer	Both random	Pair	302	145	19	138	51.159
+18411	80	Writer	Both random	Pair divided by separate	302	144	18	140	50.662
+18400	80	Both random	Both random	Last	315	128	82	105	53.651
+18400	80	Both random	Both random	First	315	140	55	120	53.175
+18400	80	Both random	Both random	Separate	315	165	22	128	55.873
+18400	80	Both random	Both random	Pair	315	166	22	127	56.19
+18400	80	Both random	Both random	Pair divided by separate	315	149	22	144	50.794
+18401	80	Both random	Both random	Last	299	118	79	102	52.676
+18401	80	Both random	Both random	First	299	124	55	120	50.669
+18401	80	Both random	Both random	Separate	299	143	14	142	50.167
+18401	80	Both random	Both random	Pair	299	149	14	136	52.174
+18401	80	Both random	Both random	Pair divided by separate	299	142	14	143	49.833
+18402	80	Both random	Both random	Last	306	111	91	104	51.144
+18402	80	Both random	Both random	First	306	136	52	118	52.941
+18402	80	Both random	Both random	Separate	306	147	21	138	51.471
+18402	80	Both random	Both random	Pair	306	145	22	139	50.98
+18402	80	Both random	Both random	Pair divided by separate	306	156	21	129	54.412
+18403	80	Both random	Both random	Last	330	99	100	131	45.152
+18403	80	Both random	Both random	First	330	149	56	125	53.636
+18403	80	Both random	Both random	Separate	330	155	21	154	50.152
+18403	80	Both random	Both random	Pair	330	153	24	153	50.0
+18403	80	Both random	Both random	Pair divided by separate	330	164	21	145	52.879
+18404	80	Both random	Both random	Last	332	113	107	112	50.151
+18404	80	Both random	Both random	First	332	149	47	136	51.958
+18404	80	Both random	Both random	Separate	332	162	19	151	51.657
+18404	80	Both random	Both random	Pair	332	152	20	160	48.795
+18404	80	Both random	Both random	Pair divided by separate	332	156	19	157	49.849
+18405	80	Both random	Both random	Last	288	113	76	99	52.431
+18405	80	Both random	Both random	First	288	116	51	121	49.132
+18405	80	Both random	Both random	Separate	288	147	23	118	55.035
+18405	80	Both random	Both random	Pair	288	143	24	121	53.819
+18405	80	Both random	Both random	Pair divided by separate	288	145	23	120	54.34
+18406	80	Both random	Both random	Last	333	110	93	130	46.997
+18406	80	Both random	Both random	First	333	123	60	150	45.946
+18406	80	Both random	Both random	Separate	333	149	11	173	46.396
+18406	80	Both random	Both random	Pair	333	148	11	174	46.096
+18406	80	Both random	Both random	Pair divided by separate	333	154	11	168	47.898
+18407	80	Both random	Both random	Last	306	101	91	114	47.876
+18407	80	Both random	Both random	First	306	124	52	130	49.02
+18407	80	Both random	Both random	Separate	306	129	21	156	45.588
+18407	80	Both random	Both random	Pair	306	121	21	164	42.974
+18407	80	Both random	Both random	Pair divided by separate	306	137	21	148	48.203
+18408	80	Both random	Both random	Last	305	103	97	105	49.672
+18408	80	Both random	Both random	First	305	124	60	121	50.492
+18408	80	Both random	Both random	Separate	305	140	19	146	49.016
+18408	80	Both random	Both random	Pair	305	138	19	148	48.361
+18408	80	Both random	Both random	Pair divided by separate	305	143	19	143	50.0
+18409	80	Both random	Both random	Last	306	118	89	99	53.105
+18409	80	Both random	Both random	First	306	132	59	115	52.778
+18409	80	Both random	Both random	Separate	306	160	16	130	54.902
+18409	80	Both random	Both random	Pair	306	152	16	138	52.288
+18409	80	Both random	Both random	Pair divided by separate	306	141	16	149	48.693
+18410	80	Both random	Both random	Last	281	85	93	103	46.797
+18410	80	Both random	Both random	First	281	115	47	119	49.288
+18410	80	Both random	Both random	Separate	281	127	18	136	48.399
+18410	80	Both random	Both random	Pair	281	119	19	143	45.73
+18410	80	Both random	Both random	Pair divided by separate	281	127	18	136	48.399
+18411	80	Both random	Both random	Last	302	101	92	109	48.675
+18411	80	Both random	Both random	First	302	115	59	128	47.848
+18411	80	Both random	Both random	Separate	302	131	18	153	46.358
+18411	80	Both random	Both random	Pair	302	136	18	148	48.013
+18411	80	Both random	Both random	Pair divided by separate	302	139	18	145	49.007

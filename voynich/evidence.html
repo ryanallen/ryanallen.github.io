@@ -1326,6 +1326,21 @@
   <div class="data" data-src="data/tests/joins-even.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-even.tsv" download>Download the scores</a> <a href="data/tests/code/joins-even.py" download>Get joins-even.py</a> <a href="data/tests/code/joins-move.py" download>joins-move.py</a> <a href="data/tests/code/joins-once.py" download>joins-once.py</a></p>
 
+  <h2 id="maker-blind">Can I tell where the line used to end?</h2>
+  <p>I took <a href="#maker-breaks">the same twelve books of nonsense</a>. I gave myself two places in a paragraph. One was a line break my writer made that I lost when I fit the words to a width. The other was a new break. I needed the two lines ending there to have the same number of words, each in its own layout. I drew pairs at random without using a place twice at that width.</p>
+  <p>I used the other eleven books to count how often I saw each combination of letters around the old breaks and the new ones. I added one to each count and divided old by new. I picked whichever place had the higher score. Ties count for half.</p>
+  <p>I tried the last letter alone, the first letter alone, the two scores multiplied together and the score for the pair. I also divided the pair score by the product to see what was left. At full width I had 3,737 choices. Reading the pair got 80.6% right. Multiplying the two separate scores got 79.3%.</p>
+  <p>Then I put the old breaks in at random in each paragraph, keeping their number. I tried random places for both sets of breaks too. With the same pair scores from the writer, I got 49.2% and 50.2% at full width. The table also shows what happens if I learn the scores from the random cuts.</p>
+  <div class="data" data-src="data/tests/maker-blind.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-blind.tsv" download>Download the scores</a> <a href="data/tests/code/maker-blind.py" download>Get maker-blind.py</a> <a href="data/tests/code/maker-breaks.py" download>maker-breaks.py</a> <a href="data/tests/maker-breaks.tsv" download>maker-breaks.tsv</a> <a href="data/tests/code/maker-wrap.py" download>maker-wrap.py</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a></p>
+
+  <h2 id="maker-joint">How much does it help to use the two letters together?</h2>
+  <p>I learned the scores from all <a href="#maker-blind">twelve books</a> on the odd leaves. I tried them at full width on the even leaves in the <a href="#joins-fresh">48 other books of nonsense</a>. I used new places in books I’d already used to try other things.</p>
+  <p>For each guess I kept the two last letters in place. I moved the two first letters together to another guess in the same book, old to old and new to new. They could also stay put. This keeps both scores for a single letter the same. I did it a thousand times.</p>
+  <p>Using each letter separately got 80.5% right. Reading the pair together got 81.4%. None of the mixes gave me that much of a gain. With random old breaks I got a gain about as big, starting from 47.9%. This time 200 mixes did at least as well.</p>
+  <div class="data" data-src="data/tests/maker-joint.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-joint.tsv" download>Download the scores</a> <a href="data/tests/code/maker-joint.py" download>Get maker-joint.py</a> <a href="data/tests/code/maker-blind.py" download>maker-blind.py</a> <a href="data/tests/code/joins-fresh.py" download>joins-fresh.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
