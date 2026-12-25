@@ -575,6 +575,13 @@
   <div class="data" data-src="data/tests/maker-rules.tsv">Loading…</div>
   <p class="get"><a href="data/tests/maker-rules.tsv" download>Download the scores</a> <a href="data/tests/code/maker-rules.py" download>Get maker-rules.py</a> <a href="data/tests/code/maker-try.py" download>maker-try.py</a> <a href="data/tests/code/drift-tune.py" download>drift-tune.py</a></p>
 
+  <h2 id="stack-boxes">Are the repeats one above the other on the page?</h2>
+  <p>I used Rozanova and Temerev’s boxes around words, fitted to Yale’s pictures. I kept words that agreed letter for letter with Zandbergen and Landini’s copy. I left the first and last word off each line. I looked for six signs in a row starting at the beginning of a word. They could run into another word.</p>
+  <p>I tried two ways of checking whether the starts lined up. I counted signs from the left and let the count be off by one. Then I compared the left edges of the boxes. I let them be off by the usual width of one sign on that page. I divided the width of each word by the number of signs in it and took the middle answer.</p>
+  <p>I traded the places of words that had the same number of signs on the same page, 500 times. I kept each repeat on its own line and changed only how far across it started. These are estimates of where the words sit. They can’t tell me where a repeat starts inside a word.</p>
+  <div class="data" data-src="data/tests/stack-boxes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-boxes.tsv" download>Download the scores</a> <a href="data/tests/code/stack-boxes.py" download>Get stack-boxes.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
