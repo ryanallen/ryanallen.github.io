@@ -5,7 +5,7 @@
 A subject brings the same words back. Copying with changes also brings back words one letter off. For every two words of four letters or more
 in two neighboring paragraphs of a page: how often are they the same word, and how often one letter off (one added, dropped or changed)? Each
 as many times the rate for paragraphs of pages five or more apart. "Of the same words" leaves the words alone: near misses per same word,
-near and far. Star, bath and plant pages, each alone, of the Voynich (two typed copies), of quimqu's five fakes and of
+near and far. Star, bath and plant pages, each alone (the star pages again without page 58, which is written the first way, Currier A), of the Voynich (two typed copies), of quimqu's five fakes and of
 16 books from my own fake maker (fake-web-check.mjs into sources/controls/web-fakes), and the CoReMA cookbooks as in star-openers.py with 40
 neighboring pairs or more. The spread is from the text's pages drawn again with replacement, 300 times. In the Voynich ch and sh are one letter.
 """
@@ -70,9 +70,9 @@ def ratio(N, F, ix):
 
 def texts():
     T = {}
-    for sec, where in (("S", "star pages"), ("B", "bath pages"), ("H", "plant pages")):
+    for sec, where in (("S", "star pages"), ("S", "star pages without page 58"), ("B", "bath pages"), ("H", "plant pages")):
         with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
-            star = {q["page"] for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t") if q["section"] == sec and q["set"] == "development"}
+            star = {q["page"] for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t") if q["section"] == sec and q["set"] == "development" and not ("58" in where and q["page"].startswith("f58"))}
         for n in ("ZL", "IT"):
             T[f"Voynich {where} ({n})"] = [p for k, p in M.reset_pages(n).items() if k in star]
         for i, n in enumerate(M.FAKES):

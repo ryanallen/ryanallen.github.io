@@ -30,12 +30,12 @@ def main():
             continue
         rows.append((name, *measure(P)))
     (ROOT / "meaning/nearness-without-top.tsv").write_text("# written by tools/nearness-without-top.py\ntext\tall_words\tless_5\tless_10\tless_20\tlowest_page_out\n" + "\n".join("\t".join([q[0]] + [f"{x:.2f}" for x in q[1:]]) for q in rows) + "\n", encoding="utf-8", newline="\n")
-    for where in ("star", "bath", "plant"):
+    for where in ("star pages", "without page 58", "bath", "plant"):
         print(where)
         for q in rows:
-            if "Voynich" in q[0] and where in q[0]:
+            if "Voynich" in q[0] and where in q[0] and (where != "star pages" or "58" not in q[0]):
                 print("  ", q[0], " ".join(f"{x:.2f}" for x in q[1:]))
-        F = [q for q in rows if "fake" in q[0] and where in q[0]]
+        F = [q for q in rows if "fake" in q[0] and where in q[0] and (where != "star pages" or "58" not in q[0])]
         for i, k in enumerate(("all", "-5", "-10", "-20", "page out")):
             print("   fakes", k, " ".join(f"{x:.2f}" for x in sorted((q[i + 1] for q in F), reverse=True)))
     K = [q for q in rows if q[0].startswith("cookbook")]
