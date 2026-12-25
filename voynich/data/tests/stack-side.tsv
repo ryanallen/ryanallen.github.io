@@ -1,0 +1,41 @@
+Book	Width difference allowed	Lines apart	Line pairs	Pairs of starts	Matches	Within a letter	Line pairs with a match	Planted matches	Planted and aligned	Matches per 10,000
+Independent	1	Adjacent	2300	57500	1	0	1	0	0	0.174
+Independent	1	Two to five	8200	205000	4	1	4	0	0	0.195
+Independent	3	Adjacent	2300	57500	1	0	1	0	0	0.174
+Independent	3	Two to five	8200	205000	4	1	4	0	0	0.195
+One word over	1	Adjacent	2300	57500	1395	0	1200	1200	0	242.609
+One word over	1	Two to five	8200	205000	5	0	5	0	0	0.244
+One word over	3	Adjacent	2300	57500	1395	0	1200	1200	0	242.609
+One word over	3	Two to five	8200	205000	5	0	5	0	0	0.244
+Shared choice	1	Adjacent	2300	57500	1399	0	1201	1200	0	243.304
+Shared choice	1	Two to five	8200	205000	4	0	4	0	0	0.195
+Shared choice	3	Adjacent	2300	57500	1399	0	1201	1200	0	243.304
+Shared choice	3	Two to five	8200	205000	4	0	4	0	0	0.195
+Straight	1	Adjacent	2300	57500	1396	771	1201	1200	655	242.783
+Straight	1	Two to five	8200	205000	3	0	3	0	0	0.146
+Straight	3	Adjacent	2300	57500	1396	771	1201	1200	655	242.783
+Straight	3	Two to five	8200	205000	3	0	3	0	0	0.146
+Copy from above	1	Adjacent	2300	57500	1398	730	1201	0	0	243.13
+Copy from above	1	Two to five	8200	205000	6	0	6	0	0	0.293
+Copy from above	3	Adjacent	2300	57500	1398	730	1201	0	0	243.13
+Copy from above	3	Two to five	8200	205000	6	0	6	0	0	0.293
+Fixed opening	1	Adjacent	2300	57500	2	0	2	0	0	0.348
+Fixed opening	1	Two to five	8200	205000	5	2	5	0	0	0.244
+Fixed opening	3	Adjacent	2300	57500	2	0	2	0	0	0.348
+Fixed opening	3	Two to five	8200	205000	5	2	5	0	0	0.244
+German	1	Adjacent	7925	152356	407	52	335	0	0	26.714
+German	1	Two to five	27618	541922	1070	136	842	0	0	19.745
+German	3	Adjacent	21949	434947	1111	116	887	0	0	25.543
+German	3	Two to five	77036	1522255	2836	323	2245	0	0	18.63
+Random letters	1	Adjacent	2300	57500	2	0	2	0	0	0.348
+Random letters	1	Two to five	8200	205000	5	0	5	0	0	0.244
+Random letters	3	Adjacent	2300	57500	2	0	2	0	0	0.348
+Random letters	3	Two to five	8200	205000	5	0	5	0	0	0.244
+Voynich A	1	Adjacent	209	3810	4	0	3	0	0	10.499
+Voynich A	1	Two to five	365	6246	11	2	10	0	0	17.611
+Voynich A	3	Adjacent	318	5202	8	1	6	0	0	15.379
+Voynich A	3	Two to five	697	11011	15	2	13	0	0	13.623
+Voynich B	1	Adjacent	278	11383	74	4	56	0	0	65.009
+Voynich B	1	Two to five	757	32634	200	9	137	0	0	61.286
+Voynich B	3	Adjacent	440	17186	118	5	87	0	0	68.661
+Voynich B	3	Two to five	1443	59774	355	16	244	0	0	59.39

@@ -1525,6 +1525,23 @@
   <div class="data" data-src="data/tests/room-digits.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-digits.tsv" download>Download the scores</a> <a href="data/tests/code/room-digits.py" download>Get room-digits.py</a> <a href="data/tests/code/room-hard.py" download>room-hard.py</a> <a href="data/tests/code/room-cluster.py" download>room-cluster.py</a></p>
 
+  <h2 id="room-three">Are three lines enough to tell a straight edge?</h2>
+  <p>I let the right margin move up to five letters each way on 800 made-up pages. I tried <a href="#room-steady">the same rule for a steady edge</a>. With twelve line ends 26 pages slipped through. With three random lines and a little reading error I let 246 through.</p>
+  <p>I had three ordinary ruler readings on 27 pages I’d picked by their boxes. All passed. I’d already picked pages with steady edges and left out the worst disagreement on each. Three readings can’t check that choice very well.</p>
+  <p>In the rows marked Pair I measured how far apart two ends were in letters. On the same page I got about one letter on average. Taking the second end from another page I got about a letter and a half. I measured from the middle of each page’s twelve box ends.</p>
+  <p>I put the hard lines in their own rows. Pair one with an ordinary line and the ends were about a letter and a half apart even on the same page. The other rows give the spread of a set of ends, measured by the standard deviation.</p>
+  <div class="data" data-src="data/tests/room-three.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-three.tsv" download>Download the scores</a> <a href="data/tests/code/room-three.py" download>Get room-three.py</a> <a href="data/tests/code/room-edge.py" download>room-edge.py</a> <a href="data/tests/room-steady.tsv" download>room-steady.tsv</a> <a href="data/tests/room-ruler.tsv" download>room-ruler.tsv</a> <a href="data/tests/room-agree.tsv" download>room-agree.tsv</a> <a href="data/tests/room-hard.tsv" download>room-hard.tsv</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a></p>
+
+  <h2 id="stack-side">What if the writer looked up and a word to the side?</h2>
+  <p>I made up lines of eight words of five letters apiece. Every other line I copied two words from the line above. I tried the same spot in the row and one word to the left or right. I let the letters take up different amounts of room.</p>
+  <p>I looked for the <a href="#stack-span">same six letters</a> starting inside both lines at the start of a word. Of 1,200 copies in the same spot in the row, 655 started within a letter of each other. Moving over one word I got none. The planted columns count just the starts I marked in these new drawings.</p>
+  <p>I let a match count anywhere across the line. I got all the copies back. I also got every match where I picked a pair of words in advance and put them on both lines. Neither line had to copy the other.</p>
+  <p>I allowed the lines to differ in width by up to three letters. Per 10,000 pairs of places to start, the German books gave me about 26 matches on the next line and 19 two to five lines away. I used the German line breaks and made up the widths.</p>
+  <p>In the B writing I got about 69 and 59. In A I got about 15 and 14. Allow only a letter’s difference in width and A goes the other way. One long match can give me several starts.</p>
+  <div class="data" data-src="data/tests/stack-side.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-side.tsv" download>Download the scores</a> <a href="data/tests/code/stack-side.py" download>Get stack-side.py</a> <a href="data/tests/code/stack-span.py" download>stack-span.py</a> <a href="data/tests/code/stack-ruler.py" download>stack-ruler.py</a> <a href="data/tests/stack-span.tsv" download>stack-span.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
