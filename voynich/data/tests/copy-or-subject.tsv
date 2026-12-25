@@ -1,0 +1,58 @@
+Text	Neighboring paragraphs	Same word, next door against far apart	Likely range	One letter off, next door against far apart	One letter off for each same word
+Voynich star pages (ZL)	170	1.73	0.75 to 0.90	1.42	0.82
+Voynich star pages (IT)	176	1.76	0.80 to 0.90	1.49	0.85
+quimqu's fake 1, star pages	170	1.25	0.79 to 1.05	1.14	0.91
+quimqu's fake 2, star pages	170	1.30	0.77 to 0.95	1.11	0.85
+quimqu's fake 3, star pages	170	1.33	0.75 to 0.98	1.14	0.86
+quimqu's fake 4, star pages	170	1.34	0.76 to 0.93	1.12	0.84
+quimqu's fake 5, star pages	170	1.18	0.85 to 1.00	1.09	0.92
+my fake 1, star pages	170	1.23	0.82 to 1.00	1.11	0.91
+my fake 2, star pages	170	1.33	0.83 to 1.04	1.23	0.93
+my fake 3, star pages	170	1.47	0.77 to 0.93	1.24	0.84
+my fake 4, star pages	170	1.34	0.77 to 0.96	1.15	0.86
+my fake 5, star pages	170	1.84	0.61 to 1.01	1.44	0.78
+my fake 6, star pages	170	1.38	0.89 to 1.01	1.31	0.95
+my fake 7, star pages	170	1.22	0.84 to 0.98	1.11	0.91
+my fake 8, star pages	170	1.28	0.85 to 1.02	1.19	0.93
+my fake 9, star pages	170	1.22	0.77 to 0.95	1.04	0.86
+my fake 10, star pages	170	1.69	0.71 to 0.89	1.34	0.79
+my fake 11, star pages	170	1.30	0.89 to 1.04	1.25	0.96
+my fake 12, star pages	170	1.13	0.89 to 1.01	1.07	0.95
+my fake 13, star pages	170	1.37	0.83 to 0.99	1.25	0.91
+my fake 14, star pages	170	1.48	0.85 to 1.04	1.39	0.94
+my fake 15, star pages	170	1.52	0.72 to 0.95	1.25	0.83
+my fake 16, star pages	170	1.29	0.85 to 1.01	1.20	0.93
+cookbook a1	130	3.07	0.43 to 0.76	1.75	0.57
+cookbook b1	70	1.64	0.65 to 0.90	1.26	0.77
+cookbook b4	260	1.96	0.56 to 0.75	1.27	0.65
+cookbook br1	40	1.60	0.54 to 0.88	1.10	0.69
+cookbook bs1	277	1.74	0.68 to 0.87	1.34	0.77
+cookbook bs2	58	1.31	0.60 to 1.13	1.08	0.82
+cookbook db1	48	1.42	0.53 to 1.41	1.22	0.86
+cookbook ds1	65	1.56	0.64 to 0.88	1.17	0.75
+cookbook er2	166	1.93	0.54 to 0.76	1.24	0.64
+cookbook gr1	240	1.81	0.61 to 0.78	1.25	0.69
+cookbook h2	98	2.14	0.47 to 0.69	1.22	0.57
+cookbook h3	81	1.49	0.75 to 1.04	1.32	0.89
+cookbook h4	56	1.86	0.64 to 1.08	1.55	0.84
+cookbook ha1	44	6.19	0.10 to 1.00	1.92	0.31
+cookbook k1	168	1.80	0.61 to 0.82	1.28	0.71
+cookbook ka1	103	1.72	0.56 to 0.88	1.21	0.70
+cookbook m10	50	1.53	0.42 to 0.75	0.86	0.56
+cookbook m11	95	2.22	0.50 to 0.77	1.38	0.62
+cookbook m2	78	1.66	0.60 to 0.86	1.20	0.72
+cookbook m9	99	1.93	0.63 to 0.86	1.42	0.74
+cookbook pa1	82	2.13	0.51 to 0.81	1.36	0.64
+cookbook pr1	66	1.40	0.66 to 0.86	1.05	0.75
+cookbook sb2	63	2.25	0.57 to 0.96	1.67	0.74
+cookbook so1	148	1.66	0.77 to 1.01	1.47	0.88
+cookbook w1	255	2.01	0.54 to 0.69	1.23	0.61
+cookbook w4	161	1.29	0.71 to 0.98	1.08	0.84
+cookbook wo1	137	2.55	0.45 to 0.74	1.48	0.58
+cookbook wo10	103	1.88	0.53 to 0.77	1.21	0.64
+cookbook wo2	79	1.61	0.58 to 0.91	1.17	0.73
+cookbook wo3	169	2.27	0.48 to 0.65	1.27	0.56
+cookbook wo4	128	1.96	0.57 to 0.82	1.34	0.69
+cookbook wo7	440	1.80	0.61 to 0.72	1.19	0.66
+cookbook wo8	232	1.18	0.80 to 1.02	1.07	0.91
+cookbook wo9	205	2.01	0.52 to 0.67	1.18	0.59
