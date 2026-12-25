@@ -1,0 +1,52 @@
+Which test	How far the margin moves	Page	Pages	Most spread allowed	Typical spread in sign widths	Pages within the limit
+Pick the rule	0	Made up	800	2.45	1.861	748
+Pick the rule	2	Made up	800	2.45	2.323	485
+Pick the rule	5	Made up	800	2.45	3.574	36
+Try it again	0	Made up	800	2.45	1.888	747
+Try it again	2	Made up	800	2.45	2.314	497
+Try it again	5	Made up	800	2.45	3.617	22
+Voynich	Unknown	f103r	1	2.45	0.797	1
+Voynich	Unknown	f103v	1	2.45	0.606	1
+Voynich	Unknown	f104r	1	2.45	1.113	1
+Voynich	Unknown	f104v	1	2.45	0.306	1
+Voynich	Unknown	f107r	1	2.45	1.284	1
+Voynich	Unknown	f107v	1	2.45	0.604	1
+Voynich	Unknown	f108r	1	2.45	1.095	1
+Voynich	Unknown	f108v	1	2.45	0.373	1
+Voynich	Unknown	f111r	1	2.45	1.593	1
+Voynich	Unknown	f111v	1	2.45	0.611	1
+Voynich	Unknown	f112r	1	2.45	5.887	0
+Voynich	Unknown	f112v	1	2.45	0.619	1
+Voynich	Unknown	f115r	1	2.45	0.584	1
+Voynich	Unknown	f115v	1	2.45	0.815	1
+Voynich	Unknown	f116r	1	2.45	1.737	1
+Voynich	Unknown	f17v	1	2.45	2.336	1
+Voynich	Unknown	f1r	1	2.45	9.294	0
+Voynich	Unknown	f24r	1	2.45	1.408	1
+Voynich	Unknown	f31r	1	2.45	7.631	0
+Voynich	Unknown	f37v	1	2.45	3.022	0
+Voynich	Unknown	f43v	1	2.45	0.893	1
+Voynich	Unknown	f49r	1	2.45	4.686	0
+Voynich	Unknown	f56r	1	2.45	7.295	0
+Voynich	Unknown	f58r	1	2.45	1.596	1
+Voynich	Unknown	f58v	1	2.45	0.769	1
+Voynich	Unknown	f6v	1	2.45	5.378	0
+Voynich	Unknown	f75v	1	2.45	0.763	1
+Voynich	Unknown	f76r	1	2.45	0.782	1
+Voynich	Unknown	f76v	1	2.45	0.298	1
+Voynich	Unknown	f78r	1	2.45	5.108	0
+Voynich	Unknown	f78v	1	2.45	0.801	1
+Voynich	Unknown	f79r	1	2.45	0.624	1
+Voynich	Unknown	f79v	1	2.45	1.056	1
+Voynich	Unknown	f80r	1	2.45	0.774	1
+Voynich	Unknown	f80v	1	2.45	1.971	1
+Voynich	Unknown	f81r	1	2.45	4.150	0
+Voynich	Unknown	f81v	1	2.45	0.495	1
+Voynich	Unknown	f83r	1	2.45	0.721	1
+Voynich	Unknown	f83v	1	2.45	0.681	1
+Voynich	Unknown	f84r	1	2.45	1.792	1
+Voynich	Unknown	f84v	1	2.45	10.445	0
+Voynich	Unknown	f85r1	1	2.45	0.881	1
+Voynich	Unknown	f86v3	1	2.45	22.524	0
+Voynich	Unknown	f86v5	1	2.45	0.929	1
+Voynich	Unknown	f93r	1	2.45	9.705	0
