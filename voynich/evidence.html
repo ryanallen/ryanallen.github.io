@@ -777,6 +777,18 @@
   <div class="data" data-src="data/tests/pages-trios.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-trios.tsv" download>Download the scores</a> <a href="data/tests/code/pages-sheet.py" download>Get pages-sheet.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
 
+  <h2 id="pages-boundary">How many changes of section can I check?</h2>
+  <p>I took <a href="#pages-apart">every pair of pages equally far from a center page</a> up to ten places away. The handwriting and Currier mark had to match. Among the pages I could use in that stretch I wanted just one change of section. I gave each change equal weight, even if I could compare more pages around one change than another.</p>
+  <p>The score is how many extra words the center page shares with the page in its own section, out of 50. A gathering is a bundle of folded sheets sewn together. I made up 500 books by picking a pile of 150 words at random for each gathering from the same hand and style. Each time I picked a word from the pile I put it back. Each page kept its word count.</p>
+  <div class="data" data-src="data/tests/pages-boundary.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-boundary.tsv" download>Download the scores</a> <a href="data/tests/code/pages-boundary.py" download>Get pages-boundary.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="pages-bundles">What if I forget how far apart the pages are?</h2>
+  <p>I checked every working page with paragraph words and a numbered hand. I divided each folded sheet by hand and Currier mark. That gave me 43 groups on 41 sheets. I did the same for the bundles of sheets. I wanted two sheets with pages from the same section and a third with a page from a different one, all in the same bundle.</p>
+  <p>I tried again with the names of the sections mixed up at random among the pages. That’s a check that the count works. With a minimum of one clear word or 20 I got the same pages both times.</p>
+  <div class="data" data-src="data/tests/pages-bundles.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-bundles.tsv" download>Download the scores</a> <a href="data/tests/code/pages-bundles.py" download>Get pages-bundles.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
