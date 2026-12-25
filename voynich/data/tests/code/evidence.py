@@ -775,6 +775,16 @@ SAVED = {
         ("second", "Only the second too long", str),
         ("extra", "Extra points per 100", str),
     ], None),
+    "labels-near": ("labels-near", "labels-near.py", [
+        ("spaces", "Doubtful spaces", str),
+        ("book", "Writing", str),
+        ("group", "Pages compared", str),
+        ("pages", "Pages", str),
+        ("labels", "Labels", str),
+        ("here", "Matches here", str),
+        ("other", "Expected elsewhere", str),
+        ("percent", "Deals as good or better (%)", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

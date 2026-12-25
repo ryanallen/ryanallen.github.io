@@ -1,0 +1,25 @@
+Doubtful spaces	Writing	Pages compared	Pages	Labels	Matches here	Expected elsewhere	Deals as good or better (%)
+Join	Manuscript	Stars hand 4	5	77	1	0.750	50.00000000
+Join	Manuscript	Baths hand 2	6	54	12	10.000	27.50000000
+Join	Manuscript	Small plants hand 1	9	125	4	3.375	47.05908289
+Join	Manuscript	All	20	256	17	14.125	21.62879028
+Join	Scrambled	Stars hand 4	5	77	2	0.500	25.00000000
+Join	Scrambled	Baths hand 2	6	54	8	10.800	91.94444444
+Join	Scrambled	Small plants hand 1	9	125	4	3.375	47.05908289
+Join	Scrambled	All	20	256	14	14.675	67.61418746
+Join	One copied per page	Stars hand 4	5	77	5	1.000	1.66666667
+Join	One copied per page	Baths hand 2	6	54	18	10.800	0.83333333
+Join	One copied per page	Small plants hand 1	9	125	13	4.500	0.01102293
+Join	One copied per page	All	20	256	36	16.300	0.00000193
+Split	Manuscript	Stars hand 4	5	74	1	0.750	50.00000000
+Split	Manuscript	Baths hand 2	6	52	12	9.800	23.61111111
+Split	Manuscript	Small plants hand 1	9	121	4	3.750	56.05048501
+Split	Manuscript	All	20	247	17	14.300	23.83424931
+Split	Scrambled	Stars hand 4	5	74	0	1.000	100.00000000
+Split	Scrambled	Baths hand 2	6	52	11	10.000	46.66666667
+Split	Scrambled	Small plants hand 1	9	121	6	3.500	11.35471781
+Split	Scrambled	All	20	247	17	14.500	23.83424931
+Split	One copied per page	Stars hand 4	5	74	6	1.000	0.83333333
+Split	One copied per page	Baths hand 2	6	52	17	9.400	0.13888889
+Split	One copied per page	Small plants hand 1	9	121	10	6.625	8.28180115
+Split	One copied per page	All	20	247	33	17.025	0.00137864
