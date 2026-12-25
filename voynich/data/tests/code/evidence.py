@@ -648,6 +648,18 @@ SAVED = {
         ("total", "Whole line", str),
         ("over", "Lines past 45 places", str),
     ], None),
+    "maker-fit": ("maker-fit", "maker-fit.py", [
+        ("leaves", "Which leaves", str),
+        ("version", "Change", str),
+        ("seed", "Book number", str),
+        ("plant", "Plant pages in A", str),
+        ("other", "Other pages", str),
+        ("fakeplant", "Made-up plants in A", str),
+        ("fakeother", "Other made-up pages", str),
+        ("miss", "Error on word lengths", str),
+        ("repeats", "Error on repeats", str),
+        ("earlier", "Error on 27 earlier tests", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

@@ -365,6 +365,16 @@ export class Writer {
     return w.slice(0, j) + (w[j] === 'k' ? 'p' : 'f') + (rest[0] === 'e' ? 'ch' + rest.slice(1) : rest);
   }
 
+  /** Center the preference on the line length a typical word sees on this page. */
+  lineRoom(lines) {
+    const rows = lines.filter(([, , end, gaps]) => !end && !gaps.length);
+    const words = rows.reduce((s, [n]) => s + n, 0) || 1;
+    const mean = rows.reduce((s, [n]) => s + n * n, 0) / words;
+    const sd = Math.sqrt(rows.reduce((s, [n]) => s + n * (n - mean) ** 2, 0) / words);
+    return lines.map(([n, , end, gaps]) => end || gaps.length || sd < 1e-8 ? 0
+      : this.p.room * Math.max(-2, Math.min(2, (n - mean) / sd)));
+  }
+
   /** One page of the book's layout, by its place in T.pages. Pages written before it are remembered. */
   page(at) {
     const p = this.p, T = this.T, [page, sheet, lang, hand, section] = T.pages[at], info = { page, sheet, lang, hand, section };
@@ -379,6 +389,7 @@ export class Writer {
     this.freshPage(info, T.lines[at].length);
     let dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 };
     const tab = this.table(info, false);
+    const room = p.room ? this.lineRoom(T.lines[at]) : null;
     T.lines[at].forEach(([n, ps, pe, gaps, locus], li) => {
       const l = { ...info, n, ps, pe, gap: new Set(gaps) }, style = {}, ws = [];
       this.row = li;
@@ -387,7 +398,7 @@ export class Writer {
       this.trail = null;
       if (ps) { this.above = null; dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 }; }
       for (const d of [...STYLE, 'e']) style[d] = S[d] + (dev[d] = p.rho_line * dev[d] + this.normal(this.sigLine));
-      const tall = S.tall + this.normal(this.sigTallLine) - (p.sigma_g0_pg ** 2 + this.sigTallLine ** 2) / 2 + p.g0_mu, lean = this.normal(this.sigLen), firstLine = ps === 1;
+      const tall = S.tall + this.normal(this.sigTallLine) - (p.sigma_g0_pg ** 2 + this.sigTallLine ** 2) / 2 + p.g0_mu, lean = this.normal(this.sigLen) - (room ? room[li] : 0), firstLine = ps === 1;
       if (firstLine) { style.t += p.fl_t; style.sh += p.fl_sh; style.e += p.fl_e; }
       if (pe === 1 && !firstLine) { style.q += p.ll_q; style.lastCh = p.ll_ch; }
       for (let i = 0; i < n; i++) {
