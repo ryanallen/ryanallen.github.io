@@ -500,6 +500,12 @@
   <p>Those seven paragraphs gave me nine chances to pick which word came first. I got eight wrong and one tie. I also mixed up each set of 18 words 100 times and got everything from none right to all nine right. There’s very little left to compare.</p>
   <div class="data" data-src="data/tests/star-same.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-same.tsv" download>Download the scores</a> <a href="data/tests/code/star-same.py" download>Get star-same.py</a> <a href="data/tests/code/star-pieces.py" download>star-pieces.py</a></p>
+  <h2 id="star-spaces">How often is the only difference a space?</h2>
+  <p>I took the <a href="#star-same">62 paragraphs that started and ended on the same lines</a> and compared the first 18 words without spaces. If the 18 words in one copy have fewer letters, I keep reading in that copy until I’ve compared every letter in the longer piece.</p>
+  <p>Seven openings already matched. Another 16 matched when I took out the spaces. In 14 of those 16 the letters still matched when I went all the way to the end of the line. The last column checks every line either copy needed to get to 18 words.</p>
+  <p>A question mark is an unread letter. I counted it as matching another question mark. I’m comparing what people typed here. That won’t tell me what the scribe wrote.</p>
+  <div class="data" data-src="data/tests/star-spaces.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-spaces.tsv" download>Download the openings</a> <a href="data/tests/code/star-spaces.py" download>Get star-spaces.py</a> <a href="data/tests/code/star-same.py" download>star-same.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

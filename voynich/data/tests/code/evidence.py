@@ -308,6 +308,10 @@ SAVED = {
         ("source", "Words from", str), ("omitted", "Line left out", str),
         ("pairs", "Comparisons", int), ("points", "Points", str),
         ("percent", "Right (%)", str)], None),
+    "star-spaces": ("star-spaces", "star-spaces.py", [
+        ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
+        ("it", "Takahashi", str), ("comparison", "First 18 words", str),
+        ("lines", "Lines checked", int), ("full", "Whole lines match without spaces", str)], None),
     "star-same": ("star-same", "star-same.py", [
         ("sample", "What has to match", str), ("text", "Typed copy", str),
         ("paragraphs", "Paragraphs", int), ("pairs", "Comparisons", int),
