@@ -25,6 +25,7 @@ BY_HAND["https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00014749/Chart-A-
 BY_HAND["https://digital.slub-dresden.de/werkansicht/dlf/6439/28"] = ("Sachsenspiegel, Mscr.Dresd.M.32, 10v", "SLUB Dresden", [("dresden-10v", "dresden10v.jpg", 0)])
 BY_HAND["https://diglib.hab.de/mss/3-1-aug-2f/00062.jpg"] = ("Sachsenspiegel, Cod. Guelf. 3.1 Aug. 2°, 16v", "Herzog August Bibliothek, Wolfenbüttel", [("wolfenbuettel-16v", "wolf-16v.jpg", 0)])
 BY_HAND["https://commons.wikimedia.org/wiki/File:CIM_I_410_(Oldenburg_Sachsenspiegel).pdf"] = ("Sachsenspiegel, CIM I 410", "Landesbibliothek Oldenburg", [(f"oldenburg-{leaf}", f"work/m/o{page}.jpg", 0) for leaf, page in (("16v", 34), ("18r", 37), ("73r", 147))])
+BY_HAND["https://dl.ub.uni-freiburg.de/diglit/hs180/0308"] = ("Konrad von Megenberg, Buch der Natur, Hs. 180, 152v", "Freiburg University Library", [("freiburg-hs180-152v", "work/hs180-152v-3.jpg", 0)])
 
 
 def small(b):
