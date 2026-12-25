@@ -367,6 +367,14 @@
   <p>To check it, I also gave it one of my own orders as if it were the book. Those score about 1, like they should. I did all of it again keeping two letters on each side instead of one.</p>
   <div class="data" data-src="data/tests/pairs-left.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pairs-left.tsv" download>Download this table</a> <a href="data/tests/code/pairs-left.py" download>The program that made it (pairs-left.py)</a></p>
+  <h2 id="what-is-left">What if you allow for all the spelling rules at once?</h2>
+  <p>This is the same test with more rules kept in my new orders. They are the letters that meet, how long the words are, where they are on the line, their first and last letters, and how much they look alike. A score of 1 means those rules are enough to pick the next word.</p>
+  <div class="data" data-src="data/tests/what-is-left.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/what-is-left.tsv" download>Download this table</a> <a href="data/tests/code/what-is-left.py" download>The program that made it (what-is-left.py)</a></p>
+  <h2 id="code-or-fake">Could a real code score as low as the Voynich?</h2>
+  <p>I gave every Voynich word to a letter of the alphabet. Then I spelled out Bibles, picking any word that stands for the next letter. I tried it plain, with junk words mixed in, with words that stand for two letters, and with a new table every so often. “Letters in random order” is the same code with no message.</p>
+  <div class="data" data-src="data/tests/code-or-fake.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/code-or-fake.tsv" download>Download this table</a> <a href="data/tests/code/code-or-fake.py" download>The program that made it (code-or-fake.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
