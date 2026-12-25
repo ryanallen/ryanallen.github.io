@@ -1,0 +1,79 @@
+Text	Letters kept on each side	Words	Pairs of words counted	Score (1 means nothing but letters)	How alike the two halves of the book are (1 is the same)	What you can get by accident
+Voynich ZL	1	25057	1081	1.42	0.166	0.0484
+Voynich ZL	2	25057	1094	1.28	0.101	0.0539
+Voynich IT	1	26658	1343	1.39	0.147	0.0435
+Voynich IT	2	26658	1325	1.26	0.0837	0.0477
+Voynich RF	1	26271	1047	1.42	0.158	0.041
+Voynich RF	2	26271	1039	1.29	0.0891	0.0564
+Voynich ZL, one of my new orders	1	25057	1067	1.06	0.0267	0.0556
+Voynich ZL, one of my new orders	2	25057	1058	1.05	0.0188	0.0499
+Voynich IT, one of my new orders	1	26658	1343	1.02	0.0104	0.043
+Voynich IT, one of my new orders	2	26658	1345	1.03	0.0152	0.0521
+Voynich RF, one of my new orders	1	26271	1052	1.11	0.0982	0.0587
+Voynich RF, one of my new orders	2	26271	1049	1.11	0.079	0.059
+Bible, Arabic	1	25057	624	5.61	0.772	0.0535
+Bible, Arabic	2	25057	631	3.49	0.25	0.0578
+Bible, Czech	1	25057	852	6.18	0.812	0.0632
+Bible, Czech	2	25057	784	2.87	0.393	0.055
+Bible, English	1	25057	1636	8.26	0.834	0.0426
+Bible, English	2	25057	1394	4.88	0.595	0.0563
+Bible, Finnish	1	25057	816	9.34	0.854	0.0624
+Bible, Finnish	2	25057	801	4.89	0.719	0.0554
+Bible, French	1	25057	1680	6.79	0.816	0.0366
+Bible, French	2	25057	1313	3.67	0.536	0.0493
+Bible, German	1	25057	1564	5.67	0.682	0.0405
+Bible, German	2	25057	1351	3.29	0.515	0.0398
+Bible, Greek	1	25057	1227	7.97	0.868	0.0448
+Bible, Greek	2	25057	1011	4.54	0.674	0.0532
+Bible, Hebrew	1	25057	711	6.97	0.814	0.0669
+Bible, Hebrew	2	25057	696	3.25	0.239	0.0778
+Bible, Hungarian	1	25057	951	6.38	0.781	0.047
+Bible, Hungarian	2	25057	870	2.91	0.412	0.0722
+Bible, Indonesian	1	25057	1688	6.58	0.805	0.0428
+Bible, Indonesian	2	25057	1467	4.2	0.664	0.0436
+Bible, Italian	1	25057	1233	6.38	0.805	0.044
+Bible, Italian	2	25057	1049	3.67	0.608	0.0463
+Bible, Latin	1	25057	797	7.1	0.769	0.0832
+Bible, Latin	2	25057	779	3.73	0.544	0.0536
+Bible, Spanish	1	25057	1472	7.51	0.831	0.0474
+Bible, Spanish	2	25057	1252	4	0.614	0.0464
+Bible, Turkish	1	25057	462	7.87	0.817	0.0773
+Bible, Turkish	2	25057	471	4.14	0.512	0.0719
+Bible, Vietnamese	1	25057	2524	4.89	0.701	0.0318
+Bible, Vietnamese	2	25057	2186	3.02	0.476	0.0272
+Bible, German, one of my new orders	1	25057	1550	0.988	0.00376	0.0499
+Bible, German, one of my new orders	2	25057	1609	0.931	-0.0683	0.0403
+quimqu fake 1	1	24767	1107	1.09	0.0139	0.0462
+quimqu fake 1	2	24767	1136	1.05	-0.00705	0.0459
+quimqu fake 2	1	24767	1063	1.07	0.0434	0.0457
+quimqu fake 2	2	24767	1059	0.971	-0.0136	0.0468
+quimqu fake 3	1	24767	1110	1.15	0.11	0.0451
+quimqu fake 3	2	24767	1119	1.12	0.069	0.043
+quimqu fake 4	1	24767	1098	1.11	0.0371	0.0458
+quimqu fake 4	2	24767	1115	1.08	0.0199	0.0409
+quimqu fake 5	1	24767	1078	1.05	-0.00952	0.0397
+quimqu fake 5	2	24767	1115	1.01	-0.0339	0.0495
+my fake 1	1	23673	924	1.14	0.0755	0.0493
+my fake 1	2	23673	929	1.11	0.0725	0.057
+my fake 2	1	23673	809	1.26	0.102	0.0527
+my fake 2	2	23673	813	1.22	0.0978	0.0506
+my fake 3	1	23673	1015	1.18	0.0587	0.0488
+my fake 3	2	23673	1043	1.1	0.0119	0.0447
+my fake 4	1	23673	939	1.19	0.0695	0.058
+my fake 4	2	23673	958	1.12	0.0474	0.0493
+my fake 5	1	23673	1015	1.11	0.0249	0.0621
+my fake 5	2	23673	1024	0.998	-0.0243	0.0498
+German in a code, version 2	1	23673	755	1.71	0.243	0.0572
+German in a code, version 2	2	23673	797	1.71	0.234	0.058
+German in a code, version 1	1	23673	775	1.99	0.328	0.0496
+German in a code, version 1	2	23673	776	1.91	0.302	0.0515
+Italian in a code, version 2	1	23673	642	1.44	0.22	0.0651
+Italian in a code, version 2	2	23673	623	1.43	0.208	0.0564
+Latin in a code, version 2	1	23673	711	1.48	0.214	0.0533
+Latin in a code, version 2	2	23673	709	1.52	0.221	0.0698
+naibbe nathist_output_ciphertext	1	25057	1307	1.8	0.308	0.0386
+naibbe nathist_output_ciphertext	2	25057	1337	1.79	0.286	0.0402
+naibbe nathist_output_ciphertext_respaced	1	25057	1266	1.71	0.309	0.0522
+naibbe nathist_output_ciphertext_respaced	2	25057	1282	1.69	0.305	0.0404
+timm-schinner	1	10698	508	1.62	0.201	0.095
+timm-schinner	2	10698	501	1.35	0.109	0.0633

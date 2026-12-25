@@ -362,6 +362,11 @@
   <p>First I measured how much the last letter of a word tells you about the first letter of the next one. If the words were mixed up, it would tell you almost nothing. Then I put each line’s own words in a new order, where the same letters meet as often as they really do and nothing else is kept. I counted how often two copies of a word ended up side by side.</p>
   <div class="data" data-src="data/tests/mixed-lines.tsv">Loading…</div>
   <p class="get"><a href="data/tests/mixed-lines.tsv" download>Download this table</a> <a href="data/tests/code/mixed-lines.py" download>The program that made it (mixed-lines.py)</a></p>
+  <h2 id="pairs-left">Does anything besides letters pick the next word?</h2>
+  <p>I put the words of each line in 80 new orders. The same letters still meet where two words touch, and the first and last words stay put. Then I counted how often each common word comes right after each other one, in the real order and in mine. A score of 1 means the real order looks like one of mine.</p>
+  <p>To check it, I also gave it one of my own orders as if it were the book. Those score about 1, like they should. I did all of it again keeping two letters on each side instead of one.</p>
+  <div class="data" data-src="data/tests/pairs-left.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pairs-left.tsv" download>Download this table</a> <a href="data/tests/code/pairs-left.py" download>The program that made it (pairs-left.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
