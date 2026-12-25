@@ -1383,6 +1383,28 @@
   <div class="data" data-src="data/tests/end-photo.tsv">Loading…</div>
   <p class="get"><a href="data/tests/end-photo.tsv" download>Download the scores</a> <a href="data/tests/code/end-photo.py" download>Get end-photo.py</a> <a href="data/tests/code/end-alone.py" download>end-alone.py</a> <a href="data/tests/code/loop-blind.py" download>loop-blind.py</a> <a href="data/tests/code/gap-blind.py" download>gap-blind.py</a></p>
 
+  <h2 id="end-maker">Where did my writer lose the one-letter words?</h2>
+  <p>I watched the <a href="fake.html">usual writer</a> make twelve books on the odd-numbered leaves I’m working on. I checked every book against the one I’d made without watching. They matched. The real count in the table is for the same lines each time.</p>
+  <p>I looked at all the plant pages in hand one in this sample. On the 445 lines that carry on to the next line I counted 18 endings of <a href="#end-alone">one typed letter</a>. My twelve books had 103 between them on those lines. The last thing the writer does to a line took away nine and gave me two.</p>
+  <p>Most of the time the writer makes up five words and picks one. I counted 965 single letters in those choices. Give each choice an equal chance and I’d expect 193. The writer picked 105. Another five came from places where it didn’t have to make up the word.</p>
+  <div class="data" data-src="data/tests/end-maker.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-maker.tsv" download>Download the scores</a> <a href="data/tests/code/end-maker.py" download>Get end-maker.py</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a> <a href="data/tests/code/maker-try.py" download>maker-try.py</a></p>
+
+  <h2 id="end-shapes">What are those numbers in the typed copies?</h2>
+  <p>I looked at <a href="https://www.voynich.nu/transcr.html">René Zandbergen’s table of Extended Eva</a>, drawn with Gabriel Landini’s Eva font. A number can stand for an unusual shape or part of a joined shape. I kept it as one sign when I counted the letters.</p>
+  <p>I looked for those numbers in running text on the working pages. I needed the same word count on the line and the same length and spelling of the word except for the sign I was checking. I checked the first occurrence of that number in the word. For comparison I picked a random letter somewhere else on that line in the other copy.</p>
+  <p>For the reference copy’s 152 I could compare 1,206 words with Takahashi. He had <i>d</i> in 1,202. I got 87 by picking a letter elsewhere. For 243 I could compare six words with him. He had <i>r</i> all six times.</p>
+  <p>I checked the four <a href="#end-detail">last signs</a> in the pictures. On f19r and f20r the foot turns to the right. On f20v line 9 I see an extra loop low down. The reference copy gives me <i>d</i> followed by 244 there. Takahashi has two words, <i>d</i> and <i>s</i>, so that one drops out of the count. On f1r line 13 the last mark is faint.</p>
+  <div class="data" data-src="data/tests/end-shapes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-shapes.tsv" download>Download the scores</a> <a href="data/tests/code/end-shapes.py" download>Get end-shapes.py</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
+  <h2 id="end-weight">Why pass up the short word?</h2>
+  <p>I kept the <a href="#end-maker">five choices</a> exactly as they were. I worked out the chance that each would win. I checked those numbers against the writer’s own and checked all twelve books again. I kept the same page list. It includes f1r in the plant section even though there’s no plant drawing on it.</p>
+  <p>On lines that carry on in hand one in the plant section, I’d expect 109 one-letter endings from these choices. If I leave out the preference for a certain length at the end of the line, I’d expect 193.</p>
+  <p>Leaving out the preference for shorter or longer words across the whole line gives me 104. Ignoring the first line of the paragraph when I pick gives me 112. Doubling the weight of a one-letter choice gives me 187. This holds all the earlier words still.</p>
+  <div class="data" data-src="data/tests/end-weight.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-weight.tsv" download>Download the scores</a> <a href="data/tests/code/end-weight.py" download>Get end-weight.py</a> <a href="data/tests/code/end-maker.py" download>end-maker.py</a> <a href="data/tests/end-maker.tsv" download>end-maker.tsv</a> <a href="data/tests/code/maker-split.py" download>maker-split.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

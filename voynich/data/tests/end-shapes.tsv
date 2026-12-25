@@ -1,0 +1,21 @@
+Copy	Compared to	Shape	Position	Words	Matched	Other reading	Random draws	Random letters
+RF	ZL	@152	Alone	3	2	d 2	2	i 1 t 1
+RF	ZL	@152	Last in word	34	20	d 20	20	o 6 y 3 a 3 e 2 i 2 t 1 d 1 h 1 l 1
+RF	ZL	@152	Elsewhere	1861	1159	d 1153 @152 2 g 2 ? 1 z 1	1159	e 141 o 140 y 125 h 112 d 99 a 84 k 68 c 65 l 59 i 56 t 43 s 40 r 38 n 36 q 34 m 8 p 5 f 4 g 2
+RF	ZL	@243	Alone	6	3	@243 3	3	d 1 h 1 o 1
+RF	ZL	@243	Last in word	3	2	r 2	2	a 1 r 1
+RF	ZL	@243	Elsewhere	3	1	r 1	1	i 1
+RF	ZL	@244	Last in word	1	0	-	0	-
+RF	IT	@152	Alone	3	1	d 1	1	i 1
+RF	IT	@152	Last in word	34	16	d 16	16	d 2 h 2 o 2 y 2 i 2 l 2 q 1 e 1 c 1 k 1
+RF	IT	@152	Elsewhere	1861	1189	d 1185 g 2 l 1 ? 1	1189	e 145 y 142 o 122 h 114 k 89 d 85 a 84 c 77 l 67 i 64 q 48 r 40 t 39 s 35 n 28 p 4 m 3 f 2 x 1
+RF	IT	@243	Alone	6	3	r 3	3	d 1 h 1 o 1
+RF	IT	@243	Last in word	3	2	r 2	2	a 1 h 1
+RF	IT	@243	Elsewhere	3	1	r 1	1	p 1
+RF	IT	@244	Last in word	1	0	-	0	-
+ZL	IT	@152	Elsewhere	2	1	g 1	1	i 1
+ZL	IT	@243	Alone	3	3	r 3	3	d 1 h 1 o 1
+ZL	IT	@244	Last in word	1	0	-	0	-
+ZL	RF	@152	Elsewhere	2	2	@152 2	2	c 1 i 1
+ZL	RF	@243	Alone	3	3	@243 3	3	d 1 h 1 o 1
+ZL	RF	@244	Last in word	1	0	-	0	-
