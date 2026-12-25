@@ -345,6 +345,11 @@
   <p>To check that this works, I hid a German Bible in the real book 32 different ways. The program saw all 32. The table also has 15 fakes with nothing in them.</p>
   <div class="data" data-src="data/tests/skip-words.tsv">Loading…</div>
   <p class="get"><a href="data/tests/skip-words.tsv" download>Download this table</a> <a href="data/tests/code/skip-words.py" download>The program that made it (skip-words.py)</a></p>
+  <h2 id="card-holes">Is there a message under a card with holes?</h2>
+  <p>If the same card goes on every page, the holes always land in the same spots. Those spots would have message words in them, and the rest would have padding. So two pages should have the same word in the same spot more often than you’d expect. The score is how much more, compared with 400 books where I moved words up and down the page.</p>
+  <p>I hid a German Bible under 16 made-up cards to check that this works, and all 16 scored higher than any fake. I left out the first line of each paragraph and the first and last word of each line, because those have habits of their own.</p>
+  <div class="data" data-src="data/tests/card-holes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/card-holes.tsv" download>Download this table</a> <a href="data/tests/code/card-holes.py" download>The program that made it (card-holes.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
