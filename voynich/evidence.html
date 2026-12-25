@@ -479,6 +479,14 @@
   <p>Without the first line, the middle score for the Zandbergen and Landini copy was 49.6%. Using those same line lengths I got 50.9% with the openings of Kafka’s paragraphs, 52.7% with the ends and 49.2% picking a place to start at random.</p>
   <div class="data" data-src="data/tests/prose-lines.tsv">Loading…</div>
   <p class="get"><a href="data/tests/prose-lines.tsv" download>Download the scores</a> <a href="data/tests/code/prose-lines.py" download>Get prose-lines.py</a> <a href="data/tests/code/omit-line.py" download>omit-line.py</a> <a href="data/tests/code/usual-line.py" download>usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
+  <h2 id="recipe-pieces">Which part of the recipe did I get?</h2>
+  <p>I kept 1,291 of the <a href="#recipe-lines">recipes with headings</a>. Each had at least 36 words after the heading. I needed at least 20 recipes in a file on at least three pages.</p>
+  <p>I wrote out 18 words from each recipe in three lines of six words. I started at the heading, then at the first word after the heading. I also took the last 18 words and a piece starting at random that left at least one word of the instructions on either side. The pieces can overlap.</p>
+  <p>I tried <a href="#usual-line">picking which word comes first</a> from where each word usually goes on other pages. Higher scores mean I got it right more often. For comparison I mixed up the words in each piece 50 times.</p>
+  <p>The middle score across the 21 files was 84% starting with the heading and 77% starting right after it. I got 68% at the end and 53% inside.</p>
+  <p>Starting at the first instruction beat all 50 mixes in 19 files. Starting inside did that in three.</p>
+  <div class="data" data-src="data/tests/recipe-pieces.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-pieces.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-pieces.py" download>Get recipe-pieces.py</a> <a href="data/tests/code/recipe-lines.py" download>recipe-lines.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
