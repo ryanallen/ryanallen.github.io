@@ -1104,6 +1104,19 @@
   <div class="data" data-src="data/tests/first-books.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-books.tsv" download>Download the scores</a> <a href="data/tests/code/first-books.py" download>Get first-books.py</a> <a href="data/tests/code/first-neighbors.py" download>first-neighbors.py</a> <a href="data/tests/code/maker-overlap.py" download>maker-overlap.py</a></p>
 
+  <h2 id="first-swap">How much work does the first sign do?</h2>
+  <p>I kept the <a href="#first-books">same test for long words</a>. Imagine swapping words of the same length in signs, written by the same person. I kept the first lines of paragraphs apart from the others wherever they’re marked. I tried keeping each page apart too. In the rows marked “and uses” two words can trade places only if they come up equally often.</p>
+  <p>For each spelling I worked out the chance that every copy would land at the start of a line. Say I have two copies among five spots and three spots come first. Three of the ten ways to put the copies down put both first. I multiplied the chances for separate groups and added them across spellings to get the average. A word is forced first if every spot it can go in comes first.</p>
+  <p>I did that again keeping the first sign, then the first two signs. There’s a limit to how much I can keep. When I match the page, the number of uses and the first sign, all eight in ZL are stuck at the start. RF has no paragraph starts marked here. Pages without a single hand number share a group in the hand comparison.</p>
+  <div class="data" data-src="data/tests/first-swap.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-swap.tsv" download>Download the scores</a> <a href="data/tests/code/first-swap.py" download>Get first-swap.py</a> <a href="data/tests/code/first-books.py" download>first-books.py</a> <a href="data/tests/code/first-neighbors.py" download>first-neighbors.py</a></p>
+
+  <h2 id="first-hands">Do the same first words turn up in different hands?</h2>
+  <p>I took <a href="#first-books">the same long words</a> and asked how many turned up on pages assigned to two different writers. I needed two different hand numbers. If there was just one number and a page I couldn’t assign I counted the word as unclear. I used the same page assignments in the 48 fakes.</p>
+  <p>In ZL I get <i>pchdaiin</i>, <i>pchedaiin</i>, <i>polarar</i>, <i>solkain</i> and <i>solkeedy</i> with the doubtful gaps closed. Five out of 45. I get five of 33 in IT and three of 28 in RF. With the gaps open in ZL it’s two of 30. Two fakes reach the first fraction and ten reach the last.</p>
+  <div class="data" data-src="data/tests/first-hands.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-hands.tsv" download>Download the scores</a> <a href="data/tests/code/first-hands.py" download>Get first-hands.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a> <a href="data/tests/code/first-books.py" download>first-books.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
