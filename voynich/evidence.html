@@ -819,6 +819,20 @@
   <div class="data" data-src="data/tests/labels-first.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-first.tsv" download>Download the scores</a> <a href="data/tests/code/labels-first.py" download>Get labels-first.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a> <a href="data/tests/labels-readers.tsv" download>labels-readers.tsv</a></p>
 
+  <h2 id="labels-lines">Where do the copies disagree?</h2>
+  <p>I checked the eight pages where a label turned up in a paragraph in Zandbergen and Landini’s copy. For each label I asked whether the other copy had that same spelling beside the picture. If it was also in a paragraph I looked for it on the very same line. I tried reading doubtful spaces in the paragraph both ways.</p>
+  <p>The last five columns count labels once each per page. For the first lines I used the paragraph breaks in the first copy. For a match I needed the same spelling in both places. Some of the differences are in the way the copies show unusual signs.</p>
+  <div class="data" data-src="data/tests/labels-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-lines.tsv" download>Download the scores</a> <a href="data/tests/code/labels-lines.py" download>Get labels-lines.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
+  <h2 id="labels-agree">Is it unusual to agree on all 17 labels?</h2>
+  <p>I picked as many labels on each page as I’d found in the paragraphs. I counted every choice where Takahashi spells all 17 labels the same way as Zandbergen and Landini. I grouped labels by length, four or five letters together, six or seven together and so on.</p>
+  <p>I grouped them again by how many other pages had the word in a paragraph. A new group starts at one page, five pages, 20 pages and 50 pages. Words on no other page had a group of their own.</p>
+  <p>For the last row I moved <a href="#labels-near">whole piles among pages</a> and kept only arrangements that gave 17 matches. This time I checked both the labels and the paragraphs in the other copy. The first two counts about individual trades don’t apply here.</p>
+  <p><a href="https://www.voynich.nu/transcr.html">René Zandbergen describes the copies</a>. I used the 1999 version of Takahashi’s work. I can’t say how independently every word was read.</p>
+  <div class="data" data-src="data/tests/labels-agree.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-agree.tsv" download>Download the scores</a> <a href="data/tests/code/labels-agree.py" download>Get labels-agree.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

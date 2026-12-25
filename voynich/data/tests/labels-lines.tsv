@@ -1,0 +1,17 @@
+Other copy	Page	Matches	Labels spelled differently	Other labels	Other labels spelled differently	Same line	Same line with spaces split	First lines	Same first line	Same first line with spaces split
+Takahashi	f68r1	1	0	27	5	1	1	1	1	1
+Takahashi	f75v	5	0	15	1	5	5	2	2	2
+Takahashi	f80r	2	0	8	3	2	2	0	0	0
+Takahashi	f83v	2	0	2	0	2	2	1	1	1
+Takahashi	f84r	3	0	8	4	3	3	2	2	2
+Takahashi	f88r	1	0	14	2	1	1	0	0	0
+Takahashi	f89r2	2	0	17	6	2	2	1	1	1
+Takahashi	f89v2	1	0	12	6	1	1	1	1	1
+Reference	f68r1	1	0	27	6	0	0	1	0	0
+Reference	f75v	5	0	15	2	5	5	2	2	2
+Reference	f80r	2	0	8	5	2	2	0	0	0
+Reference	f83v	2	1	2	0	1	1	1	0	0
+Reference	f84r	3	1	8	1	2	2	2	2	2
+Reference	f88r	1	0	14	1	1	1	0	0	0
+Reference	f89r2	2	1	17	5	1	1	1	0	0
+Reference	f89v2	1	1	12	3	0	0	1	0	0
