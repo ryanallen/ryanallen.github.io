@@ -68,9 +68,8 @@ def ratio(N, F, ix):
     return same, off, off / same
 
 
-def main():
-    sys.stdout.reconfigure(encoding="utf-8")
-    r, rows, T = random.Random(3), [], {}
+def texts():
+    T = {}
     for sec, where in (("S", "star pages"), ("B", "bath pages"), ("H", "plant pages")):
         with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
             star = {q["page"] for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t") if q["section"] == sec and q["set"] == "development"}
@@ -96,7 +95,13 @@ def main():
                     G.setdefault(m.group(1), []).append(([w for w in re.sub(r"<[^>]*>", ".", m.group(2)).split(".") if w], k, "<%>" in m.group(2)))
             T[f"my fake {int(x.stem[4:]) + 1}, {where}"] = list(G.values())
     T.update(M.cookbooks())
-    for name, pages in T.items():
+    return T
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    r, rows = random.Random(3), []
+    for name, pages in texts().items():
         P = paragraphs(pages, name.startswith("cookbook"))
         n = sum(max(0, len(p) - 1) for p in P)
         if n < 40 or len(P) < 12:

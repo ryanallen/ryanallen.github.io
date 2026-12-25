@@ -1,0 +1,104 @@
+Text	All words	Without its top 5 words	Without its top 10	Without its top 20	Lowest with one page left out
+Voynich star pages (ZL)	1.73	1.76	1.72	1.53	1.66
+Voynich star pages (IT)	1.76	1.74	1.60	1.37	1.69
+quimqu's fake 1, star pages	1.25	1.17	1.13	1.06	1.19
+quimqu's fake 2, star pages	1.30	1.22	1.16	1.08	1.27
+quimqu's fake 3, star pages	1.33	1.25	1.24	1.17	1.30
+quimqu's fake 4, star pages	1.34	1.26	1.19	1.12	1.29
+quimqu's fake 5, star pages	1.18	1.16	1.13	1.08	1.16
+my fake 1, star pages	1.23	1.16	1.10	1.00	1.19
+my fake 2, star pages	1.33	1.22	1.21	1.13	1.29
+my fake 3, star pages	1.47	1.45	1.37	1.23	1.41
+my fake 4, star pages	1.34	1.19	1.12	0.96	1.31
+my fake 5, star pages	1.84	1.27	1.18	1.09	1.46
+my fake 6, star pages	1.38	1.32	1.28	1.23	1.34
+my fake 7, star pages	1.22	1.16	1.09	1.02	1.19
+my fake 8, star pages	1.28	1.17	1.07	1.00	1.24
+my fake 9, star pages	1.22	1.10	1.04	0.98	1.19
+my fake 10, star pages	1.69	1.32	1.13	0.99	1.51
+my fake 11, star pages	1.30	1.13	1.06	1.01	1.18
+my fake 12, star pages	1.13	1.06	1.01	0.93	1.10
+my fake 13, star pages	1.37	1.25	1.21	1.13	1.34
+my fake 14, star pages	1.48	1.24	1.14	1.04	1.41
+my fake 15, star pages	1.52	1.36	1.24	1.16	1.41
+my fake 16, star pages	1.29	1.17	1.11	0.95	1.25
+Voynich bath pages (ZL)	1.20	1.07	1.03	0.99	1.15
+Voynich bath pages (IT)	1.19	1.10	1.07	1.03	1.14
+quimqu's fake 1, bath pages	1.24	1.15	1.08	1.02	1.18
+quimqu's fake 2, bath pages	1.36	1.32	1.24	1.13	1.33
+quimqu's fake 3, bath pages	1.18	1.13	1.07	0.98	1.12
+quimqu's fake 4, bath pages	1.31	1.40	1.35	1.31	1.27
+quimqu's fake 5, bath pages	1.33	1.25	1.24	1.15	1.29
+my fake 1, bath pages	1.18	1.04	0.97	0.87	1.12
+my fake 2, bath pages	1.33	1.26	1.19	1.06	1.27
+my fake 3, bath pages	1.49	1.13	1.02	0.90	1.29
+my fake 4, bath pages	1.34	1.13	1.03	0.95	1.30
+my fake 5, bath pages	1.15	1.07	1.02	0.97	1.10
+my fake 6, bath pages	1.67	1.35	1.27	1.11	1.48
+my fake 7, bath pages	1.14	1.04	1.01	0.96	1.10
+my fake 8, bath pages	1.27	1.18	1.12	1.02	1.19
+my fake 9, bath pages	1.24	1.17	1.08	0.99	1.20
+my fake 10, bath pages	1.17	1.13	1.09	0.97	1.14
+my fake 11, bath pages	1.54	1.31	1.18	1.03	1.45
+my fake 12, bath pages	1.06	0.96	0.93	0.91	1.03
+my fake 13, bath pages	1.55	1.40	1.37	1.22	1.46
+my fake 14, bath pages	1.25	1.18	1.11	1.01	1.19
+my fake 15, bath pages	1.46	1.30	1.17	1.06	1.36
+my fake 16, bath pages	1.47	1.50	1.30	1.13	1.41
+Voynich plant pages (ZL)	1.63	2.37	2.34	1.91	1.59
+Voynich plant pages (IT)	1.60	2.33	2.17	1.73	1.56
+quimqu's fake 1, plant pages	1.55	1.41	1.32	1.19	1.49
+quimqu's fake 2, plant pages	1.51	2.38	2.13	1.81	1.49
+quimqu's fake 3, plant pages	1.85	1.61	1.52	1.39	1.78
+quimqu's fake 4, plant pages	1.73	2.77	2.63	2.25	1.68
+quimqu's fake 5, plant pages	1.57	1.44	1.38	2.16	1.51
+my fake 1, plant pages	1.41	1.93	1.70	1.41	1.35
+my fake 2, plant pages	2.05	1.55	1.40	1.29	1.93
+my fake 3, plant pages	1.68	2.24	2.02	1.68	1.63
+my fake 4, plant pages	1.49	1.27	1.81	1.50	1.43
+my fake 5, plant pages	1.86	2.15	1.81	1.50	1.82
+my fake 6, plant pages	2.03	2.50	2.28	2.01	1.97
+my fake 7, plant pages	1.62	1.36	1.25	1.13	1.57
+my fake 8, plant pages	1.76	2.06	1.81	1.52	1.72
+my fake 9, plant pages	1.68	2.35	1.93	1.62	1.63
+my fake 10, plant pages	1.49	1.83	1.68	1.43	1.44
+my fake 11, plant pages	1.54	1.96	1.84	1.52	1.42
+my fake 12, plant pages	1.82	2.17	2.04	1.97	1.67
+my fake 13, plant pages	1.55	1.27	1.20	1.13	1.51
+my fake 14, plant pages	1.64	1.28	1.22	1.14	1.58
+my fake 15, plant pages	1.54	2.06	1.78	1.51	1.51
+my fake 16, plant pages	1.54	1.99	1.86	1.54	1.51
+cookbook a1	3.07	3.31	3.27	3.49	2.62
+cookbook b1	1.64	1.63	1.55	1.33	1.57
+cookbook b4	1.96	1.87	1.82	1.70	1.92
+cookbook br1	1.60	1.38	1.25	1.12	1.53
+cookbook bs1	1.74	1.79	1.81	1.74	1.73
+cookbook bs2	1.31	1.21	1.09	0.91	1.23
+cookbook db1	1.42	1.12	0.91	0.65	1.29
+cookbook ds1	1.56	1.51	1.45	1.34	1.48
+cookbook er2	1.93	1.96	1.82	1.73	1.90
+cookbook gr1	1.81	1.83	1.83	1.89	1.78
+cookbook h2	2.14	1.94	1.83	1.68	2.06
+cookbook h3	1.49	1.59	1.49	1.32	1.41
+cookbook h4	1.86	1.58	1.45	1.24	1.74
+cookbook ha1	6.19	2.44	2.22	2.07	3.14
+cookbook k1	1.80	1.80	1.71	1.67	1.70
+cookbook ka1	1.72	1.60	1.49	1.40	1.67
+cookbook m10	1.53	1.35	1.28	1.14	1.48
+cookbook m11	2.22	2.17	2.08	1.94	2.05
+cookbook m2	1.66	1.73	1.62	1.48	1.62
+cookbook m9	1.93	1.78	1.76	1.66	1.83
+cookbook pa1	2.13	1.91	1.69	1.39	2.03
+cookbook pr1	1.40	1.35	1.31	1.29	1.36
+cookbook sb2	2.25	2.17	2.00	1.81	2.02
+cookbook so1	1.66	1.77	1.88	1.72	1.62
+cookbook w1	2.01	2.00	2.01	1.95	1.96
+cookbook w4	1.29	1.29	1.67	1.55	1.27
+cookbook wo1	2.55	2.84	2.81	2.63	2.47
+cookbook wo10	1.88	2.12	2.01	1.93	1.83
+cookbook wo2	1.61	1.73	1.71	1.56	1.53
+cookbook wo3	2.27	2.36	2.28	2.37	2.23
+cookbook wo4	1.96	1.94	1.88	1.78	1.87
+cookbook wo7	1.80	1.94	1.93	1.78	1.77
+cookbook wo8	1.18	1.01	0.98	0.92	1.15
+cookbook wo9	2.01	1.91	2.01	1.91	1.97

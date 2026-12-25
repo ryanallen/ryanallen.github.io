@@ -382,6 +382,18 @@
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
   <p class="get"><a href="data/tests/copy-or-subject.tsv" download>Download this table</a> <a href="data/tests/code/copy-or-subject.py" download>The program that made it (copy-or-subject.py)</a></p>
+  <h2 id="nearness-without-top">The same, without the words that help the most</h2>
+  <p>A text could score high by repeating one word on one page. So this leaves out the 5, 10 or 20 words that help each text the most. The last column leaves out one page at a time and keeps the lowest score.</p>
+  <div class="data" data-src="data/tests/nearness-without-top.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/nearness-without-top.tsv" download>Download this table</a> <a href="data/tests/code/nearness-without-top.py" download>The program that made it (nearness-without-top.py)</a></p>
+  <h2 id="shared-star-words">Which words the neighboring star paragraphs share</h2>
+  <p>These are the words that come back in the next paragraph more often than their count on far pages would give. One fake and one cookbook are here too.</p>
+  <div class="data" data-src="data/tests/shared-star-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/shared-star-words.tsv" download>Download this table</a> <a href="data/tests/code/shared-star-words.py" download>The program that made it (shared-star-words.py)</a></p>
+  <h2 id="final-check-near">What the eight saved star pages have to show</h2>
+  <p>I set this rule on 24 December 2026, before testing anything on those pages. Both typed copies have to score higher than 95 in 100 of the fakes do on the same number of pages. The pages I already use pass it five times out of six.</p>
+  <div class="data" data-src="data/tests/final-check-near.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/final-check-near.tsv" download>Download this table</a> <a href="data/tests/code/final-check-near.py" download>The program that made it (final-check-near.py)</a></p>
   <h2 id="sheet-words">Every way to pair the words on two halves of a sheet</h2>
   <p>Do the two halves of a folded sheet share more words than they would with some other half? I took 17 sheets with plants on every page. Then I paired the halves every way I could, keeping to the same writer and the same bundle of sheets. Higher means more words in common.</p>
   <div class="data" data-pairs="words">Working them out…</div>
