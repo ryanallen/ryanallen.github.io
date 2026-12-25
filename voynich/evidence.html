@@ -1663,6 +1663,37 @@
   <div class="data" data-src="data/tests/rs-filter.tsv">Loading…</div>
   <p class="get"><a href="data/tests/rs-filter.tsv" download>Download the scores</a> <a href="data/tests/code/rs-filter.py" download>Get rs-filter.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-before.py" download>rs-before.py</a> <a href="data/tests/code/rs-vowel.py" download>rs-vowel.py</a></p>
 
+  <h2 id="rs-separate">What if I take each copy as it comes?</h2>
+  <p>I <a href="#rs-filter">lost a lot of words</a> lining up the three copies. I tried each one on its own. I looked for the same spelling on the same page ending in both <i>r</i> and <i>s</i>. I counted it just once however many times it did that.</p>
+  <p>I mixed up the endings on each page keeping the letter before them the same. Zandbergen and Landini gave me 66 groups with both endings where I’d expect about 68. Takahashi gave me 79 against 89. The reference copy gave me 59 against 69.</p>
+  <p>I tried 10,000 mixes for each count. Low and High leave out the bottom and top two and a half percent. I also tried requiring the same number of words on the line, then the same spelling up to the last letter, then agreement on the last letter too.</p>
+  <p>The three copies give me the same answer under that last rule because I’ve left out every word where they disagree.</p>
+  <div class="data" data-src="data/tests/rs-separate.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-separate.tsv" download>Download the scores</a> <a href="data/tests/code/rs-separate.py" download>Get rs-separate.py</a> <a href="data/tests/code/rs-vowel.py" download>rs-vowel.py</a> <a href="data/tests/code/rs-noise.py" download>rs-noise.py</a> <a href="data/tests/code/rs-filter.py" download>rs-filter.py</a></p>
+
+  <h2 id="rs-pages">Can one page account for the difference?</h2>
+  <p>I kept the words ending in <i>or</i> and <i>os</i>. I worked out how many groups I’d expect with both endings for every page. For each group I took the chance of drawing all <i>r</i>’s or all <i>s</i>’s from the page and took those two chances away from one.</p>
+  <p>I compared each copy with Zandbergen and Landini. The last column shows how much each page moved the gap between what I found and what I’d expect. A negative number means the other copy came up shorter against its own count.</p>
+  <p>In both comparisons f20v and f104v pulled the count down the most. The biggest pull the other way was f90r1. I could take any one page away and the other copy still came up shorter.</p>
+  <p>For a check I split a word in two on ten made-up pages and dropped one whole page. I found all ten changes and the missing page.</p>
+  <div class="data" data-src="data/tests/rs-pages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-pages.tsv" download>Download the scores</a> <a href="data/tests/code/rs-pages.py" download>Get rs-pages.py</a> <a href="data/tests/code/rs-separate.py" download>rs-separate.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="rs-lines">Where did the copies part company?</h2>
+  <p>I looked for lines on <a href="#rs-pages">those three pages</a> where the list of words ending in <i>or</i> or <i>os</i> changed. I found thirteen. The first rows give those words alone. A dash means I didn’t find one to count. I left out words with a numbered sign in the spelling.</p>
+  <p>On f20v one word reads <i>shor</i> or <i>shos</i>. On f104v it’s <i>sheor</i> or <i>sheos</i>. On f90r1 it’s the second <i>qokeos</i> on the line that two of the copies have as <i>qokeor</i>.</p>
+  <p>A space can do it too. On f104v I counted <i>shor</i> twice on one line. Two copies have <i>sho</i> and <i>r</i> apart the second time.</p>
+  <p>I counted again taking every doubtful space as a break. Across the pages I checked, Zandbergen and Landini went from about two groups fewer than I’d expect to about seven fewer.</p>
+  <div class="data" data-src="data/tests/rs-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-lines.tsv" download>Download the scores</a> <a href="data/tests/code/rs-lines.py" download>Get rs-lines.py</a> <a href="data/tests/code/rs-pages.py" download>rs-pages.py</a> <a href="data/tests/code/rs-separate.py" download>rs-separate.py</a></p>
+
+  <h2 id="rs-views">Which way does the last stroke go?</h2>
+  <p>The word boxes I use didn’t give me the exact spot for the <a href="#rs-lines">three disputed words</a>. I found them by the words around them on the scan. That means I’d seen all three before I mixed them in with the other words.</p>
+  <p>I looked at the bottom of the last stroke at twice the size of the scan. Among the words the copies agree about, I saw it go down on thirteen of fourteen <i>r</i>’s and turn up on six of eight <i>s</i>’s. I got the same answer on all seven repeat views, including the one I couldn’t call.</p>
+  <p>Both <i>shor</i> and <i>sheor</i> in the first copy looked to me like they turned up. That fits the <i>s</i> in the other copies. I couldn’t call the last stroke of <i>qokeos</i>. These are judgments by the AI looking at the pictures.</p>
+  <div class="data" data-src="data/tests/rs-views.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-views.tsv" download>Download the scores</a> <a href="data/tests/code/rs-views.py" download>Get rs-views.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-lines.py" download>rs-lines.py</a> <a href="data/tests/code/rs-foot.py" download>rs-foot.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -1,0 +1,38 @@
+Page or line	What changed	Zandbergen and Landini	Takahashi	Reference	Copy counted	Both endings	Expected	Difference
+f104v.17	or with ain or apart	cheos	cheos	cheos or	-	-	-	-
+f104v.22	sheor or sheos	qchor sheor	qchor sheos	qchor sheos	-	-	-	-
+f104v.24	cheor or che@221r	cheor otor	cheor otor	otor	-	-	-	-
+f104v.27	shor or sho then r	pchoror shor chdor shor	pchoror shor chdor	pchoror shor chdor	-	-	-	-
+f104v.32	or with ain or apart	cheeos	cheeos	or cheeos	-	-	-	-
+f104v.38	or with aiin or apart and @221r	-	or or	or	-	-	-	-
+f104v.9	cheor or che@221r	cheor	cheor	-	-	-	-	-
+f20v.11	chory or chor then y	-	chor	-	-	-	-	-
+f20v.4	or or o@243	or	or	-	-	-	-	-
+f20v.5	shor or shos	otor shor	otor shos	otor shos	-	-	-	-
+f90r1.3	okar or okor	-	okor	-	-	-	-	-
+f90r1.4	talchor or tolchor and a space	talchor chocfhor qokchor	chor chocfhor qokchor	tolchor chocfhor qokchor	-	-	-	-
+f90r1.6	second qokeos or qokeor	qokeos qokeos	qokeos qokeor	qokeos qokeor	-	-	-	-
+All	Join	-	-	-	Zandbergen and Landini	49	50.81833	-1.81833
+f104v	Join	-	-	-	Zandbergen and Landini	2	1.6468	0.3532
+f20v	Join	-	-	-	Zandbergen and Landini	1	0.57143	0.42857
+f90r1	Join	-	-	-	Zandbergen and Landini	0	0.43636	-0.43636
+All	Join	-	-	-	Takahashi	54	63.26785	-9.26785
+f104v	Join	-	-	-	Takahashi	1	1.84482	-0.84482
+f20v	Join	-	-	-	Takahashi	0	1.14286	-1.14286
+f90r1	Join	-	-	-	Takahashi	2	0.60606	1.39394
+All	Join	-	-	-	Reference	46	57.14635	-11.14635
+f104v	Join	-	-	-	Reference	0	1.70817	-1.70817
+f20v	Join	-	-	-	Reference	0	0.53333	-0.53333
+f90r1	Join	-	-	-	Reference	1	0.32727	0.67273
+All	Split	-	-	-	Zandbergen and Landini	52	59.39793	-7.39793
+f104v	Split	-	-	-	Zandbergen and Landini	2	1.69661	0.30339
+f20v	Split	-	-	-	Zandbergen and Landini	1	0.57143	0.42857
+f90r1	Split	-	-	-	Zandbergen and Landini	0	0.43636	-0.43636
+All	Split	-	-	-	Takahashi	54	63.26785	-9.26785
+f104v	Split	-	-	-	Takahashi	1	1.84482	-0.84482
+f20v	Split	-	-	-	Takahashi	0	1.14286	-1.14286
+f90r1	Split	-	-	-	Takahashi	2	0.60606	1.39394
+All	Split	-	-	-	Reference	48	61.51176	-13.51176
+f104v	Split	-	-	-	Reference	0	1.73354	-1.73354
+f20v	Split	-	-	-	Reference	0	0.53333	-0.53333
+f90r1	Split	-	-	-	Reference	2	0.65455	1.34545

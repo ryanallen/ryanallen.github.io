@@ -1,0 +1,58 @@
+Copy	Which words	Letter before	Ends r	Ends s	Groups	Both endings	Average when mixed	Low	High	As few	As many
+Zandbergen and Landini	All	All	3670	602	511	66	67.772	57	78	4075	6658
+Zandbergen and Landini	All	a	1772	38	258	14	13.5933	9	19	6429	5124
+Zandbergen and Landini	All	e	8	176	5	0	0.0	0	0	10000	10000
+Zandbergen and Landini	All	h	9	30	1	0	0.0	0	0	10000	10000
+Zandbergen and Landini	All	i	316	10	20	2	2.2013	0	4	6174	7441
+Zandbergen and Landini	All	l	14	88	4	1	1.1775	0	2	6659	8434
+Zandbergen and Landini	All	o	1534	222	223	49	50.7999	42	60	3892	6913
+Zandbergen and Landini	Same counts	All	2010	336	249	26	26.6671	20	33	4854	6327
+Zandbergen and Landini	Same counts	a	948	19	130	4	4.7774	2	8	4347	7894
+Zandbergen and Landini	Same counts	i	162	5	8	0	0.0	0	0	10000	10000
+Zandbergen and Landini	Same counts	o	873	135	111	22	21.8897	16	28	5803	5492
+Zandbergen and Landini	Same except end	All	1700	298	211	22	25.5722	19	32	1685	8989
+Zandbergen and Landini	Same except end	a	780	14	104	3	4.703	2	8	2103	9363
+Zandbergen and Landini	Same except end	i	138	3	7	0	0.0	0	0	10000	10000
+Zandbergen and Landini	Same except end	o	764	128	100	19	20.8692	15	27	3123	7996
+Zandbergen and Landini	Agree	All	1675	274	208	18	20.0697	14	26	2882	8141
+Zandbergen and Landini	Agree	a	772	5	102	1	1.5168	0	3	4902	9179
+Zandbergen and Landini	Agree	i	134	1	7	0	0.0	0	0	10000	10000
+Zandbergen and Landini	Agree	o	754	119	99	17	18.5529	13	24	3496	7735
+Takahashi	All	All	4009	634	620	79	88.6362	77	100	606	9556
+Takahashi	All	a	1877	42	296	21	18.7687	14	24	8482	2564
+Takahashi	All	e	11	185	7	0	1.3258	0	2	863	10000
+Takahashi	All	h	8	36	1	0	0.0	0	0	10000	10000
+Takahashi	All	i	340	23	32	4	4.1006	1	7	6214	6712
+Takahashi	All	l	20	81	3	0	1.1653	0	2	1702	10000
+Takahashi	All	o	1737	231	281	54	63.2758	53	73	382	9750
+Takahashi	Same counts	All	2011	343	248	28	30.0329	23	37	3417	7553
+Takahashi	Same counts	a	915	22	120	5	7.6219	4	11	1291	9517
+Takahashi	Same counts	i	163	9	11	1	0.3378	0	1	10000	3378
+Takahashi	Same counts	o	904	137	117	22	22.0732	16	28	5571	5726
+Takahashi	Same except end	All	1700	298	211	21	23.766	17	30	2453	8447
+Takahashi	Same except end	a	781	13	104	3	4.5914	2	7	2302	9238
+Takahashi	Same except end	i	134	7	7	0	0.0	0	0	10000	10000
+Takahashi	Same except end	o	767	125	100	18	19.1746	14	25	4045	7216
+Takahashi	Agree	All	1675	274	208	18	20.0697	14	26	2882	8141
+Takahashi	Agree	a	772	5	102	1	1.5168	0	3	4902	9179
+Takahashi	Agree	i	134	1	7	0	0.0	0	0	10000	10000
+Takahashi	Agree	o	754	119	99	17	18.5529	13	24	3496	7735
+Reference	All	All	3667	598	536	59	69.1824	59	79	320	9794
+Reference	All	a	1768	26	262	11	9.6585	6	14	8154	3351
+Reference	All	e	8	181	7	0	0.6621	0	1	3379	10000
+Reference	All	h	10	33	1	0	0.0	0	0	10000	10000
+Reference	All	i	329	7	24	1	0.5027	0	1	10000	5027
+Reference	All	l	20	85	5	1	1.1653	0	2	6677	8330
+Reference	All	o	1517	227	237	46	57.1938	48	66	112	9934
+Reference	Same counts	All	1856	322	224	20	23.2541	17	29	1959	8813
+Reference	Same counts	a	873	12	113	2	2.6525	1	5	4562	8420
+Reference	Same counts	i	154	2	7	0	0.0	0	0	10000	10000
+Reference	Same counts	o	803	138	104	18	20.6016	15	26	2341	8534
+Reference	Same except end	All	1703	295	211	20	22.8921	17	29	2164	8612
+Reference	Same except end	a	785	9	104	2	2.4226	1	4	5351	8224
+Reference	Same except end	i	140	1	7	0	0.0	0	0	10000	10000
+Reference	Same except end	o	760	132	100	18	20.4695	15	26	2471	8424
+Reference	Agree	All	1675	274	208	18	20.0697	14	26	2882	8141
+Reference	Agree	a	772	5	102	1	1.5168	0	3	4902	9179
+Reference	Agree	i	134	1	7	0	0.0	0	0	10000	10000
+Reference	Agree	o	754	119	99	17	18.5529	13	24	3496	7735
