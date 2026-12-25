@@ -1,0 +1,19 @@
+Letter	Form	Section left out	Openings	Found	Average	Extra	Extra per 100	Fakes used	As many extra	As many per 100
+t	short	None	35	21	17.2333	3.7667	10.76	48	3	3
+t	whole	None	35	5	6.4001	-1.4001	-4.0	48	34	32
+t	short	B	29	18	14.4	3.6	12.41	48	1	1
+t	whole	B	29	4	5.7334	-1.7334	-5.98	48	41	42
+t	short	C	34	20	16.4833	3.5167	10.34	48	3	3
+t	whole	C	34	4	5.6501	-1.6501	-4.85	48	36	37
+t	short	H	21	12	11.15	0.85	4.05	48	32	32
+t	whole	H	21	4	4.7334	-0.7334	-3.49	48	22	22
+t	short	S	24	16	11.5666	4.4334	18.47	48	0	1
+t	whole	S	24	4	4.7334	-0.7334	-3.06	48	29	29
+t	short	T	32	18	15.3333	2.6667	8.33	48	4	4
+t	whole	T	32	4	4.7501	-0.7501	-2.34	48	24	24
+k	short	None	7	5	3.2333	1.7667	25.24	48	1	1
+k	whole	None	7	0	1.0667	-1.0667	-15.24	48	43	44
+k	short	H	2	1	1.5	-0.5	-25.0	42	41	39
+k	whole	H	2	0	0.6667	-0.6667	-33.34	42	38	39
+k	short	S	5	4	1.7333	2.2667	45.33	48	0	0
+k	whole	S	5	0	0.4	-0.4	-8.0	48	37	39

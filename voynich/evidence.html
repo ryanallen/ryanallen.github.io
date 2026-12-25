@@ -1225,6 +1225,33 @@
   <div class="data" data-src="data/tests/first-loss.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-loss.tsv" download>Download the scores</a> <a href="data/tests/code/first-loss.py" download>Get first-loss.py</a> <a href="data/tests/code/first-cuts.py" download>first-cuts.py</a> <a href="data/tests/first-cuts.tsv" download>first-cuts.tsv</a></p>
 
+  <h2 id="first-pool">Why did those openings drop out?</h2>
+  <p>I checked <a href="#first-choice">the dropped openings</a>. First I asked if I had another spelling on the page with the same first two signs and length that both writers used. If so, did every example come first? If there were other places to go, did every word have the same score?</p>
+  <p>I tried the other pages in the same hand. I kept the scores from the other writer. The last column compares each opening with the average score for every matching occurrence on the other pages. I used places with at least one different score. In the German comparison I used other columns in the same half of the book.</p>
+  <p>In ZL with uncertain spaces closed I got 2.04 extra points one way and lost 0.16 the other. IT and RF split the same way. In verse I got extra points in twelve of the thirteen directions where I still had a choice.</p>
+  <div class="data" data-src="data/tests/first-pool.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-pool.tsv" download>Download the scores</a> <a href="data/tests/code/first-pool.py" download>Get first-pool.py</a> <a href="data/tests/code/first-across.py" download>first-across.py</a> <a href="data/tests/first-choice.tsv" download>first-choice.tsv</a></p>
+
+  <h2 id="first-minimum">What if I change the minimum?</h2>
+  <p>I kept the <a href="#first-books">two page rule</a>, seven signs or more and at most five uses. I changed the fewest times a spelling could appear. I checked all three readings with the doubtful spaces both ways. I compared the fraction of eligible words that always start a line with 48 fakes.</p>
+  <p>With the doubtful spaces closed in ZL, four fake books reach my fraction at a minimum of two, none at three, eight at four and eight at five. With the gaps open five fakes reach it at three. The samples get small. At five I have only nine words left in the first reading with the gaps closed.</p>
+  <div class="data" data-src="data/tests/first-minimum.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-minimum.tsv" download>Download the scores</a> <a href="data/tests/code/first-minimum.py" download>Get first-minimum.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a></p>
+
+  <h2 id="joins-both">Does the word turn up again without the tall letter?</h2>
+  <p>I looked for <i>t</i> and <i>k</i> at the start of a line that continued a paragraph. I used Zandbergen and Landini’s copy. That includes <i>tol</i> on fRos.141, outside <a href="#joins-tall">the earlier comparison</a> that needed Takahashi’s lines too.</p>
+  <p>I used <a href="#joins-trade">the same trade</a>. Keep the first word there or swap it with a word after the first position on that page with the same initial and length in typed letters. I checked whether the opening turned up after the first position anywhere on that page after each trade. I tried both the whole word and the word without the initial.</p>
+  <p>I took the first usable case in page and line order, skipping pages and spellings already taken for that letter in that hand and section. I kept those choices fixed and counted every combination of trades. The two columns headed “As many” give the fraction matching or beating the count. Zero trades means there was no comparison.</p>
+  <p>I tried the same thing in 48 books of nonsense. I also made up openings by picking a word one letter shorter on the page and sticking the tall letter on it. That gave me the shorter form every time, as it should.</p>
+  <div class="data" data-src="data/tests/joins-both.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-both.tsv" download>Download the scores</a> <a href="data/tests/code/joins-both.py" download>Get joins-both.py</a> <a href="data/tests/code/joins-trade.py" download>joins-trade.py</a> <a href="data/tests/whole-books.tsv" download>whole-books.tsv</a></p>
+
+  <h2 id="joins-margin">How often would the maker do as well?</h2>
+  <p>For each book I added up the <a href="#joins-both">number of matches</a> in each section and took away the sum of the trade averages. I used the averages rounded to four decimal places. I compared the number left and the number per hundred openings I could check.</p>
+  <p>I repeated that leaving out one section at a time. H is the plant section. S is the writing with stars in the margin. Leaving out H gave me just two places to check <i>k</i>. Six books of nonsense had none, so I left them out of that comparison.</p>
+  <div class="data" data-src="data/tests/joins-margin.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-margin.tsv" download>Download the scores</a> <a href="data/tests/code/joins-margin.py" download>Get joins-margin.py</a> <a href="data/tests/joins-both.tsv" download>joins-both.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

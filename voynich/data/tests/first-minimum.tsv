@@ -1,0 +1,217 @@
+Text	Gaps or book	Minimum uses	Eligible	Always first	Percent	Spellings
+ZL	Join	2	166	17	10.241	pchdaiin, pchedaiin, pchodain, podaiin, polaiin, polarar, polkeey, psheoldy, saraiir, sokeedy, solkain, solkeedy, solkeey, solshedy, ychedaiin, ycheeody, ycheodain
+ZL	Join	3	69	8	11.594	pchdaiin, pchedaiin, pchodain, polarar, sokeedy, solkain, solkeedy, solshedy
+ZL	Join	4	25	2	8.0	solkeedy, solshedy
+ZL	Join	5	9	1	11.111	solkeedy
+ZL	Split	2	129	12	9.302	pchdaiin, pchedaiin, pchodain, polaiin, polarar, polkeey, psheoldy, sokeedy, solkain, solkeedy, solkeey, ychedaiin
+ZL	Split	3	52	4	7.692	pchdaiin, pchedaiin, pchodain, solkeedy
+ZL	Split	4	19	0	0.0	None
+ZL	Split	5	7	0	0.0	None
+IT	Join	2	131	14	10.687	pchdaiin, pchedaiin, pchodain, polaiin, polarar, psheoldy, sokeedy, solcheol, solkain, solkeedy, solkeey, todaiin, ychedaiin, ycheeody
+IT	Join	3	56	8	14.286	pchdaiin, pchedaiin, pchodain, sokeedy, solkain, solkeedy, solkeey, todaiin
+IT	Join	4	17	1	5.882	solkeedy
+IT	Join	5	3	1	33.333	solkeedy
+IT	Split	2	131	14	10.687	pchdaiin, pchedaiin, pchodain, polaiin, polarar, psheoldy, sokeedy, solcheol, solkain, solkeedy, solkeey, todaiin, ychedaiin, ycheeody
+IT	Split	3	56	8	14.286	pchdaiin, pchedaiin, pchodain, sokeedy, solkain, solkeedy, solkeey, todaiin
+IT	Split	4	17	1	5.882	solkeedy
+IT	Split	5	3	1	33.333	solkeedy
+RF	Join	2	117	12	10.256	pchdaiin, pchedaiin, pchodain, polaiin, polarar, polkeey, sokeedy, solcheol, solkain, solkeedy, solkeey, todaiin
+RF	Join	3	47	4	8.511	polarar, solkain, solkeedy, solkeey
+RF	Join	4	17	1	5.882	solkeedy
+RF	Join	5	5	0	0.0	None
+RF	Split	2	109	12	11.009	pchdaiin, pchedaiin, pchodain, polaiin, polarar, polkeey, sokeedy, solcheol, solkain, solkeedy, solkeey, todaiin
+RF	Split	3	45	4	8.889	polarar, solkain, solkeedy, solkeey
+RF	Split	4	16	1	6.25	solkeedy
+RF	Split	5	5	0	0.0	None
+Usual B	18800	2	160	14	8.75	dalshedy, dshedain, pchedaiin, polchedy, polkshedy, qokchdaiin, solcheey, solkaiin, solkeey, tchedaiin, teedaiin, tshdaiin, tshedaiin, tshsaiin
+Usual B	18800	3	68	5	7.353	dalshedy, pchedaiin, polchedy, solkaiin, tchedaiin
+Usual B	18800	4	30	2	6.667	polchedy, solkaiin
+Usual B	18800	5	14	1	7.143	solkaiin
+Another usual B	18800	2	179	16	8.939	dshodain, kchdaiin, lorshedy, pokaiin, polchedy, polshedy, saraiin, solkain, solkeey, taraiin, tchdaiin, tchedain, tchokaiin, tokaiin, tshdaiin, ycheodar
+Another usual B	18800	3	64	1	1.562	solkeey
+Another usual B	18800	4	23	1	4.348	solkeey
+Another usual B	18800	5	7	0	0.0	None
+Usual B	18801	2	158	9	5.696	polchedy, polkaiin, qotarchedy, salshedy, saraiin, solaiin, sorshedy, tchdaiin, toraiin
+Usual B	18801	3	55	1	1.818	tchdaiin
+Usual B	18801	4	18	0	0.0	None
+Usual B	18801	5	8	0	0.0	None
+Another usual B	18801	2	149	12	8.054	podaiin, sokeedy, solchody, solkaiin, solkchdy, soraiin, sotaiin, tchdaiin, tchedain, tolchedy, tolshedy, tolsheey
+Another usual B	18801	3	53	3	5.66	solkaiin, sotaiin, tchdaiin
+Another usual B	18801	4	25	1	4.0	tchdaiin
+Another usual B	18801	5	8	0	0.0	None
+Usual B	18802	2	187	16	8.556	dalkeey, pchdaiin, polaiin, polcheol, polsheody, solcheey, solkain, todaiin, tolaiin, tolkedy, tolkeey, tolsheey, toraiin, ychekain, ykeedaiin, ysheodar
+Usual B	18802	3	61	2	3.279	solcheey, todaiin
+Usual B	18802	4	24	1	4.167	todaiin
+Usual B	18802	5	10	1	10.0	todaiin
+Another usual B	18802	2	159	9	5.66	dsheeody, dsheolkeey, polchedy, qokaldy, solaiin, solkaiin, solkeey, soraiin, tolshedy
+Another usual B	18802	3	64	2	3.125	polchedy, soraiin
+Another usual B	18802	4	24	0	0.0	None
+Another usual B	18802	5	4	0	0.0	None
+Usual B	18803	2	176	10	5.682	dcheodar, dsheolkeey, polkaiin, polshedy, polsheedy, saraiin, sokaiin, sorshedy, tedaiin, tolkeedy
+Usual B	18803	3	69	3	4.348	polshedy, saraiin, tolkeedy
+Usual B	18803	4	24	1	4.167	polshedy
+Usual B	18803	5	10	0	0.0	None
+Another usual B	18803	2	162	20	12.346	dsheckhedy, korshedy, pchodair, polchedy, polkain, polkeey, polshedy, sokeedy, solcheol, solkain, solkeedy, solkeey, sorshedy, taraiin, tchdaiin, todaiin, tolaiin, tolkain, toraiin, tshdaiin
+Another usual B	18803	3	69	7	10.145	polchedy, polkain, polshedy, sokeedy, sorshedy, tchdaiin, toraiin
+Another usual B	18803	4	33	3	9.091	polkain, polshedy, tchdaiin
+Another usual B	18803	5	12	0	0.0	None
+Usual B	18804	2	162	12	7.407	pchdaiin, pcheodar, polcheol, polkaiin, solkeey, taraiin, tolkain, ychedaiin, ycheodaiin, ycheolkeey, yshedaiin, yteeody
+Usual B	18804	3	54	3	5.556	polkaiin, solkeey, tolkain
+Usual B	18804	4	23	2	8.696	polkaiin, tolkain
+Usual B	18804	5	5	1	20.0	polkaiin
+Another usual B	18804	2	172	14	8.14	kolchedy, pocheedy, polaiin, polchear, polkaiin, polkain, polshedy, sokeedy, solkaiin, solkain, solkeey, solsheedy, soltedy, todaiin
+Another usual B	18804	3	60	3	5.0	polaiin, polkain, polshedy
+Another usual B	18804	4	29	1	3.448	polshedy
+Another usual B	18804	5	10	0	0.0	None
+Usual B	18805	2	156	7	4.487	dsheeedy, pchdaiin, polshedy, qokaldal, soleedy, solkaiin, toraiin
+Usual B	18805	3	63	2	3.175	polshedy, solkaiin
+Usual B	18805	4	29	1	3.448	polshedy
+Usual B	18805	5	8	1	12.5	polshedy
+Another usual B	18805	2	189	9	4.762	polsheed, polsheey, poraiin, shokeedy, sokeedy, solkaiin, tolaiin, torshedy, ytedain
+Another usual B	18805	3	73	0	0.0	None
+Another usual B	18805	4	23	0	0.0	None
+Another usual B	18805	5	8	0	0.0	None
+Usual B	18806	2	151	7	4.636	polkain, pollchey, potaiin, psheeedy, sholkaiin, tshdaiin, yteeody
+Usual B	18806	3	62	0	0.0	None
+Usual B	18806	4	25	0	0.0	None
+Usual B	18806	5	7	0	0.0	None
+Another usual B	18806	2	161	17	10.559	darolchey, dcheodaiin, dshedaiin, lshsaiin, pchokeey, polchedy, polkedy, polkeey, sarshedy, sodaiin, solchedy, solshedy, sorshedy, tokaiin, toraiin, ychedaiin, ychedain
+Another usual B	18806	3	54	2	3.704	ychedaiin, ychedain
+Another usual B	18806	4	14	0	0.0	None
+Another usual B	18806	5	3	0	0.0	None
+Usual B	18807	2	188	13	6.915	dchedaiin, pchdaiin, polchedy, polkeey, polshedy, pshodaiin, sodaiin, solaiin, solkedy, solkeedy, tchdaiin, ytcheedy, yteeedy
+Usual B	18807	3	75	7	9.333	pchdaiin, polchedy, polshedy, pshodaiin, solkedy, solkeedy, yteeedy
+Usual B	18807	4	29	3	10.345	pchdaiin, polchedy, solkedy
+Usual B	18807	5	8	2	25.0	pchdaiin, polchedy
+Another usual B	18807	2	174	15	8.621	dcheodal, dsheeedy, polchedy, polshedy, poraiin, sholkain, shoraiin, solaiin, solchedy, solkaiin, solkain, solkeey, tolkaiin, tsharaiin, yshedaiin
+Another usual B	18807	3	59	5	8.475	polchedy, polshedy, solchedy, solkain, solkeey
+Another usual B	18807	4	20	2	10.0	polchedy, solchedy
+Another usual B	18807	5	9	1	11.111	solchedy
+Usual B	18808	2	163	10	6.135	dsheodar, polkain, polkeey, polsheey, roraiin, saraiin, solchedy, solkaiin, solkedy, tchekeey
+Usual B	18808	3	65	3	4.615	polkeey, saraiin, solkaiin
+Usual B	18808	4	23	0	0.0	None
+Usual B	18808	5	8	0	0.0	None
+Another usual B	18808	2	189	20	10.582	dcheoraiin, lokeedy, okeedair, pcheeody, pchodain, polchedy, polshedy, poltedy, qokedchedy, qokeekar, saraiin, sholshedy, solchedy, solkain, sorchedy, tchodaiin, tchoraiin, tolkeey, tolshedy, ychtaiin
+Another usual B	18808	3	68	2	2.941	saraiin, solchedy
+Another usual B	18808	4	29	0	0.0	None
+Another usual B	18808	5	9	0	0.0	None
+Usual B	18809	2	131	10	7.634	oshedaiin, pchedaiin, polchedy, poldain, polkedy, polshedy, polsheey, sodaiin, soraiin, tolcheedy
+Usual B	18809	3	45	3	6.667	polchedy, polshedy, soraiin
+Usual B	18809	4	16	2	12.5	polchedy, polshedy
+Usual B	18809	5	7	1	14.286	polshedy
+Another usual B	18809	2	191	11	5.759	dchdaiin, pokaiin, polaiin, polkchdy, polshedy, saraiin, sorshedy, tchdaiin, toraiin, tshokaiin, ychedain
+Another usual B	18809	3	71	4	5.634	polaiin, polshedy, tchdaiin, toraiin
+Another usual B	18809	4	28	2	7.143	polshedy, tchdaiin
+Another usual B	18809	5	8	0	0.0	None
+Usual B	18810	2	139	13	9.353	dsheeedy, lokaiin, pcheolshey, qokalcheedy, sokaiin, solkain, solkeedy, solkeey, solshedy, todaiin, tshdaiin, ychtaiin, ysheodar
+Usual B	18810	3	50	1	2.0	solkain
+Usual B	18810	4	23	0	0.0	None
+Usual B	18810	5	6	0	0.0	None
+Another usual B	18810	2	169	14	8.284	kolshedy, pchedain, podaiin, polchedy, polshedy, poraiin, solaiin, solsheedy, soraiin, taraiin, tshdaiin, ychedaiin, ysheolshey, yteeody
+Another usual B	18810	3	67	3	4.478	polchedy, poraiin, solaiin
+Another usual B	18810	4	32	2	6.25	poraiin, solaiin
+Another usual B	18810	5	9	0	0.0	None
+Usual B	18811	2	195	17	8.718	daraiiin, dsheeody, polshedy, qekeedy, saraiin, solaiin, solcheey, soldain, solkeey, todaiin, tolaiin, tolcheey, tshdaiin, ychedaiin, yshokeey, ysholaiin, ytshdaiin
+Usual B	18811	3	70	3	4.286	polshedy, todaiin, tshdaiin
+Usual B	18811	4	28	2	7.143	polshedy, todaiin
+Usual B	18811	5	10	1	10.0	polshedy
+Another usual B	18811	2	166	6	3.614	polshedy, solkaiin, solkeey, tolaiin, toraiin, ysheeody
+Another usual B	18811	3	62	1	1.613	solkaiin
+Another usual B	18811	4	22	0	0.0	None
+Another usual B	18811	5	12	0	0.0	None
+Usual B	18812	2	179	13	7.263	lolkaiin, polaiin, polchedy, polkaiin, polkeey, polshedy, porshedy, sokaiin, solchedy, solkedy, solsheey, todaiin, ycheodar
+Usual B	18812	3	61	7	11.475	polchedy, polkaiin, polkeey, solchedy, solkedy, solsheey, ycheodar
+Usual B	18812	4	24	3	12.5	polchedy, polkeey, solsheey
+Usual B	18812	5	13	1	7.692	solsheey
+Another usual B	18812	2	146	11	7.534	otchdair, polchedy, polcheedy, polshedy, poraiin, solcheol, solkeedy, todaiin, tolaiin, tshdaiin, ysheckhedy
+Another usual B	18812	3	59	2	3.39	polshedy, solcheol
+Another usual B	18812	4	27	1	3.704	polshedy
+Another usual B	18812	5	8	1	12.5	polshedy
+Usual B	18813	2	157	12	7.643	dolkeedy, oteetedy, pchdaiin, podaiin, polkeey, polshedy, posaiin, solchear, solteedy, teeyteedy, tolkain, ysheoraiin
+Usual B	18813	3	63	1	1.587	pchdaiin
+Usual B	18813	4	28	0	0.0	None
+Usual B	18813	5	11	0	0.0	None
+Another usual B	18813	2	157	14	8.917	olkeody, pcheeody, polkaiin, polshedy, pshdaiin, qokarain, solkeedy, solkeey, tairaiin, tcheeedy, tshedaiin, ychedaiin, ycheokeedy, ysheeody
+Another usual B	18813	3	66	2	3.03	polkaiin, solkeey
+Another usual B	18813	4	33	0	0.0	None
+Another usual B	18813	5	14	0	0.0	None
+Usual B	18814	2	178	15	8.427	daldaiin, dalkeedy, dshekeedy, pchdaiin, polchedy, polkedy, polkeey, poraiin, solkeedy, solshedy, solsheedy, todaiin, tolkedy, tshekaiin, ychekeey
+Usual B	18814	3	68	3	4.412	polchedy, solkeedy, solshedy
+Usual B	18814	4	26	3	11.538	polchedy, solkeedy, solshedy
+Usual B	18814	5	11	0	0.0	None
+Another usual B	18814	2	162	12	7.407	dalchedy, lolaiin, pchdaiir, pokaiin, polaiin, polcheedy, polkain, sokaiin, solkaiin, solkain, solkeedy, tchdaiin
+Another usual B	18814	3	49	5	10.204	polaiin, sokaiin, solkaiin, solkain, solkeedy
+Another usual B	18814	4	21	2	9.524	polaiin, solkaiin
+Another usual B	18814	5	9	1	11.111	solkaiin
+Usual B	18815	2	146	8	5.479	dsholaiin, podaiin, polaiin, sholkeey, solkaiin, solkedy, sorshedy, ytchdaiin
+Usual B	18815	3	56	2	3.571	sorshedy, ytchdaiin
+Usual B	18815	4	26	0	0.0	None
+Usual B	18815	5	6	0	0.0	None
+Another usual B	18815	2	144	9	6.25	dchdaiin, dshedaiin, lolchedy, pcheeedy, polkain, pshdaiin, solkeedy, soraiin, tolkeedy
+Another usual B	18815	3	59	1	1.695	polkain
+Another usual B	18815	4	30	0	0.0	None
+Another usual B	18815	5	11	0	0.0	None
+Usual B	18816	2	150	18	12.0	dchdaiin, dolkedy, lokaiin, lshedaiin, pchdaiin, pchodaiin, polchedy, polkain, rolchedy, saraiin, sokaiin, solkedy, solkeey, solshedy, todaiin, ychedair, yshsoiin, yteeedy
+Usual B	18816	3	60	4	6.667	sokaiin, solkeey, solshedy, yteeedy
+Usual B	18816	4	22	0	0.0	None
+Usual B	18816	5	4	0	0.0	None
+Another usual B	18816	2	181	12	6.63	polkaiin, polkedy, polshedy, poltaiin, sokeedy, solkeey, sorshedy, tokaiin, tolchedy, tsheeedy, ychedaiin, ycheeedy
+Another usual B	18816	3	64	3	4.688	solkeey, tolchedy, ychedaiin
+Another usual B	18816	4	29	1	3.448	solkeey
+Another usual B	18816	5	11	0	0.0	None
+Usual B	18817	2	160	13	8.125	polaiin, polchedy, polkedy, poraiin, sholshedy, sokeedy, solchedy, solkaiin, solkeey, sorchedy, tolkedy, ychedain, ysheeedy
+Usual B	18817	3	60	1	1.667	poraiin
+Usual B	18817	4	24	0	0.0	None
+Usual B	18817	5	10	0	0.0	None
+Another usual B	18817	2	176	10	5.682	dalcheey, dchekedy, dsheeody, polaiin, polshedy, poraiin, poraiir, sotaiin, tsheeedy, ycheckhedy
+Another usual B	18817	3	61	1	1.639	polshedy
+Another usual B	18817	4	27	1	3.704	polshedy
+Another usual B	18817	5	11	1	9.091	polshedy
+Usual B	18818	2	191	13	6.806	darchedy, pchdodar, polkeey, saraiin, sholchedy, sholkain, solaiin, solkeedy, solkeey, solshedy, soraiin, todaiin, tolkeey
+Usual B	18818	3	66	4	6.061	sholkain, solaiin, solkeey, solshedy
+Usual B	18818	4	26	1	3.846	solkeey
+Usual B	18818	5	6	0	0.0	None
+Another usual B	18818	2	151	14	9.272	dalsheedy, dcheodaiin, pdsaiin, podaiin, polchedy, polkaiin, pshodaiin, qokalsheey, qotedal, solchedy, solkain, solkchdy, soraiin, ssheeedy
+Another usual B	18818	3	58	4	6.897	podaiin, polchedy, polkaiin, solchedy
+Another usual B	18818	4	26	1	3.846	polchedy
+Another usual B	18818	5	14	0	0.0	None
+Usual B	18819	2	184	16	8.696	dsholshedy, lshekedy, oaraiin, olkalshedy, paraiin, polkain, polshedy, qotaiiin, solaiin, solkaiin, solkeeey, sshkaiin, tshedaiin, tshedain, ycheolar, ysheodar
+Usual B	18819	3	78	1	1.282	solaiin
+Usual B	18819	4	33	0	0.0	None
+Usual B	18819	5	10	0	0.0	None
+Another usual B	18819	2	167	14	8.383	pchdaiin, pchedaiin, pchorair, polchedy, polshedy, qokchhdy, solchedy, solkain, solkeey, soraiin, todaiin, tolchedy, tsheeody, ytcheody
+Another usual B	18819	3	66	4	6.061	solchedy, solkain, solkeey, todaiin
+Another usual B	18819	4	27	0	0.0	None
+Another usual B	18819	5	7	0	0.0	None
+Usual B	18820	2	155	9	5.806	dshedain, dsheeody, polcheor, salchedy, solchedy, solkedy, solshedy, tolaiin, tolkeey
+Usual B	18820	3	63	4	6.349	solkedy, solshedy, tolaiin, tolkeey
+Usual B	18820	4	27	1	3.704	solkedy
+Usual B	18820	5	13	0	0.0	None
+Another usual B	18820	2	169	16	9.467	pchedaiin, polchedy, polkaiin, polkedy, pshodaiin, qokeety, qokoraiin, salshedy, solaiin, solcheey, solkeey, tchdaiin, tcheodaiin, tchetedy, tolchedy, ychtaiin
+Another usual B	18820	3	70	4	5.714	polchedy, polkaiin, solcheey, tchdaiin
+Another usual B	18820	4	26	0	0.0	None
+Another usual B	18820	5	7	0	0.0	None
+Usual B	18821	2	161	15	9.317	dshedaiin, otcheody, polaiin, sokeedy, solcheky, solkaiin, solkeey, solshedy, soltain, soraiin, tchdaiin, todaiin, tolshedy, ycheodain, ytaraiin
+Usual B	18821	3	62	2	3.226	solkaiin, solkeey
+Usual B	18821	4	27	1	3.704	solkeey
+Usual B	18821	5	8	1	12.5	solkeey
+Another usual B	18821	2	155	9	5.806	dalkaiin, dchdaiin, pchdaiin, podaiin, polshedy, solaiin, solkaiin, solshedy, ychedaiin
+Another usual B	18821	3	57	2	3.509	pchdaiin, solaiin
+Another usual B	18821	4	23	0	0.0	None
+Another usual B	18821	5	6	0	0.0	None
+Usual B	18822	2	135	12	8.889	dalaiin, dsheeody, otalair, podaiin, polaiin, poltaiin, solaiin, solkeey, solsheedy, sotaiin, todaiin, ykeeody
+Usual B	18822	3	51	3	5.882	dalaiin, polaiin, solsheedy
+Usual B	18822	4	21	1	4.762	polaiin
+Usual B	18822	5	6	0	0.0	None
+Another usual B	18822	2	176	10	5.682	dodaiin, paraiin, pshdaiin, salchedy, solchedy, tchdaiin, tchokeey, tolshedy, tolsheody, yshokeey
+Another usual B	18822	3	59	0	0.0	None
+Another usual B	18822	4	25	0	0.0	None
+Another usual B	18822	5	7	0	0.0	None
+Usual B	18823	2	167	10	5.988	dalaiin, dshedaiin, padaiin, polkaiin, polkeey, polshedy, porshedy, sorshedy, tolaiin, yshekeedy
+Usual B	18823	3	64	3	4.688	polkaiin, polshedy, tolaiin
+Usual B	18823	4	31	1	3.226	polshedy
+Usual B	18823	5	10	0	0.0	None
+Another usual B	18823	2	164	10	6.098	daldaiin, lcheeedy, polkaiin, shotaiin, solchedy, solkaiin, solkain, todaiin, ychokaiin, ychtaiin
+Another usual B	18823	3	63	3	4.762	solkaiin, todaiin, ychtaiin
+Another usual B	18823	4	29	2	6.897	todaiin, ychtaiin
+Another usual B	18823	5	8	0	0.0	None

@@ -1,0 +1,185 @@
+Text	Gaps or book	Direction	Dropped	Just one spelling	All come first	Same score	On another page	Different spelling	Different score	Extra points
+ZL	Join	2 to 3	110	101	6	3	106	70	60	2.0447
+ZL	Join	3 to 2	181	156	10	15	171	143	103	-0.1647
+ZL	Split	2 to 3	131	115	12	4	128	85	77	2.0591
+ZL	Split	3 to 2	188	160	11	17	182	152	110	-1.7004
+IT	Join	2 to 3	150	134	13	3	146	101	90	1.4643
+IT	Join	3 to 2	195	168	14	13	186	152	108	-2.4084
+RF	Join	2 to 3	108	99	6	3	104	66	58	3.8333
+RF	Join	3 to 2	151	126	11	14	146	116	82	-2.7567
+Usual B	18800	2 to 3	168	150	8	10	160	125	118	0.1446
+Usual B	18800	3 to 2	180	162	9	9	178	142	84	1.0513
+Another usual B	18800	2 to 3	141	126	8	7	136	106	95	-3.2391
+Another usual B	18800	3 to 2	158	149	3	6	156	117	52	5.6571
+Usual B	18801	2 to 3	132	114	12	6	128	108	88	0.7328
+Usual B	18801	3 to 2	183	152	17	14	173	136	85	1.0227
+Another usual B	18801	2 to 3	132	119	8	5	126	73	57	-2.1649
+Another usual B	18801	3 to 2	176	159	8	9	173	107	92	1.0972
+Usual B	18802	2 to 3	149	132	5	12	144	113	108	-0.528
+Usual B	18802	3 to 2	196	174	8	14	191	133	97	-2.1412
+Another usual B	18802	2 to 3	144	113	26	5	137	109	95	0.1904
+Another usual B	18802	3 to 2	202	175	16	11	199	155	120	1.9241
+Usual B	18803	2 to 3	155	131	14	10	149	112	82	-2.8985
+Usual B	18803	3 to 2	186	172	2	12	181	139	76	3.0785
+Another usual B	18803	2 to 3	143	116	17	10	135	101	86	1.0688
+Another usual B	18803	3 to 2	203	180	9	14	201	160	92	2.0064
+Usual B	18804	2 to 3	137	114	13	10	130	96	81	1.605
+Usual B	18804	3 to 2	187	170	6	11	184	145	107	0.7301
+Another usual B	18804	2 to 3	153	129	15	9	145	117	107	-0.5703
+Another usual B	18804	3 to 2	172	152	7	13	165	136	82	0.326
+Usual B	18805	2 to 3	140	132	4	4	135	84	78	1.1794
+Usual B	18805	3 to 2	208	191	4	13	207	145	95	-0.1286
+Another usual B	18805	2 to 3	156	130	18	8	148	105	95	0.8186
+Another usual B	18805	3 to 2	192	158	25	9	191	136	102	0.8019
+Usual B	18806	2 to 3	153	143	7	3	146	115	112	-2.7548
+Usual B	18806	3 to 2	154	138	6	10	152	104	73	-0.4931
+Another usual B	18806	2 to 3	115	106	6	3	109	89	69	1.4249
+Another usual B	18806	3 to 2	160	149	4	7	155	118	90	-1.1278
+Usual B	18807	2 to 3	135	115	10	10	128	96	83	0.361
+Usual B	18807	3 to 2	200	189	6	5	196	139	104	-0.1681
+Another usual B	18807	2 to 3	111	95	8	8	101	74	65	3.8936
+Another usual B	18807	3 to 2	210	193	11	6	207	164	112	1.9543
+Usual B	18808	2 to 3	112	99	6	7	107	82	72	-4.1898
+Usual B	18808	3 to 2	152	138	6	8	146	107	70	-1.4091
+Another usual B	18808	2 to 3	113	100	7	6	105	70	67	-1.8381
+Another usual B	18808	3 to 2	207	189	10	8	203	146	106	0.6501
+Usual B	18809	2 to 3	147	116	22	9	144	118	104	-1.4478
+Usual B	18809	3 to 2	198	182	7	9	192	150	89	-0.8449
+Another usual B	18809	2 to 3	125	103	14	8	121	95	78	-0.8337
+Another usual B	18809	3 to 2	209	183	13	13	202	170	131	-3.0833
+Usual B	18810	2 to 3	186	145	32	9	179	146	138	-2.6472
+Usual B	18810	3 to 2	185	152	23	10	180	156	97	0.0776
+Another usual B	18810	2 to 3	118	105	12	1	116	83	80	0.8595
+Another usual B	18810	3 to 2	159	131	16	12	155	117	71	2.1135
+Usual B	18811	2 to 3	138	104	17	17	133	98	82	-1.4027
+Usual B	18811	3 to 2	175	153	10	12	174	141	90	-0.9926
+Another usual B	18811	2 to 3	123	109	8	6	119	80	70	1.8988
+Another usual B	18811	3 to 2	171	157	2	12	170	123	96	-1.9781
+Usual B	18812	2 to 3	145	121	11	13	137	93	80	-0.4435
+Usual B	18812	3 to 2	182	157	17	8	179	134	97	1.6409
+Another usual B	18812	2 to 3	140	114	15	11	132	99	90	0.0476
+Another usual B	18812	3 to 2	179	165	6	8	175	125	79	1.3265
+Usual B	18813	2 to 3	162	138	19	5	155	114	109	1.9992
+Usual B	18813	3 to 2	189	173	14	2	187	141	114	1.2352
+Another usual B	18813	2 to 3	132	117	5	10	126	101	90	-0.6121
+Another usual B	18813	3 to 2	180	167	4	9	177	147	104	0.9762
+Usual B	18814	2 to 3	139	113	20	6	136	96	80	1.9057
+Usual B	18814	3 to 2	198	175	12	11	193	137	96	0.8233
+Another usual B	18814	2 to 3	132	116	11	5	127	87	75	-1.4162
+Another usual B	18814	3 to 2	168	142	11	15	163	121	71	-1.8699
+Usual B	18815	2 to 3	138	120	11	7	134	103	95	2.2237
+Usual B	18815	3 to 2	191	161	19	11	182	147	82	-0.2393
+Another usual B	18815	2 to 3	165	145	9	11	162	124	115	-1.059
+Another usual B	18815	3 to 2	205	183	12	10	202	164	104	-1.6894
+Usual B	18816	2 to 3	162	151	7	4	159	115	103	2.3125
+Usual B	18816	3 to 2	199	178	14	7	195	143	99	-0.386
+Another usual B	18816	2 to 3	137	112	19	6	136	100	87	-2.4672
+Another usual B	18816	3 to 2	192	166	12	14	189	135	91	-1.759
+Usual B	18817	2 to 3	177	150	18	9	170	121	91	0.8559
+Usual B	18817	3 to 2	179	149	16	14	176	143	87	2.2672
+Another usual B	18817	2 to 3	162	139	19	4	161	126	120	-2.5405
+Another usual B	18817	3 to 2	171	150	6	15	164	125	97	1.8782
+Usual B	18818	2 to 3	166	135	12	19	160	126	119	1.6929
+Usual B	18818	3 to 2	192	165	12	15	187	154	101	0.7104
+Another usual B	18818	2 to 3	143	123	14	6	136	105	86	1.7755
+Another usual B	18818	3 to 2	161	132	19	10	157	129	89	1.3489
+Usual B	18819	2 to 3	118	100	11	7	111	84	72	0.0009
+Usual B	18819	3 to 2	197	175	6	16	195	162	96	1.8514
+Another usual B	18819	2 to 3	156	126	26	4	155	108	107	-1.0681
+Another usual B	18819	3 to 2	181	156	14	11	176	136	107	1.1566
+Usual B	18820	2 to 3	101	81	8	12	94	79	68	0.9742
+Usual B	18820	3 to 2	197	178	8	11	195	145	122	1.8434
+Another usual B	18820	2 to 3	159	134	19	6	157	118	106	0.566
+Another usual B	18820	3 to 2	171	152	6	13	166	123	82	3.2466
+Usual B	18821	2 to 3	170	151	10	9	166	130	121	0.3782
+Usual B	18821	3 to 2	204	185	7	12	200	147	103	-1.6786
+Another usual B	18821	2 to 3	132	115	11	6	124	92	88	0.6201
+Another usual B	18821	3 to 2	228	208	9	11	226	163	129	-1.3169
+Usual B	18822	2 to 3	155	136	13	6	148	119	107	-0.06
+Usual B	18822	3 to 2	217	185	12	20	213	173	98	0.6921
+Another usual B	18822	2 to 3	103	93	4	6	97	67	51	1.2396
+Another usual B	18822	3 to 2	203	189	2	12	193	139	85	-1.0254
+Usual B	18823	2 to 3	142	113	17	12	133	112	97	0.8925
+Usual B	18823	3 to 2	206	187	6	13	199	167	125	-0.1575
+Another usual B	18823	2 to 3	139	116	15	8	131	94	87	0.9797
+Another usual B	18823	3 to 2	177	160	7	10	174	133	74	1.9804
+German prose	M017-N1	First to last	20	19	0	1	19	5	5	7.1981
+German prose	M017-N1	Last to first	15	13	0	2	12	4	3	-21.9192
+German verse	M065-G1	First to last	229	215	12	2	228	111	109	6.9871
+German verse	M065-G1	Last to first	160	149	11	0	157	90	88	5.8086
+German prose	M067-G1	First to last	145	145	0	0	142	61	59	4.2107
+German prose	M067-G1	Last to first	143	140	2	1	143	52	52	2.4524
+German prose	M077-G1	First to last	80	78	2	0	77	20	20	1.4284
+German prose	M077-G1	Last to first	76	76	0	0	74	23	21	-9.2277
+German prose	M082-G1	First to last	2	2	0	0	2	1	1	5.0
+German prose	M082-G1	Last to first	4	1	0	3	4	3	0	None
+German verse	M100-G1	First to last	251	247	4	0	249	85	83	2.2992
+German verse	M100-G1	Last to first	183	175	7	1	183	60	59	6.7189
+German verse	M110-N1	First to last	71	71	0	0	71	22	19	4.0429
+German verse	M110-N1	Last to first	50	50	0	0	50	14	14	7.6874
+German verse	M142-G1	First to last	14	11	0	3	14	4	0	None
+German verse	M142-G1	Last to first	8	8	0	0	8	0	0	None
+German prose	M157-G1	First to last	95	91	2	2	90	44	40	1.3555
+German prose	M157-G1	Last to first	127	122	5	0	126	59	57	1.6301
+German prose	M161-N1	First to last	31	29	0	2	30	12	10	0.6153
+German prose	M161-N1	Last to first	41	41	0	0	40	12	11	10.6145
+German prose	M165-G1	First to last	118	112	0	6	117	65	55	0.8956
+German prose	M165-G1	Last to first	137	132	2	3	134	71	60	1.788
+German prose	M168-N1	First to last	232	227	2	3	228	96	91	-0.8628
+German prose	M168-N1	Last to first	229	225	0	4	223	93	88	0.7248
+German prose	M177-G1	First to last	43	43	0	0	41	8	8	2.6428
+German prose	M177-G1	Last to first	41	41	0	0	40	5	5	1.3822
+German prose	M182B-N1	First to last	34	31	3	0	33	22	22	3.3451
+German prose	M182B-N1	Last to first	33	33	0	0	32	18	18	-1.631
+German prose	M188-G1	First to last	205	199	4	2	201	69	56	2.5467
+German prose	M188-G1	Last to first	216	214	0	2	215	72	62	-3.4115
+German prose	M193-N1	First to last	130	129	0	1	127	46	38	-0.791
+German prose	M193-N1	Last to first	120	120	0	0	119	46	36	-1.0185
+German prose	M195-G1	First to last	65	65	0	0	65	32	32	0.8707
+German prose	M195-G1	Last to first	78	77	0	1	78	32	26	1.8873
+German verse	M209-G1	First to last	34	34	0	0	33	1	1	-1.408
+German verse	M209-G1	Last to first	46	46	0	0	45	0	0	None
+German prose	M242-G1	First to last	181	177	2	2	180	71	68	-1.8508
+German prose	M242-G1	Last to first	158	157	0	1	152	74	72	-1.2097
+German prose	M302-G1	First to last	324	318	2	4	324	94	86	-1.055
+German prose	M302-G1	Last to first	275	273	2	0	271	105	101	1.423
+German prose	M320-G1	First to last	225	222	2	1	220	76	72	0.8373
+German prose	M320-G1	Last to first	239	237	2	0	235	93	87	0.2964
+German prose	M322-G1	First to last	273	271	0	2	269	54	50	3.586
+German prose	M322-G1	Last to first	285	274	9	2	282	71	68	1.3691
+German verse	M325-G1	First to last	380	376	3	1	377	132	129	6.503
+German verse	M325-G1	Last to first	369	357	11	1	368	150	139	3.8786
+German prose	M330-G1	First to last	134	124	0	10	130	35	23	1.6927
+German prose	M330-G1	Last to first	105	96	0	9	102	28	11	0.3868
+German prose	M332-G1	First to last	306	301	0	5	305	75	58	0.5821
+German prose	M332-G1	Last to first	272	267	2	3	271	54	45	0.2656
+German prose	M337-G1	First to last	101	100	0	1	99	46	39	-0.375
+German prose	M337-G1	Last to first	116	114	2	0	116	49	47	2.7062
+German prose	M340-G1	First to last	192	192	0	0	187	100	98	0.8874
+German prose	M340-G1	Last to first	154	151	2	1	152	90	83	1.9866
+German verse	M355-G1	First to last	114	109	2	3	112	72	67	9.6943
+German verse	M355-G1	Last to first	107	97	10	0	107	66	66	8.8572
+German prose	M401-G1	First to last	228	223	2	3	226	85	77	2.6978
+German prose	M401-G1	Last to first	198	196	0	2	196	75	69	1.0406
+German prose	M402y-N1	First to last	179	176	2	1	175	62	58	-0.65
+German prose	M402y-N1	Last to first	147	145	0	2	142	41	38	3.3965
+German prose	M404-G1	First to last	179	176	2	1	178	68	64	0.5687
+German prose	M404-G1	Last to first	170	164	0	6	169	70	55	0.1776
+German prose	M405y-N1	First to last	163	163	0	0	163	41	39	-4.74
+German prose	M405y-N1	Last to first	101	101	0	0	99	35	33	-0.8618
+German prose	M407-G1	First to last	250	246	2	2	246	59	55	4.4411
+German prose	M407-G1	Last to first	239	238	0	1	238	85	82	0.6662
+German prose	M408-G1	First to last	214	212	2	0	211	68	58	0.0853
+German prose	M408-G1	Last to first	158	157	0	1	151	47	43	-0.0335
+German prose	M411-G1	First to last	225	222	3	0	222	82	72	0.5447
+German prose	M411-G1	Last to first	195	195	0	0	191	58	56	1.9887
+German prose	M508-N0	First to last	216	213	2	1	216	87	83	-0.8151
+German prose	M508-N0	Last to first	193	186	3	4	189	92	88	1.3372
+German verse	M514-N0	First to last	59	59	0	0	57	17	16	5.1864
+German verse	M514-N0	Last to first	63	62	0	1	62	14	14	6.1626
+German prose	M521-N1	First to last	85	85	0	0	82	29	28	-0.2565
+German prose	M521-N1	Last to first	78	78	0	0	75	20	20	2.0479
+German prose	M527-N0	First to last	137	137	0	0	133	36	32	-1.1651
+German prose	M527-N0	Last to first	158	156	2	0	158	47	47	2.0427
+German prose	M547-N	First to last	152	138	3	11	150	50	31	0.1557
+German prose	M547-N	Last to first	137	132	0	5	135	50	39	1.959
