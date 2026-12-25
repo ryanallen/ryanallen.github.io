@@ -1,0 +1,289 @@
+Book	Writer	Words in the repeat	To inspect	All six copied	Moved one word
+18800	Usual B	All	8	2	0
+18800	Usual B	One word	8	2	0
+18800	Usual B	More than one	0	0	0
+18800	No single word copies	All	14	0	0
+18800	No single word copies	One word	14	0	0
+18800	No single word copies	More than one	0	0	0
+18800	Favor the line above	All	11	0	0
+18800	Favor the line above	One word	11	0	0
+18800	Favor the line above	More than one	0	0	0
+18800	Another usual B	All	15	3	0
+18800	Another usual B	One word	14	3	0
+18800	Another usual B	More than one	1	0	0
+18801	Usual B	All	18	1	0
+18801	Usual B	One word	18	1	0
+18801	Usual B	More than one	0	0	0
+18801	No single word copies	All	3	0	0
+18801	No single word copies	One word	3	0	0
+18801	No single word copies	More than one	0	0	0
+18801	Favor the line above	All	5	2	0
+18801	Favor the line above	One word	4	2	0
+18801	Favor the line above	More than one	1	0	0
+18801	Another usual B	All	9	0	0
+18801	Another usual B	One word	9	0	0
+18801	Another usual B	More than one	0	0	0
+18802	Usual B	All	5	1	0
+18802	Usual B	One word	5	1	0
+18802	Usual B	More than one	0	0	0
+18802	No single word copies	All	6	0	0
+18802	No single word copies	One word	5	0	0
+18802	No single word copies	More than one	1	0	0
+18802	Favor the line above	All	11	2	0
+18802	Favor the line above	One word	11	2	0
+18802	Favor the line above	More than one	0	0	0
+18802	Another usual B	All	7	1	0
+18802	Another usual B	One word	6	1	0
+18802	Another usual B	More than one	1	0	0
+18803	Usual B	All	2	1	0
+18803	Usual B	One word	2	1	0
+18803	Usual B	More than one	0	0	0
+18803	No single word copies	All	8	0	0
+18803	No single word copies	One word	8	0	0
+18803	No single word copies	More than one	0	0	0
+18803	Favor the line above	All	9	2	0
+18803	Favor the line above	One word	8	2	0
+18803	Favor the line above	More than one	1	0	0
+18803	Another usual B	All	17	4	0
+18803	Another usual B	One word	15	4	0
+18803	Another usual B	More than one	2	0	0
+18804	Usual B	All	5	0	0
+18804	Usual B	One word	5	0	0
+18804	Usual B	More than one	0	0	0
+18804	No single word copies	All	4	0	0
+18804	No single word copies	One word	2	0	0
+18804	No single word copies	More than one	2	0	0
+18804	Favor the line above	All	10	2	0
+18804	Favor the line above	One word	9	2	0
+18804	Favor the line above	More than one	1	0	0
+18804	Another usual B	All	8	2	0
+18804	Another usual B	One word	7	2	0
+18804	Another usual B	More than one	1	0	0
+18805	Usual B	All	9	3	0
+18805	Usual B	One word	6	3	0
+18805	Usual B	More than one	3	0	0
+18805	No single word copies	All	7	0	0
+18805	No single word copies	One word	6	0	0
+18805	No single word copies	More than one	1	0	0
+18805	Favor the line above	All	8	3	0
+18805	Favor the line above	One word	7	3	0
+18805	Favor the line above	More than one	1	0	0
+18805	Another usual B	All	8	2	0
+18805	Another usual B	One word	7	2	0
+18805	Another usual B	More than one	1	0	0
+18806	Usual B	All	11	2	0
+18806	Usual B	One word	11	2	0
+18806	Usual B	More than one	0	0	0
+18806	No single word copies	All	6	0	0
+18806	No single word copies	One word	6	0	0
+18806	No single word copies	More than one	0	0	0
+18806	Favor the line above	All	7	3	0
+18806	Favor the line above	One word	7	3	0
+18806	Favor the line above	More than one	0	0	0
+18806	Another usual B	All	13	4	0
+18806	Another usual B	One word	12	4	0
+18806	Another usual B	More than one	1	0	0
+18807	Usual B	All	9	0	0
+18807	Usual B	One word	8	0	0
+18807	Usual B	More than one	1	0	0
+18807	No single word copies	All	14	0	0
+18807	No single word copies	One word	11	0	0
+18807	No single word copies	More than one	3	0	0
+18807	Favor the line above	All	9	5	0
+18807	Favor the line above	One word	9	5	0
+18807	Favor the line above	More than one	0	0	0
+18807	Another usual B	All	9	3	0
+18807	Another usual B	One word	9	3	0
+18807	Another usual B	More than one	0	0	0
+18808	Usual B	All	6	0	0
+18808	Usual B	One word	6	0	0
+18808	Usual B	More than one	0	0	0
+18808	No single word copies	All	10	0	0
+18808	No single word copies	One word	10	0	0
+18808	No single word copies	More than one	0	0	0
+18808	Favor the line above	All	15	5	0
+18808	Favor the line above	One word	15	5	0
+18808	Favor the line above	More than one	0	0	0
+18808	Another usual B	All	9	2	1
+18808	Another usual B	One word	9	2	1
+18808	Another usual B	More than one	0	0	0
+18809	Usual B	All	10	2	0
+18809	Usual B	One word	10	2	0
+18809	Usual B	More than one	0	0	0
+18809	No single word copies	All	10	0	0
+18809	No single word copies	One word	10	0	0
+18809	No single word copies	More than one	0	0	0
+18809	Favor the line above	All	10	4	0
+18809	Favor the line above	One word	10	4	0
+18809	Favor the line above	More than one	0	0	0
+18809	Another usual B	All	6	2	0
+18809	Another usual B	One word	3	1	0
+18809	Another usual B	More than one	3	1	0
+18810	Usual B	All	6	0	0
+18810	Usual B	One word	6	0	0
+18810	Usual B	More than one	0	0	0
+18810	No single word copies	All	3	0	0
+18810	No single word copies	One word	3	0	0
+18810	No single word copies	More than one	0	0	0
+18810	Favor the line above	All	10	3	0
+18810	Favor the line above	One word	8	3	0
+18810	Favor the line above	More than one	2	0	0
+18810	Another usual B	All	11	1	0
+18810	Another usual B	One word	9	1	0
+18810	Another usual B	More than one	2	0	0
+18811	Usual B	All	7	2	0
+18811	Usual B	One word	7	2	0
+18811	Usual B	More than one	0	0	0
+18811	No single word copies	All	9	0	0
+18811	No single word copies	One word	9	0	0
+18811	No single word copies	More than one	0	0	0
+18811	Favor the line above	All	11	2	0
+18811	Favor the line above	One word	10	2	0
+18811	Favor the line above	More than one	1	0	0
+18811	Another usual B	All	8	2	0
+18811	Another usual B	One word	8	2	0
+18811	Another usual B	More than one	0	0	0
+18812	Usual B	All	14	5	0
+18812	Usual B	One word	13	5	0
+18812	Usual B	More than one	1	0	0
+18812	No single word copies	All	8	0	0
+18812	No single word copies	One word	7	0	0
+18812	No single word copies	More than one	1	0	0
+18812	Favor the line above	All	17	4	0
+18812	Favor the line above	One word	17	4	0
+18812	Favor the line above	More than one	0	0	0
+18812	Another usual B	All	10	2	0
+18812	Another usual B	One word	10	2	0
+18812	Another usual B	More than one	0	0	0
+18813	Usual B	All	9	2	0
+18813	Usual B	One word	9	2	0
+18813	Usual B	More than one	0	0	0
+18813	No single word copies	All	8	0	0
+18813	No single word copies	One word	7	0	0
+18813	No single word copies	More than one	1	0	0
+18813	Favor the line above	All	5	3	0
+18813	Favor the line above	One word	5	3	0
+18813	Favor the line above	More than one	0	0	0
+18813	Another usual B	All	8	2	0
+18813	Another usual B	One word	8	2	0
+18813	Another usual B	More than one	0	0	0
+18814	Usual B	All	13	7	0
+18814	Usual B	One word	13	7	0
+18814	Usual B	More than one	0	0	0
+18814	No single word copies	All	7	0	0
+18814	No single word copies	One word	6	0	0
+18814	No single word copies	More than one	1	0	0
+18814	Favor the line above	All	6	3	0
+18814	Favor the line above	One word	6	3	0
+18814	Favor the line above	More than one	0	0	0
+18814	Another usual B	All	6	0	0
+18814	Another usual B	One word	5	0	0
+18814	Another usual B	More than one	1	0	0
+18815	Usual B	All	6	1	0
+18815	Usual B	One word	6	1	0
+18815	Usual B	More than one	0	0	0
+18815	No single word copies	All	9	0	0
+18815	No single word copies	One word	9	0	0
+18815	No single word copies	More than one	0	0	0
+18815	Favor the line above	All	8	4	0
+18815	Favor the line above	One word	8	4	0
+18815	Favor the line above	More than one	0	0	0
+18815	Another usual B	All	11	4	0
+18815	Another usual B	One word	10	4	0
+18815	Another usual B	More than one	1	0	0
+18816	Usual B	All	12	1	0
+18816	Usual B	One word	12	1	0
+18816	Usual B	More than one	0	0	0
+18816	No single word copies	All	6	0	0
+18816	No single word copies	One word	5	0	0
+18816	No single word copies	More than one	1	0	0
+18816	Favor the line above	All	9	3	0
+18816	Favor the line above	One word	9	3	0
+18816	Favor the line above	More than one	0	0	0
+18816	Another usual B	All	5	0	0
+18816	Another usual B	One word	5	0	0
+18816	Another usual B	More than one	0	0	0
+18817	Usual B	All	6	2	0
+18817	Usual B	One word	4	2	0
+18817	Usual B	More than one	2	0	0
+18817	No single word copies	All	4	0	0
+18817	No single word copies	One word	3	0	0
+18817	No single word copies	More than one	1	0	0
+18817	Favor the line above	All	9	2	0
+18817	Favor the line above	One word	7	2	0
+18817	Favor the line above	More than one	2	0	0
+18817	Another usual B	All	7	2	0
+18817	Another usual B	One word	5	2	0
+18817	Another usual B	More than one	2	0	0
+18818	Usual B	All	12	4	0
+18818	Usual B	One word	11	4	0
+18818	Usual B	More than one	1	0	0
+18818	No single word copies	All	0	0	0
+18818	No single word copies	One word	0	0	0
+18818	No single word copies	More than one	0	0	0
+18818	Favor the line above	All	9	1	0
+18818	Favor the line above	One word	9	1	0
+18818	Favor the line above	More than one	0	0	0
+18818	Another usual B	All	6	1	0
+18818	Another usual B	One word	5	1	0
+18818	Another usual B	More than one	1	0	0
+18819	Usual B	All	5	1	0
+18819	Usual B	One word	4	1	0
+18819	Usual B	More than one	1	0	0
+18819	No single word copies	All	7	0	0
+18819	No single word copies	One word	6	0	0
+18819	No single word copies	More than one	1	0	0
+18819	Favor the line above	All	11	4	0
+18819	Favor the line above	One word	8	4	0
+18819	Favor the line above	More than one	3	0	0
+18819	Another usual B	All	5	0	0
+18819	Another usual B	One word	5	0	0
+18819	Another usual B	More than one	0	0	0
+18820	Usual B	All	10	0	0
+18820	Usual B	One word	7	0	0
+18820	Usual B	More than one	3	0	0
+18820	No single word copies	All	4	0	0
+18820	No single word copies	One word	3	0	0
+18820	No single word copies	More than one	1	0	0
+18820	Favor the line above	All	12	4	0
+18820	Favor the line above	One word	11	4	0
+18820	Favor the line above	More than one	1	0	0
+18820	Another usual B	All	10	2	0
+18820	Another usual B	One word	8	2	0
+18820	Another usual B	More than one	2	0	0
+18821	Usual B	All	8	1	0
+18821	Usual B	One word	8	1	0
+18821	Usual B	More than one	0	0	0
+18821	No single word copies	All	8	0	0
+18821	No single word copies	One word	7	0	0
+18821	No single word copies	More than one	1	0	0
+18821	Favor the line above	All	9	4	0
+18821	Favor the line above	One word	9	4	0
+18821	Favor the line above	More than one	0	0	0
+18821	Another usual B	All	12	4	0
+18821	Another usual B	One word	10	3	0
+18821	Another usual B	More than one	2	1	0
+18822	Usual B	All	12	0	0
+18822	Usual B	One word	10	0	0
+18822	Usual B	More than one	2	0	0
+18822	No single word copies	All	7	0	0
+18822	No single word copies	One word	7	0	0
+18822	No single word copies	More than one	0	0	0
+18822	Favor the line above	All	5	1	0
+18822	Favor the line above	One word	5	1	0
+18822	Favor the line above	More than one	0	0	0
+18822	Another usual B	All	8	2	0
+18822	Another usual B	One word	7	2	0
+18822	Another usual B	More than one	1	0	0
+18823	Usual B	All	10	2	0
+18823	Usual B	One word	9	2	0
+18823	Usual B	More than one	1	0	0
+18823	No single word copies	All	8	0	0
+18823	No single word copies	One word	8	0	0
+18823	No single word copies	More than one	0	0	0
+18823	Favor the line above	All	14	1	0
+18823	Favor the line above	One word	13	1	0
+18823	Favor the line above	More than one	1	0	0
+18823	Another usual B	All	12	3	0
+18823	Another usual B	One word	11	3	0
+18823	Another usual B	More than one	1	0	0

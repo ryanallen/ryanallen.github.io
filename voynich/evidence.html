@@ -1016,6 +1016,36 @@
   <div class="data" data-src="data/tests/maker-wrap.tsv">Loading…</div>
   <p class="get"><a href="data/tests/maker-wrap.tsv" download>Download the scores</a> <a href="data/tests/code/maker-wrap.py" download>Get maker-wrap.py</a> <a href="data/tests/code/maker-spread.py" download>maker-spread.py</a> <a href="data/tests/code/drift-tune.py" download>drift-tune.py</a></p>
 
+  <h2 id="maker-whole">What if I ask for the whole word?</h2>
+  <p>I checked the <a href="#maker-reach">same six signs</a>. This time I hid the record of what the writer did. I kept a match only if every one of the six signs was in the same place in a word spelled the same way on both lines. Then I looked up how many of those words had really been taken from that spot above.</p>
+  <p>I’d already defined a full copy this way, so I had to keep the 40. What I didn’t know was how many other matches I’d keep with them. In a second set of 24 books it was 48 full copies out of 220 matches. Moving the recorded source one word to the right gave one.</p>
+  <div class="data" data-src="data/tests/maker-whole.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-whole.tsv" download>Download the scores</a> <a href="data/tests/code/maker-whole.py" download>Get maker-whole.py</a> <a href="data/tests/code/maker-reach.py" download>maker-reach.py</a> <a href="data/tests/code/maker-overlap.py" download>maker-overlap.py</a></p>
+
+  <h2 id="whole-places">Where would I look in the manuscript?</h2>
+  <p>I applied the <a href="#maker-whole">whole word test</a> to the paragraph lines I’m working from. For each place in Zandbergen and Landini I looked in two other copies. I asked if the same spelling passed on those two lines there too.</p>
+  <p>The numbers count words and signs from the left, starting at one. I counted a tall letter with a bench through it as one sign and <i>ch</i> and <i>sh</i> as one each. A difference in spacing or an earlier word can throw the count off.</p>
+  <div class="data" data-src="data/tests/whole-places.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/whole-places.tsv" download>Download the scores</a> <a href="data/tests/code/whole-places.py" download>Get whole-places.py</a> <a href="data/tests/code/maker-lines.py" download>maker-lines.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="maker-pairs">Could one phrase throw the count off?</h2>
+  <p>I counted every time a pair of words occurred in a line if that pair came up at least twice in the book. A pair that occurs three times adds three. For each of the <a href="#maker-spread">36 fakes</a> I took out its most frequent pair and then the next ten.</p>
+  <p>I mixed up the words on each page 20 times, keeping the same number of words in each line. I averaged the counts for those mixes. The top pair can be different every time.</p>
+  <div class="data" data-src="data/tests/maker-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/maker-pairs.py" download>Get maker-pairs.py</a> <a href="data/tests/code/maker-spread.py" download>maker-spread.py</a></p>
+
+  <h2 id="maker-breaks">Do the words still give away the old line breaks?</h2>
+  <p>I measured the <a href="#maker-wrap">twelve books</a> with the line width I used before and then at 90% and 80% of that width. I kept every paragraph in place and left one-line paragraphs alone. I compared the last letter of one word to the first of the next, leaving out changes of paragraph.</p>
+  <p>The score is the information the two letters share in bits, less the average after mixing up the second letters of the pairs 20 times. Zero means I can’t do better than mixing them up.</p>
+  <div class="data" data-src="data/tests/maker-breaks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-breaks.tsv" download>Download the scores</a> <a href="data/tests/code/maker-breaks.py" download>Get maker-breaks.py</a> <a href="data/tests/code/maker-wrap.py" download>maker-wrap.py</a> <a href="data/tests/code/joins.py" download>joins.py</a></p>
+
+  <h2 id="maker-few">Do the ends of the lines account for the extra pairs?</h2>
+  <p>I took the <a href="#maker-pairs">twelve usual books</a> and counted pairs that come up exactly twice separately from those that come up three or more times. I counted each appearance.</p>
+  <p>I left the first and last words of every line where they were and mixed up the other words on each page. Then I tried it with all the words on each page. Each column for a mix is the average of 20 tries.</p>
+  <div class="data" data-src="data/tests/maker-few.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-few.tsv" download>Download the scores</a> <a href="data/tests/code/maker-few.py" download>Get maker-few.py</a> <a href="data/tests/code/maker-pairs.py" download>maker-pairs.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
