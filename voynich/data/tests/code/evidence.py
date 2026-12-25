@@ -1008,6 +1008,17 @@ SAVED = {
         ("spread", "As many pages", str),
         ("any", "As many for any ending", str),
     ], None),
+    "rs-search": ("rs-search", "rs-search.py", [
+        ("scope", "Pages used", str),
+        ("words", "Words compared", str),
+        ("kinds", "Endings", str),
+        ("marked", "Disputed words", str),
+        ("pair", "Most unusual ending", str),
+        ("hits", "Times disputed", str),
+        ("alone", "For that ending alone (%)", str),
+        ("trials", "As unusual in 20,000", str),
+        ("all", "For any ending (%)", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

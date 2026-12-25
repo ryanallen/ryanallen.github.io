@@ -882,6 +882,12 @@
   <div class="data" data-src="data/tests/rs-before.tsv">Loading…</div>
   <p class="get"><a href="data/tests/rs-before.tsv" download>Download the scores</a> <a href="data/tests/code/rs-before.py" download>Get rs-before.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a></p>
 
+  <h2 id="rs-search">How surprising is five out of fourteen?</h2>
+  <p>Five can mean different things. It’s easier to get five matches in 780 tries than in 14. I took each of the <a href="#rs-before">17 endings</a> and worked out how often I’d see at least that many disagreements by accident. I kept the number of disagreements on each page with each last letter fixed.</p>
+  <p>I mixed the disagreements up 20,000 times and picked the most surprising ending each time. I tried leaving out the page with the label and then the page with two disagreements on one line. I chose those checks after seeing the results.</p>
+  <div class="data" data-src="data/tests/rs-search.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-search.tsv" download>Download the scores</a> <a href="data/tests/code/rs-search.py" download>Get rs-search.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
