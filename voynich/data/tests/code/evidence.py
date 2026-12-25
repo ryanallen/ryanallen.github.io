@@ -733,6 +733,17 @@ SAVED = {
         ("first", "Share winning again on the 27", str),
         ("second", "Share winning on repeats", str),
     ], None),
+    "room-ink": ("room-ink", "room-ink.py", [
+        ("page", "Page", str),
+        ("line", "Line", str),
+        ("box", "End of box", str),
+        ("faint", "Last mark including faint ones", str),
+        ("dark", "Last darker mark", str),
+        ("width", "Pixels per sign", str),
+        ("error", "Gap in sign widths", str),
+        ("darker", "Gap for the darker marks", str),
+        ("wrong", "Gap with other boxes", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
