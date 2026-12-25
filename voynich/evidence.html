@@ -655,6 +655,12 @@
   <div class="data" data-src="data/tests/room-pairs.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/room-pairs.py" download>Get room-pairs.py</a> <a href="data/tests/code/maker-room.py" download>maker-room.py</a> <a href="data/tests/code/maker-pair.py" download>maker-pair.py</a></p>
 
+  <h2 id="room-margin">Can I get shorter words just by stopping at the edge?</h2>
+  <p>I made up the lengths of words by flipping a coin seven times and adding one to the number of heads. I left one space between words. I gave each line 45 places. If the next word wouldn’t fit, I started the next line with it. I also let the edge move by up to five or ten places either way.</p>
+  <p>For each book I mixed up the same words on the page, keeping the number of words on each line. Then I tried cutting the last word short if it went over the edge. I always left at least one letter, even if that meant running over. I used the <a href="#room-pairs">same comparison of pairs of lines</a>. A minus sign means shorter on the line with more words.</p>
+  <div class="data" data-src="data/tests/room-margin.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-margin.tsv" download>Download the scores</a> <a href="data/tests/code/room-margin.py" download>Get room-margin.py</a> <a href="data/tests/code/room-pairs.py" download>room-pairs.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
