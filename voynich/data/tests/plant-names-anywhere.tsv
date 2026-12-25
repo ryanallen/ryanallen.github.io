@@ -1,0 +1,6 @@
+Text	Pages	How close the words get to names	The same with plants on the wrong pages	Times the wrong pages did as well	New pages where it picked the right plant
+Made-up pages, two signs taking turns for each letter, the name at the top, every plant named right	19	1.0	0.46	0 of 76	71 of 76
+Made-up pages, the name anywhere on the page, every plant named right	19	1.0	0.62	0 of 57	52 of 57
+Made-up pages, two signs taking turns for each letter, the name at the top, a third of the plants named wrong	19	0.79	0.47	0 of 76	50 of 76
+Made-up pages, the name anywhere on the page, a third of the plants named wrong	19	0.85	0.63	0 of 57	37 of 57
+The Voynich, the name anywhere on the page	19	0.59	0.62	54 of 59	0 of 19

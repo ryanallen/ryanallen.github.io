@@ -419,6 +419,16 @@
   <p>One row looks promising: the first word, with the vowels left out of the names. So I ran that one again with 499 wrong versions. In the first typed copy, 18 of them did as well, and in the second it was about 170. It didn’t pick the right plant on new pages either. When you try 13 ways, one of them will usually look that good for no reason.</p>
   <div class="data" data-src="data/tests/plant-names-key.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-names-key.tsv" download>Download this table</a> <a href="data/tests/code/plant-names-key.py" download>The program that made it (plant-names-key.py)</a></p>
+  <h2 id="plant-names-more">What if the name is somewhere else on the page, or on more plant pages?</h2>
+  <p>This is the test above with the name allowed to be any word on the page. I also checked that the program can solve a code where two Voynich letters take turns for one of ours. It can.</p>
+  <div class="data" data-src="data/tests/plant-names-anywhere.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-names-anywhere.tsv" download>Download this table</a> <a href="data/tests/code/plant-names-anywhere.py" download>The program that made it (plant-names-anywhere.py)</a></p>
+  <p>Next I used every plant page anyone has <a href="plants.html">published a guess</a> for, instead of only the decent guesses. On made-up pages, the program can tell something is there even when only a tenth of the guesses are right.</p>
+  <div class="data" data-src="data/tests/plant-names-all.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-names-all.tsv" download>Download this table</a> <a href="data/tests/code/plant-names-all.py" download>The program that made it (plant-names-all.py)</a></p>
+  <p>One row stood out: Edith Sherwood’s guesses with the first two words on the page. None of the wrong versions did as well. So I ran it again with more wrong versions, in three typed copies of the Voynich. It got weaker each time, and it almost never picked the right plant on a new page. I don’t count it.</p>
+  <div class="data" data-src="data/tests/plant-names-recheck.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-names-recheck.tsv" download>Download this table</a> <a href="data/tests/code/plant-names-recheck.py" download>The program that made it (plant-names-recheck.py)</a></p>
   <h2 id="doubling-sign">Does a Voynich letter mean “the same letter again”?</h2>
   <p>In 1597 Lorio Lorio wrote a book in his own alphabet. When a letter came twice, he wrote it once and added a sign that meant “again.” I wrote five Bibles that way and measured how the sign behaves. It never starts a word and never follows itself. Then I measured every common Voynich letter the same way. To count as a yes, a letter has to start words less than 2% of the time and follow itself less than 2% of the time. It also can’t end words much more often than the sign does in the Bibles. None of them passes.</p>
   <div class="data" data-src="data/tests/doubling-sign.tsv">Loading…</div>
