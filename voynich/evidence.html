@@ -340,6 +340,11 @@
   <p>I learned which letter follows which from all the other pages. Then I traded two letters everywhere on one page, to see if the page fit the others better that way. I tried every two common letters on every working page with enough writing. To check that this works, I traded letters on half the pages on purpose and had the program look for them.</p>
   <div class="data" data-src="data/tests/page-key.tsv">Loading…</div>
   <p class="get"><a href="data/tests/page-key.tsv" download>Download this table</a> <a href="data/tests/code/page-key.py" download>The program that made it (page-key.py)</a></p>
+  <h2 id="skip-words">Do only some of the words count?</h2>
+  <p>I tried reading every 2nd word, every 3rd, and so on up to every 10th, from every starting word. I started the count over on each line, paragraph or page, or never. If those words are the message, the same ones should follow each other again more than the padding does. Then I mixed up the words on each page 200 times to see what score you’d get by accident.</p>
+  <p>To check that this works, I hid a German Bible in the real book 32 different ways. The program saw all 32. The table also has 15 fakes with nothing in them.</p>
+  <div class="data" data-src="data/tests/skip-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/skip-words.tsv" download>Download this table</a> <a href="data/tests/code/skip-words.py" download>The program that made it (skip-words.py)</a></p>
   <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
   <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
   <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>

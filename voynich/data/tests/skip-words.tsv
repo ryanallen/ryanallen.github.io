@@ -1,0 +1,51 @@
+Text	Words	Score	Score you can get by accident	Best try: every how many words	Counting again at each	Starting on word
+Voynich ZL	25662	3.39	4.93	7	paragraph	1
+Voynich IT	27132	3.84	4.56	3	paragraph	1
+Voynich RF	26797	3.17	4.63	6	line	6
+a Bible I hid, a word for a word, in every 2nd word, counting again at each line	25662	68.4	4.65	2	line	2
+a Bible I hid, a word for a word, in every 3rd word, counting again at each line	25662	89.6	4.63	3	line	2
+a Bible I hid, a word for a word, in every 5th word, counting again at each line	25662	92.2	4.66	5	line	2
+a Bible I hid, a word for a word, in every 8th word, counting again at each line	25662	27	4.63	4	line	2
+a Bible I hid, a word for a word, in every 2nd word, counting again at each paragraph	25662	70	4.39	2	paragraph	1
+a Bible I hid, a word for a word, in every 3rd word, counting again at each paragraph	25662	121	4.46	3	paragraph	2
+a Bible I hid, a word for a word, in every 5th word, counting again at each paragraph	25662	160	4.86	5	paragraph	2
+a Bible I hid, a word for a word, in every 8th word, counting again at each paragraph	25662	146	4.69	8	paragraph	2
+a Bible I hid, a word for a word, in every 2nd word, counting again at each page	25662	75.9	4.71	2	page	1
+a Bible I hid, a word for a word, in every 3rd word, counting again at each page	25662	131	4.78	3	page	2
+a Bible I hid, a word for a word, in every 5th word, counting again at each page	25662	156	4.83	5	page	2
+a Bible I hid, a word for a word, in every 8th word, counting again at each page	25662	155	4.72	8	page	2
+a Bible I hid, a word for a word, in every 2nd word, counted straight through	25662	74.6	4.68	2	book	1
+a Bible I hid, a word for a word, in every 3rd word, counted straight through	25662	124	4.61	3	book	2
+a Bible I hid, a word for a word, in every 5th word, counted straight through	25662	162	4.58	5	book	2
+a Bible I hid, a word for a word, in every 8th word, counted straight through	25662	191	4.29	8	book	2
+a Bible I hid, a word for a letter, in every 2nd word, counting again at each line	25662	126	3.77	2	line	2
+a Bible I hid, a word for a letter, in every 3rd word, counting again at each line	25662	107	4.03	3	line	2
+a Bible I hid, a word for a letter, in every 5th word, counting again at each line	25662	57	4.74	5	line	2
+a Bible I hid, a word for a letter, in every 8th word, counting again at each line	25662	17	4.34	4	line	2
+a Bible I hid, a word for a letter, in every 2nd word, counting again at each paragraph	25662	159	3.87	2	paragraph	1
+a Bible I hid, a word for a letter, in every 3rd word, counting again at each paragraph	25662	143	3.88	3	paragraph	2
+a Bible I hid, a word for a letter, in every 5th word, counting again at each paragraph	25662	94.7	4.45	5	paragraph	2
+a Bible I hid, a word for a letter, in every 8th word, counting again at each paragraph	25662	64.7	4.63	8	paragraph	2
+a Bible I hid, a word for a letter, in every 2nd word, counting again at each page	25662	160	3.88	2	page	2
+a Bible I hid, a word for a letter, in every 3rd word, counting again at each page	25662	150	3.98	3	page	2
+a Bible I hid, a word for a letter, in every 5th word, counting again at each page	25662	102	4.21	5	page	2
+a Bible I hid, a word for a letter, in every 8th word, counting again at each page	25662	67.3	4.6	8	page	2
+a Bible I hid, a word for a letter, in every 2nd word, counted straight through	25662	159	3.89	2	book	2
+a Bible I hid, a word for a letter, in every 3rd word, counted straight through	25662	154	4.07	3	book	2
+a Bible I hid, a word for a letter, in every 5th word, counted straight through	25662	110	3.99	5	book	2
+a Bible I hid, a word for a letter, in every 8th word, counted straight through	25662	73.1	4.17	8	book	2
+my fake (plain 1)	24780	3.97	4.4	6	page	6
+my fake (plain 2)	24780	4.18	4.49	9	book	1
+my fake (plain 3)	24780	2.78	4.24	10	book	2
+my fake (plain 4)	24780	3.38	4.5	5	paragraph	5
+my fake (plain 5)	24780	3.44	4.51	6	page	1
+my fake (back-full 1)	24780	4.65	4.24	8	book	6
+my fake (back-full 2)	24780	5.29	4.89	9	page	7
+my fake (back-full 3)	24780	2.93	4.58	9	paragraph	1
+my fake (back-full 4)	24780	4.07	4.33	3	book	2
+my fake (back-full 5)	24780	3.77	4.5	6	paragraph	1
+my fake (first2 1)	24780	3.27	4.46	7	book	6
+my fake (first2 2)	24780	3.88	4.41	8	book	6
+my fake (first2 3)	24780	5.45	4.76	6	book	6
+my fake (first2 4)	24780	3.61	4.23	8	paragraph	8
+my fake (first2 5)	24780	3.41	4.24	9	book	7
