@@ -609,6 +609,17 @@ SAVED = {
         ("same", "Same word in the same place", str),
         ("near", "Same word within one place", str),
     ], None),
+    "maker-room": ("maker-room", "maker-room.py", [
+        ("group", "Which pages", str),
+        ("book", "Text", str),
+        ("scope", "Lines I kept", str),
+        ("pages", "Pages or columns", str),
+        ("lines", "Lines", str),
+        ("overall", "All together", str),
+        ("within", "On the same page", str),
+        ("shuffled", "Average after mixing", str),
+        ("lower", "Mixes as low out of 100", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
