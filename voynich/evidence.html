@@ -444,6 +444,13 @@
   <p>The same word can be in a lot of pairs. So 14,347 comparisons in the first copy come from just 188 paragraphs. <a href="meaning.html#paragraph-order">What that tells me about the Voynich</a>.</p>
   <div class="data" data-src="data/tests/paragraph-order.tsv">Loading…</div>
   <p class="get"><a href="data/tests/paragraph-order.tsv" download>Download the scores</a> <a href="data/tests/code/paragraph-order.py" download>Get paragraph-order.py</a></p>
+  <h2 id="usual-line">Do words have a usual place in a paragraph?</h2>
+  <p>I kept each paragraph’s words together and mixed them up 100 times. Then I did it another 100 times leaving the first and last words of each line where I found them. I kept the same number of words on each line.</p>
+  <p>Each time I tried to pick <a href="#paragraph-order">which word comes first</a> by where each one usually goes on the other pages. I counted the pairs again because two words on different lines can end up on the same one. Try zero is the original. Higher scores mean I got the order right more often.</p>
+  <p>With the ends of the lines left alone I averaged about 52% in both copies of the Voynich, down from 54% and 55%. The third fake dropped from 55% to about 51%.</p>
+  <p>The 35 cookbook files scored anywhere from 53% to 70% before I moved a word. So the Voynich falls inside the range of both the cookbooks and the fakes.</p>
+  <div class="data" data-src="data/tests/usual-line.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/usual-line.tsv" download>Download the scores</a> <a href="data/tests/code/usual-line.py" download>Get usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
