@@ -10,6 +10,7 @@
   #intro{padding:8px 12px;color:var(--muted);font-size:14px;max-width:900px}
   #intro b{color:var(--text)}
   #cards{display:flex;flex-direction:column;gap:14px;padding:8px 12px 24px;max-width:1100px}
+  #cards~.card{margin:0 12px 14px;max-width:1076px;box-sizing:border-box}
   .card{background:#fcfaf4;border:1px solid var(--line);border-radius:8px;padding:10px}
   .card h2{font-size:15px;margin:0 0 8px;color:var(--text)}
   .card h2 small{color:var(--muted);font-weight:normal}
@@ -85,7 +86,7 @@
       const vimg = p ? `${p.images[0].iiif}/full/480,/0/default.jpg` : '';
       const card = document.createElement('div');
       card.className = 'card';
-      card.innerHTML = `<h2>Voynich ${esc(x.voynich)} and <i>Erbario</i> fol. ${esc(x.folio)} <small>${esc(x.name)}</small><span class="verdict ${esc(x.verdict)}">${esc(x.verdict === 'partial' ? 'partly alike' : x.verdict)}</span></h2>
+      card.innerHTML = `<h2>Voynich ${esc(x.voynich)} and <i>Erbario</i> fol. ${esc(x.folio)} <small>${esc(x.name)}</small> <span class="verdict ${esc(x.verdict)}">${esc(x.verdict === 'partial' ? 'partly alike' : x.verdict)}</span></h2>
         <div class="pics">
           <figure><img loading="lazy" src="${esc(x.img)}" alt="Erbario fol. ${esc(x.folio)}"><figcaption><i>Erbario</i> fol. ${esc(x.folio)}, <a href="${esc(x.source)}">the whole page</a>. Penn Libraries, public domain</figcaption></figure>
           <figure><img loading="lazy" src="${esc(vimg)}" alt="Voynich ${esc(x.voynich)}"><figcaption>Voynich ${esc(x.voynich)}, Beinecke MS 408 (Yale)</figcaption></figure>
