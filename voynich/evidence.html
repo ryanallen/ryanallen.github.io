@@ -1276,6 +1276,21 @@
   <div class="data" data-src="data/tests/joins-stick.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-stick.tsv" download>Download the scores</a> <a href="data/tests/code/joins-stick.py" download>Get joins-stick.py</a> <a href="data/tests/code/joins-fresh.py" download>joins-fresh.py</a> <a href="data/tests/joins-fresh.tsv" download>joins-fresh.tsv</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a></p>
 
+  <h2 id="joins-cost">What gave my fake away?</h2>
+  <p>I counted every <i>t</i> and <i>k</i> word of two letters or more starting a line that continues a paragraph on a plant page. I used <a href="#joins-plants">the same rules for lining up the copies</a>. This time I included the places where there was no word I could swap in. The table gives how often I found the shorter word and how often I found the whole word after first place. I also counted how many different first words I had.</p>
+  <p>“Met both counts” means the book passed <a href="#joins-stick">the test I made it for</a> for both letters using ZL. I checked whether the books that did that had about the right number of shorter words across all the <i>t</i> openings. I took the lowest and highest percentages in the three typed copies as a guide. They’re three readings of the same pages.</p>
+  <p>The two that passed with a one in four chance came in at 45% and 50% when I rounded. With a coin flip the lowest of the eight that passed was 56%. Using the rule every time, even the lowest of all the books came in over 90%.</p>
+  <div class="data" data-src="data/tests/joins-cost.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-cost.tsv" download>Download the scores</a> <a href="data/tests/code/joins-cost.py" download>Get joins-cost.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a> <a href="data/tests/joins-stick.tsv" download>joins-stick.tsv</a></p>
+
+  <h2 id="joins-partner">Does the shorter word turn up on a different plant page?</h2>
+  <p>Say I take the <i>t</i> off <i>tchor</i>. I look for <i>chor</i> on that page and on another plant page in the same hand and style. I count four-letter words after first place to see how many chances I have on each page. I do that for every <a href="#joins-cost">opening in the last test</a>, using the length I need each time.</p>
+  <p>“Equal” means the two pages gave me the same number of chances. “Nearest” lets me take the closest count if I can’t get an exact match. I give both pages as many chances as the smaller count. I average over every way of picking that many words and every page tied for closest. I need at least one chance on each page. I use pages more than once.</p>
+  <p>“Trade” means I could swap the opening with a word of the same length and initial on its page. I don’t ask that of the other page here. For <i>t</i> in that group I got about seven extra matches in 19 tries with the nearest counts in ZL. None of my ordinary books got as high per hundred. One got as high as IT and none got as high as RF.</p>
+  <p>When I <a href="#joins-stick">stuck the first letter on a word from the page</a> half the time, 23 books out of 48 got as high as ZL in that small group. Looking at all the <i>t</i> openings, every one of those 48 books did.</p>
+  <div class="data" data-src="data/tests/joins-partner.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-partner.tsv" download>Download the scores</a> <a href="data/tests/code/joins-partner.py" download>Get joins-partner.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
