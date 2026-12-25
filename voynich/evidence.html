@@ -435,6 +435,15 @@
   <p>This takes every two paragraphs on the star pages and asks if their first two letters are the same. The first three kinds compare two different pages. For those, I also mixed up which page goes where in the book. For two paragraphs on one page, I mixed up the paragraphs on that page.</p>
   <div class="data" data-src="data/tests/star-openers-where.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-openers-where.tsv" download>Download this table</a> <a href="data/tests/code/star-openers-where.py" download>The program that made it (star-openers-where.py)</a></p>
+  <h2 id="paragraph-order">Which word comes first on another page?</h2>
+  <p>Donald Fisk <a href="https://www.fmjlang.co.uk/voynich/VoynichWordOrder.html">counted pairs of words</a> and compared them with what you’d get by picking words at random from the same part of the book. I wanted to know if two words keep their order even when they’re on different lines.</p>
+  <p>I used 18 working pages with stars in the margin. ZL is the copy typed by René Zandbergen and Gabriel Landini. IT is Takeshi Takahashi’s. I took two words that each came up just once in a paragraph and looked for the same pair in paragraphs on other pages. Each time I required the two words to be on different lines.</p>
+  <p>I picked whichever word came first more often on the other pages. I also tried picking the word that usually comes earlier in a paragraph, regardless of the other word. A right answer gets a point, a tie half a point. The last column tells you how many more I got right per hundred by using the pair. A negative number means I did worse.</p>
+  <p>For the 50 tries after each original, I mixed up the words across paragraphs of the same number of lines. Words on the first line stayed on the first line, words on the second stayed on the second, and so on.</p>
+  <p>In both copies I lost about two points per hundred by using the pair. So did one of the fakes. I also did worse with the pair in 28 of 35 cookbook files from the University of Graz. I used the part of each paragraph on the page where it starts. In the cookbooks I left out lines under four words and pages with fewer than five lines left.</p>
+  <p>The same word can be in a lot of pairs. So 14,347 comparisons in the first copy come from just 188 paragraphs. <a href="meaning.html#paragraph-order">What that tells me about the Voynich</a>.</p>
+  <div class="data" data-src="data/tests/paragraph-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/paragraph-order.tsv" download>Download the scores</a> <a href="data/tests/code/paragraph-order.py" download>Get paragraph-order.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

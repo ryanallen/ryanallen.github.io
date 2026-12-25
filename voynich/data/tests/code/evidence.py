@@ -303,6 +303,11 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "paragraph-order": ("paragraph-order", "paragraph-order.py", [
+        ("text", "Text", str), ("trial", "Original or try", str),
+        ("pairs", "Comparisons", int), ("order", "Points using the pair", str),
+        ("position", "Points using the usual line", str),
+        ("gap", "Extra points per 100 using the pair", str)], None),
     "food-order": ("food-order", "note-food-order.py", [
         ("book", "Graz file", str), ("entry", "Entry", int), ("first", "First food", str),
         ("next", "Second food", str), ("same", "Same order elsewhere", int),
