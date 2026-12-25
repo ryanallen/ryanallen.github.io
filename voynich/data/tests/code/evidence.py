@@ -303,6 +303,12 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "food-order": ("food-order", "note-food-order.py", [
+        ("book", "Graz file", str), ("entry", "Entry", int), ("first", "First food", str),
+        ("next", "Second food", str), ("same", "Same order elsewhere", int),
+        ("reverse", "Reverse order elsewhere", int), ("pair", "Pair score", str),
+        ("common", "More common first", str), ("early", "Usually earlier", str),
+        ("random", "Random list", int)], None),
     "other-foods": ("other-foods", "note-other-foods.py", [
         ("book", "Graz file", str), ("own", "Right entry", int), ("other", "Other entry", int),
         ("heading", "In the heading", str), ("first", "Left in the right entry", str),

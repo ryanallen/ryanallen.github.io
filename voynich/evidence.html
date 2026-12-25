@@ -574,6 +574,14 @@
   <p>There’s a much easier way to get all 114 points. Put every word in each recipe in random order. The vinegar’s still there. So this test can tell me which foods go together without telling me whether a single sentence in the Voynich makes sense.</p>
   <div class="data" data-src="data/tests/food-copies.tsv">Loading…</div>
   <p class="get"><a href="data/tests/food-copies.tsv" download>Download the 100 tries</a> <a href="data/tests/code/note-other-foods.py" download>Get note-other-foods.py</a> <a href="data/tests/code/note-foods.py" download>note-foods.py</a> <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a></p>
+  <h3 id="food-order">Fish or vinegar first?</h3>
+  <p>Fish, if I go by the other cookbooks. I found the two in that order 11 times and the other way around 8 times outside B3. In entry 12 in B3, fish comes first.</p>
+  <p>Robert Firth suggested on the Voynich mailing list in 1995 that a recipe might repeat ingredients because you have to add them in a certain order. I tried a simpler question. If I know the first two different foods in an instruction, can I tell which comes first?</p>
+  <p>I used the same list of foods and left out the same books as in the <a href="#other-foods">test with the headings</a>. I counted the first mention of each food after “take.” I can pick up two words for one thing that way, like nuts and milk in nut milk.</p>
+  <p>In 555 recipes I picked the right order 366 times and the wrong one 159 times. Half a point for each tie got me to 381. A list with the same foods in random order got 303. Putting the more common food first got 261.</p>
+  <p>I got 363 points just by checking how far into a recipe each food usually shows up in other books. So I can get within 18 points without checking which foods go together. I don’t know if a single word in the main text of the Voynich names a food.</p>
+  <div class="data" data-src="data/tests/food-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/food-order.tsv" download>Download the 555 choices</a> <a href="data/tests/code/note-food-order.py" download>Get note-food-order.py</a> <a href="data/tests/code/note-other-foods.py" download>note-other-foods.py</a> <a href="data/tests/code/note-foods.py" download>note-foods.py</a> <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a></p>
   <h3 id="nim">How much does “take” tell me?</h3>
   <p>There are three tests at the bottom of <a href="discoveries.html#schiltberger">Schiltberger’s page</a>. All three start with <i>Nim</i>. One uses a hand, one a knife and one a bowl or cup of goat’s milk. I moved each of those things to the next test. That put the milk in the test with the sun. All three still started with the right word.</p>
   <p>There’s even a <i>so</i> nearby. It belongs to the end of the knife test. The page says <i>so ist er gerecht</i>, “then it’s genuine.” After that comes <i>Nim</i>. I can’t join the two and call it <i>so nim</i>.</p>
