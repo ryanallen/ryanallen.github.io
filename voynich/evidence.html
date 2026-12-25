@@ -1356,6 +1356,33 @@
   <div class="data" data-src="data/tests/maker-sizes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/maker-sizes.tsv" download>Download the scores</a> <a href="data/tests/code/maker-sizes.py" download>Get maker-sizes.py</a> <a href="data/tests/code/maker-columns.py" download>maker-columns.py</a> <a href="data/tests/maker-columns.tsv" download>maker-columns.tsv</a> <a href="data/tests/code/maker-blind.py" download>maker-blind.py</a></p>
 
+  <h2 id="maker-small">Is a letter standing by itself giving the answer away?</h2>
+  <p>In <a href="#maker-columns">the eight German verse files</a> I found 43 lines beginning with a word of one letter out of 6,218. In 13 the people who typed the book put that letter and the next piece on the same line under one word. I counted that only where they gave the whole group a single entry.</p>
+  <p>I left out a choice if any of the words touching either break had just one typed letter. I learned the scores again on what was left, scoring each letter separately. The middle score in the verse files went from 75.1% to 75.4%. In prose it went from 55% to 54.3%.</p>
+  <p>On the plant pages I got 74% and 78% right for the two hands. In the made-up books the middle scores were 76% and 84%.</p>
+  <div class="data" data-src="data/tests/maker-small.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-small.tsv" download>Download the scores</a> <a href="data/tests/code/maker-small.py" download>Get maker-small.py</a> <a href="data/tests/code/maker-columns.py" download>maker-columns.py</a> <a href="data/tests/code/maker-sizes.py" download>maker-sizes.py</a> <a href="data/tests/maker-sizes.tsv" download>maker-sizes.tsv</a></p>
+
+  <h2 id="end-alone">How often does one letter stand alone at the end of a line?</h2>
+  <p>I looked at the <a href="#maker-small">plant pages</a> again. I counted a last word of one typed letter. A number used for a special sign doesn’t count. I kept the paragraph breaks from Zandbergen and Landini (ZL). I found the same lines in Takahashi (IT) and the reference copy (RF), which draws on ZL.</p>
+  <p>I tried joining doubtful spaces and splitting there. “Agree both” counts a letter only if all three copies give me that same letter on its own either way. I compared even that smaller count to the <a href="#joins-fresh">48 made-up books</a>. Each fake has one spelling.</p>
+  <p>In hand one, 29 of the 32 I started with passed that check. One of my books of nonsense got at least 29. In hand two all six passed and four books got that many. Only one in each hand was at the end of a paragraph.</p>
+  <div class="data" data-src="data/tests/end-alone.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-alone.tsv" download>Download the scores</a> <a href="data/tests/code/end-alone.py" download>Get end-alone.py</a> <a href="data/tests/code/maker-columns.py" download>maker-columns.py</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="end-detail">Is the gap in doubt or the letter?</h2>
+  <p>Here’s <a href="#end-alone">every line</a> where I got a single typed letter at the end in at least one reading. On 35 lines I got the same answer every time. On 17 more I got the same last letter. Sometimes it was part of a longer word. I set aside four places where a copy used a number for the last sign.</p>
+  <p>I checked the count on each book of nonsense. I used the last four spelling columns for two pretend copies. In the first I put a space before the last letter in 24 places. In the other I made the same spaces and changed one <i>r</i> or <i>s</i> and two <i>g</i> or <i>m</i> endings. The count picked out all three changes each time. That’s a check on the counting alone.</p>
+  <div class="data" data-src="data/tests/end-detail.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-detail.tsv" download>Download the scores</a> <a href="data/tests/code/end-detail.py" download>Get end-detail.py</a> <a href="data/tests/code/end-alone.py" download>end-alone.py</a></p>
+
+  <h2 id="end-photo">Which letter would I pick from the picture?</h2>
+  <p>I took the three endings from <a href="#end-detail">the last count</a> where the copies disagreed about the letter. For each I put in four examples of each reading from the same hand where all the copies agreed. I preferred the same page and a similar word length. I repeated five pictures and mixed them all up.</p>
+  <p>I had the AI look at the last shape on each line with the two possible letters showing. It had seen the typed readings when picking the examples. The answers and page names were hidden while it looked. It agreed on 23 of the 24 comparison pictures and left one unclear, marked x. It gave the same answer twice on all five repeats.</p>
+  <p>It picked <i>g</i> on f45r line 8 and f56r line 16 and <i>r</i> on f43r line 2. The coordinates give the center of each view in pixels from the top left of the Yale image. These are readings of shapes. I don’t know what sounds they made, if any.</p>
+  <div class="data" data-src="data/tests/end-photo.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/end-photo.tsv" download>Download the scores</a> <a href="data/tests/code/end-photo.py" download>Get end-photo.py</a> <a href="data/tests/code/end-alone.py" download>end-alone.py</a> <a href="data/tests/code/loop-blind.py" download>loop-blind.py</a> <a href="data/tests/code/gap-blind.py" download>gap-blind.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
