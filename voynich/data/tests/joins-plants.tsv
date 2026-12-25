@@ -1,0 +1,205 @@
+Text	Lines	Letter	Possible trades	Fewest kept	Most kept	Middle count	Least extra	Middle extra	Most extra	Above average
+ZL	All	t	19	13	14	8.0	1.1667	2.9167	3.9167	1000
+ZL	All	k	6	5	5	4.0	2.1667	2.1667	2.2667	1000
+ZL	Agree	t	14	10	11	6.0	0.5	1.75	2.25	1000
+ZL	Agree	k	5	4	4	3.0	1.6667	1.7667	1.7667	1000
+IT	All	t	22	15	16	8.0	0.6667	1.9167	2.4167	1000
+IT	All	k	8	6	6	4.0	0.8333	1.7333	1.7333	1000
+IT	Agree	t	14	10	11	6.0	0.0	1.25	1.75	795
+IT	Agree	k	6	4	4	3.0	0.6667	1.5667	1.5667	1000
+RF	All	t	15	10	11	7.0	1.0	2.25	3.25	1000
+RF	All	k	6	4	4	3.0	0.5	1.5	1.5	1000
+RF	Agree	t	11	7	8	6.0	1.0	2.25	2.75	1000
+RF	Agree	k	5	3	3	2.0	0.0	1.0	1.0	687
+Usual 18800	All	t	26	12	14	3.0	-2.6667	-0.6667	0.7333	118
+Usual 18800	All	k	9	7	7	4.0	-0.2	-0.2	-0.2	0
+Usual 18800	Same lines	t	22	10	13	3.0	-1.5667	-0.3333	1.0	242
+Usual 18800	Same lines	k	8	6	6	3.0	-0.5333	-0.5333	-0.5333	0
+Another 18800	All	t	24	13	15	4.0	-0.7333	0.35	1.75	721
+Another 18800	All	k	8	6	6	3.0	-0.2	-0.2	-0.2	0
+Another 18800	Same lines	t	18	11	13	4.0	-0.4833	0.25	1.25	693
+Another 18800	Same lines	k	7	5	5	2.0	-0.5333	-0.5333	-0.5333	0
+Usual 18801	All	t	32	19	19	4.0	0.3333	1.4167	2.4167	1000
+Usual 18801	All	k	7	6	6	2.0	0.4	1.0667	1.0667	1000
+Usual 18801	Same lines	t	25	14	14	2.0	-0.3333	0.5	1.25	748
+Usual 18801	Same lines	k	6	6	6	2.0	0.4	0.4	0.4	1000
+Another 18801	All	t	23	14	14	4.0	0.3333	1.1667	2.1667	1000
+Another 18801	All	k	8	7	7	3.0	0.9	1.2333	1.5667	1000
+Another 18801	Same lines	t	18	11	11	1.0	-0.3333	0.1667	0.5	519
+Another 18801	Same lines	k	7	7	7	3.0	0.9	0.9	0.9	1000
+Usual 18802	All	t	23	13	15	6.0	-0.0333	1.1333	1.9667	940
+Usual 18802	All	k	7	6	6	2.0	0	0.0	0.3333	484
+Usual 18802	Same lines	t	17	14	15	7.0	0.9667	1.6333	1.6333	1000
+Usual 18802	Same lines	k	6	5	5	2.0	0	0.3333	0.3333	508
+Another 18802	All	t	21	15	16	4.0	-0.25	0.0833	0.75	582
+Another 18802	All	k	5	5	5	1.0	0.5	0.5	0.5	1000
+Another 18802	Same lines	t	17	15	15	4.0	0.4167	0.4167	0.4167	1000
+Another 18802	Same lines	k	3	3	3	0.0	0	0.0	0	0
+Usual 18803	All	t	28	16	17	5.0	-2.9167	-0.75	1.6667	170
+Usual 18803	All	k	11	9	9	0.0	-0.5	-0.3333	-0.0833	0
+Usual 18803	Same lines	t	18	13	14	4.0	-1.6667	0.0	0.6667	337
+Usual 18803	Same lines	k	7	7	7	0.0	-0.3333	-0.3333	-0.3333	0
+Another 18803	All	t	16	12	12	2.0	-1.5	-1.0	-0.5	0
+Another 18803	All	k	10	9	9	1.0	0	0.25	0.25	503
+Another 18803	Same lines	t	12	10	10	1.0	-2.0	-1.5	-1.5	0
+Another 18803	Same lines	k	7	7	7	0.0	0	0.0	0	0
+Usual 18804	All	t	20	12	13	3.0	-1.5	-0.8333	0.1667	104
+Usual 18804	All	k	9	7	7	2.0	0.0	0.5	0.5	506
+Usual 18804	Same lines	t	13	10	10	2.0	-1.5	-1.0	-0.5	0
+Usual 18804	Same lines	k	6	5	5	2.0	0.0	0.0	0.0	0
+Another 18804	All	t	16	10	10	3.0	-0.5	0.0	0.5	391
+Another 18804	All	k	9	7	7	2.0	-0.25	0.25	0.25	506
+Another 18804	Same lines	t	13	8	8	2.0	-0.5	0.0	0.5	357
+Another 18804	Same lines	k	6	5	5	2.0	0.0	0.0	0.0	0
+Usual 18805	All	t	13	10	11	1.0	0.6667	0.6667	0.6667	1000
+Usual 18805	All	k	2	2	2	0.0	-0.25	-0.25	-0.25	0
+Usual 18805	Same lines	t	9	7	8	0.0	0	0.0	0	0
+Usual 18805	Same lines	k	2	2	2	0.0	-0.25	-0.25	-0.25	0
+Another 18805	All	t	11	8	9	3.0	1.6667	1.6667	1.6667	1000
+Another 18805	All	k	3	3	3	0.0	-0.25	-0.25	-0.25	0
+Another 18805	Same lines	t	9	7	8	2.0	1.0	1.0	1.0	1000
+Another 18805	Same lines	k	2	2	2	0.0	-0.25	-0.25	-0.25	0
+Usual 18806	All	t	26	24	24	8.0	-2.6667	-2.3333	-2.3333	0
+Usual 18806	All	k	7	6	6	3.0	0.0833	1.0833	1.0833	1000
+Usual 18806	Same lines	t	19	17	17	6.0	-1.4167	-1.0833	-1.0833	0
+Usual 18806	Same lines	k	7	6	6	3.0	0.0833	1.0833	1.0833	1000
+Another 18806	All	t	20	17	18	7.0	-1.0833	-0.5833	-0.25	0
+Another 18806	All	k	7	6	6	2.0	-0.75	0.25	0.25	506
+Another 18806	Same lines	t	16	13	14	4.0	-1.5833	-1.0833	-0.75	0
+Another 18806	Same lines	k	7	6	6	2.0	-0.75	0.25	0.25	506
+Usual 18807	All	t	29	19	20	7.0	-0.3333	1.1667	2.1667	967
+Usual 18807	All	k	4	4	4	2.0	0.8333	0.8333	0.8333	1000
+Usual 18807	Same lines	t	18	15	15	6.0	0.3333	0.3333	0.8333	1000
+Usual 18807	Same lines	k	4	4	4	2.0	0.8333	0.8333	0.8333	1000
+Another 18807	All	t	22	17	17	5.0	-0.3333	0.6667	1.3333	875
+Another 18807	All	k	4	4	4	2.0	1.1667	1.1667	1.1667	1000
+Another 18807	Same lines	t	14	13	13	4.0	-0.3333	-0.3333	0.3333	490
+Another 18807	Same lines	k	4	4	4	2.0	1.1667	1.1667	1.1667	1000
+Usual 18808	All	t	17	14	14	3.0	-1.4167	-0.75	-0.25	0
+Usual 18808	All	k	5	4	4	0.0	0	0.0	0.5	493
+Usual 18808	Same lines	t	11	10	10	2.0	-1.25	-1.25	-0.75	0
+Usual 18808	Same lines	k	4	3	3	0.0	0	0.0	0.5	486
+Another 18808	All	t	14	11	11	1.0	-2.4167	-1.25	-0.5	0
+Another 18808	All	k	6	5	5	2.0	0	0.5	0.5	504
+Another 18808	Same lines	t	13	11	11	2.0	-1.75	-1.0	-0.5	0
+Another 18808	Same lines	k	5	4	4	1.0	0	0.0	0.5	493
+Usual 18809	All	t	35	22	24	7.0	-0.4167	1.75	3.5	987
+Usual 18809	All	k	5	5	5	1.0	0.5	0.5	0.5	1000
+Usual 18809	Same lines	t	25	17	19	7.0	0.3333	1.5	2.5	1000
+Usual 18809	Same lines	k	4	4	4	0.0	0	0.0	0	0
+Another 18809	All	t	24	15	17	7.0	-0.5833	0.6667	1.6667	865
+Another 18809	All	k	4	4	4	1.0	0.5	0.5	0.5	1000
+Another 18809	Same lines	t	21	14	16	7.0	0.1667	1.1667	1.6667	1000
+Another 18809	Same lines	k	3	3	3	0.0	0	0.0	0	0
+Usual 18810	All	t	20	14	14	2.0	-0.5	0.0	0.0	0
+Usual 18810	All	k	4	3	3	1.0	0	0.0	0	0
+Usual 18810	Same lines	t	13	10	10	1.0	-0.5	-0.5	-0.5	0
+Usual 18810	Same lines	k	2	2	2	1.0	0	0.0	0	0
+Another 18810	All	t	22	15	15	2.0	-1.0	-1.0	-0.5	0
+Another 18810	All	k	4	3	3	1.0	0	0.0	0	0
+Another 18810	Same lines	t	15	12	12	2.0	-0.5	-0.5	-0.5	0
+Another 18810	Same lines	k	2	2	2	1.0	0	0.0	0	0
+Usual 18811	All	t	18	11	12	4.0	-0.5	0.0	0.1667	214
+Usual 18811	All	k	3	3	3	2.0	0.0	0.0	0.0	0
+Usual 18811	Same lines	t	13	9	10	3.0	-0.8333	-0.3333	0.1667	273
+Usual 18811	Same lines	k	2	2	2	2.0	0.5	0.5	0.5	1000
+Another 18811	All	t	28	13	15	5.0	-1.0	-0.25	0.6667	213
+Another 18811	All	k	5	5	5	2.0	0.0	0.0	0.0	0
+Another 18811	Same lines	t	19	11	12	4.0	-0.8333	-0.0833	0.6667	369
+Another 18811	Same lines	k	2	2	2	2.0	0.5	0.5	0.5	1000
+Usual 18812	All	t	21	15	16	3.0	-0.45	0.05	0.05	734
+Usual 18812	All	k	6	6	6	1.0	0.25	0.25	0.25	1000
+Usual 18812	Same lines	t	17	12	12	3.0	-0.45	0.05	0.05	753
+Usual 18812	Same lines	k	6	6	6	1.0	0.25	0.25	0.25	1000
+Another 18812	All	t	25	21	21	7.0	0.6667	1.3333	1.8333	1000
+Another 18812	All	k	7	7	7	2.0	0.9167	0.9167	0.9167	1000
+Another 18812	Same lines	t	20	16	16	6.0	0.6667	1.3333	1.8333	1000
+Another 18812	Same lines	k	7	7	7	2.0	0.9167	0.9167	0.9167	1000
+Usual 18813	All	t	20	13	14	4.0	-0.0833	0.6667	1.8333	754
+Usual 18813	All	k	5	5	5	0.0	-1.1667	-1.1667	-1.1667	0
+Usual 18813	Same lines	t	16	12	13	3.0	-0.0833	0.6667	1.3333	632
+Usual 18813	Same lines	k	5	5	5	0.0	-1.1667	-1.1667	-1.1667	0
+Another 18813	All	t	23	15	15	2.0	-0.5833	0.1667	1.1667	583
+Another 18813	All	k	5	5	5	0.0	-1.1667	-1.1667	-1.1667	0
+Another 18813	Same lines	t	16	14	14	3.0	-0.0833	0.6667	0.6667	508
+Another 18813	Same lines	k	5	5	5	0.0	-1.1667	-1.1667	-1.1667	0
+Usual 18814	All	t	26	17	19	4.0	-1.3333	-0.1667	0.5	239
+Usual 18814	All	k	3	3	3	0.0	0	0.0	0	0
+Usual 18814	Same lines	t	19	13	14	3.0	0.1667	0.5	0.5	1000
+Usual 18814	Same lines	k	3	3	3	0.0	0	0.0	0	0
+Another 18814	All	t	22	13	15	5.0	-1.0	0.0	0.6667	486
+Another 18814	All	k	7	6	6	0.0	-1.1667	-1.1667	-0.8333	0
+Another 18814	Same lines	t	16	10	11	4.0	-0.3333	0.0	0.3333	309
+Another 18814	Same lines	k	6	5	5	0.0	-0.6667	-0.3333	-0.3333	0
+Usual 18815	All	t	31	24	24	7.0	-1.0	0.0	0.8333	466
+Usual 18815	All	k	8	7	7	0.0	-0.3667	-0.2	-0.2	0
+Usual 18815	Same lines	t	26	21	21	5.0	-1.0	-0.3333	0.3333	248
+Usual 18815	Same lines	k	6	5	5	0.0	-0.1667	-0.1667	0	0
+Another 18815	All	t	25	18	18	5.0	-0.5	0.3333	1.5	753
+Another 18815	All	k	6	5	5	0.0	-0.6667	-0.6667	-0.5	0
+Another 18815	Same lines	t	22	16	16	4.0	-1.0	0.1667	1.0	517
+Another 18815	Same lines	k	6	5	5	0.0	-0.6667	-0.6667	-0.5	0
+Usual 18816	All	t	15	9	9	1.0	-1.5	-1.0	-0.5	0
+Usual 18816	All	k	8	5	5	1.0	-1.8333	-0.5333	0.6333	259
+Usual 18816	Same lines	t	13	7	7	1.0	-1.5	-1.0	-0.5	0
+Usual 18816	Same lines	k	8	5	5	1.0	-1.8333	-0.5333	0.6333	259
+Another 18816	All	t	18	11	11	4.0	-1.1667	-0.6667	-0.1667	0
+Another 18816	All	k	8	5	5	1.0	-1.8333	-0.5333	0.6333	259
+Another 18816	Same lines	t	14	8	8	1.0	-1.5	-1.0	-0.5	0
+Another 18816	Same lines	k	8	5	5	1.0	-1.8333	-0.5333	0.6333	259
+Usual 18817	All	t	24	20	21	6.0	-0.8333	-0.8333	-0.8333	0
+Usual 18817	All	k	9	7	7	3.0	1.1	1.7667	1.7667	1000
+Usual 18817	Same lines	t	19	15	16	5.0	-0.5	-0.5	-0.5	0
+Usual 18817	Same lines	k	7	6	6	3.0	1.1	1.7667	1.7667	1000
+Another 18817	All	t	30	21	22	5.0	-3.6667	-3.0	-2.5	0
+Another 18817	All	k	7	6	6	2.0	0.8333	0.8333	0.8333	1000
+Another 18817	Same lines	t	26	18	19	5.0	-3.1667	-2.5	-2.0	0
+Another 18817	Same lines	k	5	5	5	2.0	0.8333	0.8333	0.8333	1000
+Usual 18818	All	t	32	19	22	6.0	-1.1667	-0.1667	0.5	108
+Usual 18818	All	k	11	10	10	3.0	0.6667	0.6667	0.6667	1000
+Usual 18818	Same lines	t	29	18	20	6.0	-0.6667	0.3333	1.0	577
+Usual 18818	Same lines	k	8	7	7	2.0	1.0	1.0	1.0	1000
+Another 18818	All	t	22	15	17	4.0	-2.0	-1.5	-0.5	0
+Another 18818	All	k	10	9	9	2.0	-0.1667	-0.1667	-0.1667	0
+Another 18818	Same lines	t	20	13	15	4.0	-1.0	-0.5	0.5	42
+Another 18818	Same lines	k	9	8	8	1.0	-0.5	-0.5	-0.5	0
+Usual 18819	All	t	20	15	16	3.0	-1.8333	-1.3333	-0.6667	0
+Usual 18819	All	k	6	6	6	2.0	0.5	0.5	0.5	1000
+Usual 18819	Same lines	t	16	14	14	3.0	-1.5	-1.5	-1.0	0
+Usual 18819	Same lines	k	6	6	6	2.0	0.5	0.5	0.5	1000
+Another 18819	All	t	29	18	19	6.0	0.3333	0.6667	1.1667	1000
+Another 18819	All	k	8	7	7	3.0	0.5	1.1667	1.1667	1000
+Another 18819	Same lines	t	20	14	15	5.0	1.1667	1.6667	1.6667	1000
+Another 18819	Same lines	k	6	6	6	2.0	0.5	0.5	0.5	1000
+Usual 18820	All	t	15	10	11	5.0	1.0	1.3333	1.3333	1000
+Usual 18820	All	k	6	6	6	2.0	0.1667	0.1667	0.1667	1000
+Usual 18820	Same lines	t	12	9	9	4.0	1.0	1.0	1.0	1000
+Usual 18820	Same lines	k	4	4	4	1.0	0.6667	0.6667	0.6667	1000
+Another 18820	All	t	17	12	13	6.0	0.0	0.3333	0.3333	579
+Another 18820	All	k	6	6	6	2.0	0.5667	0.5667	0.5667	1000
+Another 18820	Same lines	t	15	11	11	5.0	0.0	0.0	0.0	0
+Another 18820	Same lines	k	4	4	4	1.0	0.6667	0.6667	0.6667	1000
+Usual 18821	All	t	18	14	14	5.0	1.1667	1.3333	1.6667	1000
+Usual 18821	All	k	8	8	8	1.0	-0.25	-0.25	-0.25	0
+Usual 18821	Same lines	t	17	13	13	6.0	1.6667	2.0	2.1667	1000
+Usual 18821	Same lines	k	7	7	7	1.0	0	0.0	0	0
+Another 18821	All	t	26	16	17	7.0	0.9167	2.0	2.8333	1000
+Another 18821	All	k	9	8	8	2.0	0.25	0.5	0.5	1000
+Another 18821	Same lines	t	20	13	13	7.0	1.8333	2.3333	2.8333	1000
+Another 18821	Same lines	k	9	8	8	2.0	0.25	0.5	0.5	1000
+Usual 18822	All	t	28	19	20	6.0	-0.5	0.1667	1.1667	591
+Usual 18822	All	k	9	9	9	2.0	-0.5	-0.5	-0.5	0
+Usual 18822	Same lines	t	22	16	17	6.0	0.6667	0.6667	1.1667	1000
+Usual 18822	Same lines	k	7	7	7	1.0	-0.5	-0.5	-0.5	0
+Another 18822	All	t	42	27	29	6.0	-1.5	-0.3333	1.5	279
+Another 18822	All	k	8	8	8	2.0	0	0.0	0	0
+Another 18822	Same lines	t	32	24	25	6.0	0.0	0.5	1.0	751
+Another 18822	Same lines	k	6	6	6	1.0	0	0.0	0	0
+Usual 18823	All	t	15	13	13	2.0	-1.0833	-0.5833	-0.5833	0
+Usual 18823	All	k	7	7	7	2.0	0.1667	0.1667	0.1667	1000
+Usual 18823	Same lines	t	8	7	7	1.0	-1.0	-0.5	-0.5	0
+Usual 18823	Same lines	k	5	5	5	1.0	0.0	0.0	0.0	0
+Another 18823	All	t	10	10	10	3.0	-0.1667	-0.1667	-0.1667	0
+Another 18823	All	k	5	5	5	1.0	-0.3333	-0.3333	-0.3333	0
+Another 18823	Same lines	t	7	7	7	1.0	-0.8333	-0.8333	-0.8333	0
+Another 18823	Same lines	k	2	2	2	0.0	0	0.0	0	0

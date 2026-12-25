@@ -1242,15 +1242,39 @@
   <p>I looked for <i>t</i> and <i>k</i> at the start of a line that continued a paragraph. I used Zandbergen and Landini’s copy. That includes <i>tol</i> on fRos.141, outside <a href="#joins-tall">the earlier comparison</a> that needed Takahashi’s lines too.</p>
   <p>I used <a href="#joins-trade">the same trade</a>. Keep the first word there or swap it with a word after the first position on that page with the same initial and length in typed letters. I checked whether the opening turned up after the first position anywhere on that page after each trade. I tried both the whole word and the word without the initial.</p>
   <p>I took the first usable case in page and line order, skipping pages and spellings already taken for that letter in that hand and section. I kept those choices fixed and counted every combination of trades. The two columns headed “As many” give the fraction matching or beating the count. Zero trades means there was no comparison.</p>
-  <p>I tried the same thing in 48 books of nonsense. I also made up openings by picking a word one letter shorter on the page and sticking the tall letter on it. That gave me the shorter form every time, as it should.</p>
+  <p>I tried the same thing in 48 books of nonsense. Each of the 24 book numbers has two versions with the same A pages and different B pages. The tags Usual and Another tell them apart. They share some of the writing I’m counting here.</p>
+  <p>I also made up openings by picking a word one letter shorter on the page and sticking the tall letter on it. That gave me the shorter form every time, as it should.</p>
   <div class="data" data-src="data/tests/joins-both.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-both.tsv" download>Download the scores</a> <a href="data/tests/code/joins-both.py" download>Get joins-both.py</a> <a href="data/tests/code/joins-trade.py" download>joins-trade.py</a> <a href="data/tests/whole-books.tsv" download>whole-books.tsv</a></p>
 
   <h2 id="joins-margin">How often would the maker do as well?</h2>
-  <p>For each book I added up the <a href="#joins-both">number of matches</a> in each section and took away the sum of the trade averages. I used the averages rounded to four decimal places. I compared the number left and the number per hundred openings I could check.</p>
+  <p>For each book I added up the <a href="#joins-both">number of matches</a> in each section and took away the sum of the trade averages. I used the averages rounded to four decimal places. I compared the number left and the number per hundred openings I could check. This uses the 24 pairs of books that share their A pages.</p>
   <p>I repeated that leaving out one section at a time. H is the plant section. S is the writing with stars in the margin. Leaving out H gave me just two places to check <i>k</i>. Six books of nonsense had none, so I left them out of that comparison.</p>
   <div class="data" data-src="data/tests/joins-margin.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-margin.tsv" download>Download the scores</a> <a href="data/tests/code/joins-margin.py" download>Get joins-margin.py</a> <a href="data/tests/joins-both.tsv" download>joins-both.tsv</a></p>
+
+  <h2 id="joins-plants">Does it matter which opening I pick?</h2>
+  <p>I went back to <a href="#joins-both">the plant pages</a>. If I had two places to check on a page I only took one. So I tried 1,000 different orders for picking them. I used a spelling just once per hand and letter in each try. I kept the number of shorter words I found and how far above the trade average I got. The table gives the middle value of each count on its own.</p>
+  <p>I used the paragraph breaks from Zandbergen and Landini (ZL). I needed the same two successive lines in the reading I was testing. For “Agree” I kept lines where all three readings gave the same first word and the same previous line and Takahashi (IT) also had a continuing line. The reference copy (RF) draws on ZL.</p>
+  <p>I took the 24 pairs of books with the same A pages and different B pages. “Same lines” keeps the places on the page from the agreement test. No fake reached the ZL middle number of extra matches for either letter on all plant lines. On the narrower test two did for <i>t</i> and one for <i>k</i>.</p>
+  <div class="data" data-src="data/tests/joins-plants.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-plants.tsv" download>Download the scores</a> <a href="data/tests/code/joins-plants.py" download>Get joins-plants.py</a> <a href="data/tests/code/joins-both.py" download>joins-both.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="joins-fresh">What if I start each book from scratch?</h2>
+  <p>I made 48 fresh books with the <a href="fake.html">usual writer</a>. Each got its own A pages this time. I used the same pages for both sides of the test. I needed A or B writing and at least two lines of paragraph text. That leaves me all 110 plant pages I’m working on. Across the book I lose one of the <i>t</i> trades.</p>
+  <p>I picked <a href="#joins-both">one opening at a time in order</a> for the first set of counts. For the last column I took the middle result of <a href="#joins-plants">a thousand tries in different orders</a>. None of the books did as well on that last count as Zandbergen and Landini’s copy for either letter. One did as well for <i>k</i> per hundred in the first test.</p>
+  <div class="data" data-src="data/tests/joins-fresh.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-fresh.tsv" download>Download the scores</a> <a href="data/tests/code/joins-fresh.py" download>Get joins-fresh.py</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a> <a href="data/tests/code/maker-try.py" download>maker-try.py</a> <a href="data/tests/code/maker-lines.py" download>maker-lines.py</a></p>
+
+  <h2 id="joins-stick">Can a writer of nonsense stick a letter on the front?</h2>
+  <p>I took the <a href="#joins-fresh">48 fresh books</a>. On the plant pages I kept every line’s first letter. Where the line continued a paragraph and began with <i>t</i> or <i>k</i>, I looked for a word one letter shorter anywhere after first place on that page. I picked one occurrence at random and stuck the first letter on the front. That keeps the length too.</p>
+  <p>I gave each place a chance of getting that treatment. I used the same draw at every setting. The “Picked” column includes times I made the same word I’d started with. I counted the extra matches over the trade average and the extra per hundred places tested. I took the middle of each over <a href="#joins-plants">a thousand tries</a>.</p>
+  <p>For <i>t</i> and <i>k</i> the extra counts to beat in ZL were 2.92 and 2.17. In IT they were 1.92 and 1.73. In RF they were 2.25 and 1.50.</p>
+  <p>Per hundred I got 20.83 and 43.33 in ZL, 11.98 and 28.89 in IT, 20.45 and 37.50 in RF. I compared to four decimal places.</p>
+  <p>Here’s how many books matched or beat both extra counts.</p>
+  <table><thead><tr><th>Copy</th><th>Never</th><th>One chance in four</th><th>Half the time</th><th>Always</th></tr></thead><tbody><tr><td>ZL</td><td>0</td><td>2</td><td>8</td><td>27</td></tr><tr><td>IT</td><td>0</td><td>7</td><td>19</td><td>37</td></tr><tr><td>RF</td><td>0</td><td>8</td><td>21</td><td>41</td></tr></tbody></table>
+  <div class="data" data-src="data/tests/joins-stick.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-stick.tsv" download>Download the scores</a> <a href="data/tests/code/joins-stick.py" download>Get joins-stick.py</a> <a href="data/tests/code/joins-fresh.py" download>joins-fresh.py</a> <a href="data/tests/joins-fresh.tsv" download>joins-fresh.tsv</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
