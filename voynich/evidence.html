@@ -542,6 +542,13 @@
   <div class="data" data-src="data/tests/stack-check.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-check.tsv" download>Download the scores</a> <a href="data/tests/code/stack-check.py" download>Get stack-check.py</a> </p>
 
+  <h2 id="stack-edges">Do the ends of lines account for the matches?</h2>
+  <p>I took the pages I’m working on in Zandbergen and Landini’s copy and the same pages in Quim Quadrada’s five fakes. I needed at least two lines of paragraph text in each. This is <a href="#stack-check">the same count of six</a> on a different set of pages from the project on GitHub. I counted <i>ch</i>, <i>sh</i>, <i>cth</i>, <i>ckh</i>, <i>cph</i> and <i>cfh</i> as one sign each. I skipped matches with unread letters.</p>
+  <p>I tried the whole line and then left off one sign or six signs at each end. In one test any two lines on the page could trade places. In the other I kept the lines that start paragraphs together and traded only lines about the same length, under ten signs, ten to nineteen and so on.</p>
+  <p>I mixed whole lines 500 times. The last column tells you how many pages gave more than one answer for the number of stretches. On a page with only two lines, for instance, turning them around can’t change the count.</p>
+  <div class="data" data-src="data/tests/stack-edges.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-edges.tsv" download>Download the scores</a> <a href="data/tests/code/stack-edges.py" download>Get stack-edges.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
