@@ -1148,6 +1148,23 @@ SAVED = {
         ("expected", "Expected without k", str),
         ("chance", "As many in the draws (%)", str),
     ], None),
+    "joins-trade": ("joins-trade", "joins-trade.py", [
+        ("line", "Line", str),
+        ("ending", "Previous ending", str),
+        ("word", "Opening", str),
+        ("short", "Shorter word on page", str),
+        ("options", "Possible trades", str),
+        ("hit", "Choices giving a match", str),
+        ("ways", "Choices including itself", str),
+    ], None),
+    "joins-other": ("joins-other", "joins-other.py", [
+        ("section", "Text", str),
+        ("hand", "Hand", str),
+        ("starts", "Openings with k", str),
+        ("options", "With a possible trade", str),
+        ("found", "Matches among those", str),
+        ("all", "Matches among all", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

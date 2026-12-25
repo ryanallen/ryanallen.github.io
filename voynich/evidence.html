@@ -966,6 +966,18 @@
   <div class="data" data-src="data/tests/joins-short.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-short.tsv" download>Download the scores</a> <a href="data/tests/code/joins-short.py" download>Get joins-short.py</a> <a href="data/tests/code/joins-nine.py" download>joins-nine.py</a> <a href="data/tests/joins-nine.tsv" download>joins-nine.tsv</a></p>
 
+  <h2 id="joins-trade">What if a word can stay put?</h2>
+  <p>I let the opening word trade places with any word beginning with <i>k</i> of the same length inside a line on that page. I let it stay where it was too. After each trade I looked for the shorter word inside a line on the same page. Each occurrence gets a turn.</p>
+  <p>For the nine after <i>n</i> or <i>y</i>, four of the 32 arrangements did as well. For all 13 it was eight of 160. When I only allowed trades between different lines the figures were four of 24 and eight of 120. I kept the option of leaving the word alone each time.</p>
+  <div class="data" data-src="data/tests/joins-trade.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-trade.tsv" download>Download the scores</a> <a href="data/tests/code/joins-trade.py" download>Get joins-trade.py</a> </p>
+
+  <h2 id="joins-other">How often do the other hands give me a choice?</h2>
+  <p>I took the first word of a line that continues a paragraph. I kept words written in letters with at least one letter after <i>k</i>. To count a possible trade I needed a word inside a line on that page beginning with <i>k</i> of the same length.</p>
+  <p>For the made-up openings I drew a word from inside a line on the same page that didn’t start with <i>k</i> and put a <i>k</i> on the front. That gives me the shorter word every time by design. I checked how often the test would even let me compare it.</p>
+  <div class="data" data-src="data/tests/joins-other.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-other.tsv" download>Download the scores</a> <a href="data/tests/code/joins-other.py" download>Get joins-other.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
