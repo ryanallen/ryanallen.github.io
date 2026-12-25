@@ -308,6 +308,12 @@ SAVED = {
         ("source", "Words from", str), ("omitted", "Line left out", str),
         ("pairs", "Comparisons", int), ("points", "Points", str),
         ("percent", "Right (%)", str)], None),
+    "recipe-size": ("recipe-size", "recipe-size.py", [
+        ("target", "Short file", str), ("book", "Longer file", str), ("pages", "Pages used", int),
+        ("draws", "Samples", int), ("close", "Close samples", int),
+        ("nearest", "Closest count of pairs", int), ("low", "Scored as low", int),
+        ("fake", "As low after mixing", int), ("percent", "As low before mixing (%)", str),
+        ("lowest", "Lowest score before mixing (%)", str)], None),
     "recipe-lines": ("recipe-lines", "recipe-lines.py", [
         ("book", "Graz file", str), ("entries", "Entries", int), ("pages", "Pages", int),
         ("version", "Heading", str), ("skip", "First line left out", str),
