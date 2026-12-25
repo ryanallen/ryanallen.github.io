@@ -303,6 +303,11 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "note-one-cure": ("note-one-cure", "note-one-cure.py", [
+        ("source", "Collection", str), ("files", "Files", int),
+        ("term", "Word", str), ("balsam", "Possible spellings of balsam", int),
+        ("other", "Matches for the other word", int), ("pairs", "Pairs within 20 words", int),
+        ("mixed", "Pairs in 100 shuffles", int)], None),
     "plant-middles": ("plant-middles", "plant-middles.py", [
         ("text", "Book", str), ("pages", "Pages or chapters", int),
         ("shared", "Words at both ends", int), ("own", "Also in the middle", int),

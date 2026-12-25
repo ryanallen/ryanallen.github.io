@@ -1,0 +1,10 @@
+Collection	Files	Word	Possible spellings of balsam	Matches for the other word	Pairs within 20 words	Pairs in 100 shuffles
+CoReMA	59	liver	1	476	0	0
+CoReMA	59	worms	1	50	0	0
+CoReMA	59	vermin	1	0	0	0
+ReM	152	liver	13	26	0	4
+ReM	152	worms	13	83	1	20
+ReM	152	vermin	13	0	0	0
+ReF	216	liver	61	236	0	62
+ReF	216	worms	61	1401	2	21
+ReF	216	vermin	61	2	0	0
