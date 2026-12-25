@@ -406,6 +406,7 @@
   <h2 id="plant-names-key">Do any letter values turn the top words into plant names?</h2>
   <p>I used the 19 plant pages I can test where <a href="plants.html">someone has a decent guess at the plant</a>. Only one of those guesses is certain. For each plant I listed names from the time in Latin, German, Italian and a few other languages. That list is from general knowledge, not from one dictionary. The program gives every Voynich letter one letter of our alphabet and keeps changing them to get as close to the names as it can. A score of 1 means every word came out as a name.</p>
   <p>Then I put the plants on the wrong pages and ran it again, to see how close it gets when there’s nothing to find. The last column is the real test. The letters are worked out without one page, and then they have to pick that page’s plant out of all the plants.</p>
+  <p>One row looks promising: the first word, with the vowels left out of the names. So I ran that one again with 499 wrong versions. In the first typed copy, 18 of them did as well, and in the second it was about 170. It didn’t pick the right plant on new pages either. When you try 13 ways, one of them will usually look that good for no reason.</p>
   <div class="data" data-src="data/tests/plant-names-key.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-names-key.tsv" download>Download this table</a> <a href="data/tests/code/plant-names-key.py" download>The program that made it (plant-names-key.py)</a></p>
   <h2 id="doubling-sign">Does a Voynich letter mean “the same letter again”?</h2>

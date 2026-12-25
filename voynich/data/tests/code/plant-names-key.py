@@ -12,6 +12,8 @@ Each Voynich letter (ch, sh, iin and the like as one) gets one letter of our alp
 at a time, from many random starts, to bring each page's word as close as it can to one of its plant's names. Two measures:
     fit        how close the words come (1 is every word a name), beside the same search with the plants dealt out to the wrong pages
     new page   the values are made without one page and read its word: is its own plant the closest of all the plants?
+Then three harder codes, each with its own made-up pages: names with the vowels left out (a first vowel stays), names cut to their first
+four letters, and letters that can stand for one letter or for a consonant and a vowel together.
 To see if the search can work at all, the same is done with made-up pages: a real name of each plant written in made-up letters, with
 none, a third or two thirds of the plants named wrong.
 """
@@ -20,6 +22,9 @@ from rapidfuzz.distance import Levenshtein as L
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ABC = "abcdefghilmnopqrstuvxz"
+PAIRS = list(ABC) + [c + v for c in "bcdfglmnprstvz" for v in "aeiou"]
+CODES = {"plain": (list, ABC), "with the vowels left out": (lambda n: [n[0] + "".join(c for c in n[1:] if c not in "aeiou")], ABC),
+         "cut to four letters": (lambda n: [n[:4]], ABC), "with a letter or a syllable to a sign": (lambda n: [n], PAIRS)}
 UNITS = ["cth", "ckh", "cph", "cfh", "iiin", "iin", "in", "ch", "sh", "ee"]
 MORE = {
     "deadly nightshade": "belladonna solatrum morella dolwurz strignum tollkraut solatro",
@@ -60,13 +65,13 @@ def close(m, words, names):
 
 def fit(job):
     """The best letter values for these pages: (score, values)"""
-    pages, seed, starts = job
+    pages, seed, starts, values = job
     r = random.Random(seed)
     signs = sorted({c for ws, _ in pages for w in ws for c in w})
     on = {c: [i for i, (ws, _) in enumerate(pages) if any(c in w for w in ws)] for c in signs}
     top = (-1, None)
     for _ in range(starts):
-        m = {c: r.choice(ABC) for c in signs}
+        m = {c: r.choice(values) for c in signs}
         S = [close(m, *p) ** 2 for p in pages]
         moved = True
         while moved:
@@ -75,7 +80,7 @@ def fit(job):
             for c in signs:
                 old, base = m[c], sum(S[i] for i in on[c])
                 pick = (base, old, None)
-                for a in ABC:
+                for a in values:
                     if a != old:
                         m[c] = a
                         T = [close(m, *pages[i]) ** 2 for i in on[c]]
@@ -92,23 +97,23 @@ def fit(job):
 
 
 def new_page(job):
-    pages, i, seed, starts = job
-    _, m = fit(([p for k, p in enumerate(pages) if k != i], seed, starts))
+    pages, i, seed, starts, values = job
+    _, m = fit(([p for k, p in enumerate(pages) if k != i], seed, starts, values))
     m = collections.defaultdict(lambda: "?", m)
     names = {tuple(n) for _, n in pages}
     own = close(m, pages[i][0], pages[i][1])
     return own > 0 and all(own > close(m, pages[i][0], n) for n in names if n != tuple(pages[i][1]))
 
 
-def trial(pool, pages, r, wrong, starts):
+def trial(pool, pages, r, wrong, starts, values=ABC):
     """fit, the same with plants on the wrong pages, how many of those fit as well, new pages read right"""
-    jobs = [(pages, r.random(), starts)]
+    jobs = [(pages, r.random(), starts, values)]
     for _ in range(wrong):
         n = [p[1] for p in pages]
         r.shuffle(n)
-        jobs.append(([(p[0], x) for p, x in zip(pages, n)], r.random(), starts))
+        jobs.append(([(p[0], x) for p, x in zip(pages, n)], r.random(), starts, values))
     F = [x[0] for x in pool.map(fit, jobs, chunksize=1)]
-    new = sum(pool.map(new_page, [(pages, i, r.random(), starts) for i in range(len(pages))], chunksize=1))
+    new = sum(pool.map(new_page, [(pages, i, r.random(), starts, values) for i in range(len(pages))], chunksize=1))
     return F[0], st.mean(F[1:]), sum(f >= F[0] for f in F[1:]), new
 
 
@@ -160,6 +165,25 @@ def main():
             pages = [([split(w) for w in f(w)], n) for _, _, w, n in R]
             g = trial(pool, pages, r, 99, 6)
             put("The Voynich, " + label, len(R), round(g[0], 2), round(g[1], 2), f"{g[2]} of 99", f"{g[3]} of {len(R)}")
+        for code, (short, values) in list(CODES.items())[1:]:
+            Q = [(p, v, w, tuple(sorted({x for n in N for x in short(n) if len(x) > 2}))) for p, v, w, N in R]
+            for label, wrong in (("every plant named right", 0), ("a third of the plants named wrong", 1 / 3)):
+                G = []
+                for _ in range(4):
+                    signs = iter(r.sample([chr(200 + i) for i in range(300)], 120))
+                    table, bad, pages = {}, set(r.sample(range(len(Q)), round(wrong * len(Q)))), []
+                    for i, (_, _, _, n) in enumerate(Q):
+                        true, out, k = r.choice(r.choice([x[3] for x in Q if x[3] != n]) if i in bad else n), [], 0
+                        while k < len(true):
+                            u = true[k:k + 2] if true[k:k + 2] in values and len(true[k:k + 2]) == 2 else true[k]
+                            out.append(table.setdefault(u, None) or table.update({u: next(signs)}) or table[u])
+                            k += len(u)
+                        pages.append(([tuple(out)], n))
+                    G.append(trial(pool, pages, r, 19, 4, values))
+                put(f"Made-up pages {code}, {label}", len(Q), *(round(st.mean(g[k] for g in G), 2) for k in (0, 1)), f"{sum(g[2] for g in G)} of {19 * 4}", f"{sum(g[3] for g in G)} of {4 * len(Q)}")
+            for label, f in ways[:3]:
+                g = trial(pool, [([split(w) for w in f(w)], n) for _, _, w, n in Q], r, 59, 4, values)
+                put(f"The Voynich, {label}, names {code}", len(Q), round(g[0], 2), round(g[1], 2), f"{g[2]} of 59", f"{g[3]} of {len(Q)}")
     with open(ROOT / "meaning/plant-names-key.tsv", "w", encoding="utf-8", newline="\n") as o:
         o.write("# written by tools/plant-names-key.py\ntext\tpages\tfit\tfit with the plants on the wrong pages\twrong pages that fit as well\tnew pages read right\n")
         for q in rows:
