@@ -894,6 +894,18 @@
   <div class="data" data-src="data/tests/rs-align.tsv">Loading…</div>
   <p class="get"><a href="data/tests/rs-align.tsv" download>Download the scores</a> <a href="data/tests/code/rs-align.py" download>Get rs-align.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/rs-endings.py" download>rs-endings.py</a></p>
 
+  <h2 id="rs-room">How many disagreements could move?</h2>
+  <p>I kept the <a href="#rs-align">1,568 words</a> and traded RF’s readings between words ending in the same letter in Zandbergen and Landini. I calculated the chance of getting at least 12 disagreements in common with Takahashi by counting all possible ways to place those disagreements.</p>
+  <p>In the second row I kept the page and the last letter fixed and also kept the groups in the earlier table separate. In the last three rows I required the entire word to match in Zandbergen and Landini. A word with only one possible place to go stays put.</p>
+  <div class="data" data-src="data/tests/rs-room.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-room.tsv" download>Download the scores</a> <a href="data/tests/code/rs-room.py" download>Get rs-room.py</a> <a href="data/tests/code/rs-align.py" download>rs-align.py</a> <a href="data/tests/code/rs-same.py" download>rs-same.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
+
+  <h2 id="rs-twice">Can I find the same word twice on its page?</h2>
+  <p>I started with a word all three copies agree on. I looked on the same page for another place Zandbergen and Landini spell it that way and both other copies switch the final <i>r</i> or <i>s</i>. I tried matching <a href="#rs-align">the neighbors</a>, matching positions on equal lines, and matching by spelling alone.</p>
+  <p>For the last check I took away the last letter of each word ending in <i>r</i> or <i>s</i>. If what was left came up just once among those words on the line in each copy I treated those three as the same word. This can match the wrong words. I checked the <i>alor</i> examples against the photo. The last column uses the <a href="#rs-room">same word on the same page</a> to work out the chance of at least as many shared disagreements.</p>
+  <div class="data" data-src="data/tests/rs-twice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/rs-twice.tsv" download>Download the scores</a> <a href="data/tests/code/rs-twice.py" download>Get rs-twice.py</a> <a href="data/tests/code/rs-room.py" download>rs-room.py</a> <a href="data/tests/code/rs-align.py" download>rs-align.py</a> <a href="data/tests/code/rs-places.py" download>rs-places.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -1030,6 +1030,23 @@ SAVED = {
         ("ends", "Words ending in as", str),
         ("hits", "Both read ar", str),
     ], None),
+    "rs-room": ("rs-room", "rs-room.py", [
+        ("match", "Words I can trade", str),
+        ("both", "Shared disagreements", str),
+        ("free", "Can move apart", str),
+        ("low", "Fewest possible", str),
+        ("high", "Most possible", str),
+        ("average", "Average by chance", str),
+        ("chance", "As many as I found (%)", str),
+    ], None),
+    "rs-twice": ("rs-twice", "rs-twice.py", [
+        ("match", "How I matched the words", str),
+        ("count", "Words", str),
+        ("both", "Shared disagreements", str),
+        ("groups", "Words with both readings on a page", str),
+        ("pairs", "Pairs to look at", str),
+        ("chance", "As many shared disagreements by chance (%)", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
