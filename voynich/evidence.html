@@ -1341,6 +1341,21 @@
   <div class="data" data-src="data/tests/maker-joint.tsv">Loading…</div>
   <p class="get"><a href="data/tests/maker-joint.tsv" download>Download the scores</a> <a href="data/tests/code/maker-joint.py" download>Get maker-joint.py</a> <a href="data/tests/code/maker-blind.py" download>maker-blind.py</a> <a href="data/tests/code/joins-fresh.py" download>joins-fresh.py</a></p>
 
+  <h2 id="maker-columns">Can I find the old line breaks in a book I can read?</h2>
+  <p>I took up to 68 columns in each of the <a href="#stack-check">German books in ReM</a>. I used plant pages with eight to sixty lines of running text in Zandbergen and Landini’s copy. I took the first 68 that fit in hand one and all 19 in hand two. I used those pages in <a href="#joins-fresh">48 books of nonsense</a> too.</p>
+  <p>I filled lines to the width of the widest line on each page or column, counting typed letters and one space between words. I let the writing run across paragraph breaks. I left out choices with an unclear word on either side. I tried the <a href="#maker-blind">same game with two places to choose from</a>, learning on alternate pages or columns and guessing on the rest. Then I reversed them.</p>
+  <p>Scoring the two letters separately I got 77% right in hand one and 79% in hand two. The middle scores for my fakes were 76% and 84%. In the German verse I got 75% and in the prose 55%.</p>
+  <p>I mixed up all the words on each page or column and put the same number of words back on each line. That changes how far the longest line reaches and how many choices I get.</p>
+  <div class="data" data-src="data/tests/maker-columns.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-columns.tsv" download>Download the scores</a> <a href="data/tests/code/maker-columns.py" download>Get maker-columns.py</a> <a href="data/tests/code/maker-blind.py" download>maker-blind.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a> <a href="data/tests/code/joins-fresh.py" download>joins-fresh.py</a></p>
+
+  <h2 id="maker-sizes">What if every word keeps its length?</h2>
+  <p>I kept <a href="#maker-columns">the same choices</a>. I mixed the words on each page or column 200 times, only moving a word to a place that took the same number of letters. I left unclear words where they were. I learned the scores for each letter all over again each time.</p>
+  <p>I counted how many choices had all four letters stuck in place. I checked how often I got at least the original score. Then I went back to the original word order and drew the pairs of places 50 more times. The lowest, middle and highest scores are for those draws.</p>
+  <p>No mix did as well as the original in either plant hand. I had fewer than ten mixes do as well in six of the eight verse files and two of the 32 prose files. That held for every single fake in both hands.</p>
+  <div class="data" data-src="data/tests/maker-sizes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/maker-sizes.tsv" download>Download the scores</a> <a href="data/tests/code/maker-sizes.py" download>Get maker-sizes.py</a> <a href="data/tests/code/maker-columns.py" download>maker-columns.py</a> <a href="data/tests/maker-columns.tsv" download>maker-columns.tsv</a> <a href="data/tests/code/maker-blind.py" download>maker-blind.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
