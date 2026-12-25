@@ -1190,6 +1190,41 @@
   <div class="data" data-src="data/tests/loop-prefix.tsv">Loading…</div>
   <p class="get"><a href="data/tests/loop-prefix.tsv" download>Download the scores</a> <a href="data/tests/code/loop-prefix.py" download>Get loop-prefix.py</a> <a href="data/tests/code/loop-same.py" download>loop-same.py</a></p>
 
+  <h2 id="first-across">Does one writer predict the first word in another?</h2>
+  <p>I gave a word a score of 25 if the first writer put it at the start of a line one time in four. I used every spelling both writers had, leaving out question marks and numbered signs. Then I looked up the scores of the other writer’s first words. I tried the two biggest hands in the B writing both ways.</p>
+  <p>I let words trade places within a page with other words of the same length in signs. I tried that again keeping the first sign too. I used openings where the score could change and averaged one score per opening. I worked out the average over all choices and mixed the words 1,000 times to see how often I got at least the original score.</p>
+  <p>For <a href="#stack-check">the German books in ReM</a> I took up to 68 columns of eight to 60 lines, split them in two and used letters. These are two parts of the writing. I don’t know that they’re by different people. I tried the <a href="#first-books">48 ordinary fakes</a> the same way as the Voynich.</p>
+  <p>Holding the first sign, fewer than 50 mixes scored as high in nine of the 64 directions for German prose and 14 of 16 for verse. That happened in both directions in all 48 fakes. The two directions reuse the same words.</p>
+  <div class="data" data-src="data/tests/first-across.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-across.tsv" download>Download the scores</a> <a href="data/tests/code/first-across.py" download>Get first-across.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
+
+  <h2 id="first-cuts">What if I put doubtful spaces in the fakes?</h2>
+  <p>The picture in <a href="fake.html">the maker</a> allows 26 units between word images and 90 for a big gap before it scales the page to fit. Those numbers measure from the edges of the pictures. The ink can stop short of the edge. The typed version puts a single space between words. Neither gives me a mark for a doubtful space.</p>
+  <p>I took the <a href="#first-books">48 ordinary B books</a> and put extra breaks inside words. I used the rate in Zandbergen and Landini’s working B pages for each hand, separately for first words and others. I kept the signs in order. I skipped uncertain and numbered letters. I tried this at random, then favored pairs of signs that often have a doubtful gap on the other pages. For the weight I added half a break and one possible place to the counts for the pair.</p>
+  <p>I also took the B writing with the doubtful gaps closed and tried each rule 48 times. For comparison I opened the actual doubtful gaps. The count of long words used only to start lines dropped from eight to four. I got a drop that big at random five times and by signs twice. In the fakes it happened once and twice. The fakes started with fewer such words, about three on average.</p>
+  <div class="data" data-src="data/tests/first-cuts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-cuts.tsv" download>Download the scores</a> <a href="data/tests/code/first-cuts.py" download>Get first-cuts.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a> <a href="data/tests/code/first-books.py" download>first-books.py</a></p>
+
+  <h2 id="first-two">Keep two signs at the start</h2>
+  <p>I repeated <a href="#first-across">the opening test</a> keeping the first two signs the same. I tried keeping the last sign too. I gave middle words the same scores I used for first words. For the middle I took lines of at least three words and the one on the right of the middle two if the count was even.</p>
+  <p>With two signs fixed I got less than a point extra in each direction in ZL with the doubtful spaces closed. In the reference reading from hand 3 to hand 2 I got 2.71 points. None of the 1,000 mixes got that high. When I kept the last sign too, 99 did. For the middle words both directions came in below the mixed average in ZL with doubtful spaces closed.</p>
+  <p>With two signs fixed, fewer than 50 mixes scored as high for openings in eight of 96 directions in the fakes. I got ten of 16 for German verse and seven of 63 for German prose. One direction in prose ran out of choices. The two directions in each book use the same writing.</p>
+  <div class="data" data-src="data/tests/first-two.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-two.tsv" download>Download the scores</a> <a href="data/tests/code/first-two.py" download>Get first-two.py</a> <a href="data/tests/code/first-across.py" download>first-across.py</a> <a href="data/tests/code/first-swap.py" download>first-swap.py</a></p>
+
+  <h2 id="first-choice">What happened to the words I lost?</h2>
+  <p>I took the openings in <a href="#first-two">the two sign test</a> and scored those very same places against the wider choice of words that share just the first sign. The original word itself is among the choices. The scores are from the other hand. I also did this for the openings I had to drop.</p>
+  <p>In ZL, using hand 2 to score hand 3, the 137 places I kept came in 1.65 points below the wider average. The 110 I dropped came in 18.70 points above it.</p>
+  <p>Going the other way, the ones I kept came in 1.03 points above and the ones I dropped 12.05 above. Both lots of fakes had a middle score of about 14 extra points on the dropped openings. Which openings I can keep depends on where words are and which scores are available.</p>
+  <div class="data" data-src="data/tests/first-choice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-choice.tsv" download>Download the scores</a> <a href="data/tests/code/first-choice.py" download>Get first-choice.py</a> <a href="data/tests/code/first-across.py" download>first-across.py</a> <a href="data/tests/code/first-two.py" download>first-two.py</a></p>
+
+  <h2 id="first-loss">Where did the four missing words go?</h2>
+  <p>I followed the original spellings through <a href="#first-cuts">each set of breaks</a>. If a spelling turns up inside a line I count that first. Otherwise I ask how often it turns up and on how many pages. A shorter piece after a cut counts under its own spelling.</p>
+  <p>Across the 48 random tries at putting gaps in the B writing I lost a spelling 103 times for coming up too little and seven times for coming up inside a line. In the made-up books it was 32 and zero. Favoring certain pairs of signs it was 71 and 30 in the B writing and 53 and five in the fakes.</p>
+  <div class="data" data-src="data/tests/first-loss.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-loss.tsv" download>Download the scores</a> <a href="data/tests/code/first-loss.py" download>Get first-loss.py</a> <a href="data/tests/code/first-cuts.py" download>first-cuts.py</a> <a href="data/tests/first-cuts.tsv" download>first-cuts.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
