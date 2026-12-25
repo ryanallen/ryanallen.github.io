@@ -71,6 +71,7 @@ def main():
             if c == "ZL":
                 n = [len(p) for p in P]
                 rows += [(f"Book of Nature, {len(P)} chapters cut to the same lengths, set {k + 1}", O.megenberg(n, r, s)) for k, s in enumerate((60, 170, 280))]
+                rows += O.herbals(n)
     books = [("The Voynich", LS.SC.voynich("ZL")), ("The Voynich, second typed copy", LS.SC.voynich("IT"))]
     books += [(("quimqu's fake " if "scribe_seed" in f.name else "my fake ") + f.stem[-1], LS.SC.named(f)) for f in LS.FAKES]
     for name, g in books:

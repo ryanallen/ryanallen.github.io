@@ -35,6 +35,34 @@ def megenberg(lengths, r, start):
     return [c[:n] for c, n in zip(C, lengths)]
 
 
+def alchemical():
+    """The alchemical herbal, one plant to a page, Marco Ponzi's reading of a Latin book of 1400-1450 from northern Italy"""
+    C, on = [], False
+    for l in (ROOT / "sources/controls/alchemical-herbal-ponzi.src").read_text(encoding="utf-8").splitlines():
+        if l.startswith("@section 2"):
+            C.append([])
+        elif C and l.startswith("  "):
+            C[-1] += [x for x in (T.norm(w) for w in re.sub(r"\{.*?\}", " ", l).split()) if len(x) > 1]
+    return C
+
+
+def german_herbal():
+    """A printed German herbal, from the texts Gaskell and Bowern gathered: a chapter starts at a line like "Knoblach iiii Capi." """
+    t = (ROOT / "sources/gaskell-bowern/data/texts/meaningful/texts/Historical - German - Technical - German Herbarium.txt").read_text(encoding="utf-8")
+    H = [m.start() for m in re.finditer(r"(?m)^\S+ .{0,18}[Cc]api\w*\.? *$", t) if not re.match(r"(in |dem |capit|b.ch|sp)", t[m.start():])]
+    return [[x for x in (T.norm(w) for w in t[a:b].split()) if len(x) > 1] for a, b in zip(H, H[1:] + [len(t)])]
+
+
+def herbals(n):
+    """Both plant books, each chapter cut to the length of a Voynich plant page"""
+    out = []
+    for name, C in (("An Italian plant book in Latin, 1400s", alchemical()), ("A German plant book, 1400s", german_herbal())):
+        C = [c for c in C if len(c) >= 30]
+        C = C[:len(n)]
+        out.append((f"{name}, {len(C)} plants, cut to the same lengths", [c[:k] for c, k in zip(C, n)]))
+    return out
+
+
 def own(P):
     where = collections.defaultdict(set)
     for i, p in enumerate(P):
@@ -78,6 +106,8 @@ def self_test():
 
 def main():
     self_test()
+    A = [c for c in alchemical() if len(c) > 2]
+    print("Italian plant book: the plant's name, as spelled in the title, comes again on", sum(c[2:].count(c[1]) > 0 for c in A), "of", len(A), "pages")
     r, rows, H = random.Random(8), [], plant_pages()
     for name, c in (("The Voynich", "ZL"), ("The Voynich, second typed copy", "IT")):
         for cur, way in (("A", "first way"), ("B", "second way")):
@@ -95,6 +125,7 @@ def main():
             if c == "ZL":
                 n = [len(p) for p in P]
                 rows += [(f"Book of Nature, {len(P)} chapters cut to the same lengths, set {k + 1}", megenberg(n, r, s)) for k, s in enumerate((60, 170, 280))]
+                rows += herbals(n)
     for f in LS.FAKES:
         g = LS.SC.named(f)
         for cur, way in (("A", "first way"), ("B", "second way")):
