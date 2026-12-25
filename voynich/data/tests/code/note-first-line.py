@@ -21,6 +21,9 @@ SPELLINGS = [
     ("fourth", "putrifer", r"\bputrifer\b", None), ("fourth", "putriter", r"\bputriter\b", None), ("fourth", "pulfer (powder)", r"\bpul[fv]er\b", "pulfer"),
     ("fourth", "Lucifer, Lutzifer, putzifer", r"\b[lp]u(c|tz|z)ifer\b", None), ("fourth", "nutzifer", r"\bnutzifer\b", None),
     ("fourth", "kupfer, kutpfer (copper)", r"\bku(t?p)fer\b", "kupfer"),
+    ("fourth", "purifier", r"\bpurifier\b", None),
+    # searched alone, with no word about the page needed: Jacques Guy's 1993 message gives the letters far from any such word
+    ("fourth", "?ntzifer, zifer (the letters, with no meaning or another one)", r"ntzifer|\bzifer\b", "unzifer"),
     ("fourth", "unzifer, untzifer, Ungeziefer (vermin)", r"\b[uv]n[tc]?zi[ef]+er\b|\bungezie?fer\b|\bvermin\b", "unzifer"),
 ]
 
@@ -38,15 +41,15 @@ def meaning(text):
     return ""
 
 
-def said(pat):
+def said(pat, alone=False):
     """Everyone who wrote the spelling near a word about the last page: (date, who, where), oldest first."""
     out = []
     for f, d, who, sub, body in W.messages():
-        if W.near(body, [pat, PAGE], 400) is not None:
+        if W.near(body, [pat] if alone else [pat, PAGE], 400) is not None:
             out.append((W.when(d), re.sub(r"\s*<[^>]*>|[\"']", "", who)[:28].strip(), "list " + f))
     c = sqlite3.connect(W.FORUM)
     for thread, number, author, posted, body in c.execute("select thread, number, author, posted, body from posts"):
-        if W.near(body, [pat, PAGE], 400) is not None:
+        if W.near(body, [pat] if alone else [pat, PAGE], 400) is not None:
             out.append((re.sub(r"(\d\d)-(\d\d)-(\d{4}).*", r"\3-\2-\1", posted), author, f"forum thread {thread} post {number}"))
     return sorted(out)
 
@@ -59,7 +62,7 @@ def main():
         look = G.look(head or spell.split(",")[0].split(" ")[0])
         mhd = [t for _, l, t in look if l == "mhd"]
         mnd = [t for _, l, t in look if l == "mnd"]
-        who = said(pat)
+        who = said(pat, spell.startswith("?"))
         first = who[0] if who else ("nobody found", "", "")
         rows.append((word, spell, "yes" if mhd else "no", meaning(mhd[0]) if mhd else "", "yes" if mnd else "no", len(who), first[1] if who else first[0], first[0] if who else "", first[2]))
         print(*rows[-1], sep=" | ")
