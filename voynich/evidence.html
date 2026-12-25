@@ -336,6 +336,11 @@
   <p>A word’s last letter already says a lot about which word comes next in the Voynich, so I ran it again with that taken out. That isn’t fair to Chinese and Japanese. Many of their words are only one or two signs long, so taking out the spelling takes out the whole word.</p>
   <div class="data" data-src="data/tests/same-company.tsv">Loading…</div>
   <p class="get"><a href="data/tests/same-company.tsv" download>Download this table</a> <a href="data/tests/code/same-company.py" download>The program that made it (same-company.py)</a></p>
+  <h2 id="coin-code">Is a message hidden in which letter the writer picked?</h2>
+  <p>In Francis Bacon’s code, each letter is five picks between two things. So I read off every <i>k</i> or <i>t</i> as a string of picks and cut it into groups of two to eight. In a code like that, groups repeat more when you cut in the right place than when you cut one pick later. The score is how much more. Then I mixed up the picks on each page 200 times to see how big a score you’d get by accident. I did the same for the other pairs.</p>
+  <p>To see if this can find anything, I hid the start of a German Bible in the Voynich’s own letters, five picks to a letter. The table has every version of that, and 15 fakes with nothing in them.</p>
+  <div class="data" data-src="data/tests/coin-code.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/coin-code.tsv" download>Download this table</a> <a href="data/tests/code/coin-code.py" download>The program that made it (coin-code.py)</a></p>
   <h2 id="steady-swaps-short">Coin-toss letters in every text</h2>
   <p>I counted how many pairs of letters score under 0.05, which is close to a coin toss. Long texts have more words to go on, so I used the same number from each one, 5,334. That’s how many words John Dee’s angel book has. For longer texts I took up to four pieces and averaged them.</p>
   <div class="data" data-src="data/tests/steady-swaps-short.tsv">Loading…</div>

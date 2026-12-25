@@ -1,0 +1,184 @@
+Text	Picking between	Picks	Starting again at each	Picks in a group	Biggest score	How often mixing the picks does as well (1 is always)
+Voynich ZL	k or t	12768	book	2	4.49	0.00498
+a message I hid, starting again at each line, in every pick	k or t	12768	line	5	7.45	0.00498
+a message I hid, starting again at each line, on every other page	k or t	12768	line	3	2.78	0.0846
+a message I hid, starting again at each paragraph, in every pick	k or t	12768	paragraph	5	26.1	0.00498
+a message I hid, starting again at each paragraph, on every other page	k or t	12768	paragraph	5	5.47	0.00498
+a message I hid, starting again at each page, in every pick	k or t	12768	page	5	31.3	0.00498
+a message I hid, starting again at each page, on every other page	k or t	12768	page	5	3.93	0.00498
+a message I hid, straight through the book, in every pick	k or t	12768	book	5	34.1	0.00498
+Voynich ZL	ch or sh	11340	book	4	2.19	0.343
+a message I hid, starting again at each line, in every pick	ch or sh	11340	page	8	2.15	0.343
+a message I hid, starting again at each line, on every other page	ch or sh	11340	book	4	0.756	1
+a message I hid, starting again at each paragraph, in every pick	ch or sh	11340	paragraph	5	20.1	0.00498
+a message I hid, starting again at each paragraph, on every other page	ch or sh	11340	page	8	1.89	0.433
+a message I hid, starting again at each page, in every pick	ch or sh	11340	page	5	25.4	0.00498
+a message I hid, starting again at each page, on every other page	ch or sh	11340	page	5	2.67	0.0796
+a message I hid, straight through the book, in every pick	ch or sh	11340	book	5	31.6	0.00498
+Voynich ZL	r or l	12616	line	3	3.66	0.00498
+Voynich ZL	in or iin	4243	page	5	2.68	0.244
+Voynich ZL	e or ee	10176	page	8	3.35	0.00995
+Voynich ZL	p or f	1437	book	3	1.46	0.776
+a message I hid, starting again at each line, in every pick	p or f	1437	line	7	2.12	0.363
+a message I hid, starting again at each line, on every other page	p or f	1437	book	3	1.66	0.622
+a message I hid, starting again at each paragraph, in every pick	p or f	1437	paragraph	5	1.32	0.816
+a message I hid, starting again at each paragraph, on every other page	p or f	1437	book	3	1.22	0.905
+a message I hid, starting again at each page, in every pick	p or f	1437	page	5	8.56	0.00498
+a message I hid, starting again at each page, on every other page	p or f	1437	line	7	1.59	0.771
+a message I hid, straight through the book, in every pick	p or f	1437	book	5	9.86	0.00498
+Voynich ZL	k or t, ch or sh	24108	page	4	2.85	0.0796
+Voynich ZL	k or t, ch or sh, r or l	36724	paragraph	4	2.71	0.0647
+Voynich ZL	k, t, p or f	14205	page	3	2.44	0.0697
+Voynich IT	k or t	12775	line	2	3.28	0.0149
+Voynich IT	ch or sh	11307	book	7	2.14	0.313
+Voynich IT	r or l	12606	line	3	3.48	0.00995
+Voynich IT	in or iin	4251	paragraph	5	2.68	0.124
+Voynich IT	e or ee	10161	page	8	3.01	0.0448
+Voynich IT	p or f	1444	page	6	2.03	0.433
+Voynich IT	k or t, ch or sh	24082	page	2	1.74	0.632
+Voynich IT	k or t, ch or sh, r or l	36688	paragraph	3	2.16	0.363
+Voynich IT	k, t, p or f	14219	page	3	3.79	0.00498
+Voynich RF	k or t	12724	line	2	4.07	0.00498
+Voynich RF	ch or sh	11348	line	7	0.916	0.975
+Voynich RF	r or l	12617	line	3	3.71	0.00498
+Voynich RF	in or iin	4236	page	7	2.57	0.0746
+Voynich RF	e or ee	10199	page	8	4.99	0.00498
+Voynich RF	p or f	1444	page	6	1.01	0.945
+Voynich RF	k or t, ch or sh	24072	paragraph	8	3.96	0.00498
+Voynich RF	k or t, ch or sh, r or l	36689	page	4	0.893	0.985
+Voynich RF	k, t, p or f	14168	line	2	4.14	0.00498
+my fake (plain 1)	k or t	13054	book	5	2.31	0.204
+my fake (plain 1)	ch or sh	12055	paragraph	7	2.17	0.348
+my fake (plain 1)	r or l	12148	line	3	1.41	0.826
+my fake (plain 1)	in or iin	4609	paragraph	8	2.47	0.219
+my fake (plain 1)	e or ee	10002	line	3	2.02	0.448
+my fake (plain 1)	p or f	1404	book	8	0.707	1
+my fake (plain 1)	k or t, ch or sh	25109	page	8	1.88	0.522
+my fake (plain 1)	k or t, ch or sh, r or l	37257	book	7	1.45	0.866
+my fake (plain 1)	k, t, p or f	14458	line	3	1.48	0.572
+my fake (plain 2)	k or t	12645	book	3	2.39	0.179
+my fake (plain 2)	ch or sh	11667	book	4	2	0.418
+my fake (plain 2)	r or l	12066	paragraph	5	2.02	0.388
+my fake (plain 2)	in or iin	4715	paragraph	8	3.74	0.00995
+my fake (plain 2)	e or ee	9661	line	3	3.41	0.0299
+my fake (plain 2)	p or f	1355	book	6	2.71	0.0597
+my fake (plain 2)	k or t, ch or sh	24312	book	8	2.88	0.0398
+my fake (plain 2)	k or t, ch or sh, r or l	36378	page	5	1.52	0.781
+my fake (plain 2)	k, t, p or f	14000	book	3	1.56	0.463
+my fake (plain 3)	k or t	13472	paragraph	2	2.52	0.164
+my fake (plain 3)	ch or sh	11663	book	6	2.55	0.114
+my fake (plain 3)	r or l	11822	line	4	2.95	0.0597
+my fake (plain 3)	in or iin	4563	book	4	1.67	0.617
+my fake (plain 3)	e or ee	10041	line	2	2.43	0.164
+my fake (plain 3)	p or f	1336	line	7	1.71	0.662
+my fake (plain 3)	k or t, ch or sh	25135	book	3	2.56	0.149
+my fake (plain 3)	k or t, ch or sh, r or l	36957	book	5	2.36	0.219
+my fake (plain 3)	k, t, p or f	14808	line	2	0.329	0.995
+my fake (plain 4)	k or t	12506	book	8	2.25	0.294
+my fake (plain 4)	ch or sh	12075	page	2	2.48	0.149
+my fake (plain 4)	r or l	12444	book	7	1.27	0.93
+my fake (plain 4)	in or iin	4544	paragraph	7	2.83	0.0448
+my fake (plain 4)	e or ee	9753	page	3	3.05	0.0299
+my fake (plain 4)	p or f	1412	page	8	2.58	0.154
+my fake (plain 4)	k or t, ch or sh	24581	paragraph	6	2.3	0.284
+my fake (plain 4)	k or t, ch or sh, r or l	37025	paragraph	4	2.63	0.0945
+my fake (plain 4)	k, t, p or f	13918	paragraph	2	0.605	0.98
+my fake (plain 5)	k or t	12688	book	7	2.69	0.109
+my fake (plain 5)	ch or sh	11925	page	3	2	0.383
+my fake (plain 5)	r or l	12072	page	4	2.04	0.418
+my fake (plain 5)	in or iin	4536	paragraph	8	2.49	0.164
+my fake (plain 5)	e or ee	9734	line	4	2.87	0.0597
+my fake (plain 5)	p or f	1381	line	5	1.98	0.547
+my fake (plain 5)	k or t, ch or sh	24613	book	2	1.27	0.945
+my fake (plain 5)	k or t, ch or sh, r or l	36685	paragraph	4	2.67	0.139
+my fake (plain 5)	k, t, p or f	14069	page	4	0.193	0.99
+my fake (back-full 1)	k or t	13377	book	6	1.52	0.771
+my fake (back-full 1)	ch or sh	11568	paragraph	3	1.47	0.856
+my fake (back-full 1)	r or l	12228	page	5	2.11	0.308
+my fake (back-full 1)	in or iin	4797	page	7	2.4	0.209
+my fake (back-full 1)	e or ee	8743	line	3	2.76	0.109
+my fake (back-full 1)	p or f	1335	page	4	2.39	0.199
+my fake (back-full 1)	k or t, ch or sh	24945	book	5	2.15	0.353
+my fake (back-full 1)	k or t, ch or sh, r or l	37173	page	4	1.5	0.801
+my fake (back-full 1)	k, t, p or f	14712	book	2	1.68	0.378
+my fake (back-full 2)	k or t	13171	page	3	3.13	0.0448
+my fake (back-full 2)	ch or sh	11633	paragraph	3	1.59	0.746
+my fake (back-full 2)	r or l	12250	paragraph	4	1.64	0.736
+my fake (back-full 2)	in or iin	4512	book	4	2.6	0.134
+my fake (back-full 2)	e or ee	10574	line	5	2.58	0.149
+my fake (back-full 2)	p or f	1373	book	3	2.08	0.323
+my fake (back-full 2)	k or t, ch or sh	24804	book	4	2.39	0.219
+my fake (back-full 2)	k or t, ch or sh, r or l	37054	page	4	1.47	0.821
+my fake (back-full 2)	k, t, p or f	14544	book	2	-0.0201	1
+my fake (back-full 3)	k or t	12938	page	2	1.5	0.786
+my fake (back-full 3)	ch or sh	11179	book	2	2.05	0.378
+my fake (back-full 3)	r or l	11648	page	7	2.6	0.119
+my fake (back-full 3)	in or iin	4646	line	4	1.2	0.96
+my fake (back-full 3)	e or ee	10276	page	8	3.07	0.0299
+my fake (back-full 3)	p or f	1350	book	6	1.83	0.587
+my fake (back-full 3)	k or t, ch or sh	24117	page	4	2.36	0.249
+my fake (back-full 3)	k or t, ch or sh, r or l	35765	page	5	1.55	0.766
+my fake (back-full 3)	k, t, p or f	14288	book	2	1.84	0.299
+my fake (back-full 4)	k or t	13190	book	4	2.05	0.388
+my fake (back-full 4)	ch or sh	11524	page	8	1.55	0.731
+my fake (back-full 4)	r or l	12225	paragraph	8	2.97	0.0746
+my fake (back-full 4)	in or iin	4583	page	8	2.51	0.139
+my fake (back-full 4)	e or ee	9802	line	4	2.6	0.129
+my fake (back-full 4)	p or f	1345	book	5	2.04	0.353
+my fake (back-full 4)	k or t, ch or sh	24714	page	6	2.78	0.0896
+my fake (back-full 4)	k or t, ch or sh, r or l	36939	line	8	0.959	0.97
+my fake (back-full 4)	k, t, p or f	14535	book	3	1.52	0.547
+my fake (back-full 5)	k or t	13102	book	7	3.21	0.0348
+my fake (back-full 5)	ch or sh	11137	book	3	1.02	0.985
+my fake (back-full 5)	r or l	11960	line	3	2.57	0.109
+my fake (back-full 5)	in or iin	4607	page	6	2.64	0.134
+my fake (back-full 5)	e or ee	10456	line	3	2.95	0.0547
+my fake (back-full 5)	p or f	1330	paragraph	4	1.25	0.876
+my fake (back-full 5)	k or t, ch or sh	24239	book	6	3.1	0.0448
+my fake (back-full 5)	k or t, ch or sh, r or l	36199	book	6	2.67	0.114
+my fake (back-full 5)	k, t, p or f	14432	book	4	1.26	0.711
+my fake (first2 1)	k or t	13265	book	2	2.91	0.0697
+my fake (first2 1)	ch or sh	11566	book	2	1.69	0.677
+my fake (first2 1)	r or l	12369	page	4	2.78	0.0697
+my fake (first2 1)	in or iin	4742	line	7	4.61	0.0498
+my fake (first2 1)	e or ee	8826	line	3	3.09	0.0348
+my fake (first2 1)	p or f	1318	page	5	2.08	0.313
+my fake (first2 1)	k or t, ch or sh	24831	paragraph	6	2.05	0.443
+my fake (first2 1)	k or t, ch or sh, r or l	37200	paragraph	8	1.66	0.711
+my fake (first2 1)	k, t, p or f	14583	book	2	3.48	0.00498
+my fake (first2 2)	k or t	13234	book	4	3.04	0.0448
+my fake (first2 2)	ch or sh	11523	paragraph	2	1.44	0.866
+my fake (first2 2)	r or l	11879	line	3	1.71	0.662
+my fake (first2 2)	in or iin	4353	page	6	1.64	0.736
+my fake (first2 2)	e or ee	10723	paragraph	5	2.67	0.0896
+my fake (first2 2)	p or f	1369	paragraph	8	2.16	0.423
+my fake (first2 2)	k or t, ch or sh	24757	page	5	1.75	0.622
+my fake (first2 2)	k or t, ch or sh, r or l	36636	book	7	1.99	0.502
+my fake (first2 2)	k, t, p or f	14603	book	4	1.52	0.473
+my fake (first2 3)	k or t	12828	book	5	2.56	0.109
+my fake (first2 3)	ch or sh	11010	book	5	1.28	0.896
+my fake (first2 3)	r or l	11589	line	4	2.11	0.368
+my fake (first2 3)	in or iin	4732	line	7	1.96	0.493
+my fake (first2 3)	e or ee	10084	line	4	2.86	0.0597
+my fake (first2 3)	p or f	1278	line	7	1.55	0.905
+my fake (first2 3)	k or t, ch or sh	23838	page	6	1.56	0.796
+my fake (first2 3)	k or t, ch or sh, r or l	35427	paragraph	8	2.26	0.259
+my fake (first2 3)	k, t, p or f	14106	line	2	1.53	0.557
+my fake (first2 4)	k or t	13006	book	2	1.24	0.93
+my fake (first2 4)	ch or sh	11586	paragraph	7	1.77	0.552
+my fake (first2 4)	r or l	11717	page	3	2.45	0.174
+my fake (first2 4)	in or iin	4701	line	7	2.59	0.279
+my fake (first2 4)	e or ee	9921	line	2	3.16	0.0199
+my fake (first2 4)	p or f	1336	page	5	2.47	0.134
+my fake (first2 4)	k or t, ch or sh	24592	paragraph	3	2.27	0.279
+my fake (first2 4)	k or t, ch or sh, r or l	36309	book	6	2.57	0.139
+my fake (first2 4)	k, t, p or f	14342	book	4	3.35	0.00498
+my fake (first2 5)	k or t	12951	page	6	3.39	0.0149
+my fake (first2 5)	ch or sh	11400	page	5	1.9	0.532
+my fake (first2 5)	r or l	11951	line	4	1.99	0.448
+my fake (first2 5)	in or iin	4690	paragraph	8	0.644	1
+my fake (first2 5)	e or ee	10343	line	4	2.42	0.204
+my fake (first2 5)	p or f	1230	book	4	1.74	0.647
+my fake (first2 5)	k or t, ch or sh	24351	book	7	2.72	0.104
+my fake (first2 5)	k or t, ch or sh, r or l	36302	page	8	4	0.00498
+my fake (first2 5)	k, t, p or f	14181	book	3	3.31	0.00995
