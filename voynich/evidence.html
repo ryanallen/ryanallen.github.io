@@ -743,6 +743,13 @@
   <div class="data" data-src="data/tests/book-initial.tsv">Loading…</div>
   <p class="get"><a href="data/tests/book-initial.tsv" download>Download the scores</a> <a href="data/tests/code/book-initial.py" download>Get book-initial.py</a> <a href="data/tests/code/note-initials.py" download>note-initials.py</a></p>
 
+  <h2 id="blind-initial">Can I do it without the dictionary?</h2>
+  <p>I took the same German files and let in words without dictionary entries too. I treated two words as spellings of one word if the only difference was the first letter. I tried <i>p</i> and <i>b</i> and then <i>p</i> and <i>t</i>. I kept <a href="#book-initial">the same rules for voting</a>, leaving out the pair I was guessing.</p>
+  <p>This time I gave the made-up words a head start. In each file I took all the words of the same length starting with one of the two letters and mixed up those letters. If a file used a lot of <i>p</i>’s, it still did. I picked the pairs and counted the votes all over again, 100 times.</p>
+  <p>I got many more pairs after mixing. For <i>p</i> and <i>t</i> I went from 272 pairs to over 2,000 every time.</p>
+  <div class="data" data-src="data/tests/blind-initial.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/blind-initial.tsv" download>Download the scores</a> <a href="data/tests/code/blind-initial.py" download>Get blind-initial.py</a> <a href="data/tests/code/book-initial.py" download>book-initial.py</a> <a href="data/tests/code/note-initials.py" download>note-initials.py</a></p>
+
   <h2 id="own-words">Does each plant page keep using its own word?</h2>
   <p>I counted the plant pages that have a word used at least twice there and on no other plant page in the group. Then I mixed all the words up between the pages 200 times and counted again, to see how often it happens for no reason. The German book is Konrad of Megenberg’s <i>Book of Nature</i>, from <a href="https://archive.org/details/dasbuchdernatur00pfeigoog">an edition of 1861</a> that a computer read from scans, so some of its words are misspelled. I used three sets of its chapters, cut to the same lengths as the Voynich pages.</p>
   <p>There are two plant books as well. The Italian one is in Latin, from northern Italy in the early 1400s, and <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi typed it out</a>. I also checked how often it repeats a plant’s name. It does on 4 of 97 pages, if the name is spelled the same. The German one only has 17 chapters I could separate, so its numbers are rough.</p>

@@ -365,6 +365,17 @@ SAVED = {
         ("second_hits", "Points for the second letter", str),
         ("right", "Average of the two percentages right", str),
     ], None),
+    "blind-initial": ("blind-initial", "blind-initial.py", [
+        ("pair", "First letters", str),
+        ("groups", "Pairs of spellings", int),
+        ("trial", "Mix number (0 for original)", int),
+        ("files", "Files tested", int),
+        ("first", "Cases for the first letter", int),
+        ("first_hits", "Points for the first letter", str),
+        ("second", "Cases for the second letter", int),
+        ("second_hits", "Points for the second letter", str),
+        ("right", "Average of the two percentages right", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
