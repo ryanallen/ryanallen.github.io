@@ -549,6 +549,13 @@
   <div class="data" data-src="data/tests/stack-edges.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-edges.tsv" download>Download the scores</a> <a href="data/tests/code/stack-edges.py" download>Get stack-edges.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="stack-share">Where did the repeats land?</h2>
+  <p>Say the same six letters turn up twice. Do they line up more often when they’re on the very next line than when they’re a few lines apart? I counted the same stretches as in <a href="#stack-edges">the test inside the lines</a>. I left off one sign at either end and counted each long match once.</p>
+  <p>I kept pages where I found repeats both one line down and two to five lines down. On each page I worked out what share lined up at each distance. A match could be one place off. I gave each page the same say, so a page full of repeats couldn’t settle the answer by itself.</p>
+  <p>Imagine putting those pages in a bag. Pick one, write down the answer and put it back. Keep picking until you have as many pages as you started with. I did that 2,000 times. The last two columns show the middle 95% of the differences I got. For German books I used one column of writing in place of a page.</p>
+  <div class="data" data-src="data/tests/stack-share.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-share.tsv" download>Download the scores</a> <a href="data/tests/code/stack-share.py" download>Get stack-share.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
