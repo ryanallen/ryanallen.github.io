@@ -1,0 +1,7 @@
+Text	Kind of pair	Pairs	Found again somewhere else	Found again (%)
+The Voynich, first typed copy	a rare word, then one about as common as sheey	477	10	2.1
+The Voynich, first typed copy, each line's words in random order	a rare word, then one about as common as sheey	430	6	1.4
+The Voynich, first typed copy	any two words side by side	22400	3955	17.7
+The Voynich, second typed copy	a rare word, then one about as common as sheey	449	14	3.1
+The Voynich, second typed copy, each line's words in random order	a rare word, then one about as common as sheey	432	6	1.4
+The Voynich, second typed copy	any two words side by side	23881	5201	21.8
