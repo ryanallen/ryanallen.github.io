@@ -1,0 +1,25 @@
+Copy	Page	Doubtful spaces	Entries	Minimum length	Pairs eligible	Within entries	Between entries	Together	Between after mixing	Of 5040 as many
+ZL	f70v2	Join	oty / oky ody / oty ar / okala / otody / otald / otaldar	1	8	1	2	3	0.57143	240
+ZL	f70v2	Join	oty / oky ody / oty ar / okala / otody / otald / otaldar	4	3	0	0	0	0.0	5040
+ZL	f70v2	Split	oty / oky ody / oty ar / okala / otody / otald / otaldar	1	8	1	2	3	0.57143	240
+ZL	f70v2	Split	oty / oky ody / oty ar / okala / otody / otald / otaldar	4	3	0	0	0	0.0	5040
+ZL	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+ZL	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128
+ZL	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+ZL	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128
+IT	f70v2	Join	oty / oky ody / oty or / okaly / otody / otald / otal dar	1	9	1	3	4	0.71429	48
+IT	f70v2	Join	oty / oky ody / oty or / okaly / otody / otald / otal dar	4	3	0	1	1	0.14286	720
+IT	f70v2	Split	oty / oky ody / oty or / okaly / otody / otald / otal dar	1	9	1	3	4	0.71429	48
+IT	f70v2	Split	oty / oky ody / oty or / okaly / otody / otald / otal dar	4	3	0	1	1	0.14286	720
+IT	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+IT	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128
+IT	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+IT	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128
+RF	f70v2	Join	oty / oky o@152y / oty ar / okaly / oto@152@222 / otal@152 / otaldar	1	-	-	-	-	-	-
+RF	f70v2	Join	oty / oky o@152y / oty ar / okaly / oto@152@222 / otal@152 / otaldar	4	-	-	-	-	-	-
+RF	f70v2	Split	oty / oky o@152y / oty ar / okaly / oto@152@222 / otal@152 / otaldar	1	-	-	-	-	-	-
+RF	f70v2	Split	oty / oky o@152y / oty ar / okaly / oto@152@222 / otal@152 / otaldar	4	-	-	-	-	-	-
+RF	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+RF	f75v	Join	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128
+RF	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	1	8	1	3	4	1.14286	288
+RF	f75v	Split	otal opal / okeey lol / olol / ytedy / otedy / oteey / qotedy	4	6	1	2	3	1.0	1128

@@ -8,11 +8,13 @@ import grid
 R = importlib.import_module("long-words-why").R
 DEV = {l["page"] for l in R}
 CUR = {l["page"]: l["currier"] for l in R}
+WORKING_PAGES = frozenset(r["page"] for r in grid.read_tsv(grid.HOLDOUT) if r["set"]=="development")
+assert DEV <= WORKING_PAGES
 
 
 def working_lines(path, pages):
     """Select only working page IDs before reading a line of the combined copy."""
-    if not pages or not pages <= DEV:
+    if not pages or not pages <= WORKING_PAGES:
         raise ValueError("Choose working pages only")
     prefix = rb"(?m)^<(?:" + b"|".join(re.escape(p.encode()) for p in sorted(pages)) + rb")\.[^\r\n]*"
     with path.open("rb") as f:

@@ -1719,6 +1719,20 @@
   <div class="data" data-src="data/tests/labels-choice.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-choice.tsv" download>Download the scores</a> <a href="data/tests/code/labels-choice.py" download>Get labels-choice.py</a> <a href="data/tests/code/labels-runs.py" download>labels-runs.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a> <a href="data/tests/labels-runs.tsv" download>labels-runs.tsv</a></p>
 
+  <h2 id="labels-short">How much of the match is in the short words?</h2>
+  <p>I checked the same seven entries on each page in <a href="#labels-readers">three copies</a>. On f70v2, Takahashi has <i>otal dar</i> where Zandbergen and Landini have <i>otaldar</i>. That gives <i>otald</i> a neighbor only one letter away.</p>
+  <p>I counted again, skipping a pair if either word was shorter than four letters. I left both words where they were. I mixed the entries in all possible orders. Only the pairs between entries can change.</p>
+  <p>The table gives a dash where the reference copy has <a href="#end-shapes">numbered signs</a>. I checked the doubtful spaces both ways. The space in <i>otal dar</i> is an ordinary space in Takahashi’s copy.</p>
+  <div class="data" data-src="data/tests/labels-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-short.tsv" download>Download the scores</a> <a href="data/tests/code/labels-short.py" download>Get labels-short.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a> <a href="data/tests/labels-choice.tsv" download>labels-choice.tsv</a></p>
+
+  <h2 id="labels-positions">What do I get if I keep the numbered signs?</h2>
+  <p>I took the <a href="#labels-choice">same places</a> in the three copies and counted each <a href="#end-shapes">numbered shape</a> as one sign. Look at <i>oky</i> beside <i>o@152y</i> on f70v2. They still differ by just the middle sign.</p>
+  <p>A 1 in either of the two columns after Words means yes compared with the first copy. I counted a pair as the same if both words were spelled the same in the same places. I mixed the seven entries in all possible orders and counted how many tied or beat the original.</p>
+  <p>A dash means I ran into a question mark or couldn’t match the label numbers. Six of those stretches are on the Rosettes. A pair can turn up in more than one stretch.</p>
+  <div class="data" data-src="data/tests/labels-positions.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-positions.tsv" download>Download the scores</a> <a href="data/tests/code/labels-positions.py" download>Get labels-positions.py</a> <a href="data/tests/code/labels-short.py" download>labels-short.py</a> <a href="data/tests/labels-choice.tsv" download>labels-choice.tsv</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
