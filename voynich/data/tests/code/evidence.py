@@ -303,6 +303,11 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "plant-middles": ("plant-middles", "plant-middles.py", [
+        ("text", "Book", str), ("pages", "Pages or chapters", int),
+        ("shared", "Words at both ends", int), ("own", "Also in the middle", int),
+        ("elsewhere", "Average with other middles", str),
+        ("extra", "Difference as a share of the words at both ends (%)", str)], None),
     "plant-gaps": ("plant-gaps", "plant-endings.py", [
         ("text", "Book", str), ("before", "Lead before copying (points)", str),
         ("after", "Lead from the two averages after copying (points)", str),
