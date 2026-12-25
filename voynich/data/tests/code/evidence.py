@@ -660,6 +660,16 @@ SAVED = {
         ("repeats", "Error on repeats", str),
         ("earlier", "Error on 27 earlier tests", str),
     ], None),
+    "maker-kept": ("maker-kept", "maker-kept.py", [
+        ("seed", "Book number", str),
+        ("version", "Writer", str),
+        ("choices", "Picked nearby above", str),
+        ("same", "Still spelled the same", str),
+        ("six", "Also at least six signs", str),
+        ("aligned", "Also line up by sign", str),
+        ("available", "With another word to check", str),
+        ("next", "Match the next word above", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
