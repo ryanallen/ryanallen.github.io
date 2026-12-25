@@ -1,0 +1,16 @@
+Pages compared	Word pile	Center pages	Books	Same section	Other section	Difference	Books at least as far ahead
+All	Manuscript	16	1	5.6479	3.9991	1.6487	1
+Separate leaves	Manuscript	8	1	5.9094	4.2738	1.6356	1
+Separate sheets	Manuscript	4	1	5.9668	4.8648	1.1020	1
+All	Hand	16	500	5.9620	5.9622	-0.0003	0
+Separate leaves	Hand	8	500	6.1328	6.1322	0.0006	0
+Separate sheets	Hand	4	500	6.4652	6.5006	-0.0354	8
+All	Section	16	500	7.2842	4.4535	2.8307	499
+Separate leaves	Section	8	500	7.5121	4.4597	3.0524	500
+Separate sheets	Section	4	500	7.7047	4.4852	3.2195	500
+All	Leaf	16	500	9.4666	4.7311	4.7355	500
+Separate leaves	Leaf	8	500	4.8757	4.8530	0.0228	0
+Separate sheets	Leaf	4	500	5.1309	5.0867	0.0442	30
+All	Sheet	16	500	11.8248	4.7083	7.1165	500
+Separate leaves	Sheet	8	500	9.5837	4.8491	4.7345	500
+Separate sheets	Sheet	4	500	5.0985	5.1268	-0.0283	23

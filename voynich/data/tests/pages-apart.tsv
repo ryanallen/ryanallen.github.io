@@ -1,0 +1,27 @@
+Comparison	Writing	Center pages	Books	Same section	Other section	Difference	Books favoring same section
+Far and near	Manuscript	21	1	4.7582	4.1389	0.6193	1
+Far and near	Hand 1	17	1	4.1152	3.9326	0.1826	1
+Far and near	Hand 2	4	1	7.4909	5.0153	2.4755	1
+Far and near	English	21	1	8.4040	5.4905	2.9135	1
+Far and near	Latin	21	1	5.9258	3.6167	2.3091	1
+Far and near	German	21	1	7.8941	5.2278	2.6664	1
+Far and near	Spanish	21	1	8.6333	6.4802	2.1532	1
+Far and near	Random with 0% copying	21	200	5.7537	5.7325	0.0212	96
+Far and near	Random with 20% copying	21	200	5.5811	6.8176	-1.2366	3
+Gathering	Manuscript	4	1	4.3597	4.1410	0.2187	1
+Gathering	Hand 1	4	1	4.3597	4.1410	0.2187	1
+Gathering	English	4	1	10.7500	5.0083	5.7417	1
+Gathering	Latin	4	1	2.1250	3.7958	-1.6708	0
+Gathering	German	4	1	10.6250	5.8042	4.8208	1
+Gathering	Spanish	4	1	10.5000	8.1250	2.3750	1
+Gathering	Random with 0% copying	4	200	5.3706	5.3787	-0.0080	101
+Gathering	Random with 20% copying	4	200	5.2562	6.1022	-0.8460	52
+Equal distance	Manuscript	16	1	5.6479	3.9991	1.6487	1
+Equal distance	Hand 1	10	1	4.9655	3.2379	1.7276	1
+Equal distance	Hand 2	6	1	6.7852	5.2680	1.5172	1
+Equal distance	English	16	1	9.6875	4.5625	5.1250	1
+Equal distance	Latin	16	1	9.9375	3.1250	6.8125	1
+Equal distance	German	16	1	8.6250	6.0625	2.5625	1
+Equal distance	Spanish	16	1	10.0625	6.5625	3.5000	1
+Equal distance	Random with 0% copying	16	200	5.9516	6.0369	-0.0853	84
+Equal distance	Random with 20% copying	16	200	9.2584	8.8894	0.3691	120

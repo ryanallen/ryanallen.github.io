@@ -758,6 +758,25 @@
   <div class="data" data-src="data/tests/labels-readers.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-readers.tsv" download>Download the scores</a> <a href="data/tests/code/labels-readers.py" download>Get labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
 
+  <h2 id="pages-apart">Does a page share more words with its neighbors?</h2>
+  <p>Rachel Sterneck, Annie Polish and Claire Bowern <a href="https://alumniacademy.yale.edu/sites/default/files/2021-07/Topic%20Modeling%20in%20the%20Voynich%20Manuscript.pdf">studied how the words group</a> by subject and handwriting. See also <a href="#topics">Montemurro and Zanette’s test</a>. I took pages in the present binding with at least 50 clear words of paragraph text. I kept the same hand and Currier mark throughout each comparison. The pictures tell me which section a page belongs to. I don’t know what the writing is about.</p>
+  <p>For each center page I compared pages in its section at least ten places away with pages in another section at most five places away. I tried that again within a single gathering of folded sheets. For equal distances I used the closest pair within five places, one on either side, with one page from each kind.</p>
+  <p>I averaged the number of different words two samples of 50 words would share over all possible draws without replacement. I gave each center page equal weight. Pages can turn up in several comparisons.</p>
+  <p>I put 50 words on each page from a different book of the Bible for each section, in order. The four languages tell the same stories. I also filled pages with random words from that hand and style. In one version I picked each word from the last page in that group one time in five, unless it was the first page.</p>
+  <div class="data" data-src="data/tests/pages-apart.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-apart.tsv" download>Download the scores</a> <a href="data/tests/code/pages-apart.py" download>Get pages-apart.py</a> </p>
+
+  <h2 id="pages-sheet">What if both pages are on the same sheet?</h2>
+  <p>I started with the <a href="#pages-apart">16 comparisons at equal distances</a>. I left out the ones where either neighbor was on the same leaf as the center page. Then I left out any where a neighbor was on the same folded sheet. See <a href="#pages-trios">which pages</a>.</p>
+  <p>I tried four ways of making up the writing. I picked words at random from the same hand and style. For “Section” I took them only from that part of the book too. For “Leaf” and “Sheet” I drew 150 words from the hand and style for each leaf or sheet. I drew from that pile as many times as there were words on the page, putting the words back after each draw. The last column counts how often the same section led by at least as much as in the manuscript.</p>
+  <div class="data" data-src="data/tests/pages-sheet.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-sheet.tsv" download>Download the scores</a> <a href="data/tests/code/pages-sheet.py" download>Get pages-sheet.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="pages-trios">Which pages did I compare?</h2>
+  <p>The two neighbors are the same distance from the center page. The middle columns show which neighbor shares a leaf or sheet with it. The last two columns give the average number of different words shared in samples of 50 from each page.</p>
+  <div class="data" data-src="data/tests/pages-trios.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-trios.tsv" download>Download the scores</a> <a href="data/tests/code/pages-sheet.py" download>Get pages-sheet.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

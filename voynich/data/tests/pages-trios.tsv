@@ -1,0 +1,17 @@
+Center page	Same section	Other section	On the same leaf	On the same sheet	Words shared within section	Words shared across sections
+f84r	f83r	f85r1	Neither	Neither	7.3726	5.3961
+f84v	f84r	f85r1	Same section	Same section	8.8630	5.4493
+f83r	f81r	f85r1	Neither	Neither	6.5697	4.6982
+f83v	f81v	f85r2	Neither	Neither	7.3879	4.8030
+f85r1	f85r2	f84v	Same section	Same section	5.9144	5.4493
+f85r2	f86v6	f84r	Neither	Same section	4.6037	5.8118
+f87v	f87r	f88r	Same section	Same section	3.4414	2.8337
+f90r1	f90v2	f89v2	Same section	Same section	6.6782	3.6771
+f90v2	f93v	f89v1	Neither	Neither	2.5371	4.5619
+f88r	f88v	f87v	Same section	Same section	5.0524	2.8337
+f88v	f89r2	f87v	Neither	Same section	5.4605	2.8237
+f89r1	f89v1	f87v	Same section	Same section	3.8649	2.7480
+f89r2	f88r	f90r1	Neither	Same section	7.2450	4.2164
+f89v2	f89r1	f90r1	Same section	Same section	4.7918	3.6771
+f89v1	f89v2	f90r1	Same section	Same section	4.4843	3.1278
+f100r	f101v	f96v	Neither	Same section	6.0989	1.8792
