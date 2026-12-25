@@ -407,6 +407,17 @@ SAVED = {
         ("right", "Percent matching for different entries", str),
         ("diff", "Difference in percentage points", str),
     ], None),
+    "stack-check": ("stack-check", "stack-check.py", [
+        ("text", "Text", str),
+        ("pages", "Pages or columns", int),
+        ("pairs", "Matches of six", int),
+        ("slide", "Expected moving the starts", str),
+        ("lines", "Expected moving whole lines", str),
+        ("ties", "Line mixes doing as well", int),
+        ("stretches", "Counting each stretch once", int),
+        ("single", "Stretches expected moving lines", str),
+        ("matches", "Line mixes doing as well on stretches", int),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

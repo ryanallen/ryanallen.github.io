@@ -534,6 +534,14 @@
   <div class="data" data-src="data/tests/same-neighbors.tsv">Loading…</div>
   <p class="get"><a href="data/tests/same-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/same-neighbors.py" download>Get same-neighbors.py</a> <a href="data/tests/code/which-first.py" download>which-first.py</a></p>
 
+  <h2 id="stack-check">Can ordinary writing line up like this?</h2>
+  <p>The <a href="https://github.com/adourish/voynich/blob/main/STACK.md">test on GitHub</a> counts from the left. If the same six letters start at place eight on one line and place seven, eight or nine on the next, that’s a match. I left out the spaces. I worked out the average if each stretch could start anywhere it fit on its own line.</p>
+  <p>I used the lines and columns marked in ReM, a collection of German texts from the Middle Ages. I took columns of 8 to 60 lines and files with at least ten such columns. I counted letters, ignoring accents. Then I worked out the average if I put whole lines in random order within each column. I also mixed them 500 times and counted how often I got at least as many matches.</p>
+  <p>Ten letters in a row can give me five matches of six. In the last three columns I count that as one stretch.</p>
+  <p>I made 100 pages of random letters, 24 lines to a page. I tried the same pages with the first six letters fixed on every line. Then I went back to the random pages and copied ten letters from the middle of each odd line into the same place on the next line.</p>
+  <div class="data" data-src="data/tests/stack-check.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-check.tsv" download>Download the scores</a> <a href="data/tests/code/stack-check.py" download>Get stack-check.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
