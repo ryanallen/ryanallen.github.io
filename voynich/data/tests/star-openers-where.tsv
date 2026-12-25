@@ -1,0 +1,11 @@
+Typed copy	Where the two paragraphs are	Pairs	Share that match	Share that match when mixed up	How often a random order does as well
+ZL	different sheets	13502	0.080	0.083	0.9780
+ZL	two halves of a sheet	1928	0.096	0.083	0.0960
+ZL	two sides of a leaf	1083	0.102	0.084	0.1089
+ZL	next to each other on a page	170	0.165	0.126	0.0500
+ZL	further apart on a page	895	0.107	0.115	0.9735
+IT	different sheets	14480	0.078	0.082	0.9905
+IT	two halves of a sheet	1970	0.095	0.082	0.0795
+IT	two sides of a leaf	1147	0.105	0.082	0.0585
+IT	next to each other on a page	176	0.159	0.121	0.0445
+IT	further apart on a page	948	0.105	0.113	0.9780
