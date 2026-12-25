@@ -1482,20 +1482,18 @@ function swashLight() {
   const fill = [...svg.querySelectorAll('path')].find(p => p.getAttribute('d') === FILLS.y);
   if (!fill || !heroSeen || document.hidden || reducedMotion.matches) return null;
   const NS = 'http://www.w3.org/2000/svg', g = document.createElementNS(NS, 'g');
-  if (!svg.querySelector('#swash-glow')) {
-    const defs = svg.querySelector('defs') || svg.insertBefore(document.createElementNS(NS, 'defs'), svg.firstChild);
-    defs.insertAdjacentHTML('beforeend', '<filter id="swash-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>');
-  }
-  const line = (w, blur, op) => { const p = document.createElementNS(NS, 'path');
+  const line = (w, op) => { const p = document.createElementNS(NS, 'path');
     p.setAttribute('d', FILLS.y); p.setAttribute('fill', 'none'); p.setAttribute('stroke', '#fff'); p.setAttribute('stroke-width', w);
     p.setAttribute('stroke-linecap', 'round'); p.setAttribute('pathLength', 1); p.setAttribute('stroke-dasharray', '0.07 0.93');
-    p.setAttribute('stroke-opacity', op); if (blur) p.setAttribute('filter', 'url(#swash-glow)'); g.appendChild(p); return p; };
-  const parts = [line(6, true, .7), line(1.6, false, 1)];
+    g.appendChild(p); return [p, op]; };
+  // The glow is wide faint lines under a thin bright one. A blur filter looks nearly the same but
+  // redraws the whole y every frame, which is slow without a GPU.
+  const parts = [[19, .014], [17.5, .011], [16, .018], [14.5, .027], [13, .037], [11.5, .05], [10, .063], [8.5, .075], [7, .084], [5.5, .086], [4, .078], [2.5, .07], [1.6, 1]].map(([w, op]) => line(w, op));
   fill.parentNode.parentNode.appendChild(g);
   const DUR = 2600; let t0 = null, id = 0;
   const step = now => { if (t0 === null) t0 = now; const u = Math.min((now - t0) / DUR, 1), e = 1 - Math.pow(1 - u, 2.4);
     const fade = Math.min(1, u * 6, (1 - u) * 5);
-    for (const p of parts) { p.setAttribute('stroke-dashoffset', (-e).toFixed(4)); p.style.opacity = fade; }
+    for (const [p, op] of parts) { p.setAttribute('stroke-dashoffset', (-e).toFixed(4)); p.setAttribute('stroke-opacity', op * fade); }
     if (u < 1) id = requestAnimationFrame(step); else g.remove(); };
   id = requestAnimationFrame(step);
   return () => { cancelAnimationFrame(id); g.remove(); };

@@ -25,7 +25,7 @@
   const limit = (v, a, b) => Math.max(a, Math.min(b, v));
 
   // ---- Falling flakes, in window coordinates ----
-  let vw = 0, vh = 0, flakes = [];
+  let vw = 0, vh = 0, density = 0, flakes = [];
   const mouse = { x: -9999, y: -9999, vx: 0, vy: 0, at: 0 };
   const flake = (anywhere = false) => {
     const near = Math.random();
@@ -36,7 +36,7 @@
     vw = innerWidth; vh = innerHeight;
     // One canvas pixel per screen pixel, or per 2x2 block on dense screens. Any other scale makes
     // browsers without a GPU resample the whole window every time the flakes move.
-    const ratio = devicePixelRatio || 1, d = ratio >= 2 ? ratio / 2 : ratio;
+    const ratio = density = devicePixelRatio || 1, d = ratio >= 2 ? ratio / 2 : ratio;
     sky.width = Math.round(vw * d); sky.height = Math.round(vh * d);
     skyCx.setTransform(sky.width / vw, 0, 0, sky.height / vh, 0, 0);
     const count = Math.round(limit(vw * vh / 9500, 40, 170));
@@ -432,6 +432,8 @@
     const dt = Math.min((now - (last || now)) / 1000, .05), since = now - (flaked || now);
     last = now;
     if (heroSeen) past = now;
+    // Moving to a screen with a different pixel density does not always count as a resize.
+    if (density !== (devicePixelRatio || 1)) { sizeSky(); dirty = true; }
     const blown = cost < 20 && now - mouse.at < 500;
     if (!flaked || since >= 28 || (blown && since > 14)) {
       flaked = now;
@@ -468,10 +470,6 @@
     .observe(lockup, { attributes: true, attributeFilter: ['class'] });
   new ResizeObserver(() => { if (ready) sizeBar(); }).observe(lockup);
   addEventListener('resize', sizeSky);
-  // Moving to a screen with a different pixel density does not always count as a resize.
-  const watchDensity = () => matchMedia(`(resolution: ${devicePixelRatio || 1}dppx)`)
-    .addEventListener('change', () => { sizeSky(); dirty = true; watchDensity(); }, { once: true });
-  watchDensity();
   document.addEventListener('visibilitychange', sync);
   reducedMotion.addEventListener('change', sync);
   sizeSky(); sync();
