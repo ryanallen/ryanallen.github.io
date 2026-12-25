@@ -764,6 +764,13 @@
   <div class="data" data-src="data/tests/votes-apart.tsv">Loading…</div>
   <p class="get"><a href="data/tests/votes-apart.tsv" download>Download the scores</a> <a href="data/tests/code/votes-apart.py" download>Get votes-apart.py</a> <a href="data/tests/code/whose-word.py" download>whose-word.py</a> <a href="data/tests/code/book-initial.py" download>book-initial.py</a></p>
 
+  <h2 id="across-books">Do the same words turn up beside both spellings?</h2>
+  <p>I took the <a href="#whose-word">German pairs starting with <i>p</i> and <i>b</i></a> and compared each use of one spelling with every use of the other in a different file. How often was the word on the left the same? I counted the right side too. I kept the two sides separate when I looked for a match.</p>
+  <p>I grouped pairs by how often I saw each spelling. One time, two or three, four to seven and so on. I needed pairs with shared and separate dictionary entries in each group. I averaged the percentages for each kind of pair and gave each group the weight of its smaller count.</p>
+  <p>I mixed up which pairs I called the same word inside each group. Then I kept the dictionary entries and gave each spelling new neighbors by mixing up the words in each file and taking the neighbors from the same places. I tried each 100 times.</p>
+  <div class="data" data-src="data/tests/across-books.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/across-books.tsv" download>Download the scores</a> <a href="data/tests/code/across-books.py" download>Get across-books.py</a> <a href="data/tests/code/whose-word.py" download>whose-word.py</a> <a href="data/tests/code/book-initial.py" download>book-initial.py</a></p>
+
   <h2 id="own-words">Does each plant page keep using its own word?</h2>
   <p>I counted the plant pages that have a word used at least twice there and on no other plant page in the group. Then I mixed all the words up between the pages 200 times and counted again, to see how often it happens for no reason. The German book is Konrad of Megenberg’s <i>Book of Nature</i>, from <a href="https://archive.org/details/dasbuchdernatur00pfeigoog">an edition of 1861</a> that a computer read from scans, so some of its words are misspelled. I used three sets of its chapters, cut to the same lengths as the Voynich pages.</p>
   <p>There are two plant books as well. The Italian one is in Latin, from northern Italy in the early 1400s, and <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi typed it out</a>. I also checked how often it repeats a plant’s name. It does on 4 of 97 pages, if the name is spelled the same. The German one only has 17 chapters I could separate, so its numbers are rough.</p>

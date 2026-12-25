@@ -398,6 +398,15 @@ SAVED = {
         ("separate", "Percent right for separate entries", str),
         ("difference", "Difference in percentage points", str),
     ], None),
+    "across-books": ("across-books", "across-books.py", [
+        ("kind", "What I mixed", str),
+        ("trial", "Mix number", int),
+        ("same", "Pairs sharing an entry", int),
+        ("other", "Pairs with different entries", int),
+        ("left", "Percent matching for shared entries", str),
+        ("right", "Percent matching for different entries", str),
+        ("diff", "Difference in percentage points", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
