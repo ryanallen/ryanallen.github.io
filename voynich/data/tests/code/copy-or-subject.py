@@ -5,7 +5,7 @@
 A subject brings the same words back. Copying with changes also brings back words one letter off. For every two words of four letters or more
 in two neighboring paragraphs of a page: how often are they the same word, and how often one letter off (one added, dropped or changed)? Each
 as many times the rate for paragraphs of pages five or more apart. "Of the same words" leaves the words alone: near misses per same word,
-near and far. Star pages of the Voynich (two typed copies) and of quimqu's five fakes and of
+near and far. Star, bath and plant pages, each alone, of the Voynich (two typed copies), of quimqu's five fakes and of
 16 books from my own fake maker (fake-web-check.mjs into sources/controls/web-fakes), and the CoReMA cookbooks as in star-openers.py with 40
 neighboring pairs or more. The spread is from the text's pages drawn again with replacement, 300 times. In the Voynich ch and sh are one letter.
 """
@@ -71,29 +71,30 @@ def ratio(N, F, ix):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     r, rows, T = random.Random(3), [], {}
-    with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
-        star = {q["page"] for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t") if q["section"] == "S" and q["set"] == "development"}
-    for n in ("ZL", "IT"):
-        T[f"Voynich star pages ({n})"] = [p for k, p in M.reset_pages(n).items() if k in star]
-    for i, n in enumerate(M.FAKES):
-        P, S = M.B.read(n)
-        k, Q = 0, []
-        for name, p, s in zip(M.fake(n), P, S):
-            q = []
-            for l, o in zip(p, s):
-                k += bool(o)
-                q.append((l, k, o))
-            if name in star:
-                Q.append(q)
-        T[f"quimqu's fake {i + 1}, star pages"] = Q
-    for x in sorted((ROOT / "sources/controls/web-fakes").glob("web_*.txt"), key=lambda x: int(x.stem[4:])):
-        G, k = collections.OrderedDict(), 0
-        for t in x.read_text(encoding="utf-8").splitlines():
-            m = re.match(r"<([^.>]+)\.[^>]*>\s*(.*)", t)
-            if m and m.group(1) in star:
-                k += "<%>" in m.group(2)
-                G.setdefault(m.group(1), []).append(([w for w in re.sub(r"<[^>]*>", ".", m.group(2)).split(".") if w], k, "<%>" in m.group(2)))
-        T[f"my fake {int(x.stem[4:]) + 1}, star pages"] = list(G.values())
+    for sec, where in (("S", "star pages"), ("B", "bath pages"), ("H", "plant pages")):
+        with open(ROOT / "pages/holdout.tsv", encoding="utf-8") as f:
+            star = {q["page"] for q in csv.DictReader((l for l in f if l[0] != "#"), delimiter="\t") if q["section"] == sec and q["set"] == "development"}
+        for n in ("ZL", "IT"):
+            T[f"Voynich {where} ({n})"] = [p for k, p in M.reset_pages(n).items() if k in star]
+        for i, n in enumerate(M.FAKES):
+            P, S = M.B.read(n)
+            k, Q = 0, []
+            for name, p, s in zip(M.fake(n), P, S):
+                q = []
+                for l, o in zip(p, s):
+                    k += bool(o)
+                    q.append((l, k, o))
+                if name in star:
+                    Q.append(q)
+            T[f"quimqu's fake {i + 1}, {where}"] = Q
+        for x in sorted((ROOT / "sources/controls/web-fakes").glob("web_*.txt"), key=lambda x: int(x.stem[4:])):
+            G, k = collections.OrderedDict(), 0
+            for t in x.read_text(encoding="utf-8").splitlines():
+                m = re.match(r"<([^.>]+)\.[^>]*>\s*(.*)", t)
+                if m and m.group(1) in star:
+                    k += "<%>" in m.group(2)
+                    G.setdefault(m.group(1), []).append(([w for w in re.sub(r"<[^>]*>", ".", m.group(2)).split(".") if w], k, "<%>" in m.group(2)))
+            T[f"my fake {int(x.stem[4:]) + 1}, {where}"] = list(G.values())
     T.update(M.cookbooks())
     for name, pages in T.items():
         P = paragraphs(pages, name.startswith("cookbook"))
