@@ -933,6 +933,14 @@ SAVED = {
         ("total", "Ways to pick 17", str),
         ("percent", "Share (%)", str),
     ], None),
+    "labels-herbal": ("labels-herbal", "labels-herbal.py", [
+        ("kind", "Names included", str),
+        ("method", "Where I looked", str),
+        ("names", "Headings", str),
+        ("own", "Found again", str),
+        ("other", "Expected elsewhere", str),
+        ("high", "As many in 10,000 tries", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

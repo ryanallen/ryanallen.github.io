@@ -833,6 +833,13 @@
   <div class="data" data-src="data/tests/labels-agree.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-agree.tsv" download>Download the scores</a> <a href="data/tests/code/labels-agree.py" download>Get labels-agree.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a></p>
 
+  <h2 id="labels-herbal">When does a plant book repeat a name?</h2>
+  <p>Bruce Grant asked about this on the mailing list in 1998. I used Jorge Stolfi’s file of <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi’s Latin text</a>. It draws mainly on Florence BBU 106, with gaps filled from other manuscripts. Of 98 entries, 97 have text under the heading. I removed <i>Herba</i> at the start of each heading and looked for what was left in the paragraph. I ignored capitals, punctuation and single letters.</p>
+  <p>I tried names of one word at least four letters long, then also required more than 20 words below the heading. I kept the heading in for a check and mixed up the paragraph words for another. I compared each heading with every other entry and tried 10,000 random arrangements of the headings, letting some stay put.</p>
+  <p>The four repeats are in entries 3, 14, 74 and 95. The first three are words to say to the herb when picking it. Only the fourth is in the directions for using it. A change of ending can hide a name. In entry 98 <i>Consolida</i> becomes <i>consolidam</i>.</p>
+  <div class="data" data-src="data/tests/labels-herbal.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-herbal.tsv" download>Download the scores</a> <a href="data/tests/code/labels-herbal.py" download>Get labels-herbal.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
@@ -1072,7 +1079,7 @@
 
   <h2 id="own-words">Does each plant page keep using its own word?</h2>
   <p>I counted the plant pages that have a word used at least twice there and on no other plant page in the group. Then I mixed all the words up between the pages 200 times and counted again, to see how often it happens for no reason. The German book is Konrad of Megenberg’s <i>Book of Nature</i>, from <a href="https://archive.org/details/dasbuchdernatur00pfeigoog">an edition of 1861</a> that a computer read from scans, so some of its words are misspelled. I used three sets of its chapters, cut to the same lengths as the Voynich pages.</p>
-  <p>There are two plant books as well. The Italian one is in Latin, from northern Italy in the early 1400s, and <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi typed it out</a>. I also checked how often it repeats a plant’s name. It does on 4 of 97 pages, if the name is spelled the same. The German one only has 17 chapters I could separate, so its numbers are rough.</p>
+  <p>There are two plant books as well. <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi’s Latin text</a> draws mostly on a book from northern Italy in the early 1400s. He filled gaps from other copies. I found the plant’s name again in <a href="#labels-herbal">4 of 97 entries</a> with the same spelling. The German book only has 17 chapters I could separate, so its numbers are rough.</p>
   <p>The fakes are cut the same way. I left out the 40 pages I’m saving for a final test. The last two columns check if a page’s own word is near the top, where you’d expect a name.</p>
   <div class="data" data-src="data/tests/own-words.tsv">Loading…</div>
   <p class="get"><a href="data/tests/own-words.tsv" download>Download this table</a> <a href="data/tests/code/own-words.py" download>The program that made it (own-words.py)</a></p>

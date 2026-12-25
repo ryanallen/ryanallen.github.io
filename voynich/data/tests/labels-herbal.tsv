@@ -1,0 +1,10 @@
+Names included	Where I looked	Headings	Found again	Expected elsewhere	As many in 10,000 tries
+Whole name	Paragraph	97	4	0.0000	0
+Whole name	Including heading	97	97	0.0938	0
+Whole name	Mixed paragraph	97	4	0.0000	0
+One word	Paragraph	70	4	0.0000	0
+One word	Including heading	70	70	0.0580	0
+One word	Mixed paragraph	70	4	0.0000	0
+More than 20 words	Paragraph	69	4	0.0000	0
+More than 20 words	Including heading	69	69	0.0588	0
+More than 20 words	Mixed paragraph	69	4	0.0000	0
