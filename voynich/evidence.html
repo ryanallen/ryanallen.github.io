@@ -527,6 +527,13 @@
   <div class="data" data-src="data/tests/which-first.tsv">Loading…</div>
   <p class="get"><a href="data/tests/which-first.tsv" download>Download the scores</a> <a href="data/tests/code/which-first.py" download>Get which-first.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a> <a href="data/tests/code/prose-lines.py" download>prose-lines.py</a></p>
 
+  <h2 id="same-neighbors">What if I keep the same pairs?</h2>
+  <p>I made a list of <a href="#which-first">the pairs</a> on each page. I kept the two words in each pair and tried changing which came first. I could trade the order of two pairs if the first and last letters of the words matched up. If both words in a pair started and ended alike, I flipped a coin.</p>
+  <p>I did this 100 times, each time guessing the order from the other pages again. The column for pairs turned around gives the average. The difference is the original score less the average of the mixes.</p>
+  <p>One word can belong to two pairs. If I turn one pair around, I might have a list that couldn’t come from any line. So I also took words two and three, four and five and so on. Then I started with words three and four. I always left out the first and last word of the line.</p>
+  <div class="data" data-src="data/tests/same-neighbors.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/same-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/same-neighbors.py" download>Get same-neighbors.py</a> <a href="data/tests/code/which-first.py" download>which-first.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
