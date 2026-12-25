@@ -598,6 +598,17 @@ SAVED = {
         ("rate", "Repeats per 100 pairs", str),
         ("share", "Percent that line up", str),
     ], None),
+    "maker-all-lines": ("maker-all-lines", "maker-all-lines.py", [
+        ("seed", "Book number", str),
+        ("version", "Writer", str),
+        ("close", "Picked from nearby above", str),
+        ("pairs", "Pairs of lines", str),
+        ("repeats", "Repeated stretches", str),
+        ("hit", "Line up", str),
+        ("percent", "Percent that line up", str),
+        ("same", "Same word in the same place", str),
+        ("near", "Same word within one place", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
