@@ -586,6 +586,18 @@ SAVED = {
         ("one", "Within one letter", str),
         ("one_round", "Within one after rounding", str),
     ], None),
+    "maker-pair": ("maker-pair", "maker-pair.py", [
+        ("seed", "Book number", str),
+        ("version", "Writer", str),
+        ("calls", "Single words taken to copy", str),
+        ("above", "From the line above", str),
+        ("close", "From near the same spot above", str),
+        ("lines", "Pairs of lines checked", str),
+        ("repeats", "Repeats", str),
+        ("align", "Line up", str),
+        ("rate", "Repeats per 100 pairs", str),
+        ("share", "Percent that line up", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
