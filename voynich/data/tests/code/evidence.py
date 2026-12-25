@@ -516,6 +516,16 @@ SAVED = {
         ("page", "Page with the biggest extra count", str),
         ("rest", "Extra count without that page", str),
     ], None),
+    "maker-above": ("maker-above", "maker-above.py", [
+        ("leaves", "Which leaves", str),
+        ("version", "Where I favored the line above", str),
+        ("seed", "Book number", int),
+        ("target", "Repeats in B per 100 pairs of lines", str),
+        ("rate", "Repeats in my fake B", str),
+        ("repeats", "Error on repeats", str),
+        ("previous", "Error on 27 earlier tests", str),
+        ("miss", "How far I missed in B", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
