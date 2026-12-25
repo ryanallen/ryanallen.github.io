@@ -303,11 +303,30 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "note-initials": ("note-initials", "note-initials.py", [
+        ("pair", "First letters", str), ("files", "Files checked", int),
+        ("found", "Files with both spellings", int), ("hits", "Pairs", int),
+        ("low", "Fewest after mixing", int), ("high", "Most after mixing", int),
+        ("copy", "Pairs with new signs", int)], None),
+    "note-initial-words": ("note-initial-words", "note-initials.py", [
+        ("file", "File", str), ("pair", "First letters", str),
+        ("entry", "Dictionary entry", str), ("first", "One spelling", str),
+        ("second", "Other spelling", str)], None),
     "note-one-cure": ("note-one-cure", "note-one-cure.py", [
         ("source", "Collection", str), ("files", "Files", int),
         ("term", "Word", str), ("balsam", "Possible spellings of balsam", int),
         ("other", "Matches for the other word", int), ("pairs", "Pairs within 20 words", int),
         ("mixed", "Pairs in 100 shuffles", int)], None),
+    "plant-neighbors": ("plant-neighbors", "plant-neighbors.py", [
+        ("book", "Book", str), ("eligible", "Pairs I could check", int),
+        ("shared", "Shared a neighbor", int), ("expected", "Average after trading partners", str),
+        ("lead", "Difference in percentage points", str)], None),
+    "note-neighbors": ("note-neighbors", "note-neighbors.py", [
+        ("group", "Pairs", str), ("same", "Same entry", int),
+        ("hits", "Of those, shared a neighbor", int), ("different", "Different entries", int),
+        ("matches", "Of those, shared a neighbor too", int),
+        ("low", "Fewest for the same entry after mixing", int),
+        ("high", "Most after mixing", int)], None),
     "plant-middles": ("plant-middles", "plant-middles.py", [
         ("text", "Book", str), ("pages", "Pages or chapters", int),
         ("shared", "Words at both ends", int), ("own", "Also in the middle", int),

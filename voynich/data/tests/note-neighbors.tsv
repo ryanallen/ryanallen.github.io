@@ -1,0 +1,5 @@
+Pairs	Same entry	Of those, shared a neighbor	Different entries	Of those, shared a neighbor too	Fewest for the same entry after mixing	Most after mixing
+All initials	2434	852	39922	9772	567	650
+All initials, matched	195	30	209	28	22	36
+Only p and b	228	80	46	7	66	80
+Only p and b, matched	26	3	18	2	0	4
