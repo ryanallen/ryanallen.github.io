@@ -1312,6 +1312,20 @@
   <div class="data" data-src="data/tests/joins-once.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-once.tsv" download>Download the scores</a> <a href="data/tests/code/joins-once.py" download>Get joins-once.py</a> <a href="data/tests/code/joins-exchange.py" download>joins-exchange.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a></p>
 
+  <h2 id="joins-move">Can I get the counts right without making up a single new word?</h2>
+  <p>I took the odd-numbered books from <a href="#joins-fresh">my 48</a>. I mixed up the list of possible <a href="#joins-exchange">swaps between plant pages</a> in each book. I took a swap if it gave me more matches for the shorter word. I could use a page only once. I stopped after the first gain or kept going as far as I could. I also tried the same number of swaps picked at random, counting both letters together.</p>
+  <p>I checked <a href="#joins-cost">how often the shorter and whole words turned up</a>. The last three columns give extra matches per hundred. I mixed up openings with the two groups <a href="#joins-once">together and apart</a>. For the last column I took the middle score from <a href="#joins-stick">trading on the same page</a>.</p>
+  <p>With as many gains as I could get, the middle share of shorter matches for <i>t</i> went from 24% to 37%. That got 20 of the 24 books closer to ZL. The trade score got closer in 23. I got farther away in all of them when I kept the groups apart.</p>
+  <div class="data" data-src="data/tests/joins-move.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-move.tsv" download>Download the scores</a> <a href="data/tests/code/joins-move.py" download>Get joins-move.py</a> <a href="data/tests/code/joins-cost.py" download>joins-cost.py</a> <a href="data/tests/code/joins-once.py" download>joins-once.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a></p>
+
+  <h2 id="joins-even">What about the other 24 books?</h2>
+  <p>I tried <a href="#joins-move">the same swaps</a> on the even-numbered books. I’d already measured these books before moving anything. I expected the shorter count and trade score to get closer in most of them with <i>t</i> and both scores for mixing up openings to get worse.</p>
+  <p>With as many gains as I could get, 19 books got closer to ZL on the shorter share and all 24 got closer on the trade. Every book got worse on both of the other scores. With random swaps I got closer in 14 books on the shorter share and 14 on the trade.</p>
+  <p>Keeping the groups apart, all the books got worse against IT and RF too. I could do far fewer swaps for <i>k</i>. Just 15 gains between all the books.</p>
+  <div class="data" data-src="data/tests/joins-even.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-even.tsv" download>Download the scores</a> <a href="data/tests/code/joins-even.py" download>Get joins-even.py</a> <a href="data/tests/code/joins-move.py" download>joins-move.py</a> <a href="data/tests/code/joins-once.py" download>joins-once.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
