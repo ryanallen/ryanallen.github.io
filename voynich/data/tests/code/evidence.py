@@ -303,6 +303,10 @@ SAVED = {
     "plant-names-anywhere": ("plant-names-anywhere", "plant-names-anywhere.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-all": ("plant-names-all", "plant-names-all.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
     "plant-names-recheck": ("plant-names-recheck", "plant-names-recheck.py", [("text", "Text", str), ("pages", "Pages", int), ("fit", "How close the words get to names", float), ("fit with the plants on the wrong pages", "The same with plants on the wrong pages", float), ("wrong pages that fit as well", "Times the wrong pages did as well", str), ("new pages read right", "New pages where it picked the right plant", str)], None),
+    "omit-line": ("omit-line", "omit-line.py", [
+        ("text", "Text", str), ("paragraphs", "Paragraphs", int), ("omitted", "Line left out", str),
+        ("trial", "Try", int), ("pairs", "Comparisons", int), ("points", "Points", str),
+        ("percent", "Right (%)", str)], None),
     "usual-line": ("usual-line", "usual-line.py", [
         ("text", "Text", str), ("mix", "Words moved", str), ("trial", "Try", int),
         ("pairs", "Comparisons", int), ("points", "Points", str), ("percent", "Right (%)", str)], None),

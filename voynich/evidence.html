@@ -451,6 +451,13 @@
   <p>The 35 cookbook files scored anywhere from 53% to 70% before I moved a word. So the Voynich falls inside the range of both the cookbooks and the fakes.</p>
   <div class="data" data-src="data/tests/usual-line.tsv">Loading…</div>
   <p class="get"><a href="data/tests/usual-line.tsv" download>Download the scores</a> <a href="data/tests/code/usual-line.py" download>Get usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
+  <h2 id="omit-line">What if I leave out a line?</h2>
+  <p>Denis Mardle left out the first line of each paragraph for some of the letter counts in <a href="https://www.voynich.nu/hist/list/a1998H.txt">“Words versus Syllables” in 1998</a>. Emma May Smith pointed out on Voynich Ninja that two tall letters you’d expect on the first line are missing near the bottom of 108v. Torsten also wrote about where those letters show up.</p>
+  <p>I kept paragraphs at least three lines long. I tried <a href="#usual-line">predicting the order of two words</a> with all the lines, without the first and without the last. For each of those I mixed up the words in each paragraph 50 times. Try zero gives the score before I moved any words. The higher the score, the more often I got the order right.</p>
+  <p>Without the first line I got about half right in both copies. In 44 of 50 tries I did as well or better with the words mixed up in the Zandbergen and Landini copy. I did as well or better in 26 tries in Takahashi’s. Without the last line, none of the mixes did as well in either copy.</p>
+  <p>For the cookbooks I used the same lines as in the <a href="#paragraph-order">test with the pairs</a>. I left out lines shorter than four words before I counted. A heading can be that short. Several books share recipes, so the files don’t give me 35 independent tests.</p>
+  <div class="data" data-src="data/tests/omit-line.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/omit-line.tsv" download>Download the scores</a> <a href="data/tests/code/omit-line.py" download>Get omit-line.py</a> <a href="data/tests/code/usual-line.py" download>usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
