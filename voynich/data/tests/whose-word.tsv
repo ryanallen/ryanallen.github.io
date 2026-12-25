@@ -1,0 +1,7 @@
+First letters	Dictionary entries	Pairs of spellings	Files tested	Cases for the first letter	Points for the first letter	Cases for the second letter	Points for the second letter	Average of the two percentages right	Lowest percent after mixing	Highest after mixing	Example and dictionary numbers
+p/b	Shared entry	416	189	1730	1211.0	6332	6003.0	82.402	49.767	50.662	pist (GS25450) / bist (GS25450)
+p/b	Separate entries	95	163	319	203.0	608	533.5	75.692	44.126	55.721	poten (GB10241) / boten (GB07095)
+p/b	Missing number	721	188	1447	801.5	3116	2856.0	73.523	48.499	52.998	peyde (?) / beyde (GB02907)
+p/t	Shared entry	0	0	0	0	0	0	Too few examples	Too few examples	Too few examples	None
+p/t	Separate entries	70	155	392	310.0	597	438.5	76.266	45.276	58.765	pheil (GP03078) / theil (GT03258)
+p/t	Missing number	202	167	522	348.5	696	478.5	67.756	49.947	61.189	phet (?) / thet (GT04069)

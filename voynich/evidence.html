@@ -750,6 +750,13 @@
   <div class="data" data-src="data/tests/blind-initial.tsv">Loading…</div>
   <p class="get"><a href="data/tests/blind-initial.tsv" download>Download the scores</a> <a href="data/tests/code/blind-initial.py" download>Get blind-initial.py</a> <a href="data/tests/code/book-initial.py" download>book-initial.py</a> <a href="data/tests/code/note-initials.py" download>note-initials.py</a></p>
 
+  <h2 id="whose-word">Which pairs belong together?</h2>
+  <p>I looked up <a href="#blind-initial">the pairs I’d counted</a> in ReF. I put a pair under “Shared entry” if I found even one dictionary number in common anywhere in the files. If both words had numbers and none matched, I put them under “Separate entries.” A question mark means I found no number for that spelling.</p>
+  <p>I let each group vote on its own. I left out the pair I was guessing. I gave each letter equal weight and mixed the votes for each pair between files 100 times. A word can have several meanings. A shared number somewhere doesn’t mean I’ve got the same word every time.</p>
+  <p>Look at <i>pist</i> in F001 and <i>bist</i> in F005. Both go under <i>sein</i>, “to be.” In F024 <i>pheil</i> goes under <i>Pfeil</i>, “arrow.” In F037 <i>theil</i> goes under <i>Theil</i>, “part.”</p>
+  <div class="data" data-src="data/tests/whose-word.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/whose-word.tsv" download>Download the scores</a> <a href="data/tests/code/whose-word.py" download>Get whose-word.py</a> <a href="data/tests/code/book-initial.py" download>book-initial.py</a> <a href="data/tests/code/note-initials.py" download>note-initials.py</a></p>
+
   <h2 id="own-words">Does each plant page keep using its own word?</h2>
   <p>I counted the plant pages that have a word used at least twice there and on no other plant page in the group. Then I mixed all the words up between the pages 200 times and counted again, to see how often it happens for no reason. The German book is Konrad of Megenberg’s <i>Book of Nature</i>, from <a href="https://archive.org/details/dasbuchdernatur00pfeigoog">an edition of 1861</a> that a computer read from scans, so some of its words are misspelled. I used three sets of its chapters, cut to the same lengths as the Voynich pages.</p>
   <p>There are two plant books as well. The Italian one is in Latin, from northern Italy in the early 1400s, and <a href="https://medium.com/viridisgreen/a-transcription-and-translation-of-the-so-called-alchemical-herbal-dcb741200488">Marco Ponzi typed it out</a>. I also checked how often it repeats a plant’s name. It does on 4 of 97 pages, if the name is spelled the same. The German one only has 17 chapters I could separate, so its numbers are rough.</p>
