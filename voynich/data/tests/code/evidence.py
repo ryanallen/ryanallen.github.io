@@ -308,6 +308,11 @@ SAVED = {
         ("source", "Words from", str), ("omitted", "Line left out", str),
         ("pairs", "Comparisons", int), ("points", "Points", str),
         ("percent", "Right (%)", str)], None),
+    "star-same": ("star-same", "star-same.py", [
+        ("sample", "What has to match", str), ("text", "Typed copy", str),
+        ("paragraphs", "Paragraphs", int), ("pairs", "Comparisons", int),
+        ("points", "Points", str), ("percent", "Right (%)", str),
+        ("low", "Lowest mix (%)", str), ("mean", "Average mix (%)", str), ("high", "Highest mix (%)", str)], None),
     "star-pieces": ("star-pieces", "star-pieces.py", [
         ("text", "Text", str), ("paragraphs", "Paragraphs", int), ("part", "Where I started", str),
         ("attempt", "Try", int), ("pairs", "Comparisons", int), ("points", "Points", str),

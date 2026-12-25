@@ -1,0 +1,9 @@
+What has to match	Typed copy	Paragraphs	Comparisons	Points	Right (%)	Lowest mix (%)	Average mix (%)	Highest mix (%)
+All	Voynich (ZL)	70	219	107.0	48.858	32.237	50.212	65.020
+All	Voynich (IT)	75	258	148.0	57.364	39.420	50.188	59.864
+Same start	Voynich (ZL)	65	186	88.5	47.581	33.810	50.127	62.438
+Same start	Voynich (IT)	65	190	107.5	56.579	37.885	49.559	61.611
+Same start and end	Voynich (ZL)	62	173	82.0	47.399	35.227	48.525	63.408
+Same start and end	Voynich (IT)	62	163	89.5	54.908	37.363	50.005	60.244
+Same first 18 words	Voynich (ZL)	7	9	0.5	5.556	0.000	50.468	100.000
+Same first 18 words	Voynich (IT)	7	9	0.5	5.556	0.000	50.468	100.000

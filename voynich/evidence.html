@@ -494,6 +494,12 @@
   <p>I did the same with Quim Quadrada’s five fakes and <a href="#prose-lines">Kafka’s novel</a>. For the novel I counted every eight paragraphs as a page. I had over ten times as many comparisons at the start in Kafka as in either typed copy of the Voynich.</p>
   <div class="data" data-src="data/tests/star-pieces.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-pieces.tsv" download>Download the scores</a> <a href="data/tests/code/star-pieces.py" download>Get star-pieces.py</a> <a href="data/tests/code/prose-lines.py" download>prose-lines.py</a></p>
+  <h2 id="star-same">Did I even pick the same paragraphs?</h2>
+  <p><a href="https://www.voynich.nu/transcr.html">René Zandbergen’s comparison of the typed copies</a> shows how hard it is to agree on where the paragraphs start. So I checked which paragraphs were long enough for <a href="#star-pieces">the test with 18 words</a> in both copies and started on the same line of the same page.</p>
+  <p>I got 65 paragraphs. When I required the same last line too, I had 62. For the words I joined uncertain spaces and took the first reading where the file gave a choice. That left just seven paragraphs where both copies gave me the same 18 words in the same order.</p>
+  <p>Those seven paragraphs gave me nine chances to pick which word came first. I got eight wrong and one tie. I also mixed up each set of 18 words 100 times and got everything from none right to all nine right. There’s very little left to compare.</p>
+  <div class="data" data-src="data/tests/star-same.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-same.tsv" download>Download the scores</a> <a href="data/tests/code/star-same.py" download>Get star-same.py</a> <a href="data/tests/code/star-pieces.py" download>star-pieces.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
