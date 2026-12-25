@@ -1,0 +1,11 @@
+Writing	Side	Label matches	Most pages	Words tied for most	Word	Average best after mixing	As many in 2,000 tries
+Zandbergen and Landini	Before	17	2	1	qokeey	1.972	1740
+Fixed word in nonsense	Before	17	8	1	example	2.884	0
+Zandbergen and Landini	After	17	2	1	qoky	1.975	1723
+Fixed word in nonsense	After	17	8	1	example	2.948	0
+Takahashi	Before	17	2	1	qokeey	2.013	1806
+Takahashi	After	17	2	3	qoky, qol, qoty	2.021	1819
+Reference	Before	12	1	20	Several	1.621	2000
+Reference	After	12	2	1	qol	1.633	1188
+Latin herbal	Before	4	4	1	herba	1.077	0
+Latin herbal	After	4	2	1	veni	1.064	124

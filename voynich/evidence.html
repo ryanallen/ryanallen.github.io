@@ -840,6 +840,19 @@
   <div class="data" data-src="data/tests/labels-herbal.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-herbal.tsv" download>Download the scores</a> <a href="data/tests/code/labels-herbal.py" download>Get labels-herbal.py</a> </p>
 
+  <h2 id="herba-pairs">What comes after the word for herb?</h2>
+  <p>I looked for <i>herba</i> in the paragraphs of the <a href="#labels-herbal">same Latin book</a>. I kept single letters this time to make sure I didn’t skip a word. Of 110 places, 50 have <i>et</i>, “and,” next. The four names that repeat with exactly the same spelling all come right after <i>herba</i>. One of the four is in a remedy.</p>
+  <p>I mixed up the words in those four entries a thousand times. I never kept all four names next to <i>herba</i>. Then I stuck each pair together before mixing and kept them every time. I chose the word to look for after I’d seen the four examples.</p>
+  <div class="data" data-src="data/tests/herba-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/herba-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/herba-pairs.py" download>Get herba-pairs.py</a> <a href="data/tests/code/labels-herbal.py" download>labels-herbal.py</a></p>
+
+  <h2 id="labels-beside">Is there a word that goes with the labels?</h2>
+  <p>I took <a href="#labels-lines">each label that also occurs in a paragraph</a> on its page and looked at the word before it. I counted how many different labels on different pages followed the same word. I kept the biggest count. I did the same for the word after it. I didn’t cross a line break.</p>
+  <p>I tried the same labels where they matched in two other copies. I also tried the four exact names in the Latin plant book, treating each entry’s text as a single line. For each test I mixed up the words within each line 2,000 times and looked for the biggest count all over again.</p>
+  <p>I made nonsense by scrambling the lines one at a time and sticking the word “example” next to each occurrence of a matched label in the text. I put it before the label in one test and after it in the other.</p>
+  <div class="data" data-src="data/tests/labels-beside.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-beside.tsv" download>Download the scores</a> <a href="data/tests/code/labels-beside.py" download>Get labels-beside.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/labels-near.py" download>labels-near.py</a> <a href="data/tests/code/herba-pairs.py" download>herba-pairs.py</a> <a href="data/tests/code/labels-herbal.py" download>labels-herbal.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

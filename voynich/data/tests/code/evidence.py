@@ -941,6 +941,23 @@ SAVED = {
         ("other", "Expected elsewhere", str),
         ("high", "As many in 10,000 tries", str),
     ], None),
+    "herba-pairs": ("herba-pairs", "herba-pairs.py", [
+        ("word", "Word after herba", str),
+        ("count", "Times", str),
+        ("entries", "Entries", str),
+        ("exact", "Exact names", str),
+        ("numbers", "Entry numbers", str),
+    ], None),
+    "labels-beside": ("labels-beside", "labels-beside.py", [
+        ("book", "Writing", str),
+        ("side", "Side", str),
+        ("labels", "Label matches", str),
+        ("most", "Most pages", str),
+        ("ties", "Words tied for most", str),
+        ("word", "Word", str),
+        ("average", "Average best after mixing", str),
+        ("high", "As many in 2,000 tries", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
