@@ -1291,6 +1291,27 @@
   <div class="data" data-src="data/tests/joins-partner.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-partner.tsv" download>Download the scores</a> <a href="data/tests/code/joins-partner.py" download>Get joins-partner.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a> <a href="data/tests/code/joins-plants.py" download>joins-plants.py</a></p>
 
+  <h2 id="joins-fair">What if the other page has to have a spare word too?</h2>
+  <p>Say the line starts with <i>tchor</i> and I have another five-letter word starting with <i>t</i> after first place on the page. I want one of those on the other page too. If I have none, I want a page with none. I kept <a href="#joins-partner">the same rules for matching lengths</a>. I tried the nearest counts and also gave every page that fit an equal say for each opening.</p>
+  <p>With a spare word on both pages and all the pages that fit, I could check 17 of the 19 <i>t</i> openings in ZL. On average I got about four extra matches. I tried leaving out each plant page in turn, including when it was the page I was comparing with. The difference stayed positive in all three copies.</p>
+  <p>I checked the extra matches per hundred tries in that group. None of my 48 ordinary books did as well as any of the three copies. When I <a href="#joins-stick">put a letter on a word from the page</a> one time in four, eight books reached ZL’s score, 18 reached IT’s and 13 reached RF’s.</p>
+  <div class="data" data-src="data/tests/joins-fair.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-fair.tsv" download>Download the scores</a> <a href="data/tests/code/joins-fair.py" download>Get joins-fair.py</a> <a href="data/tests/code/joins-partner.py" download>joins-partner.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a></p>
+
+  <h2 id="joins-exchange">What if I swap two actual opening words?</h2>
+  <p>I paired lines that continue a paragraph on different plant pages in the same hand and style. I needed two different first words of the same length beginning with the same letter. I tried each pair once. I looked for both shorter words on their own pages and then on each other’s page. I kept all the words in first place out of that search.</p>
+  <p>I counted pairs where <a href="#joins-fair">both pages had a spare word</a>, neither did or just one did. “Any” takes all the pairs. A line can be in a lot of pairs. There were just three pairs for <i>t</i> with a spare on both pages in ZL. Two tied. The one win was f6r line 10 with f93r line 17. It’s the only pair I could try in RF in that group.</p>
+  <p>In all the <i>t</i> pairs together, the original won 45 times to 25 in ZL. I got 97 ties. I took the difference in matches per hundred openings, counting two openings for each pair. Seven of the 48 ordinary fakes got as high.</p>
+  <div class="data" data-src="data/tests/joins-exchange.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-exchange.tsv" download>Download the scores</a> <a href="data/tests/code/joins-exchange.py" download>Get joins-exchange.py</a> <a href="data/tests/code/joins-partner.py" download>joins-partner.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a></p>
+
+  <h2 id="joins-once">How often do I get thirty by mixing up the first words?</h2>
+  <p>I counted each opening once. I mixed up the first words in groups with the same initial, length, hand and style. They could stay put. I kept identical words in the pile. I did this twice, letting the <a href="#joins-exchange">two groups with and without a spare word</a> mix, then keeping them apart.</p>
+  <p>I counted each place where I could change the answer by giving it a different word from the pile. In ZL with the groups apart that left 28 out of 86 for <i>t</i>. I averaged every possible choice at each place. I also tried ten thousand shuffles in each copy. “Two out” leaves out f6r and f93r. The last column counts shuffles that did as well as the original or better.</p>
+  <p>Keeping the two groups apart, I got at least as many matches for <i>t</i> in 5,210 shuffles in ZL, 2,737 in IT and 4,310 in RF. I tried the same average on my books of nonsense. Of the ordinary ones, 27 out of 48 got as far above their average per hundred as ZL did. <a href="#joins-stick">Adding a letter one time in four</a> put all of them over that mark.</p>
+  <div class="data" data-src="data/tests/joins-once.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-once.tsv" download>Download the scores</a> <a href="data/tests/code/joins-once.py" download>Get joins-once.py</a> <a href="data/tests/code/joins-exchange.py" download>joins-exchange.py</a> <a href="data/tests/code/joins-stick.py" download>joins-stick.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
