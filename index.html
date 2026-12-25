@@ -1572,12 +1572,17 @@ function swashLight() {
     addEventListener('load', watchMap, { once: true });
   else watchMap();
 }
+// It snows from December 20 through January 1, by the visitor's own clock. ?snow shows it any day, ?snow=off hides it.
+const isSnowSeason = d => d.getMonth() === 11 ? d.getDate() >= 20 : d.getMonth() === 0 && d.getDate() === 1;
+const snowAsked = new URLSearchParams(location.search).get('snow');
+const snowing = snowAsked === null ? isSnowSeason(new Date()) : snowAsked !== 'off';
 // The camera and the terrain are rendered offline. Only one silent movie plays.
+// While it snows the movie never loads and the still map shows, so devices without a GPU keep up.
 const syncFlight = (() => {
   const hero = document.getElementById('top'), video = hero.querySelector('.flight');
   const portrait = matchMedia('(max-aspect-ratio: 4/5)');
   const connection = navigator.connection;
-  const still = new URLSearchParams(location.search).has('t') || connection?.saveData ||
+  const still = snowing || new URLSearchParams(location.search).has('t') || connection?.saveData ||
     !video.canPlayType('video/mp4; codecs="avc1.64001F"');
   let active = false, failed = false, source = '', generation = 0;
   let small = navigator.hardwareConcurrency <= 4 || navigator.deviceMemory <= 2 ||
@@ -1780,6 +1785,10 @@ else cycle();
   reducedMotion.addEventListener('change', sync);
   if (location.search.includes('all')) sec.classList.add('in');
 })();
+if (snowing) {
+  const sc = document.createElement('script'); sc.src = 'media/snow.js'; sc.async = true;
+  document.head.appendChild(sc);
+}
 </script>
 </body>
 </html>
