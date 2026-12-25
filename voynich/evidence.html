@@ -458,6 +458,13 @@
   <p>For the cookbooks I used the same lines as in the <a href="#paragraph-order">test with the pairs</a>. I left out lines shorter than four words before I counted. A heading can be that short. Several books share recipes, so the files don’t give me 35 independent tests.</p>
   <div class="data" data-src="data/tests/omit-line.tsv">Loading…</div>
   <p class="get"><a href="data/tests/omit-line.tsv" download>Download the scores</a> <a href="data/tests/code/omit-line.py" download>Get omit-line.py</a> <a href="data/tests/code/usual-line.py" download>usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
+  <h2 id="recipe-lines">Do I count the heading as the first line?</h2>
+  <p>I got a lower score in 26 of 28 cookbook files when I took out the heading before dropping the first line. I used the same entries each time. The middle score went from about 68% to 61%.</p>
+  <p>I went back to the University of Graz’s typed copies and kept the short lines. I wanted a heading marked by the editors and at least three lines of instructions after it, all on one page. I kept files with ten or more entries spread over at least three pages. That gave me 1,736 entries.</p>
+  <p>Sometimes the instructions start on the same line as the heading. When I leave out the heading I keep the rest of that line. Then I try <a href="#omit-line">the test for word order</a> with and without the first line I have left. I mixed up the words in each entry 50 times for comparison.</p>
+  <p>Without the heading or the first line of instructions I got 300 points out of 594 in SB3 and 331 out of 648 in N1. In both I could do that well with the words mixed up. In 24 files the original order beat all 50 mixes.</p>
+  <div class="data" data-src="data/tests/recipe-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-lines.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-lines.py" download>Get recipe-lines.py</a> <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a> <a href="data/tests/code/usual-line.py" download>usual-line.py</a> <a href="data/tests/code/paragraph-order.py" download>paragraph-order.py</a></p>
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
