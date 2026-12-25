@@ -1163,6 +1163,33 @@
   <div class="data" data-src="data/tests/gap-middle.tsv">Loading…</div>
   <p class="get"><a href="data/tests/gap-middle.tsv" download>Download the scores</a> <a href="data/tests/code/gap-middle.py" download>Get gap-middle.py</a> <a href="data/tests/code/gap-blind.py" download>gap-blind.py</a></p>
 
+  <h2 id="gap-doubt">What if the readers aren’t sure?</h2>
+  <p>I kept <a href="#gap-middle">the same rule</a>. I looked for doubtful gaps between the same signs on working pages photographed alone, leaving out the pages from the earlier tests. I could locate 26 of 27. I estimated the gaps in the photographs before looking up the other readings. A comma marks a doubtful space.</p>
+  <p>I looked for the same letters just once on the same line in the other reading, with or without spaces. I required whole words. Here’s how many I got right. I tried changing the cutoffs three pixels either way too.</p>
+  <table>
+    <thead><tr><th>Test</th><th>Takahashi (IT)</th><th>Reference (RF)</th></tr></thead>
+    <tbody><tr><td>Gaps compared</td><td>23</td><td>19</td></tr>
+      <tr><td>My rule</td><td>19</td><td>14</td></tr>
+      <tr><td>Always split</td><td>14</td><td>11</td></tr>
+      <tr><td>Lower cutoff</td><td>16</td><td>12</td></tr>
+      <tr><td>Higher cutoff</td><td>17</td><td>12</td></tr></tbody>
+  </table>
+  <p>I moved my guesses around keeping the number of spaces the same for each pair of signs. For IT, 567 of 116,280 ways did at least as well. For RF it was 30 of 360. Some of these views come from <a href="#gap-pages">the same page</a>.</p>
+  <div class="data" data-src="data/tests/gap-doubt.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/gap-doubt.tsv" download>Download the scores</a> <a href="data/tests/code/gap-doubt.py" download>Get gap-doubt.py</a> <a href="data/tests/code/loop-blind.py" download>loop-blind.py</a> <a href="data/tests/code/gap-middle.py" download>gap-middle.py</a></p>
+
+  <h2 id="gap-pages">How much comes from one page?</h2>
+  <p>I mixed my <a href="#gap-doubt">guesses</a> within each pair of signs on each page separately. I tried leaving out a page at a time. I also guessed whatever that reader had done most often with the same pair elsewhere on that page. I guessed a space when tied or when there was nothing else to go on.</p>
+  <p>On just one page, f111r, could the mixing change my score. With that page in, eight of 112 ways to place the guesses did at least as well against Takahashi. Against the reference copy one of ten did. Without f111r I got twelve against ten for always splitting in IT and nine against eight in RF.</p>
+  <div class="data" data-src="data/tests/gap-pages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/gap-pages.tsv" download>Download the scores</a> <a href="data/tests/code/gap-pages.py" download>Get gap-pages.py</a> <a href="data/tests/gap-doubt.tsv" download>gap-doubt.tsv</a></p>
+
+  <h2 id="loop-prefix">Do the disputed letters follow o or qo more often?</h2>
+  <p>I noticed the openings <i>o</i> and <i>qo</i> in the <a href="#loop-blind">photographs</a>. I used all the <a href="#loop-same">comparable places</a>. I counted a letter if the whole part of the word before it was <i>o</i> or <i>qo</i>. I counted every way of moving the differences around on the same page at the same original letter.</p>
+  <p>For <i>t</i> and <i>k</i> eight of the 15 shared differences came up there. I’d expect 8.05. With the words on either side matching I got six against 5.27. In the <i>p</i> and <i>f</i> group just two of the five changes could move from one side of the comparison to the other.</p>
+  <div class="data" data-src="data/tests/loop-prefix.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/loop-prefix.tsv" download>Download the scores</a> <a href="data/tests/code/loop-prefix.py" download>Get loop-prefix.py</a> <a href="data/tests/code/loop-same.py" download>loop-same.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

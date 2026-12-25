@@ -1,0 +1,24 @@
+Reading	Page left out	Compared	Right	Always space	Always join	Other gaps on page	Can affect score	Mixed average	As many	Arrangements
+IT	None	23	19	14	9	11	8	16.0	8	112
+IT	f111r	15	12	10	5	11	0	12.0	2	2
+IT	f115r	21	18	14	7	9	8	15.0	4	56
+IT	f115v	21	17	12	9	9	8	14.0	8	112
+IT	f15r	22	18	13	9	10	8	15.0	8	112
+IT	f19r	22	18	14	8	11	8	15.0	8	112
+IT	f1v	21	17	12	9	9	8	14.0	8	112
+IT	f32v	22	18	13	9	10	8	15.0	8	112
+IT	f33r	22	18	13	9	10	8	15.0	8	112
+IT	f56v	21	18	13	8	10	8	15.0	8	112
+IT	f88r	22	18	13	9	10	8	15.0	8	112
+IT	f94r	21	18	13	8	11	8	15.0	8	112
+RF	None	19	14	11	8	10	5	11.6	1	10
+RF	f111r	14	9	8	6	7	0	9.0	1	1
+RF	f115r	18	14	11	7	10	5	11.6	1	10
+RF	f115v	16	11	8	8	7	5	8.6	1	10
+RF	f19r	18	13	11	7	10	5	10.6	1	10
+RF	f1v	17	13	10	7	10	5	10.6	1	10
+RF	f32v	18	14	11	7	10	5	11.6	1	10
+RF	f33r	18	13	10	8	9	5	10.6	1	10
+RF	f56v	17	14	11	6	10	5	11.6	1	10
+RF	f88r	18	13	10	8	9	5	10.6	1	10
+RF	f94r	17	12	9	8	8	5	9.6	1	10
