@@ -1,0 +1,7 @@
+Copy	Line breaks	n then k inside	y then k inside	n then k across	y then k across	Pages where it can change	Expected n then k across	As many n then k across (%)
+ZL	All breaks	7	140	10	8	9	5.967	0.38896
+ZL	Within paragraphs	7	140	4	5	4	2.082	6.42854
+Takahashi	All breaks	7	155	11	8	10	6.534	0.2157
+Takahashi	Within paragraphs	7	155	4	5	4	1.902	4.79003
+RF	All breaks	7	144	8	8	7	4.874	1.38807
+RF	Within paragraphs	7	144	4	5	4	2.19	8.27342

@@ -947,6 +947,25 @@
   <div class="data" data-src="data/tests/joins-carry.tsv">Loading…</div>
   <p class="get"><a href="data/tests/joins-carry.tsv" download>Download the scores</a> <a href="data/tests/code/joins-carry.py" download>Get joins-carry.py</a> <a href="data/tests/code/joins-chance.py" download>joins-chance.py</a> <a href="data/tests/code/joins-hands.py" download>joins-hands.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
 
+  <h2 id="joins-k">What if I skip new paragraphs?</h2>
+  <p>I used only <i>n</i> and <i>y</i> endings in the first hand on plant pages. I counted which are followed by <i>k</i>. I kept the number of each ending and the number of <i>k</i> openings fixed on each page, separately inside lines and across breaks.</p>
+  <p>I also kept the total number of times <i>n</i> meets <i>k</i> on the page. I worked out how often I’d get that many at breaks if the same habit held in both places. I picked these letters after <a href="#joins-carry">seeing the counts</a>. I used Zandbergen and Landini’s paragraph breaks for all three copies.</p>
+  <p>I put the <i>k</i> openings in by lottery with the odds after <i>n</i> one tenth the odds after <i>y</i>. I caught a change 3 times in 500 tries when I kept the rule throughout and 334 times when I dropped it at breaks. Skipping new paragraphs those numbers fell to zero and 136. I counted a change if it would come up at most five times in a hundred with the rule still in place.</p>
+  <div class="data" data-src="data/tests/joins-k.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-k.tsv" download>Download the scores</a> <a href="data/tests/code/joins-k.py" download>Get joins-k.py</a> <a href="data/tests/code/joins-carry.py" download>joins-carry.py</a> <a href="data/tests/code/joins-chance.py" download>joins-chance.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="joins-nine">Are those nine the same nine?</h2>
+  <p>I checked the <a href="#joins-k">nine line breaks</a> one by one. I counted how often the opening word showed up with and without the first letter in the same hand on plant pages. I left out the first word of every line for that count.</p>
+  <p>I picked a word starting with <i>k</i> from inside a line for each of the nine, taking one of the same length in typed letters. I counted all the ways of picking, allowing the same word again. About eight times in a hundred I’d get at least eight matches after dropping the <i>k</i>.</p>
+  <div class="data" data-src="data/tests/joins-nine.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-nine.tsv" download>Download the scores</a> <a href="data/tests/code/joins-nine.py" download>Get joins-nine.py</a> <a href="data/tests/code/joins-k.py" download>joins-k.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="joins-short">How much does one doubtful word matter?</h2>
+  <p>I left out the one opening where the copies differed. Then I counted <i>kchor</i> just once, keeping the first example in page name order. I also tried the other words starting with <i>k</i> on lines that continue a paragraph in this hand.</p>
+  <p>For each word I drew another <i>k</i> word of the same length from inside a line on the same page or in the same hand. I used only those openings where I had one to draw. A zero in the last column means none of the available choices could give me that many. I’d left out the opening word itself, so this isn’t a fair test of whether position matters.</p>
+  <div class="data" data-src="data/tests/joins-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/joins-short.tsv" download>Download the scores</a> <a href="data/tests/code/joins-short.py" download>Get joins-short.py</a> <a href="data/tests/code/joins-nine.py" download>joins-nine.py</a> <a href="data/tests/joins-nine.tsv" download>joins-nine.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
