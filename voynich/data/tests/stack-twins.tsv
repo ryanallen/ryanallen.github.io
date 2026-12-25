@@ -1,0 +1,13 @@
+Left edge	Slip on line five	How I started	Lines	Same in both books	Matching starts	Exact ties	Within half a letter	Ties after rounding
+Fixed	No	Rule	2400	2400	2300	2300	2300	2300
+Fixed	No	Copy	2400	2400	2300	2300	2300	2300
+Fixed	Yes	Rule	2400	500	2100	2100	2100	2100
+Fixed	Yes	Copy	2400	500	2200	2200	2200	2200
+Drifting	No	Rule	2400	2400	2300	0	2300	956
+Drifting	No	Copy	2400	2400	2300	0	2300	956
+Drifting	Yes	Rule	2400	500	2100	0	2100	871
+Drifting	Yes	Copy	2400	500	2200	0	2200	916
+Independent	No	Rule	2400	2400	2300	0	997	369
+Independent	No	Copy	2400	2400	2300	0	997	369
+Independent	Yes	Rule	2400	500	2100	0	915	338
+Independent	Yes	Copy	2400	500	2200	0	952	356

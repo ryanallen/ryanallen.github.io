@@ -882,6 +882,17 @@ SAVED = {
         ("high", "As big a lead", str),
         ("many", "As many gatherings", str),
     ], None),
+    "stack-twins": ("stack-twins", "stack-twins.py", [
+        ("edge", "Left edge", str),
+        ("slip", "Slip on line five", str),
+        ("rule", "How I started", str),
+        ("lines", "Lines", str),
+        ("identical", "Same in both books", str),
+        ("repeats", "Matching starts", str),
+        ("tied", "Exact ties", str),
+        ("half", "Within half a letter", str),
+        ("rounded", "Ties after rounding", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
