@@ -1,0 +1,13 @@
+Text	Which pages	Paragraphs of five lines or more	Letters in a run	Runs	Different runs	Fewest in 200 made-up columns	Most in 200 made-up columns	Runs seen twice or more (%)	The same in made-up columns (%)	The most in 200 made-up columns (%)
+Voynich	first way	121	3	762	310	262	328	79.1	82.1	85.3
+Voynich	first way	121	4	641	491	468	539	39.8	37.7	44.6
+Voynich	first way	121	5	520	493	477	508	10.4	9.1	15.2
+Voynich	second way	161	3	1016	414	359	424	78.0	81.1	84.4
+Voynich	second way	161	4	855	672	628	719	33.6	36.3	44.0
+Voynich	second way	161	5	694	655	639	682	9.9	7.8	14.0
+Voynich, second typed copy	first way	121	3	744	304	272	323	79.0	81.6	85.2
+Voynich, second typed copy	first way	121	4	623	481	451	518	38.5	37.2	44.0
+Voynich, second typed copy	first way	121	5	502	475	456	490	10.8	9.0	16.3
+Voynich, second typed copy	second way	161	3	996	407	358	423	77.8	81.0	84.4
+Voynich, second typed copy	second way	161	4	835	655	615	698	34.3	36.3	42.4
+Voynich, second typed copy	second way	161	5	674	636	621	659	10.2	8.2	13.9

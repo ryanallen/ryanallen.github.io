@@ -390,6 +390,10 @@
   <p>The last five columns ask what kind of word opens a line. They count the openers written only once in the whole text, beside the same for the middle word of each line. Then they take the openers never seen inside a line and count how many become a word seen inside a line once the first letter is taken off. The last column does that for middle words written once, to compare.</p>
   <div class="data" data-src="data/tests/line-openers.tsv">Loading…</div>
   <p class="get"><a href="data/tests/line-openers.tsv" download>Download this table</a> <a href="data/tests/code/line-openers.py" download>The program that made it (line-openers.py)</a></p>
+  <h2 id="line-column">Do the letters down the left edge spell anything?</h2>
+  <p>If the first letters of the lines carried a message of their own, the same runs of letters would come back in different paragraphs. I took every run of 3, 4 and 5 line-first letters in paragraphs of five lines or more. Then I made 200 pretend columns that know only which letter tends to follow which, and counted the same things in them. A column that spells words has fewer different runs than the pretend ones, and more runs seen twice.</p>
+  <div class="data" data-src="data/tests/line-column.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/line-column.tsv" download>Download this table</a> <a href="data/tests/code/line-column.py" download>The program that made it (line-column.py)</a></p>
   <h2 id="line-second">Which letter opens each line of a paragraph?</h2>
   <p>This is a recount of what tavie and takrobat found on the Voynich Ninja forum. For paragraphs of four lines or more, on both typed copies, it gives the share of lines that open with each letter, by the line’s number in the paragraph. The last three columns compare line 2 with lines 3 on. The first is how far apart their opening letters are, from 0 to 1. The next two are the same number after putting lines 2 on in a mixed-up order inside each paragraph, 300 times: the average, and the biggest one that came up.</p>
   <div class="data" data-src="data/tests/line-second.tsv">Loading…</div>
