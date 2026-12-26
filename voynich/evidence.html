@@ -2121,6 +2121,13 @@
   <div class="data" data-src="data/tests/room-others.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-others.tsv" download>Download the scores</a> <a href="data/tests/code/room-others.py" download>Get room-others.py</a> <a href="data/tests/code/room-length.py" download>room-length.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a></p>
 
+  <h2 id="room-across">What changes when I compare the top of the page with the bottom?</h2>
+  <p>I paired every two final words with the same spelling on one of the <a href="#room-others">twenty pages</a>. First means both were in the first twelve lines I could use, Later means both came after that and Across takes one of each. Agreed requires the same word in all three copies in both places.</p>
+  <p>I took the lower word’s measurements minus the upper one’s, in average letters. Opposite counts pairs where the wider word stops earlier. I multiplied the two changes and divided by the number of appearances of the word at line ends on that page. Sum adds those products. For the individual pairs it gives the contribution of that pair.</p>
+  <p>I moved the widths around among the same words on the same page 5,000 times. Kept apart only trades widths within the same part of the page. Many words have nobody to trade with that way. The table ends with the individual pairs in order of how much they counted either way. The positions are pixels from the top left of the scan.</p>
+  <div class="data" data-src="data/tests/room-across.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-across.tsv" download>Download the scores</a> <a href="data/tests/code/room-across.py" download>Get room-across.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a> <a href="data/tests/code/room-length.py" download>room-length.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
