@@ -3076,6 +3076,16 @@
   <div class="data" data-src="data/tests/pages-writer.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-writer.tsv" download>Download the scores</a> <a href="data/tests/code/pages-writer.py" download>Get pages-writer.py</a> <a href="data/tests/code/pages-fill.py" download>pages-fill.py</a> <a href="data/tests/code/pages-paras.py" download>pages-paras.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-both.py" download>pages-both.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="writer-favorites">What goes wrong if I let the writer pick familiar words?</h2>
+  <p>I tried six settings on the <a href="#pages-writer">first plant writer’s pages</a>. I gave my writer its usual chance to copy a word from the page, then twice that chance. Each time I tried three settings for how much it likes familiar words.</p>
+  <p>At zero it picks as usual. At 0.12 and 0.24 it leans more toward spellings common in the book when choosing between words it just made up.</p>
+  <p>I kept line lengths in words and paragraph breaks. I left out the gaps around drawings. I used the writer’s usual spelling counts and just the working pages for the layouts. The writer started fresh for each group.</p>
+  <p>I made ten sets at each setting. I picked the smallest total miss on repeats and sharing. A preference of 0.12 and twice the copying won. I compared that with the usual writer on 20 new tries.</p>
+  <p>It came closer on those two counts together 18 times. On the number of different spellings its average came within eight of the book. I used the <a href="#pages-writer">same counts as before</a>.</p>
+  <p>“Twice” counts how often the next word on the page is the same. “Mixed” gives the average if I mix up the words on each page. “Length” counts letters in the typed copy. I also checked that the change left the other writers alone.</p>
+  <div class="data" data-src="data/tests/writer-favorites.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/writer-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/writer-favorites.py" download>Get writer-favorites.py</a> <a href="data/tests/code/pages-writer.py" download>pages-writer.py</a> <a href="data/tests/code/pages-fill.py" download>pages-fill.py</a> <a href="data/tests/code/pages-paras.py" download>pages-paras.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-both.py" download>pages-both.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
