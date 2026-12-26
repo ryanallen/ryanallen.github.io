@@ -1954,6 +1954,19 @@
   <div class="data" data-src="data/tests/room-self.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-self.tsv" download>Download the scores</a> <a href="data/tests/code/room-self.py" download>Get room-self.py</a> <a href="data/tests/code/room-away.py" download>room-away.py</a> <a href="data/tests/room-away.tsv" download>room-away.tsv</a> <a href="data/tests/code/room-option.py" download>room-option.py</a></p>
 
+  <h2 id="room-trim">What if I drop the two most uneven pages?</h2>
+  <p>I kept the <a href="#room-self">same sets of made-up pages</a>. Largest takes out the one or two most uneven right edges in each set separately. Same pages drops the same pages from all the sets. I tried every choice. I only took the pages out of the scoring.</p>
+  <p>I measured how much the remaining pages varied by the standard deviation for each of the five checks. I give the middle answer for the 500 sets and how many varied at least as much as the real pages. I also ran the writer with <a href="#room-copies">the one long word</a> left out of its supply.</p>
+  <div class="data" data-src="data/tests/room-trim.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-trim.tsv" download>Download the scores</a> <a href="data/tests/code/room-trim.py" download>Get room-trim.py</a> <a href="data/tests/code/room-self.py" download>room-self.py</a> <a href="data/tests/code/room-away.py" download>room-away.py</a> <a href="data/tests/code/room-borrow.py" download>room-borrow.py</a></p>
+
+  <h2 id="room-step">Do the lines above and below stop in different places?</h2>
+  <p>I put the twelve measured ends on each page in order from top to bottom. I tried every way to split them into two groups with at least three in each. Share is how much of the squared distance from the page average goes away if each group gets its own average. A positive shift means the lower lines reach farther right, in letter widths.</p>
+  <p>I shuffled the ends on each page 20,000 times. Best picks the best split again each time. Picture keeps the split at the pool or the break by the hole. I’d seen the ends when I picked those spots. Tilt is the absolute correlation between height on the page and where the line stops. Together gives the mean across eleven pages or the largest two scores, picked again on each shuffle.</p>
+  <p>In the Drawn rows I let the ends wander at random with a standard deviation of 0.6 of a letter. I tried a straight edge, a slant of three letters and a step of three letters. These rows give the middle scores and the number at 0.7 or higher for each.</p>
+  <div class="data" data-src="data/tests/room-step.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-step.tsv" download>Download the scores</a> <a href="data/tests/code/room-step.py" download>Get room-step.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a> <a href="data/tests/room-eleven.tsv" download>room-eleven.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
