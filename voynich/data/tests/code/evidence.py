@@ -5162,6 +5162,18 @@ SAVED = {
         ("fourth", "M5", str),
         ("lead", "Inside lead", str),
     ], None),
+    "writer-once": ("writer-once", "writer-once.py", [
+        ("stage", "Step", str),
+        ("rule", "Memory", str),
+        ("seed", "Try", str),
+        ("weight", "Weight", str),
+        ("repeats", "Repeats", str),
+        ("shared", "Shared", str),
+        ("types", "Different words", str),
+        ("top", "Top word %", str),
+        ("same", "Twice %", str),
+        ("length", "Length", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

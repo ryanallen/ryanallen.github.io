@@ -170,10 +170,13 @@ export class Writer {
   }
 
   newWord(tab, A, style) {
-    if (!this.p.patch && !this.p.wide && !this.p.tired) return this.moodWord(tab, A, style);
+    if (!this.once && !this.p.patch && !this.p.wide && !this.p.tired) return this.moodWord(tab, A, style);
     const c = [];
     for (let i = 0; i < 5; i++) c.push(this.moodWord(tab, A, style));
-    return this.pick(c, c.map((w) => this.like(w)));
+    return this.pick(c, c.map((w) => {
+      const second = this.once && w !== this.previous && this.once.get(w) === 1;
+      return this.like(w) * (second ? 4 : 1);
+    }));
   }
 
   /* The habits: liking some letters for a while, and going easy on the ones a line has used. */
@@ -385,6 +388,7 @@ export class Writer {
     }
     const S = this.sheets.get(sheet), seen = [], out = [];
     this.mood = S.mood;
+    this.once = p.secondTurn && hand === '1' && section === 'herbal' ? new Map() : null;
     this.above = null;
     this.freshPage(info, T.lines[at].length);
     let dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 };
@@ -405,6 +409,12 @@ export class Writer {
         const A = i === 0 ? (firstLine ? '¶' : '^') : l.gap.has(i) ? '|' : '<' + last(letters(ws[i - 1]));
         style.tall = i > 0 ? tall : 0;
         style.drift = n >= 3 && i > 0 && i < n - 1 && !l.gap.has(i) && !l.gap.has(i + 1) ? i / (n - 1) - .5 : 0;
+        if (this.once) {
+          // A line ending can change after the writer has picked its last word.
+          this.once.clear();
+          for (const s of seen) this.once.set(s.w, (this.once.get(s.w) || 0) + 1);
+          this.previous = seen.length ? last(seen).w : null;
+        }
         let w = this.remember(ws);
         if (w === null && i > 0 && seen.length && this.random() < p.r_copy * (firstLine ? p.first_copy : 1)) w = this.copyWord(l, i, ws, seen, li, tab, A, style, firstLine);
         if (w === null) w = this.inventWord(l, i, tab, A, style, firstLine, lean);

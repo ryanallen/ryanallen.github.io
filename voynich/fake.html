@@ -15,7 +15,7 @@
   #controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px;margin:14px 0}
   #controls .room{grid-column:1/-1}
   #controls .room label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}
-  #room{width:18px;height:18px;margin:0}
+  #room,#second{width:18px;height:18px;margin:0}
   #controls label{display:block;color:var(--text)}#controls small{display:block;color:var(--muted);font-size:13px}
   #controls input[type=range],#controls select{width:100%;margin-top:4px;min-height:32px}
   #typed{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,monospace;color:var(--muted)}
@@ -43,6 +43,10 @@
     <label>Copying<input id="copy" type="range" min="0" max="3" step="1" value="1"><small>How often the writer copies a word from higher up the page.</small></label>
     <label>Memory<input id="memory" type="range" min="0" max="3" step="1" value="1"><small>How often the writer repeats a pair of words in the same order.</small></label>
     <label>Look-alikes<input id="alike" type="range" min="0" max="3" step="1" value="1"><small>How much a word looks like the ones around it.</small></label>
+    <div class="room" id="second-turn">
+      <label><input id="second" type="checkbox" aria-describedby="second-note">Give a word a second turn</label>
+      <small id="second-note">On plant pages, favor a word used once so far. The word just written gets no extra chance. <a href="meaning.html#writer-once">See how it did</a>.</small>
+    </div>
     <div class="room">
       <label><input id="room" type="checkbox" aria-describedby="room-note">Try shorter words on crowded lines</label>
       <small id="room-note">The writer favors shorter words when it has more to fit on a line. It also favors longer ones when there’s room. <a href="meaning.html#maker-fit">See how it did</a>.</small>
@@ -62,6 +66,7 @@
   <p>The program doesn’t know any words. It follows the rules below, in this order. Quim Quadrada found most of them in the real book and wrote the first program. The last group is mine. Where a rule has a number, it was measured on the real book or tuned to match it.</p>
   <h3>What it learns from the real book first</h3>
   <ul>
+    <li>With “Give a word a second turn” on, the writer picks from five guesses. A word used once on this plant page gets four times its usual weight unless it just came up.</li>
     <li>Which letter can follow which. For every two letters in a row, it counts what came next in the real book. It keeps its own counts for each scribe and each part of the book.</li>
     <li>How a word starts after each last letter of the word before.</li>
     <li>How the last word of a line is spelled, which is different from the others.</li>
