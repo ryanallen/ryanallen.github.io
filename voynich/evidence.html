@@ -2802,6 +2802,24 @@
   <div class="data" data-src="data/tests/pages-limits.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-limits.tsv" download>Download the scores</a> <a href="data/tests/code/pages-limits.py" download>Get pages-limits.py</a> <a href="data/tests/code/pages-piles.py" download>pages-piles.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
 
+  <h2 id="pages-short">Why I kept having to start over</h2>
+  <p>I took the writing out of <a href="#pages-limits">the test that kept starting over</a>. I put a mark down for each word. I got the very same 88,103 redraws.</p>
+  <p>Take the front of leaf 52. It has eight lines with 64 words. When I gave it eight lines picked at random from that group I could expect only 42 words. I needed 50.</p>
+  <p>I had the same trouble on the back of 10 and the fronts of 11 and 53. If I’d let just those four pages come up short, 68,996 of the rejected draws would have counted.</p>
+  <p>Each row shows what happened to one page. The two group counts repeat on every row of that group. Four pages only counts a rejected draw once even if two of those pages fell short. Below 35 uses those very same draws.</p>
+  <div class="data" data-src="data/tests/pages-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-short.tsv" download>Download the scores</a> <a href="data/tests/code/pages-short.py" download>Get pages-short.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-limits.py" download>pages-limits.py</a></p>
+
+  <h2 id="star-edges">Is one word coming up over and over?</h2>
+  <p>I took <a href="#star-rank">the page turn on 111</a> and the last paragraph break on the back of 108. I counted 50 words before and 50 after each one.</p>
+  <p>In Zandbergen and Landini’s copy the number with <i>ed</i> went from 3 to 22 at the turn. On 108 it went from 5 to 28. Even when I threw out every spelling I saw twice or more, the jump was still there.</p>
+  <p>The Ten rows count ten words at a time. Zero starts right after the break. The first number column after Start counts different spellings in that ten. The letter columns count words.</p>
+  <p>The other rows give the share before minus the share after. Once each keeps each spelling once on each side. Singles leaves out any word repeated anywhere in the hundred.</p>
+  <p>I kept the first and last line of every paragraph still and mixed the lines in between. I compared ranks at all the breaks I could check on the six leaves. I kept the sample at 50 words per side.</p>
+  <p>In 5,000 tries just three got a rank as good somewhere as at the turn on 111. I’d already picked the places and the size to try. Mixing the lines can also break up a run of similar writing.</p>
+  <div class="data" data-src="data/tests/star-edges.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-edges.tsv" download>Download the scores</a> <a href="data/tests/code/star-edges.py" download>Get star-edges.py</a> <a href="data/tests/code/star-rank.py" download>star-rank.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
