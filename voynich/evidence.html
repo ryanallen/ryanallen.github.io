@@ -1928,6 +1928,20 @@
   <div class="data" data-src="data/tests/room-pick.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-pick.tsv" download>Download the scores</a> <a href="data/tests/code/room-pick.py" download>Get room-pick.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-back.py" download>room-back.py</a> <a href="data/tests/room-copies.tsv" download>room-copies.tsv</a></p>
 
+  <h2 id="room-borrow">What if I borrow my measurements from the ink?</h2>
+  <p>For each of the eleven pages I made a little pile of word widths and spaces. I measured the word before the last on each line and the space before it. I drew from each pile at random, sometimes keeping the space with its word and sometimes picking the two separately.</p>
+  <p>I aimed at the middle of the <a href="#room-eleven">twelve ends</a> and used the <a href="#room-nearer">closer of two stopping places</a>. I let the mark wander half a letter either way and the words change width by up to 2%. I left the last space alone, let it shrink by up to an eighth of a letter or let it close if needed.</p>
+  <p>I tried all 130 pairs, left out the long word on f107r and separately kept just the <a href="#room-copies">51 pairs</a> the copies agree on. I used the same limits for all 500 sets at each setting. These are the same pages I used to work out what to try.</p>
+  <div class="data" data-src="data/tests/room-borrow.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-borrow.tsv" download>Download the scores</a> <a href="data/tests/code/room-borrow.py" download>Get room-borrow.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-back.py" download>room-back.py</a> <a href="data/tests/code/room-lastink.py" download>room-lastink.py</a> <a href="data/tests/code/room-nearer.py" download>room-nearer.py</a> <a href="data/tests/code/room-recheck.py" download>room-recheck.py</a></p>
+
+  <h2 id="room-option">When does the spare word go in?</h2>
+  <p>I kept the <a href="#room-borrow">word and its space together</a> and let the last space close by up to an eighth of a letter. When a word went past the mark I offered one more. I drew it from all the widths on that page or just the shorter half, including ties.</p>
+  <p>Closer takes the spare if it beats stopping short and going over. Fits takes it if it stays inside the mark. If I take it, the word I put aside starts the next line. Otherwise I go with the closer of the two ordinary choices.</p>
+  <p>I kept the <a href="#room-nearer">first four checks</a> and counted the first word on the next line where I could, within a quarter of a letter. That last measure comes from 57 boxes. A hit means the average or middle answer across the eleven pages came close. An individual page can still be way off.</p>
+  <div class="data" data-src="data/tests/room-option.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-option.tsv" download>Download the scores</a> <a href="data/tests/code/room-option.py" download>Get room-option.py</a> <a href="data/tests/code/room-borrow.py" download>room-borrow.py</a> <a href="data/tests/room-spare.tsv" download>room-spare.tsv</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-nearer.py" download>room-nearer.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
