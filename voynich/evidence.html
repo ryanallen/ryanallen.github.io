@@ -5232,6 +5232,21 @@
   <div class="data" data-src="data/tests/plant-sheet-ends.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-sheet-ends.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-ends.py" download>Get plant-sheet-ends.py</a> <a href="data/tests/code/plant-sheet-size.py" download>plant-sheet-size.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
 
+  <h2 id="plant-sheet-pairs">How often would I pick the same word twice?</h2>
+  <p>I took <a href="#plant-favorites-order">the first five and last five sheets</a> in the order I met them. On each page I tried every way of picking two places. I counted how many pairs in 10,000 gave me the same spelling.</p>
+  <p>I also picked one word on each of two different pages on the same sheet. I averaged the pages or pairs of pages within each sheet first. Extra is how many more matches I got by staying on one page.</p>
+  <p>I mixed up the sheets 4,999 times, then tried again keeping each bundle of sheets together. I counted changes at least as big either way. Low and High leave out a whole bundle each time and give the smallest and largest change.</p>
+  <p>I repeated the count without the commonest word in each book. In all three typed copies that was <i>daiin</i>. The gap got smaller. It also got harder to match by mixing up sheets.</p>
+  <div class="data" data-src="data/tests/plant-sheet-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-pairs.py" download>Get plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
+
+  <h2 id="plant-sheet-length">What if short words are easier to repeat?</h2>
+  <p>I kept each word’s length in place. A three-letter word could trade places with any other three-letter word in the 76 pages. I calculated how many <a href="#plant-sheet-pairs">matching pairs</a> I’d expect out of 10,000.</p>
+  <p>Typed counts each letter in the typed copy. Joined uses Prescott Currier’s groups. For example, <i>ch</i> counts as one. I subtracted what length alone could give me and mixed up sheets and bundles as before.</p>
+  <p>In the first copy without <i>daiin</i>, I got about 31 fewer matches per 10,000 when I picked both words on the same page late in the book. The lengths gave me nine counting typed letters and 16 counting joined letters.</p>
+  <div class="data" data-src="data/tests/plant-sheet-length.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-length.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-length.py" download>Get plant-sheet-length.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
