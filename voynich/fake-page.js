@@ -64,6 +64,7 @@ function write(seed) {
   const [hand, section] = $('kind').value.split(' ');
   $('second').disabled = $('kind').value !== '1 herbal';
   $('tiny-gap').disabled = $('second').disabled;
+  $('short-inside').disabled = $('second').disabled;
   $('picture-list').disabled = $('tiny-gap').disabled || !$('tiny-gap').checked;
   $('earlier').disabled = $('second').disabled || Number($('memory').value) === 0;
   $('long-start').disabled = section === 'pharmaceutical';
@@ -74,6 +75,7 @@ function write(seed) {
   w.p.earlierPairs = $('earlier').checked && !$('earlier').disabled;
   w.p.tinyGap = $('tiny-gap').checked && !$('tiny-gap').disabled;
   w.p.pictureList = $('picture-list').checked && !$('picture-list').disabled;
+  w.p.shortInside = $('short-inside').checked && !$('short-inside').disabled;
   now = { seed, lines: w.page(pages[at]) };
   show();
 }
@@ -133,7 +135,7 @@ function guess(i) {
   $('controls').onchange = () => write(now.seed);
   $('usual').onclick = () => {
     for (const id of ['copy', 'memory', 'alike']) $(id).value = 1;
-    for (const id of ['room', 'second', 'long-start', 'earlier', 'tiny-gap', 'picture-list']) $(id).checked = false;
+    for (const id of ['room', 'second', 'long-start', 'earlier', 'tiny-gap', 'picture-list', 'short-inside']) $(id).checked = false;
     write(now.seed);
   };
   $('deal').onclick = deal;

@@ -391,11 +391,15 @@ export class Writer {
 
   inventWord(l, i, tab, A, style, firstLine, lean) {
     const p = this.p, T = this.T, end = i === l.n - 1, tb = end && l.n > 1 ? this.table(l, true) : tab, by = T.lengths[i === 0 ? 'first' : end ? 'last' : 'mid'] || {};
+    const short = p.shortInside && l.hand === '1' && l.section === 'herbal' &&
+      i > 0 && !end && !l.gap.has(i) && !l.gap.has(i + 1);
     const c = [], wt = [];
     for (let j = 0; j < p.len_cands; j++) {
       const w = this.newWord(tb, A, style), n = letters(w).length;
       c.push(w);
-      wt.push(Math.exp(lean * (n - 4.8)) * (by[Math.min(n, 10)] ?? 1) * (firstLine && i > 0 && (T.words[w] || 0) >= p.fl_rare_min * this.total ? Math.exp(-p.fl_rare) : 1));
+      const weight = by[Math.min(n, 10)] ?? 1;
+      const lengthWeight = short && (n === 1 || n === 2) ? weight * 1.5 : weight;
+      wt.push(Math.exp(lean * (n - 4.8)) * lengthWeight * (firstLine && i > 0 && (T.words[w] || 0) >= p.fl_rare_min * this.total ? Math.exp(-p.fl_rare) : 1));
     }
     let w = this.pick(c, wt);
     if (i === 0 && !l.ps && this.above && letters(w)[0] === this.above && this.random() < Math.min(1, p.avoid_scale * (T.avoid[this.above] ?? .4))) {
