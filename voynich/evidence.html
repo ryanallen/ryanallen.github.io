@@ -3973,6 +3973,16 @@
   <div class="data" data-src="data/tests/plant-usual.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-usual.tsv" download>Download the scores</a> <a href="data/tests/code/plant-usual.py" download>Get plant-usual.py</a> <a href="data/tests/code/plant-visitor.py" download>plant-visitor.py</a> <a href="data/tests/code/plant-little.py" download>plant-little.py</a></p>
 
+  <h2 id="plant-ends">Do the little words before plants look like the ones at line ends?</h2>
+  <p><a href="https://www.voynich.ninja/thread-4762.html">RobGea</a> and <a href="https://www.voynich.ninja/thread-5309.html">zachary.kaelan</a> had already pointed out words like <i>sy</i> in both places. I took the same <a href="#plant-visitor">78 plant pages</a> and left out first words and words just after a picture.</p>
+  <p>I picked a word before a plant and one of the same length on another page. How often did they match? I tried ordinary middle words and then line ends. I counted every possible pair.</p>
+  <p>Some words turn up a lot wherever I look. To allow for that, I also counted matches within each pile, always across pages. I added the two piles’ own match rates and took away twice the rate between them. A smaller gap means more alike. Small samples can give a figure below zero.</p>
+  <p>I took the end gap away from the middle gap. A positive answer favors the line ends. I mixed up which middle words came before plants on each page, keeping their lengths. The last two columns give the average and how many of 999 mixes got at least that high.</p>
+  <p>With two signs I got 51 words before a picture. Thirteen were <i>dy</i> and eight were <i>sy</i>. Leave those out and the edge goes away. With one sign I could only trade eight of the sixteen places for a different spelling. Leaving out <i>s</i> and <i>d</i> gave me no trades at all.</p>
+  <p>The twelve fakes had only <a href="fake.html#picture-words">the picture box</a> checked. I picked these spellings after seeing them.</p>
+  <div class="data" data-src="data/tests/plant-ends.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-ends.tsv" download>Download the scores</a> <a href="data/tests/code/plant-ends.py" download>Get plant-ends.py</a> <a href="data/tests/code/plant-visitor.py" download>plant-visitor.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
