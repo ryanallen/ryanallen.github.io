@@ -2764,6 +2764,25 @@
   <div class="data" data-src="data/tests/star-turn.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-turn.tsv" download>Download the scores</a> <a href="data/tests/code/star-turn.py" download>Get star-turn.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
 
+  <h2 id="pages-piles">What if I only use each word once?</h2>
+  <p>In <a href="#pages-nearby">the last test</a> I could draw the same slip of paper over and over. I tried putting each word in the hat as many times as it appeared in the book. I kept each slip out once I drew it.</p>
+  <p>I kept to the same subject group, hand and way of spelling within each bundle of sheets. I moved words, whole lines or whole pages. I kept the number of whatever I moved on each page, except when moving whole pages.</p>
+  <p>With 50 words per page I expected 5.95 different words in common in the book. Picking with repeats gave me 8.30. Leaving each slip out gave me 6.35. Moving whole lines gave me 6.26.</p>
+  <p>I redrew a group if any page got fewer than 50 words. I had to do that 88,103 times for the lines across all the groups. That rules out a lot of short pages.</p>
+  <p>Moving whole pages I got 5.58. That goes too far the other way. Both counts how often I got at least as big an inside advantage and no more sharing overall. A fake can pass by sharing too little.</p>
+  <div class="data" data-src="data/tests/pages-piles.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-piles.tsv" download>Download the scores</a> <a href="data/tests/code/pages-piles.py" download>Get pages-piles.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="star-widths">The change goes the other way close up</h2>
+  <p>On <a href="#star-flips">the whole front of 111</a> I got more words with <i>ed</i> than on the back. I took just the 50 words on either side of the turn. I got 19 fewer on the front.</p>
+  <p>I found all 589 lines on the six leaves in three typed copies. I used the same paragraph breaks in all three. I tried 25, 50 and 100 words on each side. I counted the front minus the back as a share of the words.</p>
+  <p>The lower count on the front shows up in all three copies. The reference copy draws on Zandbergen and Landini’s, so they’re related. The size of the drop depends on how far I go from the turn.</p>
+  <p>I mixed up the words inside each paragraph in Zandbergen and Landini’s copy. With 50 words on each side I never got as big a change right there in 2,000 tries. I got one at some break 51 times.</p>
+  <p>When I let any of the three sizes count I got there 1,661 times. The short samples can jump around much more. I need to allow for that.</p>
+  <p>Change averages the size of the three differences. As big counts real breaks that did at least as well as the turn. The last three columns count made-up tries.</p>
+  <div class="data" data-src="data/tests/star-widths.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-widths.tsv" download>Download the scores</a> <a href="data/tests/code/star-widths.py" download>Get star-widths.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
