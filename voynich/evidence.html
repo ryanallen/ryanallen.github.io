@@ -5772,6 +5772,24 @@
   <div class="data" data-src="data/tests/plant-star-bath-choice.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-bath-choice.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-bath-choice.py" download>Get plant-star-bath-choice.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
 
+  <h2 id="plant-star-readings">Which reading changes the gap?</h2>
+  <p>I used each reading of the bath pages with each reading of the star pages in the <a href="#plant-star-baths">same test</a>. A word with a mark other than a letter couldn’t match. I counted those words in the bath sample and on each star sheet.</p>
+  <p>I kept the star lines fixed to count gains and losses. I compared every bath reading with the first one, ZL. A loss means I could make the match with ZL and couldn’t make it with that copy.</p>
+  <div class="data" data-src="data/tests/plant-star-readings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-readings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-readings.py" download>Get plant-star-readings.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
+
+  <h2 id="plant-star-common">What happens on the very same lines?</h2>
+  <p>I took whole lines that all the readers had room for in the <a href="#plant-star-readings">same comparison</a>. Clean drops the whole line if any copy has a word with a mark other than a letter.</p>
+  <p>For Words I kept the longest list of identical plain words I could line up in the same order in all three copies. I took the earliest positions in a tie. I left holes in each copy where I’d left words out, so different words could still end up side by side.</p>
+  <div class="data" data-src="data/tests/plant-star-common.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-common.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-common.py" download>Get plant-star-common.py</a> <a href="data/tests/code/plant-star-readings.py" download>plant-star-readings.py</a></p>
+
+  <h2 id="plant-star-gaps">What if I drop the same number of words by chance?</h2>
+  <p>I used the <a href="#plant-star-common">same lines</a> in ZL and Takahashi. On each line I picked as many words at random as I’d kept when I asked for agreement. I left the rest blank. M does that on the bath pages, T on the star pages and Both on both.</p>
+  <p>I tried 199 times in each copy. Each number gives the gap in points between the sheet with 104 and 115 and the average of the other three.</p>
+  <div class="data" data-src="data/tests/plant-star-gaps.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-gaps.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-gaps.py" download>Get plant-star-gaps.py</a> <a href="data/tests/code/plant-star-common.py" download>plant-star-common.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
