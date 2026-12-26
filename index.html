@@ -547,7 +547,7 @@
     <p class="caps">Product Builder</p>
     <h1><span>Ryan</span><span>Allen</span></h1>
     <p class="intro">I’m Principal Product Designer at Scholar. I’ve worked with GoDaddy on domain search and AI, and teams at Lexus, Transamerica, Microsoft, BMW, Disney, and Google Ventures.</p>
-    <div class="links caps"><a href="mailto:hi@ryanallen.com">Email</a><a href="https://www.linkedin.com/in/ryanallencom/">LinkedIn</a></div>
+    <div class="links caps"><a href="/films/">Films</a><a href="/games/">Games</a><a href="mailto:hi@ryanallen.com">Email</a><a href="https://www.linkedin.com/in/ryanallencom/">LinkedIn</a></div>
     <p class="note caps">Enable JavaScript to view the work here.</p>
   </main>
 </noscript>
@@ -572,7 +572,7 @@
 </section>
 <div id="work"></div>
 <section class="fun" id="fun" aria-label="Independent projects">
-  <div class="words-head"><h2>Independent projects</h2><p class="caps">A film, a game, research, and two tools</p></div>
+  <div class="words-head"><h2>Independent projects</h2><p class="caps">Films, games, research, and two tools</p></div>
   <div class="tiles" id="funTiles"></div>
 </section>
 <section class="words" id="words" aria-label="Recommendations">
@@ -795,7 +795,7 @@ const leaftextThemeImage = theme => `${M}leaftext/front-themes/${theme}.webp`;
 const WIDTHS = {
   [M + 'godaddy-aisearch-v1-web.webp']: [1400, 360, 720], [M + 'godaddy-aisearch-v2-web.webp']: [1400, 360, 720],
   [M + 'lexus-finished-pc-web.webp']: [1400, 360, 720], [M + 'lexus-gold-addy-web.webp']: [1400, 360, 720],
-  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720], [M + 'fun/point-at-infinity.webp']: [1280, 360, 720], [M + 'fun/observer.webp']: [1200, 360, 720],
+  [M + 'lexus-finished-screens-web.webp']: [1400, 360, 720],
   'images/gdc-best-in-play-web.webp': [1600, 400, 800],
   'images/howard-stern-web.webp': [1600, 400, 800], [M + 'charter/vitals-dark-web.webp']: [750, 360],
   [M + 'charter/heart-dark-web.webp']: [750, 360], [M + 'charter/sleep-dark.webp']: [600, 360],
@@ -996,8 +996,8 @@ const TIPS = {
   },
   Fun: {
     Leaftext: `Claude can ask Codex to fix a bug, then run the tests when Codex replies. I can finally quit my job as the clipboard.`,
-    'The Point at Infinity': `I asked Opus to make me a film telling me the point of it all, drawn in points and lines of light on the GPU, with a score made from the same clock as the picture.`,
-    Observer: `An interactive horror piece I made. A system built to observe human minds looks through Lovecraft's Shining Trapezohedron, and you live the minds of Lovecraft's witnesses.`,
+    Films: `Watch As You Really Are and The Point at Infinity, along with the Shorts I cut from both films.`,
+    Games: `Draw roads in Pave Rome or look through a stone in Observer and see what Lovecraft's witnesses saw.`,
     'Decoding the Voynich': `I’m trying to read a book from the 1400s. I study its drawings and handwriting, compare languages and test proposed translations.`,
     'Design Canvas': `I built a board that lays HTML prototypes side by side, to edit and comment on them as HTML and CSS.`,
   },
@@ -1082,8 +1082,8 @@ function tile(t, role) {
 }
 const FUN = [
   { name: 'Leaftext', id: 'leaftext', href: 'https://leaftext.com/', themes: LEAFTEXT_THEMES, d: 'phone', stat: 'A desktop app where AI agents work together' },
-  { name: 'The Point at Infinity', href: '/the-point-at-infinity/', img: 'media/fun/point-at-infinity.webp', d: 'screen', stat: 'I asked Opus to make me a video telling me the point of it all, in extreme detail' },
-  { name: 'Observer', href: '/observer/', img: 'media/fun/observer.webp', d: 'screen', stat: 'A system built to observe human minds looks through a stone at the point where every line meets' },
+  { name: 'Films', href: '/films/', img: 'media/collections/films.webp', d: 'screen', stat: 'Films and Shorts drawn in points and lines of light' },
+  { name: 'Games', href: '/games/', img: 'media/collections/games.webp', d: 'screen', stat: 'Games you can play in your browser' },
   { id: 'voynich', name: 'Decoding the Voynich', href: '/voynich/',
     art: ['f32r', 'f83v', 'f67r'].map(page => `<img loading="lazy" decoding="async" src="/voynich/book/${page}-336.webp" alt="">`).join(''),
     stat: 'I’ve studied the pen strokes and compared the text with eight languages. I still can’t read it.' },

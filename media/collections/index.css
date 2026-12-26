@@ -1,0 +1,113 @@
+@font-face {
+  font-family: Jost;
+  font-weight: 300 400;
+  font-display: swap;
+  src: url('/media/fonts/jost-latin.woff2') format('woff2');
+}
+* { box-sizing: border-box }
+:root {
+  --ease: cubic-bezier(.2,.8,.2,1);
+  --gutter: max(5vw, (100vw - 1480px) / 2);
+  --ground: #060606;
+}
+body {
+  background: var(--ground);
+  color: #f6f5f0;
+  margin: 0;
+  font: 300 16px/1.45 Jost, Arial, sans-serif;
+}
+.films { --accent: #ffd498; --still: url('films-still.webp') }
+.games { --accent: #98dcff; --still: url('games-still.webp') }
+a { text-decoration: none; color: inherit }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+header, nav, .more a { display: flex; align-items: center; justify-content: space-between }
+header, span { text-transform: uppercase; font-size: 11px; letter-spacing: .31em }
+header { position: absolute; inset: 0 var(--gutter) auto; z-index: 1; height: 82px }
+nav { gap: clamp(16px,3vw,48px) }
+header a { padding: 14px 0; position: relative }
+nav a { color: #aaa; transition: color .3s }
+nav a:hover, [aria-current] { color: #fff }
+nav a::after, h1::after {
+  content: ''; position: absolute; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  inset: auto 0 6px; transform: scaleX(0); transition: transform .6s var(--ease);
+}
+nav a:hover::after, [aria-current]::after { transform: scaleX(1) }
+.hero { height: clamp(460px,66svh,850px); position: relative; isolation: isolate }
+.scene { position: absolute; inset: 0; background: var(--still) center 39% / auto 100% no-repeat; z-index: -1 }
+canvas { width: 100%; height: 100%; display: block; visibility: hidden }
+canvas.ready { visibility: visible }
+@media (max-width: 650px) {
+  .scene { background-size: 200% auto }
+}
+h1 {
+  position: absolute; inset: auto 0 13%; margin: 0 auto; width: fit-content;
+  font-size: clamp(44px, min(6.1vw,9svh),110px); line-height: 1; font-weight: 300;
+  text-transform: uppercase; letter-spacing: .42em; padding-left: .42em;
+}
+h1::after { inset: auto 0 -26%; transform: none; box-shadow: 0 4px 14px -1px var(--accent) }
+button {
+  position: absolute; right: calc(var(--gutter) - 12px); bottom: 8%;
+  width: 44px; height: 44px; border: 0; background: none; color: #aaa; cursor: pointer;
+}
+button:hover { color: white }
+button::before { content: ''; display: block; width: 5px; height: 12px; border-inline: 1.5px solid; margin: auto }
+button.paused::before { width: 0; height: 0; border: 7px solid transparent; border-left: 11px solid; transform: translateX(5px) }
+main { padding-bottom: 8vw }
+.works, .more { margin-inline: var(--gutter) }
+.works { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(22px,2.6vw,48px) }
+.work { display: block; position: relative; overflow: hidden; aspect-ratio: 2.04; background: #111; isolation: isolate }
+.frame, .frame::after { position: absolute; inset: 0; z-index: -1 }
+.frame::after { content: ''; background: linear-gradient(0deg,#000e,transparent 76%); z-index: 0 }
+img { display: block; width: 100%; height: 100%; object-fit: cover }
+.films .frame img { transform: scale(1.23); transform-origin: 50% 24% }
+.games .frame img { object-position: center top }
+.games .work:nth-child(2) img { transform: scale(1.4); transform-origin: 50% 0 }
+.caption { position: absolute; inset: auto 6% 11% }
+h2, p { font-weight: 300; margin: 0 }
+h2 { font-size: clamp(26px,2.85vw,52px); line-height: 1.15; letter-spacing: -.02em }
+span { display: block; margin-bottom: 10px; color: var(--accent); font-weight: 400 }
+p { font-size: clamp(15px,1.22vw,19px); color: #ddd; margin-top: 10px; max-width: 86% }
+.work::after, .more a::after {
+  content: ''; width: 22px; height: 22px; flex: none;
+  background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' fill='none' stroke='white' stroke-width='1.25'%3E%3Cpath d='M3 19 19 3M3 3H19V19'/%3E%3C/svg%3E");
+}
+.work::after { position: absolute; bottom: 13%; right: 6% }
+.more { margin-top: clamp(40px,5vw,90px); border-bottom: 1px solid #333 }
+.more a { gap: 4vw; padding-block: clamp(24px,2.8vw,48px); border-top: 1px solid #333 }
+.more span { margin: 0 0 0 auto; color: #bcbcbc }
+.more a:hover h2 { color: var(--accent) }
+@media (max-width: 900px) {
+  .works { grid-template-columns: 1fr }
+  h2 { font-size: clamp(26px,5.4vw,42px) }
+  .hero { height: clamp(390px,61svh,620px) }
+}
+@media (max-width: 580px) {
+  header { height: 66px }
+  header, span { font-size: 10px; letter-spacing: .21em }
+  .work { aspect-ratio: 1.45 }
+  .more a { flex-wrap: wrap; gap: 8px 0 }
+  .more span { order: 1; width: 100% }
+  .work::after, .more a::after { width: 16px; height: 16px }
+  h1 { font-size: 10vw }
+  button { bottom: 6% }
+}
+@media (hover: hover) and (pointer: fine) {
+  .caption { transform: translateY(calc(100% - 1.15em - 26px)); font-size: clamp(26px,2.85vw,52px) }
+  @media (max-width: 900px) { .caption { font-size: clamp(26px,5.4vw,42px) } }
+  p { opacity: 0 }
+  .work:is(:hover,:focus-visible) .caption { transform: none }
+  .work:is(:hover,:focus-visible) p { opacity: 1 }
+  .work:is(:hover,:focus-visible) .frame::after { background: linear-gradient(0deg,#000f,transparent 98%) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  h1 { animation: focus 1.05s var(--ease) backwards }
+  h1::after { animation: open 1.2s .18s var(--ease) backwards }
+  @keyframes focus { from { opacity: .15; filter: blur(8px); transform: scale(1.16) } }
+  @keyframes open { from { transform: scaleX(0) } }
+  .frame { transition: transform 1.4s var(--ease) }
+  .caption, .work::after, .more a::after { transition: transform .7s var(--ease) }
+  p { transition: opacity .45s }
+  .work:is(:hover,:focus-visible) .frame { transform: scale(1.06) }
+  .work:hover::after, .more a:hover::after { transform: translate(3px,-3px) }
+}

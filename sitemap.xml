@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ryanallen.com/</loc></url>
+  <url><loc>https://ryanallen.com/films/</loc></url>
+  <url><loc>https://ryanallen.com/games/</loc></url>
   <url><loc>https://ryanallen.com/walletwars/</loc></url>
   <url><loc>https://ryanallen.com/voynich/</loc></url>
   <url><loc>https://ryanallen.com/voynich/trace.html</loc></url>
