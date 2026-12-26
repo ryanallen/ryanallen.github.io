@@ -2527,6 +2527,16 @@ SAVED = {
         ("score", "One change", str),
         ("high", "Of 362880 as many", str),
     ], None),
+    "labels-loop": ("labels-loop", "labels-loop.py", [
+        ("line", "Line", str),
+        ("number", "Word number", str),
+        ("word", "First copy", str),
+        ("kind", "Which word", str),
+        ("x", "Across", str),
+        ("y", "Down", str),
+        ("views", "Views", str),
+        ("marks", "Marks", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
