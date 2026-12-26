@@ -3801,6 +3801,24 @@
   <div class="data" data-src="data/tests/plant-small.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-small.tsv" download>Download the scores</a> <a href="data/tests/code/plant-small.py" download>Get plant-small.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a> <a href="data/tests/plant-size.tsv" download>plant-size.tsv</a></p>
 
+  <h2 id="plant-tiny">Doubling the weight on tiny words</h2>
+  <p>I’d tried <a href="#end-double">giving a one-letter word better odds at the end of a line</a>. This time I tried it inside the lines on the <a href="#plant-size">same plant pages</a>. A tiny word has one or two signs.</p>
+  <p>“Same” is my writer with all four options. When it makes up a word it gets five choices. “Tiny” gives each tiny choice double weight. “Four” does that for words of four signs. The writer can still copy a word instead.</p>
+  <p>The first three counts cover the middles of lines. “Words to move” tells me how many words would have to change length to get the right number at every length. For the rest I used whole pages. I counted the <a href="#plant-trial">extra repeats on a page and sheet</a> and the share taken up by the ten most common words across all the pages.</p>
+  <p>I wanted the average length and the number of tiny words each to come closer at least 12 times in 16 against both other choices. “Tiny” passed. It got closer than “Same” on the count 13 times and on length every time. It beat “Four” every time on both.</p>
+  <p>It got closer than “Same” on repeats across a sheet just five times. It also gave me too many tiny words. I left this out of the writer on the site.</p>
+  <div class="data" data-src="data/tests/plant-tiny.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-tiny.tsv" download>Download the scores</a> <a href="data/tests/code/plant-tiny.py" download>Get plant-tiny.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a> <a href="data/tests/code/plant-exact.py" download>plant-exact.py</a> <a href="data/tests/code/first-together.py" download>first-together.py</a></p>
+
+  <h2 id="plant-spellings">Are they the right little words?</h2>
+  <p>I tried <a href="#plant-tiny">doubling the weight on tiny words</a> on 16 more runs. This time I counted the spellings inside lines. I kept words with one sign separate from words with two.</p>
+  <p>I compared the share of each spelling, counting a missing spelling as zero. I added up the differences without their signs and divided by two. A gap of 0 means the shares match. A gap of 1 means the two lists have nothing in common.</p>
+  <p>I also took the same number of words from each list, as many as the shortest list had. I did that 99 times and averaged the gaps. For comparison I shuffled the book’s words and compared two equal halves, dropping the odd word. Those halves are smaller.</p>
+  <p>With all the words, double weight got closer on the one-sign spellings 11 times. With equal samples it got closer just six times. For two signs it went from twelve to eleven.</p>
+  <p>A few spellings caught my eye after I did the count. The book has 22 copies of <i>ol</i>. With double weight I averaged 44. The book has ten <i>sy</i>. I got just two in all 16 runs put together.</p>
+  <div class="data" data-src="data/tests/plant-spellings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-spellings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-spellings.py" download>Get plant-spellings.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
