@@ -4862,6 +4862,34 @@
   <div class="data" data-src="data/tests/star-before-ee.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-before-ee.tsv" download>Download the scores</a> <a href="data/tests/code/star-before-ee.py" download>Get star-before-ee.py</a> <a href="data/tests/code/star-keep-numbers.py" download>star-keep-numbers.py</a></p>
 
+  <h2 id="star-letter-back">What if I let the fake look back one more letter?</h2>
+  <p>I tried two things on the same sixteen starts. Both favors the <a href="#star-first-choice">tall group</a> ending in <i>y</i> as well as <i>dy</i>. Earlier gives <i>d</i> half as much weight again after a tall letter and two <i>e</i> signs.</p>
+  <p>I used the fourteen pages from the <a href="#star-stages">fake comparison</a> for both the book and the fakes. That leaves out the two sides of 58 from <a href="#star-before-ee">my earlier count</a>.</p>
+  <p>Gap gives the difference in percentage points between the two rates of <i>d</i> after <i>ee</i>. Extra counts how many more I got after a tall letter than I’d expect from mixing the endings on the line.</p>
+  <div class="data" data-src="data/tests/star-letter-back.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-letter-back.tsv" download>Download the scores</a> <a href="data/tests/code/star-letter-back.py" download>Get star-letter-back.py</a> <a href="data/tests/code/star-first-choice.py" download>star-first-choice.py</a> <a href="data/tests/code/star-before-ee.py" download>star-before-ee.py</a></p>
+
+  <h2 id="star-ee-once">Do a few common words give me that extra <i>d</i>?</h2>
+  <p>I gave each spelling one vote in the section. Then I gave it one vote on each page where I saw it. Omit leaves out <i>qo</i> starts. Numbered keeps clear numbered words and still counts only a plain <i>d</i>.</p>
+  <p>I compared the <a href="#star-before-ee">two rates after <i>ee</i></a>. Gap is the difference in percentage points. I mixed what followed the two letters within each section or page and counted ties or farther in either direction.</p>
+  <p>In the last four columns I counted every use. I took out one spelling at a time and showed the one that brought the difference down most.</p>
+  <div class="data" data-src="data/tests/star-ee-once.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-ee-once.tsv" download>Download the scores</a> <a href="data/tests/code/star-ee-once.py" download>Get star-ee-once.py</a> <a href="data/tests/code/star-before-ee.py" download>star-before-ee.py</a> <a href="data/tests/code/star-double-sites.py" download>star-double-sites.py</a></p>
+
+  <h2 id="star-ee-endings">How often does the same beginning take both endings?</h2>
+  <p>I took words with just <i>y</i> or <i>dy</i> after the first <i>ee</i>. Both takes only the beginnings I found with both endings. Others takes every ending outside that pair. Omit leaves out every word beginning with <i>qo</i>.</p>
+  <p>Page counts every use. I mixed the endings on each page. Section counts <a href="#star-ee-once">each spelling once</a>. In Both that gives each beginning exactly one of each ending, so the gap has to be zero.</p>
+  <p>Gap gives the difference in percentage points for a <i>d</i> after <i>ee</i> with and without a tall letter before it. I counted both directions in the last column.</p>
+  <div class="data" data-src="data/tests/star-ee-endings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-ee-endings.tsv" download>Download the scores</a> <a href="data/tests/code/star-ee-endings.py" download>Get star-ee-endings.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a> <a href="data/tests/code/star-before-ee.py" download>star-before-ee.py</a></p>
+
+  <h2 id="star-ee-votes">Do the common beginnings get too many votes?</h2>
+  <p>I left out words starting with <i>qo</i>. I took <a href="#star-ee-endings">the beginnings with both endings</a>. By uses gives the difference in percentage points for the longer ending after a tall letter and elsewhere. Without this leaves out the beginning on that row.</p>
+  <p>Then I gave each beginning one vote. I traded the labels Tall and Other 9,999 times. I kept both endings of a beginning together. I counted differences at least as far from the expected value in either direction.</p>
+  <p>I also traded labels within four groups by how often I found the beginning. The groups start at two, five, ten and twenty uses.</p>
+  <div class="data" data-src="data/tests/star-ee-votes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-ee-votes.tsv" download>Download the scores</a> <a href="data/tests/code/star-ee-votes.py" download>Get star-ee-votes.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a> <a href="data/tests/code/star-ee-endings.py" download>star-ee-endings.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
