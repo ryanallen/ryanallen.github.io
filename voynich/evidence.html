@@ -4849,6 +4849,19 @@
   <div class="data" data-src="data/tests/star-stages.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-stages.tsv" download>Download the scores</a> <a href="data/tests/code/star-stages.py" download>Get star-stages.py</a> <a href="data/tests/code/star-tall.py" download>star-tall.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
 
+  <h2 id="star-first-choice">Can I help by changing which suggestions I keep?</h2>
+  <p>Tall gives a suggestion half as much weight again if it ends in a tall letter, one or more <i>e</i> signs and <i>dy</i>. All gives that preference to anything ending in <i>dy</i>. I used the same sixteen starts for both and for the usual fake.</p>
+  <p>I compared the <a href="#star-tall">six groups</a> one at a time. Miss by adds up how far off I was in each group. The last column leaves out <i>qokeey</i> and <i>qokeedy</i>. The first scores count <a href="#star-family">doubles and nearby repeats</a>.</p>
+  <div class="data" data-src="data/tests/star-first-choice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-first-choice.tsv" download>Download the scores</a> <a href="data/tests/code/star-first-choice.py" download>Get star-first-choice.py</a> <a href="data/tests/code/star-family.py" download>star-family.py</a> <a href="data/tests/code/star-tall.py" download>star-tall.py</a></p>
+
+  <h2 id="star-before-ee">Does the sign before <i>ee</i> matter?</h2>
+  <p><a href="https://voynich.net/Arch/2000/07/msg00010.html">René Zandbergen and Jorge Stolfi</a> discussed words ending in <i>edy</i> and <i>eedy</i> in 2000. <a href="https://griffonagedotcom.wordpress.com/2021/09/20/transitional-probabilities-in-the-voynich-manuscript/">Patrick Feaster</a> counted what follows <i>ee</i> in his study of <i>qokeedy</i>.</p>
+  <p>I took the first <i>ee</i> in each clear word. I checked whether <i>k</i>, <i>t</i>, <i>p</i> or <i>f</i> came just before it and whether <i>d</i> came just after it. A third <i>e</i> counts as a miss.</p>
+  <p>I traded what came after <i>ee</i> within the clear stretch of the line. I counted every way to get as far from the expected count after a tall letter in either direction. Omit leaves out words starting with <i>qo</i>.</p>
+  <div class="data" data-src="data/tests/star-before-ee.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-before-ee.tsv" download>Download the scores</a> <a href="data/tests/code/star-before-ee.py" download>Get star-before-ee.py</a> <a href="data/tests/code/star-keep-numbers.py" download>star-keep-numbers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
