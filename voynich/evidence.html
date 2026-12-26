@@ -2857,6 +2857,25 @@
   <div class="data" data-src="data/tests/pages-fit.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-fit.tsv" download>Download the scores</a> <a href="data/tests/code/pages-fit.py" download>Get pages-fit.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
 
+  <h2 id="pages-cutoff">Did giving the lines room help all four pages?</h2>
+  <p>I went back to <a href="#pages-short">the four short pages</a>. I tried 500 mixes. This time I kept the first try every time, including pages that came up short of 50 words.</p>
+  <p>I ignored the widths. The front of 52 came up short 463 times. I traded lines by tenths of the picture width. It never came up short.</p>
+  <p>On the front of 53 I went from 334 short tries to 470. On the front of 11 I went from 439 to 483. I’d made things worse on both.</p>
+  <p>I tried twentieths of the width and kept the lines I couldn’t measure still. I got all 124 pages over the line in 17 tries. By then 39% of the lines were staying on the same page.</p>
+  <p>The group names give the hand, spelling group, section and bundle. Same place means a line stayed in its own spot. Zero width groups lets any line trade within its group.</p>
+  <div class="data" data-src="data/tests/pages-cutoff.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-cutoff.tsv" download>Download the scores</a> <a href="data/tests/code/pages-cutoff.py" download>Get pages-cutoff.py</a> <a href="data/tests/code/pages-fit.py" download>pages-fit.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
+
+  <h2 id="pages-slots">Where did the long lines come from?</h2>
+  <p>I found a catch in <a href="#pages-cutoff">the test that worked so well on 52</a>. Seven of its lines went into one group. Only one line from another page was wide enough to join them.</p>
+  <p>That gave me eight lines to fill seven places. I had to put at least six of those lines right back on the page they came from.</p>
+  <p>On the front of 53 the seventh and eighth lines have nine words each. I couldn’t get clean measurements for either. I put them in with the other lines I couldn’t measure. That group averaged fewer than seven words.</p>
+  <p>On the front of 11 two lines have ten words each. The group I put them in averaged fewer than eight. Even so the average for the page went up a little when I kept the widths.</p>
+  <p>Span groups the lines by tenths of the picture width. Boxes leaves out spaces. Overlap group allows boxes to overlap if the next one starts farther along. A minus one means I couldn’t use the measurement.</p>
+  <p>The next columns give the number of choices by span, the actual word count and what I’d expect in the different mixes. Other pages gives signs per word elsewhere in the same span group.</p>
+  <div class="data" data-src="data/tests/pages-slots.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-slots.tsv" download>Download the scores</a> <a href="data/tests/code/pages-slots.py" download>Get pages-slots.py</a> <a href="data/tests/code/pages-cutoff.py" download>pages-cutoff.py</a> <a href="data/tests/code/pages-fit.py" download>pages-fit.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
