@@ -4228,6 +4228,14 @@
   <div class="data" data-src="data/tests/plant-units.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-units.tsv" download>Download the scores</a> <a href="data/tests/code/plant-units.py" download>Get plant-units.py</a> <a href="data/tests/code/plant-distinct.py" download>plant-distinct.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a></p>
 
+  <h2 id="plant-clear-lines">What about lines with no picture in the way?</h2>
+  <p>I picked 284 pairs of lines that <a href="#plant-units">the last check</a> missed. Both lines had to be in the same paragraph. I used each line once. They’re on the same pages I’ve been using all along.</p>
+  <p>Say I see <i>red hat</i> on one line and <i>bed sheet</i> on the next. I can switch the ends and get <i>red sheet</i> and <i>bed hat</i>. The last two letters before both spaces are still <i>ed</i>.</p>
+  <p>I looked for each pair of words on other sheets. I counted a match if I found it at least once. I gave each pair of lines equal weight even when I could switch them in several places.</p>
+  <p>I picked two joined signs for this check. They had to be the same just before the spaces or just after them. I could make 920 switches. Only 195 changed the number of matches.</p>
+  <div class="data" data-src="data/tests/plant-clear-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-clear-lines.tsv" download>Download the scores</a> <a href="data/tests/code/plant-clear-lines.py" download>Get plant-clear-lines.py</a> <a href="data/tests/code/plant-units.py" download>plant-units.py</a> <a href="data/tests/code/plant-distinct.py" download>plant-distinct.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
