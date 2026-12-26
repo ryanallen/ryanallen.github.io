@@ -4170,6 +4170,35 @@
   <div class="data" data-src="data/tests/plant-landings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-landings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-landings.py" download>Get plant-landings.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
 
+  <h2 id="plant-rare-pairs">How many pairs had a chance to match?</h2>
+  <p>I took the <a href="#plant-direction">same pairs</a> and counted how often I saw each word at an ordinary space on another sheet. The first had to come before the space and the second after it. I sorted the pairs by the rarer word’s count.</p>
+  <p>Same sheet counts the places where I found both words in those positions somewhere on one other sheet. I didn’t require them to be together for that count.</p>
+  <p>I drew as many pairs from each group as I could match in both directions for both the book and the comparison text. Both found counts the ones drawn where neither word was missing.</p>
+  <p>I took 999 samples. I could still pick the right direction on average in all twenty pieces of Italian and Latin laid out each way. Three of the six fakes favored each direction.</p>
+  <div class="data" data-src="data/tests/plant-rare-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-rare-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/plant-rare-pairs.py" download>Get plant-rare-pairs.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
+
+  <h2 id="plant-spaces">Can I find the direction at ordinary spaces?</h2>
+  <p>I kept the <a href="#plant-landings">same lines</a> and tried an ordinary space in place of the plant. I left out spaces where either word touched the picture. I could do that on both lines of 91 pairs.</p>
+  <p>I tried every choice of an ordinary space on each line. I took the average for each pair of lines so a long line didn’t get more say than a short one.</p>
+  <p>I found about 21 matches reading across an ordinary space and about fourteen after switching the ends of the lines. At the actual plants I got seven and four.</p>
+  <div class="data" data-src="data/tests/plant-spaces.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-spaces.tsv" download>Download the scores</a> <a href="data/tests/code/plant-spaces.py" download>Get plant-spaces.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
+
+  <h2 id="plant-single-space">What if I only get one try per line?</h2>
+  <p>I picked just one <a href="#plant-spaces">ordinary space</a> per line at random. I did it 999 times. I kept the same pairs of lines and looked for the same words together on other sheets.</p>
+  <p>Lead is how many more matches I got by going straight across than by switching the ends of two lines. A sheet wins if its lead is above zero.</p>
+  <p>Low lead counts draws where I did no better at spaces than at plants. Low vote does that for wins less losses. The last two columns compare the average lead on each sheet with the lead at the plants.</p>
+  <div class="data" data-src="data/tests/plant-single-space.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-single-space.tsv" download>Download the scores</a> <a href="data/tests/code/plant-single-space.py" download>Get plant-single-space.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-spaces.py" download>plant-spaces.py</a></p>
+
+  <h2 id="plant-hands-way">What did the other hands do at a plant?</h2>
+  <p>I took the other thirty working plant pages. I found 37 pairs of lines I could use for <a href="#plant-direction">the same test</a>. I kept the three hands separate. I tried six fresh fakes on the same layouts.</p>
+  <p>Look in tells you whose writing I checked for the same word pair. Spaces counts the ordinary spaces in that whole pile. I always skipped the sheet I was testing.</p>
+  <p>In the other hands put together I found three matches going across and three going down. I couldn’t find a single match either way when I stayed with the same hand.</p>
+  <div class="data" data-src="data/tests/plant-hands-way.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-hands-way.tsv" download>Download the scores</a> <a href="data/tests/code/plant-hands-way.py" download>Get plant-hands-way.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
