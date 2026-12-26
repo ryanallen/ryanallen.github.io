@@ -2265,6 +2265,19 @@
   <div class="data" data-src="data/tests/labels-auto.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-auto.tsv" download>Download the scores</a> <a href="data/tests/code/labels-auto.py" download>Get labels-auto.py</a> <a href="data/tests/code/labels-slope.py" download>labels-slope.py</a> <a href="data/tests/code/labels-before-l.py" download>labels-before-l.py</a></p>
 
+  <h2 id="labels-centers">Where did the computer put the windows?</h2>
+  <p>I mixed up the <a href="#labels-auto">20 new words</a>. I looked at them twice the size with a ruler and picked the middle of each loop before I looked up the answer list. I could see the writing and I already knew the scores for the whole set.</p>
+  <p>Outside means the middle I picked fell outside the computer’s window, 39 pixels across and 15 high. Close means within five pixels both ways. The numbers start at the top left of each scan. Both tilts use the centers I picked. The picture numbers for the earlier words follow the order they came up in without repeats.</p>
+  <p>In the ten new pairs I got a bigger tilt for <i>a</i> every time. There’s just one way to get that in all 1,024 ways of trading names in the pairs. I tried 20,000 random trades too. I got it 25 times.</p>
+  <div class="data" data-src="data/tests/labels-centers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-centers.tsv" download>Download the scores</a> <a href="data/tests/code/labels-centers.py" download>Get labels-centers.py</a> <a href="data/tests/code/labels-auto.py" download>labels-auto.py</a> <a href="data/tests/code/labels-slope.py" download>labels-slope.py</a></p>
+
+  <h2 id="labels-move">How close did I have to get to the middle?</h2>
+  <p>I moved the <a href="#labels-centers">centers I picked</a> two pixels in each direction. The first number is across, the second down. For Partner I gave each word the move I’d made from the automatic center for the other word in the pair. For Other pages I took the middle move each way on all the other pages of that group and rounded it to a whole pixel.</p>
+  <p>Shift measures the difference between the moves I made for the two letters. The rest measure the difference in tilt. I took <i>a</i> minus <i>o</i> each time. I tried every way of trading names inside the pairs. Either way counts differences at least that big in either direction.</p>
+  <div class="data" data-src="data/tests/labels-move.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-move.tsv" download>Download the scores</a> <a href="data/tests/code/labels-move.py" download>Get labels-move.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a> <a href="data/tests/code/labels-auto.py" download>labels-auto.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

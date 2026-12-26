@@ -1,0 +1,33 @@
+Group	Where	Measure	Pairs	a higher	Equal	a minus o	Trades	As high	Either way
+Earlier	Shift	Across	13	9	1	7.076923	8192	586	1172
+Earlier	Shift	Down	13	9	1	1.923077	8192	536	1072
+Earlier	Move 0, 0	Center	13	11	0	0.568893	8192	6	12
+Earlier	Move 0, 0	Five heights	13	9	0	0.223046	8192	621	1242
+Earlier	Move -2, 0	Center	13	12	0	0.583686	8192	3	6
+Earlier	Move -2, 0	Five heights	13	8	0	0.353685	8192	89	178
+Earlier	Move 2, 0	Center	13	8	0	0.366864	8192	240	480
+Earlier	Move 2, 0	Five heights	13	7	1	0.166131	8192	1354	2708
+Earlier	Move 0, -2	Center	13	11	0	0.700338	8192	4	8
+Earlier	Move 0, -2	Five heights	13	9	0	0.375033	8192	210	420
+Earlier	Move 0, 2	Center	13	7	0	0.039268	8192	3308	6616
+Earlier	Move 0, 2	Five heights	13	8	0	0.004525	8192	3985	7970
+Earlier	Other pages	Center	13	11	0	0.933297	8192	65	130
+Earlier	Other pages	Five heights	13	7	1	0.188685	8192	2240	4480
+Earlier	Partner	Center	13	8	1	0.355295	8192	990	1980
+Earlier	Partner	Five heights	13	9	0	0.361287	8192	477	954
+Fresh	Shift	Across	10	3	0	-3.6	1024	914	248
+Fresh	Shift	Down	10	4	0	1.9	1024	426	852
+Fresh	Move 0, 0	Center	10	10	0	0.709341	1024	1	2
+Fresh	Move 0, 0	Five heights	10	10	0	0.999451	1024	1	2
+Fresh	Move -2, 0	Center	10	10	0	0.416484	1024	1	2
+Fresh	Move -2, 0	Five heights	10	10	0	0.819231	1024	1	2
+Fresh	Move 2, 0	Center	10	10	0	0.940659	1024	1	2
+Fresh	Move 2, 0	Five heights	10	10	0	1.122527	1024	1	2
+Fresh	Move 0, -2	Center	10	10	0	0.753846	1024	1	2
+Fresh	Move 0, -2	Five heights	10	10	0	0.848352	1024	1	2
+Fresh	Move 0, 2	Center	10	9	0	0.538462	1024	2	4
+Fresh	Move 0, 2	Five heights	10	10	0	0.795604	1024	1	2
+Fresh	Other pages	Center	10	7	0	0.175536	1024	332	664
+Fresh	Other pages	Five heights	10	6	0	0.038544	1024	459	918
+Fresh	Partner	Center	10	5	0	-0.247368	1024	655	742
+Fresh	Partner	Five heights	10	5	0	-0.612088	1024	863	324
