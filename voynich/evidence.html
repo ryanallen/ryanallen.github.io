@@ -3377,6 +3377,15 @@
   <div class="data" data-src="data/tests/stem-edge.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stem-edge.tsv" download>Download the scores</a> <a href="data/tests/code/stem-edge.py" download>Get stem-edge.py</a> <a href="data/tests/code/stem-ink.py" download>stem-ink.py</a> <a href="data/tests/code/stem-words.py" download>stem-words.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-again">Does the same word start paragraphs on different pages?</h2>
+  <p>In “A Few Thoughts on Grove Words” in 2015, EMS pointed out that some words that start paragraphs turn up in other places too. <a href="https://www.voynich.ninja/thread-3054.html">MarcoP</a> gave an example of the same word starting several paragraphs on one page in post 40. I left out repeats on the same page.</p>
+  <p>I used the <a href="#first-once">same 543 starts</a>. I could find 242 of those words on another page. Of those, 143 start another paragraph, 111 start another kind of line and 173 show up inside a line. A word can do all three.</p>
+  <p>Then I counted each spelling just once. I got 50 that open paragraphs on more than one page. I mixed up which lines start paragraphs, keeping the writer, section, Currier group, first sign and length the same. I left lines with an unknown writer alone. That gave 336 starts some room to move.</p>
+  <p>In a thousand tries I got about 54 spellings on average. I got 50 or fewer in 145 tries. “Extra” is the difference between the count and the average after mixing.</p>
+  <p>I tried the <a href="#first-unused">rule that favors an unused opening word</a> on my fakes. It brought 15 of the 16 closer to the book on the count. On the difference after mixing it helped ten.</p>
+  <div class="data" data-src="data/tests/first-again.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-again.tsv" download>Download the scores</a> <a href="data/tests/code/first-again.py" download>Get first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
