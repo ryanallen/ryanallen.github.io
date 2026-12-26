@@ -8406,6 +8406,27 @@ SAVED = {
         ("percent", "Percent caught", float),
         ("weak", "As low", int),
     ], None),
+    "plant-note-pairs": ("plant-note-pairs", "plant-note-pairs.py", [
+        ("plant", "Drawing", str),
+        ("picture", "In picture", str),
+        ("note", "In English", str),
+        ("shared", "Both", str),
+        ("points", "Points", int),
+        ("wrong", "Other points", int),
+        ("best", "Best", int),
+        ("tied", "At best", int),
+    ], None),
+    "plant-note-flowers": ("plant-note-flowers", "plant-note-flowers.py", [
+        ("plant", "Drawing", str),
+        ("forms", "Words", str),
+        ("literal", "Literal", int),
+        ("color", "Color", str),
+        ("flower", "Flower", int),
+        ("fruit", "Fruit", int),
+        ("same", "Color match", int),
+        ("description", "Flower notes", str),
+        ("other", "Fruit notes", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
@@ -8637,6 +8658,22 @@ def saved(name):
     save(name, [{HEAD.get(label, label): clear(say(q[c])) if q[c] not in ("", None) else "" for c, label, say in cols} for g in f.split("+") if (ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")).exists() for q in rows(ROOT / (f"{g}.tsv" if "/" in g else f"meaning/{g}.tsv")) if keep is None or keep(q)])
 
 
+def penn_notes():
+    keys = {r[0] for r in importlib.import_module("plant-italian-leaf").rows()}
+    dest = OUT / "erbario"
+    dest.mkdir(parents=True, exist_ok=True)
+    for name, key, cols in [
+        ("erbario.tsv", "id", "id folio image root stem leaves flower fruit"),
+        ("erbario-text.tsv", "of", "folio of line transcription english"),
+    ]:
+        with (dest / name).open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=cols.split(), extrasaction="ignore", delimiter="\t", lineterminator="\n")
+            writer.writeheader()
+            for r in grid.read_tsv(ROOT / "erbario" / name):
+                if r[key] in keys and r.get("line", "0").isdigit():
+                    writer.writerow(r)
+
+
 def code():
     to = OUT / "code"
     to.mkdir(parents=True, exist_ok=True)
@@ -8661,4 +8698,6 @@ if __name__ == "__main__":
             **{n: lambda n=n: saved(n) for n in SAVED}}
     for n in sys.argv[2:] or make:
         make[n]()
+    if not sys.argv[2:] or "plant-note-pairs" in sys.argv[2:]:
+        penn_notes()
     code()
