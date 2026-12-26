@@ -5539,6 +5539,27 @@
   <div class="data" data-src="data/tests/recipe-word-german.tsv">Loading…</div>
   <p class="get"><a href="data/tests/recipe-word-german.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-german.py" download>Get recipe-word-german.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a> <a href="data/tests/code/stack-check.py" download>stack-check.py</a></p>
 
+  <h2 id="recipe-word-languages">Can a readable book score two or less?</h2>
+  <p>I cut three separate runs of 2,400 words into blocks of forty. I used 14 language sets from <a href="https://universaldependencies.org/">Universal Dependencies</a> and 105 files in <a href="#pair-bible">Christodoulopoulos and Steedman’s Bible collection</a>. I started with Mark when I could.</p>
+  <p>In the first collection I kept written words together and ignored accents. In the second I split at anything except letters and their marks. I kept the <a href="#plant-word-after">best gain in each run</a> and brought back the same plant pages and fakes.</p>
+  <p>A run can cross between texts. The three runs from a single language can be a lot alike. For the fakes, Run gives the number to start the writer with.</p>
+  <div class="data" data-src="data/tests/recipe-word-languages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-languages.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-languages.py" download>Get recipe-word-languages.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="recipe-word-eight">What if each word gets eight chances?</h2>
+  <p>I took the <a href="#recipe-word-languages">same samples</a>, the <a href="#recipe-word-german">German columns</a>, both <a href="#plant-word-after">Latin plant books</a> and <a href="#recipe-word-after">the recipes</a>. Each group has four pages or blocks. I took the first use of each word with room after it in each of the first eight groups where I could.</p>
+  <p>Eight words after it give me 28 pairs to compare. I counted how many pairs matched. Expected is the average count when I traded whole lists of following words between blocks. Extra is how many more matches I got per hundred pairs.</p>
+  <p>Mixes counts how often I got at least as many matches in 499 tries. I left samples with fewer than five choices in the table and out of the comparison.</p>
+  <div class="data" data-src="data/tests/recipe-word-eight.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-eight.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-eight.py" download>Get recipe-word-eight.py</a> <a href="data/tests/code/recipe-word-languages.py" download>recipe-word-languages.py</a> <a href="data/tests/code/recipe-word-german.py" download>recipe-word-german.py</a> <a href="data/tests/code/recipe-wide.py" download>recipe-wide.py</a></p>
+
+  <h2 id="recipe-word-plant">Can I spot a pair I put there myself?</h2>
+  <p>In 24 fakes I took the word on the most groups of pages. I kept its first use with room after it in each of the first eight groups. I picked another word on as many of those pages as possible. I broke ties in letter order.</p>
+  <p>I tried putting the second word after the first by trading places with another word on the same page. I left it alone if it was missing or already there. Pairs counts how many of the eight had the pair afterward.</p>
+  <p>Best and High give the word and score with the <a href="#plant-word-after">biggest gain</a>. Mixes counts how often a mix scored as high. Reached does the same for the <a href="#recipe-word-eight">extra matches</a>.</p>
+  <div class="data" data-src="data/tests/recipe-word-plant.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-plant.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-plant.py" download>Get recipe-word-plant.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
