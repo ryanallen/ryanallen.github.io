@@ -2746,6 +2746,24 @@
   <div class="data" data-src="data/tests/star-paragraphs.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-paragraphs.tsv" download>Download the scores</a> <a href="data/tests/code/star-paragraphs.py" download>Get star-paragraphs.py</a> <a href="data/tests/code/star-backs.py" download>star-backs.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
 
+  <h2 id="pages-nearby">Can a fake writer get the inside pages to share more?</h2>
+  <p>I gave my fake writer a pile of words from the same bundle of sheets, subject group, spelling group and hand. For each word I either picked from the pile or copied a random word from the last made-up page.</p>
+  <p>I kept the same number of words on each page and allowed repeats. I started over at any break in the page numbers or change of group. For Faces I used a separate pile of 1,500 random picks for each face of the sheet instead.</p>
+  <p>When I copied a quarter of the time the inside pages had nearly one extra word in common in samples of 50. That sounds close to <a href="#pages-inside">what I got in the book</a>.</p>
+  <p>I split them up. Where the pages faced each other I got about three and a half extra words. Everywhere else the difference vanished. In the book I got less than one extra word either way.</p>
+  <p>Even without copying my pages had too many words in common. I checked how often I got at least as big a difference and how often I got as little sharing overall. Low and High mark the middle 95% of differences.</p>
+  <div class="data" data-src="data/tests/pages-nearby.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-nearby.tsv" download>Download the scores</a> <a href="data/tests/code/pages-nearby.py" download>Get pages-nearby.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="star-turn">Does it change when you turn the page?</h2>
+  <p>I went back to <a href="#star-paragraphs">the six leaves with stars</a>. At every paragraph break I took 50 words on each side if I could. I did the same where you turn the page.</p>
+  <p>I counted how many words had <i>ed</i>, how many had <i>al</i> and how many ended in <i>dy</i>. For each count I took the size of the change as a share of the sample. I averaged the three.</p>
+  <p>On 111 the biggest change came right where you turn the page. I had twelve breaks to choose from on that leaf. I got a change that big on none of the other five page turns.</p>
+  <p>I mixed whole paragraphs on each leaf. In 485 of 5,000 tries I got a turn that big somewhere on the six leaves. I also made up paragraphs by drawing words from each one at random with repeats. I got there 47 times.</p>
+  <p>After paragraph counts from the start of the leaf. As big includes the turn itself. I picked this test after I knew the two sides of 111 looked different.</p>
+  <div class="data" data-src="data/tests/star-turn.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-turn.tsv" download>Download the scores</a> <a href="data/tests/code/star-turn.py" download>Get star-turn.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
