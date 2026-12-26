@@ -5339,6 +5339,21 @@
   <div class="data" data-src="data/tests/plant-letter-once.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-once.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-once.py" download>Get plant-letter-once.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
 
+  <h2 id="plant-letter-sides">Which end of the word varies?</h2>
+  <p>I counted the percentage of words with each of <a href="#plant-letter-settings">15 letters</a> on each page. End counts words ending with it. Other counts words with the letter somewhere else and a different letter at the end.</p>
+  <p>Left takes away what I’d expect from <a href="#plant-line-rates">length and place on the line</a>. I learned that from all the other sheets. I took the average and the spread across 76 pages.</p>
+  <p>On the 16 sheets where I had all four pages I also took the average gap between the two sides of each leaf. Across fold compares the two leaves, averaging the two sides of each first. I counted gaps in either direction.</p>
+  <div class="data" data-src="data/tests/plant-letter-sides.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-sides.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-sides.py" download>Get plant-letter-sides.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a></p>
+
+  <h2 id="plant-letter-home">Can I put two words back on the right pages?</h2>
+  <p>I took 36 words from the start of each of 64 pages, then tried again with the last 36. I put aside every word I saw only once in that sample. From the rest I counted the share of words on each page containing each of <a href="#plant-letter-sides">15 letters</a>.</p>
+  <p>I took two of the words I’d put aside, the same length and from different pages. I added up the shares for the different letters in each word on each page. I put the words where the two scores together came to more.</p>
+  <p>Side compares the two sides of a leaf. Fold compares pages on different leaves of the same sheet. Bundle compares different sheets in a bundle. Far compares bundles.</p>
+  <p>I gave ties half a point and averaged the percentage right over page pairs with a match. Low and High leave out the scores involving one sheet at a time. Many pairs use the same words.</p>
+  <div class="data" data-src="data/tests/plant-letter-home.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-home.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-home.py" download>Get plant-letter-home.py</a> <a href="data/tests/code/plant-letter-sides.py" download>plant-letter-sides.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
