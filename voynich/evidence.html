@@ -5215,6 +5215,23 @@
   <div class="data" data-src="data/tests/plant-favorites-order.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-favorites-order.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorites-order.py" download>Get plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a></p>
 
+  <h2 id="plant-sheet-size">What if I take the same number of words from each page?</h2>
+  <p><a href="https://voynich.nu/extra/rz_lang.html">René Zandbergen</a> compares groups of pages by how often certain letters and words turn up. <a href="https://www.voynich.ninja/thread-3829.html">RobGea</a> counted different spellings by kind of drawing. I stayed with plants in the first hand.</p>
+  <p>I took the first 36 words on each page and tried again with the last 36. In each sample I counted what percent of the writing came from the words in second through twelfth place.</p>
+  <p>Pair uses the first leaf with both sides in my sample. On f90 I used the two sides marked 1. Front and Back take just one side. Page averages the scores for individual pages on a sheet. Four uses whole sheets with four pages in the sample.</p>
+  <p>Omit leaves one sheet out of Pair. I took the first five sheets and the last five in each test. I mixed the sheets 1,999 times and counted changes at least as big either way.</p>
+  <p>On the sheets with four pages each I got a drop of about a point at the start of the pages and about five at the end. I repeated this in <a href="#plant-favorites-order">the same made-up books</a>.</p>
+  <div class="data" data-src="data/tests/plant-sheet-size.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-size.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-size.py" download>Get plant-sheet-size.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a></p>
+
+  <h2 id="plant-sheet-ends">Is the drop really bigger at the ends of pages?</h2>
+  <p>I compared the ends of the <a href="#plant-sheet-size">same pages</a>. Four uses the sheets with four pages. Pair uses one leaf per sheet. I picked the eleven words separately at each end of each sheet.</p>
+  <p>I counted how many more times I saw common words at the end than at the start. I added up that gain on the first five sheets and then on the last five. Points gives the difference per hundred words.</p>
+  <p>I tried 4,999 random orders of the sheets. I also tried all 1,024 ways I could swap the start and end on any of the ten sheets. I counted differences at least as big in either direction.</p>
+  <p>On the four-page sheets one of my 24 made-up books gave as big a difference as the first copy or bigger. With just one leaf per sheet, eleven did.</p>
+  <div class="data" data-src="data/tests/plant-sheet-ends.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-ends.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-ends.py" download>Get plant-sheet-ends.py</a> <a href="data/tests/code/plant-sheet-size.py" download>plant-sheet-size.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
