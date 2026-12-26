@@ -4595,6 +4595,34 @@
   <div class="data" data-src="data/tests/star-agreed-folds.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-agreed-folds.tsv" download>Download the scores</a> <a href="data/tests/code/star-agreed-folds.py" download>Get star-agreed-folds.py</a> <a href="data/tests/code/star-clear.py" download>star-clear.py</a> <a href="data/tests/code/star-folds.py" download>star-folds.py</a></p>
 
+  <h2 id="star-before">What comes just before a double?</h2>
+  <p>I found <i>chedy</i> just before three of the <a href="#star-double-paragraphs">doubles</a>. I left every <i>qokeey</i> in place. I mixed the other words in each clear stretch of a line, then on the whole page.</p>
+  <p>Before and After count places where I could see that neighbor. The gap compares how often <i>chedy</i> came before a double and before a single, in percentage points.</p>
+  <p>I counted tries that matched or beat each result. Most takes the highest count for one word on one side. Any word checks whether that count reached the one for <i>chedy</i>.</p>
+  <div class="data" data-src="data/tests/star-before.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-before.tsv" download>Download the scores</a> <a href="data/tests/code/star-before.py" download>Get star-before.py</a> <a href="data/tests/code/star-double-sites.py" download>star-double-sites.py</a></p>
+
+  <h2 id="star-trade-double">What if I keep the words next to <i>qokeey</i>?</h2>
+  <p>I treated <i>qokeey</i> and <i>qokeey qokeey</i> as one place each. I left the words on either side alone and traded which places got the double. I kept places with a missing neighbor separate.</p>
+  <p>All lets places trade across pages. Page keeps each double on its page. I tried 9,999 trades of the whole set. I counted how often <i>chedy</i> did as well before a double and how often any word did as well on either side.</p>
+  <p>The first four counts need a visible word before the place. Pooled gives the exact chance of that many or more for <i>chedy</i> if I draw from all those places together, ignoring the other side.</p>
+  <div class="data" data-src="data/tests/star-trade-double.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-trade-double.tsv" download>Download the scores</a> <a href="data/tests/code/star-trade-double.py" download>Get star-trade-double.py</a> <a href="data/tests/code/star-before.py" download>star-before.py</a></p>
+
+  <h2 id="star-preceding">Why did six examples drop out of the reference copy?</h2>
+  <p>I checked the fourteen lines where <i>chedy</i> came before <i>qokeey</i> in my first count. A 1 means I also found the pair in the clear stretch in this reading. Whole line looks for the pair anywhere on that line.</p>
+  <p>The totals use all the eligible lines. I needed a clear word before <i>qokeey</i>. If I couldn’t tell what came next I left that place out unless the line ended there.</p>
+  <p>I traded the doubles on each page 9,999 times. Here I checked only the word before a double. I counted ties or better for <i>chedy</i> and for the most frequent word in that spot.</p>
+  <div class="data" data-src="data/tests/star-preceding.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-preceding.tsv" download>Download the scores</a> <a href="data/tests/code/star-preceding.py" download>Get star-preceding.py</a> <a href="data/tests/code/star-trade-double.py" download>star-trade-double.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a></p>
+
+  <h2 id="star-two-forms">Does the numbered shape avoid the double?</h2>
+  <p>I kept the two <a href="#end-shapes">spellings in the reference copy</a> apart. I counted each one on the other lines of the same page. Position starts at one.</p>
+  <p>All takes the fourteen places from the first copy. Exact leaves out the place where the next word in the reference copy is <i>qokee@222</i>. Double comes from the first copy.</p>
+  <p>I tried every way to mark three places as doubles. I counted the ways that put all three after plain <i>chedy</i>. I also tried keeping the doubles on the pages where I found them.</p>
+  <div class="data" data-src="data/tests/star-two-forms.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-two-forms.tsv" download>Download the scores</a> <a href="data/tests/code/star-two-forms.py" download>Get star-two-forms.py</a> <a href="data/tests/code/star-preceding.py" download>star-preceding.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
