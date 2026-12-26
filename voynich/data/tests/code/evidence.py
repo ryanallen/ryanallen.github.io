@@ -3699,6 +3699,18 @@ SAVED = {
         ("f", "Shared high", str),
         ("above", "As high shared", str),
     ], None),
+    "labels-before-l": ("labels-before-l", "labels-before-l.py", [
+        ("pair", "Pair", str),
+        ("line", "Line", str),
+        ("number", "Word number", str),
+        ("word", "Word", str),
+        ("scan", "Scan", str),
+        ("x", "Center x", str),
+        ("y", "Center y", str),
+        ("views", "Picture numbers", str),
+        ("grades", "My calls", str),
+        ("right", "First call agrees", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
