@@ -5703,6 +5703,31 @@
   <div class="data" data-src="data/tests/plant-star-leave.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-leave.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-leave.py" download>Get plant-star-leave.py</a> <a href="data/tests/code/plant-star-inside.py" download>plant-star-inside.py</a> <a href="data/tests/code/recipe-word-writer.py" download>recipe-word-writer.py</a></p>
 
+  <h2 id="plant-star-sheet">Which folded sheet has the fewest extra matches?</h2>
+  <p>I took the first 320 words on each of the <a href="#plant-star-leave">fourteen star pages</a>. I looked for pairs I could find on any of the other three folded sheets. I gave each line at most one point. I mixed the line 199 times as in the <a href="#plant-star-fake-lines">two sections</a>.</p>
+  <p>Extra gives the difference from the mixes per hundred lines. I averaged the pages of each sheet. Gap is how far that sheet fell below the average of the other three.</p>
+  <div class="data" data-src="data/tests/plant-star-sheet.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-sheet.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-sheet.py" download>Get plant-star-sheet.py</a> <a href="data/tests/code/plant-star-leave.py" download>plant-star-leave.py</a> <a href="data/tests/code/plant-star-fake-lines.py" download>plant-star-fake-lines.py</a></p>
+
+  <h2 id="plant-star-chances">Did the line have both words to begin with?</h2>
+  <p>I took <a href="#plant-star-sheet">the same 320 words</a> per page and tried each line against each of the three other sheets in turn. I used the first three pages on the sheet I was checking against. Each comparison can give one match.</p>
+  <p>For a chance I wanted two different words on the line that sat together somewhere on the other sheet. For a hit I wanted them side by side in the same order. Could gives the percent with a chance. Used gives the percent of those chances with a hit.</p>
+  <p>I tried 199 mixes keeping the first word and the <i>y</i> endings in place. Extra is hits above the average per hundred chances. I took each sheet’s score away from the average of the other three to get Gap.</p>
+  <div class="data" data-src="data/tests/plant-star-chances.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-chances.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-chances.py" download>Get plant-star-chances.py</a> <a href="data/tests/code/plant-star-sheet.py" download>plant-star-sheet.py</a></p>
+
+  <h2 id="plant-star-last">What about the other end of 116r?</h2>
+  <p>I found 116r near the top in the <a href="#plant-star-sheet">first 320 words</a>. I let each fake pick its own best page on that count. Then I tried the last 160 words of 116r in each copy and each fake.</p>
+  <p>First and Extra give the extra lines per hundred at the beginning and end. Rows counts all lines in the last cut. Short counts those under five words. Lines counts those with at least one pair I could try.</p>
+  <div class="data" data-src="data/tests/plant-star-last.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-last.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-last.py" download>Get plant-star-last.py</a> <a href="data/tests/code/plant-star-sheet.py" download>plant-star-sheet.py</a> <a href="data/tests/code/recipe-word-writer.py" download>recipe-word-writer.py</a></p>
+
+  <h2 id="plant-star-rates">What changes if I count just the chances?</h2>
+  <p>I used the <a href="#plant-star-chances">same lines both ways</a>. All counts hits per hundred comparisons. Possible counts hits per hundred comparisons where the line had both words. Extra takes away the average from the mixes first.</p>
+  <p>Chance counts how often the line had both words. Rank one is lowest. Gap says how far the sheet fell below the other three on average. Fakes counts how many of 32 fakes had any sheet that far behind.</p>
+  <div class="data" data-src="data/tests/plant-star-rates.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-rates.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-rates.py" download>Get plant-star-rates.py</a> <a href="data/tests/code/plant-star-chances.py" download>plant-star-chances.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
