@@ -5354,6 +5354,20 @@
   <div class="data" data-src="data/tests/plant-letter-home.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-home.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-home.py" download>Get plant-letter-home.py</a> <a href="data/tests/code/plant-letter-sides.py" download>plant-letter-sides.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
 
+  <h2 id="plant-y-choice">Give each page a coin toss for y</h2>
+  <p>I turned on <a href="fake.html#plant-favorites">plant favorites</a>. I tossed a coin for each page. Heads gave a word ending in <i>y</i> twice the weight when the writer picked among words. Tails cut the weight in half.</p>
+  <p>I also tried one toss for the whole sheet, then one of each. With both tosses I took the square root of each weight before multiplying. Base leaves the weights alone.</p>
+  <p>Ending miss averages the errors in <a href="#plant-letter-sides">four measures of final <i>y</i></a>. Rare miss averages the errors in <a href="#plant-letter-home">placing words</a> across the fold and on the back of a leaf near the ends of pages. I used one typed copy, ZL. The last three scores check <a href="#plant-letter-settings">all 15 letters and the words</a>.</p>
+  <div class="data" data-src="data/tests/plant-y-choice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-y-choice.tsv" download>Download the scores</a> <a href="data/tests/code/plant-y-choice.py" download>Get plant-y-choice.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a> <a href="data/tests/code/plant-letter-settings.py" download>plant-letter-settings.py</a></p>
+
+  <h2 id="plant-letter-exchange">Does one letter give away the page?</h2>
+  <p>I repeated <a href="#plant-letter-home">the last 36 words</a> across the fold. Each sheet had one vote. All uses all 15 letters. A letter on its own means I ignored it. Trim ignores the last typed letter of every word. I still paired words by their original lengths.</p>
+  <p>I traded the words I’d set aside between the two leaves, front for front and back for back. I could make the trade on any of 16 sheets. That gave me 65,536 ways to try it, including leaving everything alone.</p>
+  <p>Sheets counts how many gave me a better score with the words in their own places than with the trade. Low and High leave one sheet’s scores out at a time. The last two columns count ties and better scores under the same rule or any of the 17 rules.</p>
+  <div class="data" data-src="data/tests/plant-letter-exchange.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-exchange.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-exchange.py" download>Get plant-letter-exchange.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a> <a href="data/tests/code/plant-letter-sides.py" download>plant-letter-sides.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
