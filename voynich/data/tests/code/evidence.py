@@ -5260,6 +5260,18 @@ SAVED = {
         ("high", "High", str),
         ("assmall", "As small", str),
     ], None),
+    "first-once": ("first-once", "first-once.py", [
+        ("book", "Book", str),
+        ("rule", "Match", str),
+        ("total", "Starts", str),
+        ("fixed", "No choice", str),
+        ("once", "Once", str),
+        ("rate", "Once %", str),
+        ("avg", "Mixed %", str),
+        ("low", "Low", str),
+        ("high", "High", str),
+        ("asmany", "As many", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

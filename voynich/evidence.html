@@ -3202,6 +3202,17 @@
   <div class="data" data-src="data/tests/round-left.tsv">Loading…</div>
   <p class="get"><a href="data/tests/round-left.tsv" download>Download the scores</a> <a href="data/tests/code/round-left.py" download>Get round-left.py</a> <a href="data/tests/code/round-bend.py" download>round-bend.py</a> <a href="data/tests/code/round-ruler.py" download>round-ruler.py</a> <a href="data/tests/code/round-line.py" download>round-line.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-once">Does a paragraph start with a word I’ll never see again?</h2>
+  <p><a href="https://www.reddit.com/r/voynich/comments/1y7s9bf/my_current_research_and_testing/">lit1337</a> asked this in <a href="https://docs.google.com/spreadsheets/d/1ACHZz8mBUOxB9PRWtcV8unBqEdjCCLMNyAqzX3vn7TE/edit#gid=1041168377&amp;range=A26:N27">rounds 14 and 14r</a>. They got about 51 percent against 15 percent by chance. I tried my own count on just the working pages.</p>
+  <p>I used the same 25,209 readable spots across the book and 21 fakes. I counted how often each spelling turns up anywhere I could read it in that copy. A word I see once here could turn up again on a page I put aside.</p>
+  <p>Of the 543 paragraph starts I could compare, 301 had a word I saw once. When I mixed up the words on each page I got about 19 percent. When I mixed up just the first words of lines I got about 30 percent.</p>
+  <p><a href="https://www.voynich.nu/wmod/m6_consider.html">René Zandbergen</a> looked at the tall letters on the front of these words. I tried making the other line starts match the first sign, the number of signs or both. I counted shapes like <i>ch</i> as one.</p>
+  <p>With both rules only 90 starts had another place to go on the same page. Of those, 34 had a word I saw once. The mixes averaged about 27. The “Writer” rows allow other pages by the same hand on the same subject in the same spelling style.</p>
+  <p>I drew 3,000 mixes for each comparison. Low and high mark the middle 95 percent. “As many” counts tries that gave me at least as many once-only words at the start.</p>
+  <p>I used five fakes by Quim Quadrada and 16 by <a href="fake.html#rules">my version of his writer</a>. On the strict same-page test one of his came within two tenths of a percentage point of the book’s extra share.</p>
+  <div class="data" data-src="data/tests/first-once.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-once.tsv" download>Download the scores</a> <a href="data/tests/code/first-once.py" download>Get first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
