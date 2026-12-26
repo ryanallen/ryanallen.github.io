@@ -1,0 +1,29 @@
+Paragraphs	Parts	Height	Sheets	Pages	Spellings by page	Score	Low	Middle	High	Trades	As high	As low	Fake middle	Fake as high
+All	Later minus earlier	Neighbors	11	30	168	0.09811	-0.218225	-0.003999	0.215774	2000	396	1604	0.022823	544
+All	Later minus earlier	Original	11	30	168	0.054749	-0.220235	-0.001509	0.217079	2000	621	1379	-	-
+All	Middle to bottom	Neighbors	11	31	285	0.611064	0.409523	0.501355	0.5932	2000	17	1983	0.526637	69
+All	Middle to bottom	Original	11	31	285	0.608682	0.411379	0.500508	0.590556	2000	19	1981	-	-
+All	Middle to bottom matched	Neighbors	11	30	168	0.594522	0.368453	0.500121	0.634685	2000	196	1804	0.528003	381
+All	Middle to bottom matched	Original	11	30	168	0.595152	0.367389	0.502173	0.632789	2000	198	1802	-	-
+All	Top to bottom	Neighbors	11	30	350	0.630515	0.421126	0.50121	0.583961	2000	2	1998	0.543339	32
+All	Top to bottom	Original	11	30	350	0.642683	0.413303	0.501564	0.589124	2000	0	2000	-	-
+All	Top to bottom matched	Neighbors	11	30	168	0.626587	0.368397	0.503198	0.636033	2000	67	1933	0.530222	172
+All	Top to bottom matched	Original	11	30	168	0.635979	0.369402	0.504642	0.638538	2000	52	1948	-	-
+All	Top to middle	Neighbors	11	30	298	0.519809	0.379143	0.502666	0.622762	2000	810	1190	0.502666	810
+All	Top to middle	Original	11	30	298	0.535609	0.380107	0.501917	0.619996	2000	636	1364	-	-
+All	Top to middle matched	Neighbors	11	30	168	0.496412	0.367899	0.502623	0.629763	2000	1064	936	0.502623	1064
+All	Top to middle matched	Original	11	30	168	0.540404	0.370302	0.502112	0.629858	2000	598	1402	-	-
+Inner paragraphs	Later minus earlier	Neighbors	7	18	82	0.049353	-0.198096	0.000612	0.199561	2000	609	1391	0.000612	609
+Inner paragraphs	Later minus earlier	Original	7	18	82	-0.049925	-0.182176	0.001233	0.199523	2000	1366	634	-	-
+Inner paragraphs	Middle to bottom	Neighbors	8	23	193	0.534531	0.404739	0.501721	0.603839	2000	530	1470	0.501721	530
+Inner paragraphs	Middle to bottom	Original	8	23	193	0.5438	0.393894	0.499581	0.609266	2000	470	1530	-	-
+Inner paragraphs	Middle to bottom matched	Neighbors	7	18	82	0.561256	0.383706	0.500466	0.62017	2000	309	1691	0.500466	309
+Inner paragraphs	Middle to bottom matched	Original	7	18	82	0.53856	0.383903	0.499573	0.615137	2000	532	1468	-	-
+Inner paragraphs	Top to bottom	Neighbors	7	18	158	0.663097	0.412588	0.499066	0.58379	2000	0	2000	0.499066	0
+Inner paragraphs	Top to bottom	Original	7	18	158	0.636836	0.417312	0.500631	0.583032	2000	2	1998	-	-
+Inner paragraphs	Top to bottom matched	Neighbors	7	18	82	0.647416	0.381998	0.501977	0.607173	2000	9	1991	0.501977	9
+Inner paragraphs	Top to bottom matched	Original	7	18	82	0.641133	0.388914	0.500387	0.608075	2000	11	1989	-	-
+Inner paragraphs	Top to middle	Neighbors	7	19	169	0.51475	0.400617	0.501627	0.600318	2000	794	1206	0.501627	794
+Inner paragraphs	Top to middle	Original	7	19	169	0.577714	0.402115	0.499852	0.598865	2000	137	1863	-	-
+Inner paragraphs	Top to middle matched	Neighbors	7	18	82	0.511903	0.378329	0.500715	0.616865	2000	838	1162	0.500715	838
+Inner paragraphs	Top to middle matched	Original	7	18	82	0.588485	0.383828	0.500035	0.616214	2000	141	1859	-	-

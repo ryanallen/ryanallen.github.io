@@ -2361,6 +2361,19 @@
   <div class="data" data-src="data/tests/stack-heights.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-heights.tsv" download>Download the scores</a> <a href="data/tests/code/stack-heights.py" download>Get stack-heights.py</a> <a href="data/tests/code/stack-back.py" download>stack-back.py</a> <a href="data/tests/code/stack-light-boxes.py" download>stack-light-boxes.py</a></p>
 
+  <h2 id="room-thirds">Does the change come all at once?</h2>
+  <p>On the <a href="#room-level">first 31 pages</a> I divided the height from the 10th to the 90th percentile of word centers into thirds. I kept the ends with the nearest third. Each score is the share of wins for the lower word. Matched keeps the same spellings in all three parts. I subtracted the top to middle score from the middle to bottom score for those words.</p>
+  <p>I traded widths within a spelling on a page 2,000 times. Low and high cover the middle 95% of trades. I also made fake pages from those trades by making the words on the last two lines 10% wider. For that I used the widths I got from the height of the neighbors. I tried the whole count again without the first and last paragraphs.</p>
+  <div class="data" data-src="data/tests/room-thirds.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-thirds.tsv" download>Download the scores</a> <a href="data/tests/code/room-thirds.py" download>Get room-thirds.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a> <a href="data/tests/code/room-level.py" download>room-level.py</a></p>
+
+  <h2 id="stack-aim">Did I measure the last letter by mistake?</h2>
+  <p>On each of the <a href="#stack-heights">twelve pages</a> I drew a pair from each group. I asked for the same spelling on different lines and one of each reading. I mixed the pictures and marked the middle of the double loop and the loop of the last letter before looking up the readings. I knew what I was looking for and had seen the scores for these pages. Picture 6 was too hard to place.</p>
+  <p>I checked which mark was nearer the point 55 pixels back and which marks were inside the window. One means yes. I counted light pixels inside the loops at all three positions and tried every trade of readings in complete pairs.</p>
+  <p>With my marks the numbered sign had about 19 fewer light pixels for the first two words and 31 fewer for the others. I could get differences at least that big either way in 646 of 2,048 trades and 508 of 4,096. On the last letter the differences were about one fewer and two more.</p>
+  <div class="data" data-src="data/tests/stack-aim.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-aim.tsv" download>Download the scores</a> <a href="data/tests/code/stack-aim.py" download>Get stack-aim.py</a> <a href="data/tests/code/stack-heights.py" download>stack-heights.py</a> <a href="data/tests/code/stack-back.py" download>stack-back.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
