@@ -5036,6 +5036,14 @@ SAVED = {
         ("high", "High", str),
         ("above", "As many", str),
     ], None),
+    "note-loops": ("note-loops", "note-loops.py", [
+        ("letter", "Letter", str),
+        ("light", "Picture", str),
+        ("level", "Cut", str),
+        ("spaces", "Spaces", str),
+        ("places", "Places", str),
+        ("lost", "All open", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
