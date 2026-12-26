@@ -5298,6 +5298,20 @@
   <div class="data" data-src="data/tests/plant-bundle-letters.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-bundle-letters.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-letters.py" download>Get plant-bundle-letters.py</a> <a href="data/tests/code/plant-bundle-order.py" download>plant-bundle-order.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a></p>
 
+  <h2 id="plant-letter-sheets">Which bundles make the difference?</h2>
+  <p>I took the <a href="#plant-bundle-letters">letter that changed most</a> in each book. In the three copies of the Voynich it was <i>e</i>. A letter like C stands for a bundle. A number after it picks out one folded sheet.</p>
+  <p>Change gives the rise or fall in percentage points from the first four bundles to the last four. On a bundle row, Drop bundle leaves that bundle out. On a sheet row it keeps them all. Middle compares B, C and D with F and G. I left E out throughout.</p>
+  <p>The last two columns count a change in the original direction as positive. Each bundle gets an equal say, however many pages I have from it.</p>
+  <div class="data" data-src="data/tests/plant-letter-sheets.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-sheets.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-sheets.py" download>Get plant-letter-sheets.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
+
+  <h2 id="plant-letter-folds">Which letter goes with the fold?</h2>
+  <p>Fold a sheet of paper in half and you have two leaves, each with a front and a back. I used 13 sheets where I had both sides of both leaves and at least one other such sheet in the same bundle.</p>
+  <p>I counted the percentage of words on each leaf with each <a href="#plant-bundle-letters">common letter</a>. Length takes away what I’d expect from the lengths of the words on that leaf. I used the rate for each <a href="#plant-sheet-length">length</a> across the 13 sheets.</p>
+  <p>I took the gap either way between the two leaves. How much smaller was it on average than if I’d picked another second leaf in the same bundle? I tried all the ways to pair first leaves with second leaves, including the right one. The last two columns count ties and better scores.</p>
+  <div class="data" data-src="data/tests/plant-letter-folds.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-folds.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-folds.py" download>Get plant-letter-folds.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
