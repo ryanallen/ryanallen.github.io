@@ -5056,6 +5056,18 @@ SAVED = {
         ("fewer", "At most", str),
         ("example", "Example", str),
     ], None),
+    "liver-oath": ("liver-oath", "liver-oath.py", [
+        ("spelling", "After so", str),
+        ("book", "Book", str),
+        ("entry", "Entry", str),
+        ("form", "First spelling", str),
+        ("exact", "With x", str),
+        ("both", "Both", str),
+        ("takes", "Then take", str),
+        ("size", "Entries", str),
+        ("tries", "Shuffles", str),
+        ("matched", "As many", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
