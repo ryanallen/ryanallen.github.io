@@ -1,0 +1,153 @@
+Page	Which ends	By eye	Spread	In strip	Difference in readings	Writer	Possible error	Fake spread	Fake in strip	As straight	As few in strip	Both
+Together	Boxes	0	0.78942	4.0	-	Carry	0	1.75389	3.0	0	500	0
+Together	Boxes	0	0.78942	4.0	-	Carry	0.16667	1.75692	3.0	0	500	0
+Together	Boxes	0	0.78942	4.0	-	Carry	0.5	1.77779	3.0	0	500	0
+Together	Boxes	0	0.78942	4.0	-	Last gap	0	0.70515	9.0	418	0	0
+Together	Boxes	0	0.78942	4.0	-	Last gap	0.16667	0.7144	9.0	411	0	0
+Together	Boxes	0	0.78942	4.0	-	Last gap	0.5	0.76405	5.0	320	0	0
+Together	Boxes	0	0.78942	4.0	-	Every gap	0	0.75001	9.0	323	0	0
+Together	Boxes	0	0.78942	4.0	-	Every gap	0.16667	0.75308	9.0	310	0	0
+Together	Boxes	0	0.78942	4.0	-	Every gap	0.5	0.79807	5.0	227	0	0
+Together	Boxes	0	0.78942	4.0	-	Word widths	0	0.80171	9.0	228	0	0
+Together	Boxes	0	0.78942	4.0	-	Word widths	0.16667	0.81089	8.5	209	0	0
+Together	Boxes	0	0.78942	4.0	-	Word widths	0.5	0.85427	5.0	123	0	0
+Together	One check	26	0.85311	4.0	-	Carry	0	1.75389	3.0	0	500	0
+Together	One check	26	0.85311	4.0	-	Carry	0.16667	1.75692	3.0	0	500	0
+Together	One check	26	0.85311	4.0	-	Carry	0.5	1.77779	3.0	0	500	0
+Together	One check	26	0.85311	4.0	-	Last gap	0	0.70515	9.0	481	0	0
+Together	One check	26	0.85311	4.0	-	Last gap	0.16667	0.7144	9.0	482	0	0
+Together	One check	26	0.85311	4.0	-	Last gap	0.5	0.76405	5.0	437	0	0
+Together	One check	26	0.85311	4.0	-	Every gap	0	0.75001	9.0	428	0	0
+Together	One check	26	0.85311	4.0	-	Every gap	0.16667	0.75308	9.0	417	0	0
+Together	One check	26	0.85311	4.0	-	Every gap	0.5	0.79807	5.0	358	0	0
+Together	One check	26	0.85311	4.0	-	Word widths	0	0.80171	9.0	352	0	0
+Together	One check	26	0.85311	4.0	-	Word widths	0.16667	0.81089	8.5	344	0	0
+Together	One check	26	0.85311	4.0	-	Word widths	0.5	0.85427	5.0	249	0	0
+Together	Earlier	99	1.00348	4.0	-	Carry	0	1.75389	3.0	0	500	0
+Together	Earlier	99	1.00348	4.0	-	Carry	0.16667	1.75692	3.0	0	500	0
+Together	Earlier	99	1.00348	4.0	-	Carry	0.5	1.77779	3.0	0	500	0
+Together	Earlier	99	1.00348	4.0	-	Last gap	0	0.70515	9.0	500	0	0
+Together	Earlier	99	1.00348	4.0	-	Last gap	0.16667	0.7144	9.0	499	0	0
+Together	Earlier	99	1.00348	4.0	-	Last gap	0.5	0.76405	5.0	498	0	0
+Together	Earlier	99	1.00348	4.0	-	Every gap	0	0.75001	9.0	497	0	0
+Together	Earlier	99	1.00348	4.0	-	Every gap	0.16667	0.75308	9.0	497	0	0
+Together	Earlier	99	1.00348	4.0	-	Every gap	0.5	0.79807	5.0	492	0	0
+Together	Earlier	99	1.00348	4.0	-	Word widths	0	0.80171	9.0	492	0	0
+Together	Earlier	99	1.00348	4.0	-	Word widths	0.16667	0.81089	8.5	492	0	0
+Together	Earlier	99	1.00348	4.0	-	Word widths	0.5	0.85427	5.0	473	0	0
+Together	Both	115	1.03565	3.0	-	Carry	0	1.75389	3.0	0	500	0
+Together	Both	115	1.03565	3.0	-	Carry	0.16667	1.75692	3.0	0	500	0
+Together	Both	115	1.03565	3.0	-	Carry	0.5	1.77779	3.0	0	500	0
+Together	Both	115	1.03565	3.0	-	Last gap	0	0.70515	9.0	500	0	0
+Together	Both	115	1.03565	3.0	-	Last gap	0.16667	0.7144	9.0	500	0	0
+Together	Both	115	1.03565	3.0	-	Last gap	0.5	0.76405	5.0	499	0	0
+Together	Both	115	1.03565	3.0	-	Every gap	0	0.75001	9.0	499	0	0
+Together	Both	115	1.03565	3.0	-	Every gap	0.16667	0.75308	9.0	499	0	0
+Together	Both	115	1.03565	3.0	-	Every gap	0.5	0.79807	5.0	496	0	0
+Together	Both	115	1.03565	3.0	-	Word widths	0	0.80171	9.0	497	0	0
+Together	Both	115	1.03565	3.0	-	Word widths	0.16667	0.81089	8.5	498	0	0
+Together	Both	115	1.03565	3.0	-	Word widths	0.5	0.85427	5.0	491	0	0
+f103r	Boxes	0	0.79699	5	1	-	-	-	-	-	-	-
+f103r	One check	1	0.71447	5	1	-	-	-	-	-	-	-
+f103r	Earlier	4	0.694	5	1	-	-	-	-	-	-	-
+f103r	Both	4	0.69657	5	1	-	-	-	-	-	-	-
+f103v	Boxes	0	0.60608	4	-	-	-	-	-	-	-	-
+f103v	One check	1	0.75167	3	-	-	-	-	-	-	-	-
+f103v	Earlier	4	1.59984	4	-	-	-	-	-	-	-	-
+f103v	Both	5	1.53682	3	-	-	-	-	-	-	-	-
+f104v	Boxes	0	0.30611	8	0	-	-	-	-	-	-	-
+f104v	One check	1	0.9402	7	0	-	-	-	-	-	-	-
+f104v	Earlier	2	1.65095	7	0	-	-	-	-	-	-	-
+f104v	Both	2	1.65095	7	0	-	-	-	-	-	-	-
+f107r	Boxes	0	1.28389	3	-	-	-	-	-	-	-	-
+f107r	One check	1	1.28376	3	-	-	-	-	-	-	-	-
+f107r	Earlier	4	1.2954	3	-	-	-	-	-	-	-	-
+f107r	Both	5	1.29086	3	-	-	-	-	-	-	-	-
+f108r	Boxes	0	1.09516	3	-	-	-	-	-	-	-	-
+f108r	One check	1	1.09631	3	-	-	-	-	-	-	-	-
+f108r	Earlier	4	1.07564	3	-	-	-	-	-	-	-	-
+f108r	Both	5	1.07394	3	-	-	-	-	-	-	-	-
+f111r	Boxes	0	1.59327	4	-	-	-	-	-	-	-	-
+f111r	One check	1	1.58547	4	-	-	-	-	-	-	-	-
+f111r	Earlier	4	1.65313	4	-	-	-	-	-	-	-	-
+f111r	Both	5	1.64053	4	-	-	-	-	-	-	-	-
+f111v	Boxes	0	0.61055	5	-	-	-	-	-	-	-	-
+f111v	One check	1	0.61589	4	-	-	-	-	-	-	-	-
+f111v	Earlier	4	0.68243	5	-	-	-	-	-	-	-	-
+f111v	Both	5	0.68155	5	-	-	-	-	-	-	-	-
+f115r	Boxes	0	0.58396	4	-	-	-	-	-	-	-	-
+f115r	One check	1	0.54286	4	-	-	-	-	-	-	-	-
+f115r	Earlier	4	0.61517	3	-	-	-	-	-	-	-	-
+f115r	Both	5	0.56683	3	-	-	-	-	-	-	-	-
+f116r	Boxes	0	1.73658	3	0	-	-	-	-	-	-	-
+f116r	One check	1	1.70684	3	0	-	-	-	-	-	-	-
+f116r	Earlier	4	1.82032	3	0	-	-	-	-	-	-	-
+f116r	Both	4	1.82032	3	0	-	-	-	-	-	-	-
+f17v	Boxes	0	2.33633	2	0	-	-	-	-	-	-	-
+f17v	One check	1	2.34385	2	0	-	-	-	-	-	-	-
+f17v	Earlier	3	2.34855	2	0	-	-	-	-	-	-	-
+f17v	Both	3	2.34855	2	0	-	-	-	-	-	-	-
+f24r	Boxes	0	1.40789	3	1	-	-	-	-	-	-	-
+f24r	One check	1	1.41305	3	1	-	-	-	-	-	-	-
+f24r	Earlier	4	1.41189	3	1	-	-	-	-	-	-	-
+f24r	Both	4	1.40671	3	1	-	-	-	-	-	-	-
+f43v	Boxes	0	0.89343	4	1	-	-	-	-	-	-	-
+f43v	One check	1	0.934	4	1	-	-	-	-	-	-	-
+f43v	Earlier	4	1.00044	3	1	-	-	-	-	-	-	-
+f43v	Both	4	0.99735	3	1	-	-	-	-	-	-	-
+f58r	Boxes	0	1.59562	3	0	-	-	-	-	-	-	-
+f58r	One check	1	1.59382	3	0	-	-	-	-	-	-	-
+f58r	Earlier	4	1.58501	3	0	-	-	-	-	-	-	-
+f58r	Both	4	1.58501	3	0	-	-	-	-	-	-	-
+f58v	Boxes	0	0.76896	4	-	-	-	-	-	-	-	-
+f58v	One check	1	0.77356	4	-	-	-	-	-	-	-	-
+f58v	Earlier	4	0.76576	4	-	-	-	-	-	-	-	-
+f58v	Both	5	0.77036	4	-	-	-	-	-	-	-	-
+f75v	Boxes	0	0.76294	8	-	-	-	-	-	-	-	-
+f75v	One check	1	0.91553	7	-	-	-	-	-	-	-	-
+f75v	Earlier	4	1.00651	6	-	-	-	-	-	-	-	-
+f75v	Both	5	1.07663	5	-	-	-	-	-	-	-	-
+f76r	Boxes	0	0.78186	3	-	-	-	-	-	-	-	-
+f76r	One check	1	0.7773	3	-	-	-	-	-	-	-	-
+f76r	Earlier	4	0.77563	3	-	-	-	-	-	-	-	-
+f76r	Both	5	0.77086	3	-	-	-	-	-	-	-	-
+f76v	Boxes	0	0.29823	8	-	-	-	-	-	-	-	-
+f76v	One check	1	0.6229	8	-	-	-	-	-	-	-	-
+f76v	Earlier	4	0.65192	7	-	-	-	-	-	-	-	-
+f76v	Both	5	0.77329	7	-	-	-	-	-	-	-	-
+f78v	Boxes	0	0.80097	4	-	-	-	-	-	-	-	-
+f78v	One check	1	0.79069	4	-	-	-	-	-	-	-	-
+f78v	Earlier	3	0.82552	4	-	-	-	-	-	-	-	-
+f78v	Both	4	0.81508	3	-	-	-	-	-	-	-	-
+f79r	Boxes	0	0.62432	4	-	-	-	-	-	-	-	-
+f79r	One check	1	0.62232	4	-	-	-	-	-	-	-	-
+f79r	Earlier	4	0.62768	5	-	-	-	-	-	-	-	-
+f79r	Both	5	0.62583	5	-	-	-	-	-	-	-	-
+f79v	Boxes	0	1.05599	3	-	-	-	-	-	-	-	-
+f79v	One check	1	1.0697	3	-	-	-	-	-	-	-	-
+f79v	Earlier	3	1.11615	3	-	-	-	-	-	-	-	-
+f79v	Both	4	1.12797	3	-	-	-	-	-	-	-	-
+f80r	Boxes	0	0.77399	4	0	-	-	-	-	-	-	-
+f80r	One check	1	0.76275	4	0	-	-	-	-	-	-	-
+f80r	Earlier	4	0.77669	4	0	-	-	-	-	-	-	-
+f80r	Both	4	0.77669	4	0	-	-	-	-	-	-	-
+f80v	Boxes	0	1.97135	2	1	-	-	-	-	-	-	-
+f80v	One check	1	1.90074	2	1	-	-	-	-	-	-	-
+f80v	Earlier	4	2.08894	2	1	-	-	-	-	-	-	-
+f80v	Both	4	2.08513	2	1	-	-	-	-	-	-	-
+f81v	Boxes	0	0.4951	5	-	-	-	-	-	-	-	-
+f81v	One check	1	0.45439	6	-	-	-	-	-	-	-	-
+f81v	Earlier	4	0.66142	4	-	-	-	-	-	-	-	-
+f81v	Both	5	0.61629	5	-	-	-	-	-	-	-	-
+f83r	Boxes	0	0.72094	5	-	-	-	-	-	-	-	-
+f83r	One check	1	0.71419	5	-	-	-	-	-	-	-	-
+f83r	Earlier	4	0.59034	5	-	-	-	-	-	-	-	-
+f83r	Both	5	0.57691	5	-	-	-	-	-	-	-	-
+f83v	Boxes	0	0.6806	5	89	-	-	-	-	-	-	-
+f83v	One check	1	0.57988	5	89	-	-	-	-	-	-	-
+f83v	Earlier	4	0.77431	4	89	-	-	-	-	-	-	-
+f83v	Both	4	0.77962	4	89	-	-	-	-	-	-	-
+f84r	Boxes	0	1.7915	2	-	-	-	-	-	-	-	-
+f84r	One check	1	1.78961	2	-	-	-	-	-	-	-	-
+f84r	Earlier	4	1.81041	2	-	-	-	-	-	-	-	-
+f84r	Both	5	1.8085	2	-	-	-	-	-	-	-	-
