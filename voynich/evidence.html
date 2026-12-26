@@ -3000,6 +3000,7 @@
 
   <h2 id="note-loops">Could the middle of Oladabas be a damaged s?</h2>
   <p>Someone asked if the fourth letter of <i>oladabas</i> was an 8 with some ink missing. Look at <a href="data/note-four-lines.webp">the second line</a>. The last letters of <i>oladabas</i>, <i>multas</i> and <i>portas</i> look like little 8s.</p>
+  <p><a href="https://herculeaf.wordpress.com/2023/08/28/f116v-most-likely-readings-based-on-glyph-shapes/">Koen Gheuens</a> identified the open <i>d</i> in 2023. His question about the figure 8 was about the last letter of the name.</p>
   <p>In <a href="note-hand.html">the Munich book of charters, Cgm 1515</a>, look at <i>des</i> and <i>das</i> on image 40. The same writer makes an open <i>d</i> and an 8-shaped <i>s</i>. I have only one possible <i>d</i> in the Voynich note.</p>
   <p>I counted light spaces enclosed by ink in the picture above and in photos taken with blue light, green light and the glow under ultraviolet light. These are four views of the same ink.</p>
   <p>I picked the boxes by eye. In each I took the brightness at the fifth and the 75th percentiles. I counted everything darker than a point 35, 50 or 65 percent of the way between them as ink. I ignored spaces smaller than four pixels.</p>
@@ -3008,6 +3009,18 @@
   <p>The first letter has one enclosed space every time. The next has a tall stem with a flag like the one in <i>multas</i>. I still read <i>ol</i>. I can’t pick the name from those two shapes alone.</p>
   <div class="data" data-src="data/tests/note-loops.tsv">Loading…</div>
   <p class="get"><a href="data/tests/note-loops.tsv" download>Download the scores</a> <a href="data/tests/code/note-loops.py" download>Get note-loops.py</a> </p>
+
+  <h2 id="note-s-m">Does a long s mean the word keeps going?</h2>
+  <p><a href="https://herculeaf.wordpress.com/2023/08/28/f116v-most-likely-readings-based-on-glyph-shapes/">Koen Gheuens</a> reads <i>gasmich</i> together because the <i>s</i> is long. Look at the last line of <a href="data/note-four-lines.webp">the note</a>. You can see a tall stroke just before the <i>m</i>.</p>
+  <p>I checked all 47 handwritten texts filed under the 1400s in the Halle and Bochum parts of ReF, the reference collection of early modern German. I used version 1.0.2. These are typed copies. The handwriting varies.</p>
+  <p>I kept words made of letters where the copy of the spelling on the page and the edited text give me one identical word. I needed a lowercase <i>s</i> or <i>ſ</i> with a letter other than <i>s</i> before it.</p>
+  <p>I checked for <i>m</i> next in the word or at the start of the very next word. I included capital <i>M</i>. The first two rows count all eligible letters, whatever follows.</p>
+  <p>I mixed the long and short forms after the same letter in the same file. In the last row I kept just the places before <i>m</i> and moved the word breaks around among them.</p>
+  <p>Low and high give the middle 95 percent of 1,000 tries. The next column counts how often I got that few long letters or fewer. The example gives one place to check in each file with an exception.</p>
+  <p>Four of the fifteen exceptions come from Munich, Cgm 1, file F027. I looked at all four. In <a href="https://www.digitale-sammlungen.de/en/view/bsb00074101?page=459">the last verse on the right</a>, look for <i>das man</i> just below <i>sper</i>. Compare the end of <i>das</i> to the start of <i>sper</i>.</p>
+  <p>The other three are <a href="https://www.digitale-sammlungen.de/en/view/bsb00074101?page=461"><i>das man</i> on the right</a>, <a href="https://www.digitale-sammlungen.de/en/view/bsb00074101?page=685">the word before <i>mer</i> on the left</a> and <a href="https://www.digitale-sammlungen.de/en/view/bsb00074101?page=686"><i>als manicher</i> on the right</a>. All four look short to me. I left the typed counts alone. I haven’t checked the other eleven on the page.</p>
+  <div class="data" data-src="data/tests/note-s-m.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/note-s-m.tsv" download>Download the scores</a> <a href="data/tests/code/note-s-m.py" download>Get note-s-m.py</a> </p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>

@@ -1,0 +1,241 @@
+File	Where	Total	Long	Short	Long %	Low	High	At most	Example
+All	At end	48371	509	47862	1.05	15048	15257	0	
+All	Inside	50750	50077	673	98.67	35330	35540	1000	
+All	End before m	2063	15	2048	0.73	585	653	0	
+All	Inside before m	148	142	6	95.95	99	117	1000	
+All	Move breaks before m	2063	15	2048	0.73	52	63	0	
+F004	At end	228	0	228	0.00	68	83	0	
+F004	Inside	211	210	1	99.53	127	142	1000	
+F004	End before m	18	0	18	0.00	3	9	0	
+F004	Inside before m	0	0	0		0	0		
+F004	Move breaks before m	18	0	18	0.00	0	0	1000	
+F005	At end	51	0	51	0.00	32	42	0	
+F005	Inside	401	391	10	97.51	349	360	1000	
+F005	End before m	1	0	1	0.00	0	1	239	
+F005	Inside before m	3	3	0	100.00	2	3	1000	
+F005	Move breaks before m	1	0	1	0.00	0	0	1000	
+F007	At end	308	0	308	0.00	133	153	0	
+F007	Inside	703	699	4	99.43	546	567	1000	
+F007	End before m	4	0	4	0.00	0	4	29	
+F007	Inside before m	2	2	0	100.00	0	2	1000	
+F007	Move breaks before m	4	0	4	0.00	0	1	329	
+F008	At end	752	0	752	0.00	300	330	0	
+F008	Inside	1477	1467	10	99.32	1135	1166	1000	
+F008	End before m	34	0	34	0.00	7	16	0	
+F008	Inside before m	15	15	0	100.00	11	15	1000	
+F008	Move breaks before m	34	0	34	0.00	0	2	66	
+F022	At end	920	1	919	0.11	279	311	0	
+F022	Inside	676	665	11	98.37	355	388	1000	
+F022	End before m	32	0	32	0.00	7	16	0	
+F022	Inside before m	3	3	0	100.00	0	3	1000	
+F022	Move breaks before m	32	0	32	0.00	1	2	10	
+F024	At end	1433	9	1424	0.63	381	413	0	
+F024	Inside	1257	1232	25	98.01	827	863	1000	
+F024	End before m	43	0	43	0.00	7	16	0	
+F024	Inside before m	9	9	0	100.00	5	9	1000	
+F024	Move breaks before m	43	0	43	0.00	0	1	98	
+F025	At end	1450	4	1446	0.28	429	466	0	
+F025	Inside	1365	1343	22	98.39	882	918	1000	
+F025	End before m	52	1	51	1.92	11	22	0	t18446 groſ manig
+F025	Inside before m	2	2	0	100.00	1	2	1000	
+F025	Move breaks before m	52	1	51	1.92	1	2	488	
+F027	At end	1137	59	1078	5.19	334	364	0	
+F027	Inside	776	756	20	97.42	450	482	1000	
+F027	End before m	65	4	61	6.15	12	24	0	t7296 daſ man
+F027	Inside before m	1	1	0	100.00	0	1	1000	
+F027	Move breaks before m	65	4	61	6.15	4	5	58	
+F045	At end	1004	2	1002	0.20	365	400	0	
+F045	Inside	1309	1296	13	99.01	896	934	1000	
+F045	End before m	66	0	66	0.00	17	30	0	
+F045	Inside before m	6	6	0	100.00	3	6	1000	
+F045	Move breaks before m	66	0	66	0.00	1	3	8	
+F046	At end	1892	2	1890	0.11	478	519	0	
+F046	Inside	948	942	6	99.37	426	464	1000	
+F046	End before m	81	0	81	0.00	15	28	0	
+F046	Inside before m	2	2	0	100.00	0	2	1000	
+F046	Move breaks before m	81	0	81	0.00	0	1	327	
+F048	At end	630	1	629	0.16	164	185	0	
+F048	Inside	511	509	2	99.61	324	347	1000	
+F048	End before m	32	0	32	0.00	6	15	0	
+F048	Inside before m	0	0	0		0	0		
+F048	Move breaks before m	32	0	32	0.00	0	0	1000	
+F067	At end	2015	11	2004	0.55	555	598	0	
+F067	Inside	2369	2364	5	99.79	1777	1816	1000	
+F067	End before m	64	0	64	0.00	16	29	0	
+F067	Inside before m	9	9	0	100.00	3	8	1000	
+F067	Move breaks before m	64	0	64	0.00	3	5	0	
+F069	At end	759	12	747	1.58	319	353	0	
+F069	Inside	1123	1114	9	99.20	774	807	1000	
+F069	End before m	26	0	26	0.00	6	16	0	
+F069	Inside before m	4	4	0	100.00	2	4	1000	
+F069	Move breaks before m	26	0	26	0.00	0	2	29	
+F070	At end	1434	2	1432	0.14	423	459	0	
+F070	Inside	1757	1751	6	99.66	1294	1329	1000	
+F070	End before m	70	0	70	0.00	11	23	0	
+F070	Inside before m	2	2	0	100.00	1	2	1000	
+F070	Move breaks before m	70	0	70	0.00	0	2	155	
+F071	At end	714	128	586	17.93	350	379	0	
+F071	Inside	1284	1279	5	99.61	1029	1056	1000	
+F071	End before m	15	2	13	13.33	5	11	0	t1825 vſ mir
+F071	Inside before m	3	3	0	100.00	0	3	1000	
+F071	Move breaks before m	15	2	13	13.33	3	5	5	
+F091	At end	717	3	714	0.42	248	276	0	
+F091	Inside	768	767	1	99.87	494	521	1000	
+F091	End before m	18	0	18	0.00	4	11	0	
+F091	Inside before m	4	4	0	100.00	2	4	1000	
+F091	Move breaks before m	18	0	18	0.00	0	0	1000	
+F092	At end	651	0	651	0.00	281	314	0	
+F092	Inside	1055	1027	28	97.35	714	745	1000	
+F092	End before m	33	0	33	0.00	11	22	0	
+F092	Inside before m	1	0	1	0.00	0	1	76	
+F092	Move breaks before m	33	0	33	0.00	0	0	1000	
+F096	At end	280	10	270	3.57	107	125	0	
+F096	Inside	402	402	0	100.00	287	306	1000	
+F096	End before m	17	1	16	5.88	4	11	0	t3321 groſ min
+F096	Inside before m	0	0	0		0	0		
+F096	Move breaks before m	17	1	16	5.88	1	1	1000	
+F115	At end	1157	0	1157	0.00	204	228	0	
+F115	Inside	923	919	4	99.57	690	715	1000	
+F115	End before m	54	0	54	0.00	3	12	0	
+F115	Inside before m	0	0	0		0	0		
+F115	Move breaks before m	54	0	54	0.00	0	0	1000	
+F116	At end	1687	2	1685	0.12	343	375	0	
+F116	Inside	1464	1446	18	98.77	1073	1104	1000	
+F116	End before m	83	0	83	0.00	8	20	0	
+F116	Inside before m	0	0	0		0	0		
+F116	Move breaks before m	83	0	83	0.00	0	0	1000	
+F118	At end	1327	10	1317	0.75	375	411	0	
+F118	Inside	1228	1218	10	99.19	819	854	1000	
+F118	End before m	47	0	47	0.00	10	20	0	
+F118	Inside before m	2	2	0	100.00	0	2	1000	
+F118	Move breaks before m	47	0	47	0.00	0	1	325	
+F120	At end	1459	0	1459	0.00	432	465	0	
+F120	Inside	1249	1248	1	99.92	782	818	1000	
+F120	End before m	49	0	49	0.00	8	20	0	
+F120	Inside before m	0	0	0		0	0		
+F120	Move breaks before m	49	0	49	0.00	0	0	1000	
+F137	At end	1627	22	1605	1.35	520	558	0	
+F137	Inside	2203	2193	10	99.55	1657	1694	1000	
+F137	End before m	93	0	93	0.00	28	41	0	
+F137	Inside before m	2	2	0	100.00	1	2	1000	
+F137	Move breaks before m	93	0	93	0.00	0	2	74	
+F138	At end	1548	0	1548	0.00	392	430	0	
+F138	Inside	1310	1302	8	99.39	874	910	1000	
+F138	End before m	86	0	86	0.00	19	32	0	
+F138	Inside before m	0	0	0		0	0		
+F138	Move breaks before m	86	0	86	0.00	0	0	1000	
+F241	At end	1014	0	1014	0.00	284	314	0	
+F241	Inside	1426	1420	6	99.58	1105	1136	1000	
+F241	End before m	26	0	26	0.00	4	10	0	
+F241	Inside before m	2	2	0	100.00	1	2	1000	
+F241	Move breaks before m	26	0	26	0.00	0	1	306	
+F243	At end	2220	1	2219	0.05	647	695	0	
+F243	Inside	1811	1661	150	91.72	967	1015	1000	
+F243	End before m	104	0	104	0.00	20	35	0	
+F243	Inside before m	9	7	2	77.78	1	7	988	
+F243	Move breaks before m	104	0	104	0.00	2	4	0	
+F245	At end	1179	0	1179	0.00	272	300	0	
+F245	Inside	1172	1163	9	99.23	862	892	1000	
+F245	End before m	42	0	42	0.00	13	22	0	
+F245	Inside before m	0	0	0		0	0		
+F245	Move breaks before m	42	0	42	0.00	0	0	1000	
+F246	At end	1251	5	1246	0.40	295	325	0	
+F246	Inside	1095	1089	6	99.45	769	799	1000	
+F246	End before m	50	0	50	0.00	8	17	0	
+F246	Inside before m	10	10	0	100.00	4	9	1000	
+F246	Move breaks before m	50	0	50	0.00	2	4	0	
+F262	At end	700	0	700	0.00	228	255	0	
+F262	Inside	515	511	4	99.22	256	286	1000	
+F262	End before m	14	0	14	0.00	2	8	1	
+F262	Inside before m	1	1	0	100.00	0	1	1000	
+F262	Move breaks before m	14	0	14	0.00	0	1	336	
+F264	At end	565	2	563	0.35	119	139	0	
+F264	Inside	374	370	4	98.93	233	252	1000	
+F264	End before m	23	0	23	0.00	2	8	1	
+F264	Inside before m	0	0	0		0	0		
+F264	Move breaks before m	23	0	23	0.00	0	0	1000	
+F283	At end	1676	1	1675	0.06	372	410	0	
+F283	Inside	1200	1004	196	83.67	593	634	1000	
+F283	End before m	84	0	84	0.00	12	23	0	
+F283	Inside before m	1	1	0	100.00	0	1	1000	
+F283	Move breaks before m	84	0	84	0.00	0	1	147	
+F286	At end	1007	8	999	0.79	303	338	0	
+F286	Inside	821	813	8	99.03	485	517	1000	
+F286	End before m	35	1	34	2.86	5	14	0	t8902 Vorbaſ mehe
+F286	Inside before m	0	0	0		0	0		
+F286	Move breaks before m	35	1	34	2.86	1	1	1000	
+F308	At end	1213	2	1211	0.16	146	165	0	
+F308	Inside	992	992	0	100.00	829	849	1000	
+F308	End before m	51	0	51	0.00	2	10	0	
+F308	Inside before m	3	3	0	100.00	3	3	1000	
+F308	Move breaks before m	51	0	51	0.00	0	0	1000	
+F309	At end	152	1	151	0.66	47	60	0	
+F309	Inside	219	219	0	100.00	160	172	1000	
+F309	End before m	10	0	10	0.00	0	4	72	
+F309	Inside before m	1	1	0	100.00	1	1	1000	
+F309	Move breaks before m	10	0	10	0.00	0	0	1000	
+F310	At end	440	1	439	0.23	110	129	0	
+F310	Inside	386	384	2	99.48	257	276	1000	
+F310	End before m	36	0	36	0.00	6	15	0	
+F310	Inside before m	4	4	0	100.00	3	4	1000	
+F310	Move breaks before m	36	0	36	0.00	0	1	340	
+F312	At end	136	71	65	52.21	109	119	0	
+F312	Inside	1263	1261	2	99.84	1213	1223	1000	
+F312	End before m	8	2	6	25.00	4	8	1	t4078 waſ mit
+F312	Inside before m	3	3	0	100.00	2	3	1000	
+F312	Move breaks before m	8	2	6	25.00	2	4	102	
+F332	At end	1627	7	1620	0.43	521	563	0	
+F332	Inside	1963	1951	12	99.39	1396	1438	1000	
+F332	End before m	93	1	92	1.08	12	26	0	t10865 muſ man
+F332	Inside before m	7	7	0	100.00	3	7	1000	
+F332	Move breaks before m	93	1	92	1.08	2	4	5	
+F094	At end	503	127	376	25.25	340	367	0	
+F094	Inside	1143	1140	3	99.74	899	928	1000	
+F094	End before m	13	3	10	23.08	6	12	0	t463 alſ mín
+F094	Inside before m	1	1	0	100.00	1	1	1000	
+F094	Move breaks before m	13	3	10	23.08	3	3	1000	
+F159	At end	1115	1	1114	0.09	508	555	0	
+F159	Inside	1200	1200	0	100.00	647	691	1000	
+F159	End before m	64	0	64	0.00	24	38	0	
+F159	Inside before m	2	2	0	100.00	0	2	1000	
+F159	Move breaks before m	64	0	64	0.00	0	2	52	
+F161	At end	878	1	877	0.11	470	514	0	
+F161	Inside	1293	1293	0	100.00	779	823	1000	
+F161	End before m	18	0	18	0.00	5	14	0	
+F161	Inside before m	11	11	0	100.00	4	10	1000	
+F161	Move breaks before m	18	0	18	0.00	1	4	8	
+F181	At end	145	0	145	0.00	61	76	0	
+F181	Inside	260	260	0	100.00	184	199	1000	
+F181	End before m	5	0	5	0.00	1	4	20	
+F181	Inside before m	0	0	0		0	0		
+F181	Move breaks before m	5	0	5	0.00	0	0	1000	
+F201	At end	1381	1	1380	0.07	448	486	0	
+F201	Inside	1614	1584	30	98.14	1098	1137	1000	
+F201	End before m	64	0	64	0.00	18	31	0	
+F201	Inside before m	6	5	1	83.33	2	6	925	
+F201	Move breaks before m	64	0	64	0.00	2	4	0	
+F202	At end	1190	2	1188	0.17	436	476	0	
+F202	Inside	1019	1017	2	99.80	543	581	1000	
+F202	End before m	54	0	54	0.00	14	27	0	
+F202	Inside before m	2	2	0	100.00	0	2	1000	
+F202	Move breaks before m	54	0	54	0.00	1	2	9	
+F203	At end	1389	0	1389	0.00	427	463	0	
+F203	Inside	1544	1539	5	99.68	1077	1113	1000	
+F203	End before m	47	0	47	0.00	14	25	0	
+F203	Inside before m	7	5	2	71.43	4	7	491	
+F203	Move breaks before m	47	0	47	0.00	0	1	334	
+F218	At end	1685	0	1685	0.00	300	331	0	
+F218	Inside	855	851	4	99.53	519	550	1000	
+F218	End before m	68	0	68	0.00	5	14	0	
+F218	Inside before m	1	1	0	100.00	0	1	1000	
+F218	Move breaks before m	68	0	68	0.00	0	0	1000	
+F219	At end	172	0	172	0.00	107	125	0	
+F219	Inside	810	810	0	100.00	685	704	1000	
+F219	End before m	4	0	4	0.00	1	4	21	
+F219	Inside before m	7	7	0	100.00	5	7	1000	
+F219	Move breaks before m	4	0	4	0.00	0	0	1000	
+F220	At end	1553	0	1553	0.00	382	417	0	
+F220	Inside	1006	1005	1	99.90	587	622	1000	
+F220	End before m	67	0	67	0.00	8	18	0	
+F220	Inside before m	0	0	0		0	0		
+F220	Move breaks before m	67	0	67	0.00	0	0	1000	

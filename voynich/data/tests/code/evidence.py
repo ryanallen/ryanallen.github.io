@@ -5044,6 +5044,18 @@ SAVED = {
         ("places", "Places", str),
         ("lost", "All open", str),
     ], None),
+    "note-s-m": ("note-s-m", "note-s-m.py", [
+        ("file", "File", str),
+        ("test", "Where", str),
+        ("either", "Total", str),
+        ("tall", "Long", str),
+        ("round", "Short", str),
+        ("percent", "Long %", str),
+        ("low", "Low", str),
+        ("high", "High", str),
+        ("fewer", "At most", str),
+        ("example", "Example", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
