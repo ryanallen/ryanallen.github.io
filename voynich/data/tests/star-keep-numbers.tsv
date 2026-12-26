@@ -1,0 +1,25 @@
+Section	Spaces	Words	List	Stretches	Count	Neighbors	Numbered	Pairs	Highest	Total hits	High hits	Spellings
+Baths	Closed	Plain	Own	639	3653	3014	0	20	5	786	901	ol chedy qokain shedy qokedy qol qokeedy chey qokeey qokal
+Baths	Closed	Plain	Old	639	3653	3014	0	20	5	786	901	ol chedy qokain shedy qokedy qol qokeedy chey qokeey qokal
+Baths	Closed	Plain	ZL	639	3653	3014	0	20	5	631	886	shedy ol chedy qokedy qokain qokeedy qokeey qokal qol shey
+Baths	Closed	Numbered	Own	619	4737	4118	612	22	5	645	933	ol qokain chedy shedy qokedy qol qokeedy chey qokal qokeey
+Baths	Closed	Numbered	Old	619	4737	4118	612	22	5	645	933	ol chedy qokain shedy qokedy qol qokeedy chey qokeey qokal
+Baths	Closed	Numbered	ZL	619	4737	4118	612	22	5	562	927	shedy ol chedy qokedy qokain qokeedy qokeey qokal qol shey
+Baths	Open	Plain	Own	657	3781	3124	0	21	6	788	836	ol chedy qokain shedy qol qokedy chey qokeedy qokeey qokal
+Baths	Open	Plain	Old	657	3781	3124	0	21	6	788	836	ol chedy qokain shedy qol qokedy chey qokeedy qokeey qokal
+Baths	Open	Plain	ZL	657	3781	3124	0	21	6	681	869	shedy ol chedy qokedy qokain qokeedy qokeey qokal qol shey
+Baths	Open	Numbered	Own	621	4842	4221	613	24	6	595	919	ol chedy qokain shedy qokedy qol qokeedy chey qokal or
+Baths	Open	Numbered	Old	621	4842	4221	613	23	6	675	893	ol chedy qokain shedy qol qokedy chey qokeedy qokeey qokal
+Baths	Open	Numbered	ZL	621	4842	4221	613	23	6	546	914	shedy ol chedy qokedy qokain qokeedy qokeey qokal qol shey
+Stars	Closed	Plain	Own	910	6026	5116	0	15	8	770	147	qokeey aiin ar chey chedy al qokain ol qokaiin okeey
+Stars	Closed	Plain	Old	910	6026	5116	0	15	8	770	147	qokeey aiin ar chey chedy al qokain ol qokaiin okeey
+Stars	Closed	Plain	ZL	910	6026	5116	0	20	8	400	135	qokeey chedy qokeedy chey shedy qokain ar okeey qokaiin aiin
+Stars	Closed	Numbered	Own	789	7322	6533	738	20	9	347	33	qokeey aiin ar chey chedy al qokain qokaiin ol qokeedy
+Stars	Closed	Numbered	Old	789	7322	6533	738	16	9	708	19	qokeey aiin ar chey chedy al qokain ol qokaiin okeey
+Stars	Closed	Numbered	ZL	789	7322	6533	738	22	9	278	20	qokeey chedy qokeedy chey shedy qokain ar okeey qokaiin aiin
+Stars	Open	Plain	Own	915	6172	5257	0	16	8	754	117	qokeey aiin ar chey al chedy ol qokain qokaiin okeey
+Stars	Open	Plain	Old	915	6172	5257	0	16	8	754	117	qokeey aiin ar chey al chedy ol qokain qokaiin okeey
+Stars	Open	Plain	ZL	915	6172	5257	0	20	8	405	100	qokeey chedy qokeedy chey shedy qokain ar okeey qokaiin aiin
+Stars	Open	Numbered	Own	790	7470	6680	739	21	9	411	29	qokeey aiin ar chey al chedy ol qokain qokaiin qokeedy
+Stars	Open	Numbered	Old	790	7470	6680	739	17	9	750	33	qokeey aiin ar chey al chedy ol qokain qokaiin okeey
+Stars	Open	Numbered	ZL	790	7470	6680	739	22	9	277	21	qokeey chedy qokeedy chey shedy qokain ar okeey qokaiin aiin

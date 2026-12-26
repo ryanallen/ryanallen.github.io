@@ -4663,6 +4663,41 @@
   <div class="data" data-src="data/tests/star-tall.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-tall.tsv" download>Download the scores</a> <a href="data/tests/code/star-tall.py" download>Get star-tall.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
 
+  <h2 id="star-family">Would it help to favor just the words with those endings?</h2>
+  <p>I gave the last word twice the weight when the fake was looking for a word to copy. All does it for any word. Family does it just for <a href="#star-tall">words with these endings</a>. I used sixteen starts with each rule.</p>
+  <p>Two leaders counts doubles of <i>qokeey</i> and <i>qokeedy</i> together. Related counts the rest of their group. All others gives the number of doubles outside that group. I kept <a href="#star-one-back">the other checks</a> the same.</p>
+  <div class="data" data-src="data/tests/star-family.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-family.tsv" download>Download the scores</a> <a href="data/tests/code/star-family.py" download>Get star-family.py</a> <a href="data/tests/code/star-one-back.py" download>star-one-back.py</a> <a href="data/tests/code/star-tall.py" download>star-tall.py</a></p>
+
+  <h2 id="star-interchange">How often do the two words trade places?</h2>
+  <p><a href="https://www.voynich.net/Arch/2002/02/msg00088.html">Philip Neal and Jorge Stolfi</a> discussed doubled <i>qokeey</i> in 2002. Neal gave a figure of six percent. Stolfi wondered how many words behaved that way.</p>
+  <p><a href="https://www.voynich.ninja/archive/index.php/thread-2033.html">MarcoP</a> also counted <i>qokeedy</i> next to <i>olkeedy</i> in both orders. I wanted a different pair. Here A is <i>qokeey</i> and B is <i>qokeedy</i>.</p>
+  <p>I kept the places where I saw either word on these fourteen pages. I traded the two words within each page or within each clear stretch of a line. I tried each 4,999 times.</p>
+  <p>I counted identical neighbors and runs of at least two where the whole run was alike. Hits count ties or better.</p>
+  <div class="data" data-src="data/tests/star-interchange.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-interchange.tsv" download>Download the scores</a> <a href="data/tests/code/star-interchange.py" download>Get star-interchange.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
+  <h2 id="star-winners">Did I get that answer by picking the two winners?</h2>
+  <p>I counted every way to put <a href="#star-interchange">the two words</a> back in the same clear stretch of a line. A is <i>qokeey</i> and B is <i>qokeedy</i>. I kept each spelling’s count there fixed.</p>
+  <p>Leaders keeps only the ways where both words doubled at least as often as the best of the others. In the reference copy they didn’t both make it. There I put a minus one in the last two columns.</p>
+  <p>The percentages count ties or better for identical neighbors and for runs that are all alike. Can change counts stretches where moving the words could change the second answer. The number after the slash tells you where the stretch starts.</p>
+  <div class="data" data-src="data/tests/star-winners.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-winners.tsv" download>Download the scores</a> <a href="data/tests/code/star-winners.py" download>Get star-winners.py</a> <a href="data/tests/code/star-interchange.py" download>star-interchange.py</a></p>
+
+  <h2 id="star-neal">Does the same word double most on the bathing pages?</h2>
+  <p><a href="#star-interchange">Philip Neal</a> counted doubles and triples for the ten commonest words in a sample of 4,089 words from the bathing pages. I tried his idea on the pages I’m using. My sample is different.</p>
+  <p>I counted exact runs of two and three. I also counted every identical pair, so three in a row gives two pairs. Places needs a word on the right. A rank of zero puts one of the <a href="#star-double-sites">star words</a> outside the top ten.</p>
+  <p>I mixed the words in each clear stretch of a line 999 times. Hits count ties or better for each word, the ten together and the highest count among the ten. I included all sixteen star pages here.</p>
+  <div class="data" data-src="data/tests/star-neal.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-neal.tsv" download>Download the scores</a> <a href="data/tests/code/star-neal.py" download>Get star-neal.py</a> <a href="data/tests/code/star-double-sites.py" download>star-double-sites.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a></p>
+
+  <h2 id="star-keep-numbers">Did leaving out the numbered signs change the top ten?</h2>
+  <p>I tried the <a href="#star-neal">same test</a> in the reference copy with words containing <a href="#end-shapes">numbered signs</a> left out and kept in. I left the numbers just as they were.</p>
+  <p>Own takes the ten commonest words in that count. Old keeps the list I had before letting numbered signs in. ZL takes the words from the first copy with doubtful spaces closed.</p>
+  <p>Pairs counts identical neighbors among those ten words. I mixed each clear stretch of a line 999 times. The last two counts tell how often I matched the total and the highest count for any one word.</p>
+  <div class="data" data-src="data/tests/star-keep-numbers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-keep-numbers.tsv" download>Download the scores</a> <a href="data/tests/code/star-keep-numbers.py" download>Get star-keep-numbers.py</a> <a href="data/tests/star-neal.tsv" download>star-neal.tsv</a> <a href="data/tests/code/star-neal.py" download>star-neal.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
