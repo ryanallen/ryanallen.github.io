@@ -5425,6 +5425,16 @@ SAVED = {
         ("high", "Drop one high", str),
         ("either", "As far", str),
     ], None),
+    "stem-edge": ("stem-edge", "stem-edge.py", [
+        ("group", "Break", str),
+        ("rule", "Kept", str),
+        ("measure", "Measure", str),
+        ("words", "Words", str),
+        ("pages", "Pages", str),
+        ("wider", "Wider pages", str),
+        ("extra", "Extra points", str),
+        ("either", "As far", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
