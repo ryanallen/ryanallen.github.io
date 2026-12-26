@@ -14,7 +14,7 @@ orig=importlib.import_module("room-original")
 N=2000
 
 
-def source():
+def source(details=False):
     listed=list(grid.read_tsv(grid.ROOT/"pages/text-pages.tsv"))
     info={r["page"]:r for r in grid.read_tsv(grid.HOLDOUT) if r["set"]=="development"}
     pages={p for p in info if [r["page"] for r in listed if p in r["images"].split(";")]==[p]
@@ -33,17 +33,20 @@ def source():
         ours=[(l,j,w) for l,row in lines.items() for j,w in enumerate(row,1)]
         match=difflib.SequenceMatcher(None,[w for l,j,w in ours],[words[b[0]][0] for b in boxes],autojunk=False)
         groups=defaultdict(list)
+        centers=defaultdict(list)
         for a,b,n in match.get_matching_blocks():
             for i in range(n):
                 l,j,w=ours[a+i]
-                if j in (1,len(lines[l])) or not w:
-                    continue
                 _,x,y,width,height=boxes[b+i][:5]
                 if min(width,height)>0:
+                    centers[l].append(y+height/2)
+                    if j in (1,len(lines[l])) or not w:
+                        continue
                     groups[w].append((l,y+height/2,np.log(width),np.log(height)))
-        groups=[v for v in groups.values() if len({item[0] for item in v})>1]
+        groups={w:v for w,v in groups.items() if len({item[0] for item in v})>1}
         if groups:
-            yield p,info[p]["sheet"],info[p]["hand"],p in earlier,groups
+            block=(groups,centers) if details else list(groups.values())
+            yield p,info[p]["sheet"],info[p]["hand"],p in earlier,block
 
 
 def estimates(groups,rng):

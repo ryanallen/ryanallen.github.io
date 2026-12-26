@@ -2236,6 +2236,20 @@
   <div class="data" data-src="data/tests/room-down.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-down.tsv" download>Download the scores</a> <a href="data/tests/code/room-down.py" download>Get room-down.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a></p>
 
+  <h2 id="stack-preference">Could a reader with a habit do it?</h2>
+  <p>I kept the 14 sheets where I could do both <a href="#stack-page-forms">page comparisons</a>. On each sheet I took the extra agreement on one page for matching words and subtracted the extra agreement for different words. Each sheet counts once. Least and most leave one sheet out at a time.</p>
+  <p>My pretend reader gives each place a random score from a bell curve centered on zero with a spread of one standard deviation. I add a second draw shared by a whole page or by one spelling on that page. Strength is the standard deviation of that second draw. Zero means there’s no habit.</p>
+  <p>The highest scores get the numbered shape. I keep the number of those shapes for each spelling on the sheet the same as in the reference copy. Low and high leave out the bottom and top 2½% of tries.</p>
+  <div class="data" data-src="data/tests/stack-preference.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-preference.tsv" download>Download the scores</a> <a href="data/tests/code/stack-preference.py" download>Get stack-preference.py</a> <a href="data/tests/code/stack-page-forms.py" download>stack-page-forms.py</a> <a href="data/tests/code/stack-hands.py" download>stack-hands.py</a></p>
+
+  <h2 id="room-wins">How often is the lower word wider?</h2>
+  <p>I took <a href="#room-down">the same pages</a> and the same halfway marks. I paired each copy of a word above the mark with each copy below it. The lower one gets a point if it’s wider and half a point for a tie. I averaged by spelling, then by page, then by sheet. A group with no pair sits out. Least and most leave out one sheet at a time.</p>
+  <p>Under two lines takes out boxes at least twice as tall as the usual step down to the next line. I took the middle step between neighboring line numbers, using the middle of the box centers on each line. Where all the numbers skip I used the next available line. Short letters also drops words containing <i>k</i>, <i>t</i>, <i>p</i> or <i>f</i>.</p>
+  <p>Within 1.5 drops a pair if one box is more than half again as wide or tall as the other. For the slope I dropped the whole spelling on that page if any two of its remaining boxes failed that test. Slope is the fitted change in log width. I repeated the comparisons after trading the sizes within a spelling on each page. Low and high cover the middle 95% of tries.</p>
+  <div class="data" data-src="data/tests/room-wins.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-wins.tsv" download>Download the scores</a> <a href="data/tests/code/room-wins.py" download>Get room-wins.py</a> <a href="data/tests/code/room-down.py" download>room-down.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
