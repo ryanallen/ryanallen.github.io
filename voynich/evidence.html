@@ -3184,6 +3184,15 @@
   <div class="data" data-src="data/tests/round-ruler.tsv">Loading…</div>
   <p class="get"><a href="data/tests/round-ruler.tsv" download>Download the scores</a> <a href="data/tests/code/round-ruler.py" download>Get round-ruler.py</a> <a href="data/tests/code/round-line.py" download>round-line.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="round-bend">Can I predict where the round letters sit by following a bend?</h2>
+  <p>I took the closest two round letters on each line as in <a href="#round-line">the earlier test</a>. I used at least four other words without an <i>o</i> to draw a straight guide and a curved one. At least one of those words had to sit in the middle third of the stretch.</p>
+  <p>I measured how far the holes sat from each guide. I also checked how far apart they were in height after allowing for the bend. I used the same letters both times. All the distances are in pixels.</p>
+  <p>I kept the straight guide and flipped a coin to decide which way to bend it. Then I tried borrowing the bend from another line on the same page. Each time I used a thousand tries.</p>
+  <p>Low and high mark the middle 95 percent of the mixes. “As close” counts how often they came as close as the real curve or closer. The gain tells you how much closer the curve came than the straight guide.</p>
+  <p>For the second and third writers, neither mix matched the curve for predicting where the holes sit. The first writer gave me just 21 pairs here. I couldn’t make a clear call on that one.</p>
+  <div class="data" data-src="data/tests/round-bend.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/round-bend.tsv" download>Download the scores</a> <a href="data/tests/code/round-bend.py" download>Get round-bend.py</a> <a href="data/tests/code/round-line.py" download>round-line.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
