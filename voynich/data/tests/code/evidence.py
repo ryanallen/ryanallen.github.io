@@ -6421,6 +6421,17 @@ SAVED = {
         ("better", "As good as best", int),
         ("rest", "Others", float),
     ], None),
+    "plant-bank": ("plant-bank", "plant-bank.py", [
+        ("rule", "List", str),
+        ("seed", "Run", int),
+        ("all", "Changes needed", int),
+        ("rest", "Others", int),
+        ("tiny", "Short", int),
+        ("dy", "dy", int),
+        ("sy", "sy", int),
+        ("unseen", "Unfamiliar", int),
+        ("length", "Mean length", float),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
