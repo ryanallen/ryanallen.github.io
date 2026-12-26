@@ -5269,6 +5269,21 @@
   <div class="data" data-src="data/tests/plant-bundle-test.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-bundle-test.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-test.py" download>Get plant-bundle-test.py</a> <a href="data/tests/code/plant-sheet-words.py" download>plant-sheet-words.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
 
+  <h2 id="plant-sheet-chor">How much of the drop comes from having more copies of chor?</h2>
+  <p>I tried <a href="#plant-pile">an earlier check</a> with a different count. I left out the commonest word and picked the spelling that gave me the biggest drop in <a href="#plant-sheet-pairs">matches per 10,000</a>. Each fake picked its own word too.</p>
+  <p>I kept the number of uses of that word on each sheet and worked out how often I’d pick it twice on one page if I mixed the sheet’s words. I tried 4,999 mixes to see how often I’d get at least as many matches.</p>
+  <p>On A3 I counted 20 uses of <i>chor</i>. I got fewer matches there than I’d expect. On A2 I found just eight and got far more matches than I’d expect. I looked at every sheet before picking those examples.</p>
+  <div class="data" data-src="data/tests/plant-sheet-chor.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-chor.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-chor.py" download>Get plant-sheet-chor.py</a> <a href="data/tests/code/plant-sheet-words.py" download>plant-sheet-words.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
+
+  <h2 id="plant-bundle-order">Does one spelling get steadily rarer?</h2>
+  <p>I paired up the nine bundles of plant sheets every way I could. I counted how often the word took up a smaller share in the later bundle. Ties count half. A score near 36 means a steady fall. Near zero means a steady rise.</p>
+  <p>I tried the <a href="#plant-leaf-search">same list of common words</a> in each reading. I mixed the order 9,999 times. I counted how often I got as far from 18 in either direction with that word or with any word I tried.</p>
+  <p>The counts run from A through G, then O and Q. That’s the order in the book as it’s bound. I don’t know which sheets the writer did first.</p>
+  <p>I let each fake try 35 words. Where I ran short I filled in with words found on the most pages. The table shows the best for each fake and all the choices for the three readings.</p>
+  <div class="data" data-src="data/tests/plant-bundle-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-bundle-order.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-order.py" download>Get plant-bundle-order.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
