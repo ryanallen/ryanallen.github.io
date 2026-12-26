@@ -3224,6 +3224,16 @@
   <div class="data" data-src="data/tests/first-unused.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-unused.tsv" download>Download the scores</a> <a href="data/tests/code/first-unused.py" download>Get first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-later">Where did I see the other copy?</h2>
+  <p>If I <a href="#first-unused">avoid old words</a> when I start a paragraph, I’d expect to see the other copies of those words later in the book. I tried to catch my own fake writer doing that.</p>
+  <p>I counted a first word if I saw it on at least one other page. I gave it a point on the earliest page I saw it on. I took a point off on the last. In between it got zero.</p>
+  <p>The score is the total per hundred starts. I took away the score for the other lines. That way a page full of new words would have to do something special at the start of a paragraph too.</p>
+  <p>I shuffled the pages 500 times within each hand, subject and spelling style. Pages where I didn’t know the hand stayed put. Low and high mark the middle 95 percent of the differences. The last column counts how often the mix did at least as well.</p>
+  <p>I knew which fakes tried to avoid every word they’d used. Only four of those 16 beat the high mark. When I had the writer start halfway through and come back for the first half, only one did.</p>
+  <p>In the book I could check 242 paragraph starts. I got 58 on the earliest page and 63 on the last. The mixes did as well 145 times. I also don’t know if the pages are in the order anyone wrote them.</p>
+  <div class="data" data-src="data/tests/first-later.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-later.tsv" download>Download the scores</a> <a href="data/tests/code/first-later.py" download>Get first-later.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
