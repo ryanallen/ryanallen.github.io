@@ -4304,6 +4304,32 @@
   <div class="data" data-src="data/tests/plant-common.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-common.tsv" download>Download the scores</a> <a href="data/tests/code/plant-common.py" download>Get plant-common.py</a> <a href="data/tests/code/plant-third.py" download>plant-third.py</a> <a href="data/tests/plant-third.tsv" download>plant-third.tsv</a></p>
 
+  <h2 id="plant-tails">What if I keep every pair on its sheet?</h2>
+  <p>If two lines have <i>chol</i> in the middle I can switch everything after it. That leaves me with the same pairs of words on the sheet. It can change the lengths of the lines.</p>
+  <p>I did that with any word the lines shared. I treated a gap for a picture or a word I couldn’t read as a break. I checked that the counts of all the pairs stayed the same.</p>
+  <p>I counted how many runs of three on each sheet I lost. I lost about 692 of 3,346 on average. I looked for one word in at least six different repeated runs and one pair in at least four. This time I used all the runs.</p>
+  <div class="data" data-src="data/tests/plant-tails.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-tails.tsv" download>Download the scores</a> <a href="data/tests/code/plant-tails.py" download>Get plant-tails.py</a> <a href="data/tests/code/plant-common.py" download>plant-common.py</a> <a href="data/tests/code/plant-third.py" download>plant-third.py</a></p>
+
+  <h2 id="plant-frequent">Which word keeps coming back in the Italian?</h2>
+  <p>The Italian recipes use <i>e</i> for “and.” The first recipe alone has a long list of things to put in a pie. I kept seeing <i>e togli</i>, “and take.”</p>
+  <p>I counted how many different repeated runs of three had each pair. When I <a href="#plant-common">mixed up the words</a>, the pair at the top was <i>e e</i> every time.</p>
+  <p>I dropped any run with the most common word in it. I didn’t join up the words on either side. Left shows how many runs I could still use.</p>
+  <div class="data" data-src="data/tests/plant-frequent.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-frequent.tsv" download>Download the scores</a> <a href="data/tests/code/plant-frequent.py" download>Get plant-frequent.py</a> <a href="data/tests/code/plant-common.py" download>plant-common.py</a> <a href="data/tests/code/plant-third.py" download>plant-third.py</a></p>
+
+  <h2 id="plant-accents">Did I break up the Italian words?</h2>
+  <p>My first count split <i>bronça</i> at the <i>ç</i> and lost <i>è</i> altogether. I counted again keeping accented letters and apostrophes inside words. I also left out the printer’s note at the end.</p>
+  <p>I used about the same starting places in the recipes. That moved some words to different lines. I tried the same twenty shuffles.</p>
+  <div class="data" data-src="data/tests/plant-accents.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-accents.tsv" download>Download the scores</a> <a href="data/tests/code/plant-accents.py" download>Get plant-accents.py</a> <a href="data/tests/code/plant-frequent.py" download>plant-frequent.py</a> <a href="data/tests/code/plant-common.py" download>plant-common.py</a></p>
+
+  <h2 id="plant-three-different">What if all three words have to be different?</h2>
+  <p>All <a href="#plant-third-places">six Voynich runs</a> have three different words. I only let the Italian and the fakes use runs like that. That gets rid of <i>e e</i>.</p>
+  <p>I picked six repeated runs at a time and looked for one word in all six and a pair in four or more. Whole means I kept the accented letters. Only six of the sixteen fakes had enough runs to try.</p>
+  <div class="data" data-src="data/tests/plant-three-different.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-three-different.tsv" download>Download the scores</a> <a href="data/tests/code/plant-three-different.py" download>Get plant-three-different.py</a> <a href="data/tests/code/plant-accents.py" download>plant-accents.py</a> <a href="data/tests/code/plant-frequent.py" download>plant-frequent.py</a> <a href="data/tests/code/plant-common.py" download>plant-common.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
