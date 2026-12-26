@@ -1,0 +1,325 @@
+Pages used	Minimum	Group	Test	Equal weight	Measure	Pages	Sheets	Words	Positive	Log change	Change in percent	Low	Middle	High	Trades	As high	As low
+First	12 lines and 20 words	All	Halves	Page	Width	31	11	4441	26	0.036606	3.728477	-0.007772	-0.000101	0.007341	2000	0	2000
+First	12 lines and 20 words	All	Halves	Page	Height	31	11	4441	27	0.04367	4.463785	-0.01359	-0.000128	0.013902	2000	0	2000
+First	12 lines and 20 words	All	Halves	Page	Width over height	31	11	4441	12	-0.007064	-0.703888	-0.01465	-7.4e-05	0.01479	2000	1637	363
+First	12 lines and 20 words	All	Halves	Sheet	Width	31	11	4441	9	0.033607	3.417836	-0.010605	4.3e-05	0.010608	2000	0	2000
+First	12 lines and 20 words	All	Halves	Sheet	Height	31	11	4441	11	0.041748	4.263121	-0.021391	-0.000156	0.022905	2000	0	2000
+First	12 lines and 20 words	All	Halves	Sheet	Width over height	31	11	4441	4	-0.00814	-0.810722	-0.024366	0.000441	0.023594	2000	1478	522
+First	12 lines and 20 words	All	Slope	Page	Width	31	11	4441	26	0.058218	5.994552	-0.011809	-7.4e-05	0.010587	2000	0	2000
+First	12 lines and 20 words	All	Slope	Page	Height	31	11	4441	25	0.07032	7.285182	-0.018771	-0.000208	0.017933	2000	0	2000
+First	12 lines and 20 words	All	Slope	Page	Width over height	31	11	4441	12	-0.012103	-1.20299	-0.020686	-0.000316	0.020659	2000	1739	261
+First	12 lines and 20 words	All	Slope	Sheet	Width	31	11	4441	9	0.055271	5.682732	-0.016267	-0.000152	0.015326	2000	0	2000
+First	12 lines and 20 words	All	Slope	Sheet	Height	31	11	4441	10	0.061012	6.291147	-0.026124	-0.000304	0.027851	2000	0	2000
+First	12 lines and 20 words	All	Slope	Sheet	Width over height	31	11	4441	4	-0.00574	-0.572404	-0.030217	-0.000112	0.030585	2000	1266	734
+First	12 lines and 20 words	Back	Halves	Page	Width	17	11	2237	13	0.024418	2.471895	-0.011202	-0.000173	0.010704	2000	0	2000
+First	12 lines and 20 words	Back	Halves	Page	Height	17	11	2237	15	0.035333	3.59651	-0.019767	0.000223	0.019385	2000	0	2000
+First	12 lines and 20 words	Back	Halves	Page	Width over height	17	11	2237	6	-0.010915	-1.085572	-0.022813	-6.5e-05	0.021711	2000	1637	363
+First	12 lines and 20 words	Back	Halves	Sheet	Width	17	11	2237	8	0.028365	2.877068	-0.013924	-0.000165	0.013705	2000	0	2000
+First	12 lines and 20 words	Back	Halves	Sheet	Height	17	11	2237	11	0.036775	3.74596	-0.025651	2.6e-05	0.025343	2000	0	2000
+First	12 lines and 20 words	Back	Halves	Sheet	Width over height	17	11	2237	4	-0.00841	-0.837519	-0.028998	-0.000115	0.027822	2000	1423	577
+First	12 lines and 20 words	Back	Slope	Page	Width	17	11	2237	13	0.042825	4.375472	-0.016467	-0.000131	0.015763	2000	0	2000
+First	12 lines and 20 words	Back	Slope	Page	Height	17	11	2237	13	0.056246	5.785765	-0.02537	0.000356	0.025518	2000	0	2000
+First	12 lines and 20 words	Back	Slope	Page	Width over height	17	11	2237	6	-0.013421	-1.333159	-0.029943	-0.000324	0.02948	2000	1610	390
+First	12 lines and 20 words	Back	Slope	Sheet	Width	17	11	2237	8	0.049425	5.066714	-0.020038	-0.00014	0.01992	2000	0	2000
+First	12 lines and 20 words	Back	Slope	Sheet	Height	17	11	2237	10	0.056617	5.825019	-0.030585	0.000219	0.031459	2000	0	2000
+First	12 lines and 20 words	Back	Slope	Sheet	Width over height	17	11	2237	4	-0.007191	-0.716565	-0.03622	-0.000399	0.036484	2000	1272	728
+First	12 lines and 20 words	Front	Halves	Page	Width	14	9	2204	13	0.051406	5.27506	-0.010617	-0.000104	0.010622	2000	0	2000
+First	12 lines and 20 words	Front	Halves	Page	Height	14	9	2204	12	0.053794	5.526672	-0.017739	-0.000527	0.01879	2000	0	2000
+First	12 lines and 20 words	Front	Halves	Page	Width over height	14	9	2204	6	-0.002387	-0.238434	-0.021747	0.000192	0.020759	2000	1165	835
+First	12 lines and 20 words	Front	Halves	Sheet	Width	14	9	2204	9	0.047833	4.899594	-0.013738	-0.000171	0.0136	2000	0	2000
+First	12 lines and 20 words	Front	Halves	Sheet	Height	14	9	2204	8	0.047687	4.884216	-0.022476	-0.0003	0.023883	2000	0	2000
+First	12 lines and 20 words	Front	Halves	Sheet	Width over height	14	9	2204	4	0.000147	0.014661	-0.027574	0.000309	0.026412	2000	1008	992
+First	12 lines and 20 words	Front	Slope	Page	Width	14	9	2204	13	0.076909	7.994381	-0.016064	-0.000336	0.015774	2000	0	2000
+First	12 lines and 20 words	Front	Slope	Page	Height	14	9	2204	12	0.087411	9.134504	-0.026654	-0.000701	0.028145	2000	0	2000
+First	12 lines and 20 words	Front	Slope	Page	Width over height	14	9	2204	6	-0.010502	-1.044696	-0.031081	0.000795	0.029723	2000	1514	486
+First	12 lines and 20 words	Front	Slope	Sheet	Width	14	9	2204	9	0.071613	7.423955	-0.021457	-0.000398	0.02104	2000	0	2000
+First	12 lines and 20 words	Front	Slope	Sheet	Height	14	9	2204	8	0.0795	8.274579	-0.031844	-0.000847	0.03366	2000	0	2000
+First	12 lines and 20 words	Front	Slope	Sheet	Width over height	14	9	2204	3	-0.007887	-0.785617	-0.038139	0.000859	0.037627	2000	1311	689
+First	12 lines and 20 words	Hand 1	Halves	Page	Width	2	1	52	2	0.078291	8.143769	-0.068668	-0.00051	0.071448	2000	26	1974
+First	12 lines and 20 words	Hand 1	Halves	Page	Height	2	1	52	1	0.008024	0.805654	-0.097895	-0.00034	0.089181	2000	875	1140
+First	12 lines and 20 words	Hand 1	Halves	Page	Width over height	2	1	52	2	0.070267	7.279468	-0.116817	0.002978	0.112309	2000	220	1780
+First	12 lines and 20 words	Hand 1	Halves	Sheet	Width	2	1	52	1	0.078291	8.143769	-0.068668	-0.00051	0.071448	2000	26	1974
+First	12 lines and 20 words	Hand 1	Halves	Sheet	Height	2	1	52	1	0.008024	0.805654	-0.097895	-0.00034	0.089181	2000	875	1140
+First	12 lines and 20 words	Hand 1	Halves	Sheet	Width over height	2	1	52	1	0.070267	7.279468	-0.116817	0.002978	0.112309	2000	220	1780
+First	12 lines and 20 words	Hand 1	Slope	Page	Width	2	1	52	2	0.120978	12.860021	-0.110508	-0.00312	0.113582	2000	46	1954
+First	12 lines and 20 words	Hand 1	Slope	Page	Height	2	1	52	1	0.017863	1.802352	-0.12265	-0.00562	0.126899	2000	746	1254
+First	12 lines and 20 words	Hand 1	Slope	Page	Width over height	2	1	52	2	0.103115	10.861899	-0.169993	0.000304	0.161991	2000	240	1760
+First	12 lines and 20 words	Hand 1	Slope	Sheet	Width	2	1	52	1	0.120978	12.860021	-0.110508	-0.00312	0.113582	2000	46	1954
+First	12 lines and 20 words	Hand 1	Slope	Sheet	Height	2	1	52	1	0.017863	1.802352	-0.12265	-0.00562	0.126899	2000	746	1254
+First	12 lines and 20 words	Hand 1	Slope	Sheet	Width over height	2	1	52	1	0.103115	10.861899	-0.169993	0.000304	0.161991	2000	240	1760
+First	12 lines and 20 words	Hand 2	Halves	Page	Width	13	5	1680	10	0.024655	2.496097	-0.010502	0.000206	0.010304	2000	0	2000
+First	12 lines and 20 words	Hand 2	Halves	Page	Height	13	5	1680	13	0.051121	5.245064	-0.022503	-0.00027	0.024264	2000	0	2000
+First	12 lines and 20 words	Hand 2	Halves	Page	Width over height	13	5	1680	3	-0.026467	-2.611967	-0.025073	0.000174	0.024343	2000	1964	36
+First	12 lines and 20 words	Hand 2	Halves	Sheet	Width	13	5	1680	3	0.016486	1.662298	-0.015936	0.000296	0.016229	2000	44	1956
+First	12 lines and 20 words	Hand 2	Halves	Sheet	Height	13	5	1680	5	0.045531	4.658344	-0.040055	-0.000398	0.042211	2000	34	1966
+First	12 lines and 20 words	Hand 2	Halves	Sheet	Width over height	13	5	1680	0	-0.029045	-2.862692	-0.04406	0.001128	0.043009	2000	1798	202
+First	12 lines and 20 words	Hand 2	Slope	Page	Width	13	5	1680	10	0.042053	4.295009	-0.014864	3.1e-05	0.014376	2000	0	2000
+First	12 lines and 20 words	Hand 2	Slope	Page	Height	13	5	1680	11	0.077485	8.056568	-0.029502	-0.000525	0.030003	2000	0	2000
+First	12 lines and 20 words	Hand 2	Slope	Page	Width over height	13	5	1680	2	-0.035431	-3.481101	-0.032028	0.000391	0.032051	2000	1966	34
+First	12 lines and 20 words	Hand 2	Slope	Sheet	Width	13	5	1680	3	0.031294	3.178906	-0.022144	0.000265	0.021626	2000	0	2000
+First	12 lines and 20 words	Hand 2	Slope	Sheet	Height	13	5	1680	4	0.055546	5.711723	-0.048083	-0.001247	0.048164	2000	20	1980
+First	12 lines and 20 words	Hand 2	Slope	Sheet	Width over height	13	5	1680	1	-0.024251	-2.395966	-0.052072	0.001123	0.050643	2000	1627	373
+First	12 lines and 20 words	Hand 3	Halves	Page	Width	15	5	2575	13	0.037067	3.776203	-0.009081	-0.000116	0.008015	2000	0	2000
+First	12 lines and 20 words	Hand 3	Halves	Page	Height	15	5	2575	12	0.041533	4.240743	-0.014288	0.000122	0.015351	2000	0	2000
+First	12 lines and 20 words	Hand 3	Halves	Page	Width over height	15	5	2575	6	-0.004466	-0.445641	-0.0175	-0.000455	0.016991	2000	1368	632
+First	12 lines and 20 words	Hand 3	Halves	Sheet	Width	15	5	2575	5	0.037108	3.780553	-0.009976	-7.9e-05	0.008772	2000	0	2000
+First	12 lines and 20 words	Hand 3	Halves	Sheet	Height	15	5	2575	5	0.043036	4.397549	-0.016876	0.000208	0.017847	2000	0	2000
+First	12 lines and 20 words	Hand 3	Halves	Sheet	Width over height	15	5	2575	2	-0.005928	-0.591005	-0.021089	-0.000745	0.019917	2000	1419	581
+First	12 lines and 20 words	Hand 3	Slope	Page	Width	15	5	2575	13	0.060189	6.203709	-0.012436	-0.000343	0.011914	2000	0	2000
+First	12 lines and 20 words	Hand 3	Slope	Page	Height	15	5	2575	12	0.070425	7.296458	-0.020375	0.000234	0.021967	2000	0	2000
+First	12 lines and 20 words	Hand 3	Slope	Page	Width over height	15	5	2575	7	-0.010237	-1.018439	-0.02454	-0.000935	0.023555	2000	1590	410
+First	12 lines and 20 words	Hand 3	Slope	Sheet	Width	15	5	2575	5	0.060773	6.265722	-0.013743	-0.000323	0.013076	2000	0	2000
+First	12 lines and 20 words	Hand 3	Slope	Sheet	Height	15	5	2575	5	0.074569	7.741962	-0.023616	0.000189	0.024765	2000	0	2000
+First	12 lines and 20 words	Hand 3	Slope	Sheet	Width over height	15	5	2575	2	-0.013796	-1.370162	-0.028654	-0.001121	0.027505	2000	1654	346
+First	12 lines and 20 words	Hand @	Halves	Page	Width	1	1	134	1	0.101712	10.706485	-0.036256	-8.9e-05	0.036379	2000	0	2000
+First	12 lines and 20 words	Hand @	Halves	Page	Height	1	1	134	1	0.050159	5.143794	-0.06311	0.000271	0.067355	2000	143	1857
+First	12 lines and 20 words	Hand @	Halves	Page	Width over height	1	1	134	1	0.051554	5.290556	-0.070745	-0.000276	0.068288	2000	146	1854
+First	12 lines and 20 words	Hand @	Halves	Sheet	Width	1	1	134	1	0.101712	10.706485	-0.036256	-8.9e-05	0.036379	2000	0	2000
+First	12 lines and 20 words	Hand @	Halves	Sheet	Height	1	1	134	1	0.050159	5.143794	-0.06311	0.000271	0.067355	2000	143	1857
+First	12 lines and 20 words	Hand @	Halves	Sheet	Width over height	1	1	134	1	0.051554	5.290556	-0.070745	-0.000276	0.068288	2000	146	1854
+First	12 lines and 20 words	Hand @	Slope	Page	Width	1	1	134	1	0.113261	11.992389	-0.048742	0.000367	0.047709	2000	0	2000
+First	12 lines and 20 words	Hand @	Slope	Page	Height	1	1	134	1	0.080522	8.385308	-0.082045	0.001848	0.091164	2000	88	1912
+First	12 lines and 20 words	Hand @	Slope	Page	Width over height	1	1	134	1	0.032738	3.328017	-0.092499	-0.002018	0.09114	2000	467	1533
+First	12 lines and 20 words	Hand @	Slope	Sheet	Width	1	1	134	1	0.113261	11.992389	-0.048742	0.000367	0.047709	2000	0	2000
+First	12 lines and 20 words	Hand @	Slope	Sheet	Height	1	1	134	1	0.080522	8.385308	-0.082045	0.001848	0.091164	2000	88	1912
+First	12 lines and 20 words	Hand @	Slope	Sheet	Width over height	1	1	134	1	0.032738	3.328017	-0.092499	-0.002018	0.09114	2000	467	1533
+First	6 lines and 10 words	All	Halves	Page	Width	31	11	4441	26	0.036606	3.728477	-0.007772	-0.000101	0.007341	2000	0	2000
+First	6 lines and 10 words	All	Halves	Page	Height	31	11	4441	27	0.04367	4.463785	-0.01359	-0.000128	0.013902	2000	0	2000
+First	6 lines and 10 words	All	Halves	Page	Width over height	31	11	4441	12	-0.007064	-0.703888	-0.01465	-7.4e-05	0.01479	2000	1637	363
+First	6 lines and 10 words	All	Halves	Sheet	Width	31	11	4441	9	0.033607	3.417836	-0.010605	4.3e-05	0.010608	2000	0	2000
+First	6 lines and 10 words	All	Halves	Sheet	Height	31	11	4441	11	0.041748	4.263121	-0.021391	-0.000156	0.022905	2000	0	2000
+First	6 lines and 10 words	All	Halves	Sheet	Width over height	31	11	4441	4	-0.00814	-0.810722	-0.024366	0.000441	0.023594	2000	1478	522
+First	6 lines and 10 words	All	Slope	Page	Width	31	11	4441	26	0.058218	5.994552	-0.011809	-7.4e-05	0.010587	2000	0	2000
+First	6 lines and 10 words	All	Slope	Page	Height	31	11	4441	25	0.07032	7.285182	-0.018771	-0.000208	0.017933	2000	0	2000
+First	6 lines and 10 words	All	Slope	Page	Width over height	31	11	4441	12	-0.012103	-1.20299	-0.020686	-0.000316	0.020659	2000	1739	261
+First	6 lines and 10 words	All	Slope	Sheet	Width	31	11	4441	9	0.055271	5.682732	-0.016267	-0.000152	0.015326	2000	0	2000
+First	6 lines and 10 words	All	Slope	Sheet	Height	31	11	4441	10	0.061012	6.291147	-0.026124	-0.000304	0.027851	2000	0	2000
+First	6 lines and 10 words	All	Slope	Sheet	Width over height	31	11	4441	4	-0.00574	-0.572404	-0.030217	-0.000112	0.030585	2000	1266	734
+First	6 lines and 10 words	Back	Halves	Page	Width	17	11	2237	13	0.024418	2.471895	-0.011202	-0.000173	0.010704	2000	0	2000
+First	6 lines and 10 words	Back	Halves	Page	Height	17	11	2237	15	0.035333	3.59651	-0.019767	0.000223	0.019385	2000	0	2000
+First	6 lines and 10 words	Back	Halves	Page	Width over height	17	11	2237	6	-0.010915	-1.085572	-0.022813	-6.5e-05	0.021711	2000	1637	363
+First	6 lines and 10 words	Back	Halves	Sheet	Width	17	11	2237	8	0.028365	2.877068	-0.013924	-0.000165	0.013705	2000	0	2000
+First	6 lines and 10 words	Back	Halves	Sheet	Height	17	11	2237	11	0.036775	3.74596	-0.025651	2.6e-05	0.025343	2000	0	2000
+First	6 lines and 10 words	Back	Halves	Sheet	Width over height	17	11	2237	4	-0.00841	-0.837519	-0.028998	-0.000115	0.027822	2000	1423	577
+First	6 lines and 10 words	Back	Slope	Page	Width	17	11	2237	13	0.042825	4.375472	-0.016467	-0.000131	0.015763	2000	0	2000
+First	6 lines and 10 words	Back	Slope	Page	Height	17	11	2237	13	0.056246	5.785765	-0.02537	0.000356	0.025518	2000	0	2000
+First	6 lines and 10 words	Back	Slope	Page	Width over height	17	11	2237	6	-0.013421	-1.333159	-0.029943	-0.000324	0.02948	2000	1610	390
+First	6 lines and 10 words	Back	Slope	Sheet	Width	17	11	2237	8	0.049425	5.066714	-0.020038	-0.00014	0.01992	2000	0	2000
+First	6 lines and 10 words	Back	Slope	Sheet	Height	17	11	2237	10	0.056617	5.825019	-0.030585	0.000219	0.031459	2000	0	2000
+First	6 lines and 10 words	Back	Slope	Sheet	Width over height	17	11	2237	4	-0.007191	-0.716565	-0.03622	-0.000399	0.036484	2000	1272	728
+First	6 lines and 10 words	Front	Halves	Page	Width	14	9	2204	13	0.051406	5.27506	-0.010617	-0.000104	0.010622	2000	0	2000
+First	6 lines and 10 words	Front	Halves	Page	Height	14	9	2204	12	0.053794	5.526672	-0.017739	-0.000527	0.01879	2000	0	2000
+First	6 lines and 10 words	Front	Halves	Page	Width over height	14	9	2204	6	-0.002387	-0.238434	-0.021747	0.000192	0.020759	2000	1165	835
+First	6 lines and 10 words	Front	Halves	Sheet	Width	14	9	2204	9	0.047833	4.899594	-0.013738	-0.000171	0.0136	2000	0	2000
+First	6 lines and 10 words	Front	Halves	Sheet	Height	14	9	2204	8	0.047687	4.884216	-0.022476	-0.0003	0.023883	2000	0	2000
+First	6 lines and 10 words	Front	Halves	Sheet	Width over height	14	9	2204	4	0.000147	0.014661	-0.027574	0.000309	0.026412	2000	1008	992
+First	6 lines and 10 words	Front	Slope	Page	Width	14	9	2204	13	0.076909	7.994381	-0.016064	-0.000336	0.015774	2000	0	2000
+First	6 lines and 10 words	Front	Slope	Page	Height	14	9	2204	12	0.087411	9.134504	-0.026654	-0.000701	0.028145	2000	0	2000
+First	6 lines and 10 words	Front	Slope	Page	Width over height	14	9	2204	6	-0.010502	-1.044696	-0.031081	0.000795	0.029723	2000	1514	486
+First	6 lines and 10 words	Front	Slope	Sheet	Width	14	9	2204	9	0.071613	7.423955	-0.021457	-0.000398	0.02104	2000	0	2000
+First	6 lines and 10 words	Front	Slope	Sheet	Height	14	9	2204	8	0.0795	8.274579	-0.031844	-0.000847	0.03366	2000	0	2000
+First	6 lines and 10 words	Front	Slope	Sheet	Width over height	14	9	2204	3	-0.007887	-0.785617	-0.038139	0.000859	0.037627	2000	1311	689
+First	6 lines and 10 words	Hand 1	Halves	Page	Width	2	1	52	2	0.078291	8.143769	-0.068668	-0.00051	0.071448	2000	26	1974
+First	6 lines and 10 words	Hand 1	Halves	Page	Height	2	1	52	1	0.008024	0.805654	-0.097895	-0.00034	0.089181	2000	875	1140
+First	6 lines and 10 words	Hand 1	Halves	Page	Width over height	2	1	52	2	0.070267	7.279468	-0.116817	0.002978	0.112309	2000	220	1780
+First	6 lines and 10 words	Hand 1	Halves	Sheet	Width	2	1	52	1	0.078291	8.143769	-0.068668	-0.00051	0.071448	2000	26	1974
+First	6 lines and 10 words	Hand 1	Halves	Sheet	Height	2	1	52	1	0.008024	0.805654	-0.097895	-0.00034	0.089181	2000	875	1140
+First	6 lines and 10 words	Hand 1	Halves	Sheet	Width over height	2	1	52	1	0.070267	7.279468	-0.116817	0.002978	0.112309	2000	220	1780
+First	6 lines and 10 words	Hand 1	Slope	Page	Width	2	1	52	2	0.120978	12.860021	-0.110508	-0.00312	0.113582	2000	46	1954
+First	6 lines and 10 words	Hand 1	Slope	Page	Height	2	1	52	1	0.017863	1.802352	-0.12265	-0.00562	0.126899	2000	746	1254
+First	6 lines and 10 words	Hand 1	Slope	Page	Width over height	2	1	52	2	0.103115	10.861899	-0.169993	0.000304	0.161991	2000	240	1760
+First	6 lines and 10 words	Hand 1	Slope	Sheet	Width	2	1	52	1	0.120978	12.860021	-0.110508	-0.00312	0.113582	2000	46	1954
+First	6 lines and 10 words	Hand 1	Slope	Sheet	Height	2	1	52	1	0.017863	1.802352	-0.12265	-0.00562	0.126899	2000	746	1254
+First	6 lines and 10 words	Hand 1	Slope	Sheet	Width over height	2	1	52	1	0.103115	10.861899	-0.169993	0.000304	0.161991	2000	240	1760
+First	6 lines and 10 words	Hand 2	Halves	Page	Width	13	5	1680	10	0.024655	2.496097	-0.010502	0.000206	0.010304	2000	0	2000
+First	6 lines and 10 words	Hand 2	Halves	Page	Height	13	5	1680	13	0.051121	5.245064	-0.022503	-0.00027	0.024264	2000	0	2000
+First	6 lines and 10 words	Hand 2	Halves	Page	Width over height	13	5	1680	3	-0.026467	-2.611967	-0.025073	0.000174	0.024343	2000	1964	36
+First	6 lines and 10 words	Hand 2	Halves	Sheet	Width	13	5	1680	3	0.016486	1.662298	-0.015936	0.000296	0.016229	2000	44	1956
+First	6 lines and 10 words	Hand 2	Halves	Sheet	Height	13	5	1680	5	0.045531	4.658344	-0.040055	-0.000398	0.042211	2000	34	1966
+First	6 lines and 10 words	Hand 2	Halves	Sheet	Width over height	13	5	1680	0	-0.029045	-2.862692	-0.04406	0.001128	0.043009	2000	1798	202
+First	6 lines and 10 words	Hand 2	Slope	Page	Width	13	5	1680	10	0.042053	4.295009	-0.014864	3.1e-05	0.014376	2000	0	2000
+First	6 lines and 10 words	Hand 2	Slope	Page	Height	13	5	1680	11	0.077485	8.056568	-0.029502	-0.000525	0.030003	2000	0	2000
+First	6 lines and 10 words	Hand 2	Slope	Page	Width over height	13	5	1680	2	-0.035431	-3.481101	-0.032028	0.000391	0.032051	2000	1966	34
+First	6 lines and 10 words	Hand 2	Slope	Sheet	Width	13	5	1680	3	0.031294	3.178906	-0.022144	0.000265	0.021626	2000	0	2000
+First	6 lines and 10 words	Hand 2	Slope	Sheet	Height	13	5	1680	4	0.055546	5.711723	-0.048083	-0.001247	0.048164	2000	20	1980
+First	6 lines and 10 words	Hand 2	Slope	Sheet	Width over height	13	5	1680	1	-0.024251	-2.395966	-0.052072	0.001123	0.050643	2000	1627	373
+First	6 lines and 10 words	Hand 3	Halves	Page	Width	15	5	2575	13	0.037067	3.776203	-0.009081	-0.000116	0.008015	2000	0	2000
+First	6 lines and 10 words	Hand 3	Halves	Page	Height	15	5	2575	12	0.041533	4.240743	-0.014288	0.000122	0.015351	2000	0	2000
+First	6 lines and 10 words	Hand 3	Halves	Page	Width over height	15	5	2575	6	-0.004466	-0.445641	-0.0175	-0.000455	0.016991	2000	1368	632
+First	6 lines and 10 words	Hand 3	Halves	Sheet	Width	15	5	2575	5	0.037108	3.780553	-0.009976	-7.9e-05	0.008772	2000	0	2000
+First	6 lines and 10 words	Hand 3	Halves	Sheet	Height	15	5	2575	5	0.043036	4.397549	-0.016876	0.000208	0.017847	2000	0	2000
+First	6 lines and 10 words	Hand 3	Halves	Sheet	Width over height	15	5	2575	2	-0.005928	-0.591005	-0.021089	-0.000745	0.019917	2000	1419	581
+First	6 lines and 10 words	Hand 3	Slope	Page	Width	15	5	2575	13	0.060189	6.203709	-0.012436	-0.000343	0.011914	2000	0	2000
+First	6 lines and 10 words	Hand 3	Slope	Page	Height	15	5	2575	12	0.070425	7.296458	-0.020375	0.000234	0.021967	2000	0	2000
+First	6 lines and 10 words	Hand 3	Slope	Page	Width over height	15	5	2575	7	-0.010237	-1.018439	-0.02454	-0.000935	0.023555	2000	1590	410
+First	6 lines and 10 words	Hand 3	Slope	Sheet	Width	15	5	2575	5	0.060773	6.265722	-0.013743	-0.000323	0.013076	2000	0	2000
+First	6 lines and 10 words	Hand 3	Slope	Sheet	Height	15	5	2575	5	0.074569	7.741962	-0.023616	0.000189	0.024765	2000	0	2000
+First	6 lines and 10 words	Hand 3	Slope	Sheet	Width over height	15	5	2575	2	-0.013796	-1.370162	-0.028654	-0.001121	0.027505	2000	1654	346
+First	6 lines and 10 words	Hand @	Halves	Page	Width	1	1	134	1	0.101712	10.706485	-0.036256	-8.9e-05	0.036379	2000	0	2000
+First	6 lines and 10 words	Hand @	Halves	Page	Height	1	1	134	1	0.050159	5.143794	-0.06311	0.000271	0.067355	2000	143	1857
+First	6 lines and 10 words	Hand @	Halves	Page	Width over height	1	1	134	1	0.051554	5.290556	-0.070745	-0.000276	0.068288	2000	146	1854
+First	6 lines and 10 words	Hand @	Halves	Sheet	Width	1	1	134	1	0.101712	10.706485	-0.036256	-8.9e-05	0.036379	2000	0	2000
+First	6 lines and 10 words	Hand @	Halves	Sheet	Height	1	1	134	1	0.050159	5.143794	-0.06311	0.000271	0.067355	2000	143	1857
+First	6 lines and 10 words	Hand @	Halves	Sheet	Width over height	1	1	134	1	0.051554	5.290556	-0.070745	-0.000276	0.068288	2000	146	1854
+First	6 lines and 10 words	Hand @	Slope	Page	Width	1	1	134	1	0.113261	11.992389	-0.048742	0.000367	0.047709	2000	0	2000
+First	6 lines and 10 words	Hand @	Slope	Page	Height	1	1	134	1	0.080522	8.385308	-0.082045	0.001848	0.091164	2000	88	1912
+First	6 lines and 10 words	Hand @	Slope	Page	Width over height	1	1	134	1	0.032738	3.328017	-0.092499	-0.002018	0.09114	2000	467	1533
+First	6 lines and 10 words	Hand @	Slope	Sheet	Width	1	1	134	1	0.113261	11.992389	-0.048742	0.000367	0.047709	2000	0	2000
+First	6 lines and 10 words	Hand @	Slope	Sheet	Height	1	1	134	1	0.080522	8.385308	-0.082045	0.001848	0.091164	2000	88	1912
+First	6 lines and 10 words	Hand @	Slope	Sheet	Width over height	1	1	134	1	0.032738	3.328017	-0.092499	-0.002018	0.09114	2000	467	1533
+Others	12 lines and 20 words	All	Halves	Page	Width	20	12	1032	14	0.034311	3.490643	-0.056555	0.003315	0.046114	2000	182	1818
+Others	12 lines and 20 words	All	Halves	Page	Height	20	12	1032	11	-0.015637	-1.551545	-0.027992	-0.000231	0.028589	2000	1698	302
+Others	12 lines and 20 words	All	Halves	Page	Width over height	20	12	1032	12	0.049948	5.121653	-0.063348	0.002083	0.054878	2000	80	1920
+Others	12 lines and 20 words	All	Halves	Sheet	Width	20	12	1032	9	0.048675	4.987867	-0.050278	-0.000854	0.047173	2000	39	1961
+Others	12 lines and 20 words	All	Halves	Sheet	Height	20	12	1032	6	-0.019548	-1.935818	-0.035551	-0.000122	0.035989	2000	1714	286
+Others	12 lines and 20 words	All	Halves	Sheet	Width over height	20	12	1032	9	0.068223	7.060361	-0.065302	0.000485	0.062887	2000	36	1964
+Others	12 lines and 20 words	All	Slope	Page	Width	20	12	1032	15	0.073948	7.675118	-0.073451	0.002975	0.060202	2000	4	1996
+Others	12 lines and 20 words	All	Slope	Page	Height	20	12	1032	9	-0.020698	-2.048537	-0.034264	-0.000681	0.034266	2000	1743	257
+Others	12 lines and 20 words	All	Slope	Page	Width over height	20	12	1032	13	0.094646	9.927013	-0.08386	0.003109	0.071892	2000	9	1991
+Others	12 lines and 20 words	All	Slope	Sheet	Width	20	12	1032	10	0.087283	9.120589	-0.065214	-0.002014	0.066438	2000	1	1999
+Others	12 lines and 20 words	All	Slope	Sheet	Height	20	12	1032	5	-0.023556	-2.328092	-0.040305	-0.000469	0.040359	2000	1715	285
+Others	12 lines and 20 words	All	Slope	Sheet	Width over height	20	12	1032	10	0.11084	11.72157	-0.080985	0.002184	0.083749	2000	3	1997
+Others	12 lines and 20 words	Back	Halves	Page	Width	5	5	255	4	0.057209	5.887722	-0.035196	-0.000702	0.035686	2000	1	1999
+Others	12 lines and 20 words	Back	Halves	Page	Height	5	5	255	3	-0.021248	-2.102353	-0.063256	-0.002287	0.057965	2000	1491	509
+Others	12 lines and 20 words	Back	Halves	Page	Width over height	5	5	255	4	0.078457	8.161662	-0.065015	0.000217	0.07778	2000	47	1953
+Others	12 lines and 20 words	Back	Halves	Sheet	Width	5	5	255	4	0.057209	5.887722	-0.035196	-0.000702	0.035686	2000	1	1999
+Others	12 lines and 20 words	Back	Halves	Sheet	Height	5	5	255	3	-0.021248	-2.102353	-0.063256	-0.002287	0.057965	2000	1491	509
+Others	12 lines and 20 words	Back	Halves	Sheet	Width over height	5	5	255	4	0.078457	8.161662	-0.065015	0.000217	0.07778	2000	47	1953
+Others	12 lines and 20 words	Back	Slope	Page	Width	5	5	255	5	0.068717	7.113332	-0.040066	-0.00073	0.041353	2000	0	2000
+Others	12 lines and 20 words	Back	Slope	Page	Height	5	5	255	2	-0.025185	-2.487088	-0.070405	-0.001793	0.064981	2000	1508	492
+Others	12 lines and 20 words	Back	Slope	Page	Width over height	5	5	255	4	0.093903	9.845281	-0.078487	-0.000182	0.084733	2000	25	1975
+Others	12 lines and 20 words	Back	Slope	Sheet	Width	5	5	255	5	0.068717	7.113332	-0.040066	-0.00073	0.041353	2000	0	2000
+Others	12 lines and 20 words	Back	Slope	Sheet	Height	5	5	255	2	-0.025185	-2.487088	-0.070405	-0.001793	0.064981	2000	1508	492
+Others	12 lines and 20 words	Back	Slope	Sheet	Width over height	5	5	255	4	0.093903	9.845281	-0.078487	-0.000182	0.084733	2000	25	1975
+Others	12 lines and 20 words	Front	Halves	Page	Width	15	11	777	10	0.026678	2.703736	-0.074433	0.004915	0.059095	2000	399	1601
+Others	12 lines and 20 words	Front	Halves	Page	Height	15	11	777	8	-0.013767	-1.367255	-0.032406	0.000311	0.033842	2000	1579	421
+Others	12 lines and 20 words	Front	Halves	Page	Width over height	15	11	777	8	0.040445	4.127424	-0.080084	0.002055	0.069379	2000	274	1726
+Others	12 lines and 20 words	Front	Halves	Sheet	Width	15	11	777	7	0.040603	4.143859	-0.066446	-0.000347	0.058828	2000	247	1753
+Others	12 lines and 20 words	Front	Halves	Sheet	Height	15	11	777	6	-0.007073	-0.704788	-0.036122	0.000618	0.036756	2000	1319	681
+Others	12 lines and 20 words	Front	Halves	Sheet	Width over height	15	11	777	6	0.047676	4.883062	-0.071599	-1.7e-05	0.069986	2000	219	1781
+Others	12 lines and 20 words	Front	Slope	Page	Width	15	11	777	10	0.075692	7.863034	-0.095006	0.003514	0.077402	2000	64	1936
+Others	12 lines and 20 words	Front	Slope	Page	Height	15	11	777	7	-0.019202	-1.901915	-0.040205	0.000449	0.040192	2000	1647	353
+Others	12 lines and 20 words	Front	Slope	Page	Width over height	15	11	777	9	0.094894	9.954271	-0.107569	0.004034	0.092005	2000	40	1960
+Others	12 lines and 20 words	Front	Slope	Sheet	Width	15	11	777	8	0.091797	9.614244	-0.084916	-0.000733	0.080116	2000	14	1986
+Others	12 lines and 20 words	Front	Slope	Sheet	Height	15	11	777	5	-0.008778	-0.873979	-0.041279	0.000489	0.041796	2000	1320	680
+Others	12 lines and 20 words	Front	Slope	Sheet	Width over height	15	11	777	8	0.100575	10.580696	-0.096511	0.001249	0.092917	2000	29	1971
+Others	12 lines and 20 words	Hand 1	Halves	Page	Width	9	6	242	6	0.047921	4.908797	-0.123397	0.008737	0.096264	2000	357	1643
+Others	12 lines and 20 words	Hand 1	Halves	Page	Height	9	6	242	5	-0.020663	-2.045141	-0.049912	-0.000145	0.048665	2000	1579	421
+Others	12 lines and 20 words	Hand 1	Halves	Page	Width over height	9	6	242	5	0.068585	7.099125	-0.133013	0.005337	0.112411	2000	260	1740
+Others	12 lines and 20 words	Hand 1	Halves	Sheet	Width	9	6	242	4	0.072029	7.46862	-0.097868	-0.002382	0.091071	2000	194	1806
+Others	12 lines and 20 words	Hand 1	Halves	Sheet	Height	9	6	242	3	-0.022779	-2.252139	-0.058219	0.000853	0.054849	2000	1565	435
+Others	12 lines and 20 words	Hand 1	Halves	Sheet	Width over height	9	6	242	4	0.094808	9.944728	-0.11327	0.001168	0.11042	2000	115	1885
+Others	12 lines and 20 words	Hand 1	Slope	Page	Width	9	6	242	7	0.122086	12.985103	-0.162544	0.00575	0.127051	2000	71	1929
+Others	12 lines and 20 words	Hand 1	Slope	Page	Height	9	6	242	5	-0.023758	-2.347763	-0.059403	-0.00077	0.054996	2000	1590	410
+Others	12 lines and 20 words	Hand 1	Slope	Page	Width over height	9	6	242	6	0.145843	15.7015	-0.177703	0.007048	0.144923	2000	48	1952
+Others	12 lines and 20 words	Hand 1	Slope	Sheet	Width	9	6	242	5	0.140618	15.098497	-0.128667	-0.006329	0.126615	2000	21	1979
+Others	12 lines and 20 words	Hand 1	Slope	Sheet	Height	9	6	242	3	-0.022654	-2.239909	-0.065291	4.8e-05	0.060088	2000	1525	475
+Others	12 lines and 20 words	Hand 1	Slope	Sheet	Width over height	9	6	242	5	0.163272	17.735669	-0.145768	0.000872	0.142415	2000	15	1985
+Others	12 lines and 20 words	Hand 2	Halves	Page	Width	10	5	659	8	0.026992	2.735954	-0.020519	-0.000725	0.021457	2000	15	1985
+Others	12 lines and 20 words	Hand 2	Halves	Page	Height	10	5	659	5	-0.01891	-1.873186	-0.037154	-0.000347	0.034798	2000	1699	301
+Others	12 lines and 20 words	Hand 2	Halves	Page	Width over height	10	5	659	7	0.045901	4.697125	-0.043436	-0.000478	0.046274	2000	56	1944
+Others	12 lines and 20 words	Hand 2	Halves	Sheet	Width	10	5	659	5	0.033383	3.394602	-0.022879	-0.000556	0.025829	2000	7	1993
+Others	12 lines and 20 words	Hand 2	Halves	Sheet	Height	10	5	659	2	-0.032045	-3.153747	-0.053247	-0.00049	0.048151	2000	1759	241
+Others	12 lines and 20 words	Hand 2	Halves	Sheet	Width over height	10	5	659	5	0.065428	6.761593	-0.058113	-0.000723	0.070894	2000	76	1924
+Others	12 lines and 20 words	Hand 2	Slope	Page	Width	10	5	659	8	0.039202	3.998102	-0.025042	-0.000693	0.024803	2000	1	1999
+Others	12 lines and 20 words	Hand 2	Slope	Page	Height	10	5	659	3	-0.027726	-2.734489	-0.045986	-0.000548	0.046848	2000	1759	241
+Others	12 lines and 20 words	Hand 2	Slope	Page	Width over height	10	5	659	7	0.066928	6.921869	-0.053463	-0.000723	0.053964	2000	21	1979
+Others	12 lines and 20 words	Hand 2	Slope	Sheet	Width	10	5	659	5	0.043104	4.404699	-0.027077	-0.00065	0.029488	2000	2	1998
+Others	12 lines and 20 words	Hand 2	Slope	Sheet	Height	10	5	659	1	-0.044773	-4.378558	-0.059931	5e-05	0.060181	2000	1844	156
+Others	12 lines and 20 words	Hand 2	Slope	Sheet	Width over height	10	5	659	5	0.087878	9.185447	-0.067402	-0.000574	0.076862	2000	29	1971
+Others	12 lines and 20 words	Hand 3	Halves	Page	Width	1	1	131	0	-0.01499	-1.487812	-0.032385	0.000223	0.033936	2000	1619	381
+Others	12 lines and 20 words	Hand 3	Halves	Page	Height	1	1	131	1	0.062325	6.430768	-0.060018	0.001481	0.057057	2000	32	1968
+Others	12 lines and 20 words	Hand 3	Halves	Page	Width over height	1	1	131	0	-0.077314	-7.440124	-0.068887	-0.000778	0.070144	2000	1974	26
+Others	12 lines and 20 words	Hand 3	Halves	Sheet	Width	1	1	131	0	-0.01499	-1.487812	-0.032385	0.000223	0.033936	2000	1619	381
+Others	12 lines and 20 words	Hand 3	Halves	Sheet	Height	1	1	131	1	0.062325	6.430768	-0.060018	0.001481	0.057057	2000	32	1968
+Others	12 lines and 20 words	Hand 3	Halves	Sheet	Width over height	1	1	131	0	-0.077314	-7.440124	-0.068887	-0.000778	0.070144	2000	1974	26
+Others	12 lines and 20 words	Hand 3	Slope	Page	Width	1	1	131	0	-0.01183	-1.176032	-0.040811	-0.000605	0.045972	2000	1375	625
+Others	12 lines and 20 words	Hand 3	Slope	Page	Height	1	1	131	1	0.077114	8.016489	-0.082434	0.001305	0.084174	2000	75	1925
+Others	12 lines and 20 words	Hand 3	Slope	Page	Width over height	1	1	131	0	-0.088944	-8.510295	-0.099304	-0.000709	0.09571	2000	1915	85
+Others	12 lines and 20 words	Hand 3	Slope	Sheet	Width	1	1	131	0	-0.01183	-1.176032	-0.040811	-0.000605	0.045972	2000	1375	625
+Others	12 lines and 20 words	Hand 3	Slope	Sheet	Height	1	1	131	1	0.077114	8.016489	-0.082434	0.001305	0.084174	2000	75	1925
+Others	12 lines and 20 words	Hand 3	Slope	Sheet	Width over height	1	1	131	0	-0.088944	-8.510295	-0.099304	-0.000709	0.09571	2000	1915	85
+Others	6 lines and 10 words	All	Halves	Page	Width	67	27	1861	42	0.019644	1.983843	-0.020461	0.00029	0.019625	2000	50	1950
+Others	6 lines and 10 words	All	Halves	Page	Height	67	27	1861	33	-0.002179	-0.217652	-0.018628	0.000592	0.018907	2000	1214	786
+Others	6 lines and 10 words	All	Halves	Page	Width over height	67	27	1861	39	0.021823	2.206297	-0.028031	-0.000656	0.026216	2000	111	1889
+Others	6 lines and 10 words	All	Halves	Sheet	Width	67	27	1861	17	0.02636	2.671073	-0.018579	0.00049	0.017949	2000	1	1999
+Others	6 lines and 10 words	All	Halves	Sheet	Height	67	27	1861	14	-0.006516	-0.649446	-0.019867	0.00026	0.019922	2000	1491	509
+Others	6 lines and 10 words	All	Halves	Sheet	Width over height	67	27	1861	17	0.032876	3.342225	-0.027547	-5.1e-05	0.025484	2000	13	1987
+Others	6 lines and 10 words	All	Slope	Page	Width	67	27	1861	44	0.039369	4.015379	-0.035761	-0.001503	0.038582	2000	45	1955
+Others	6 lines and 10 words	All	Slope	Page	Height	67	27	1861	33	0.003162	0.316668	-0.022457	-0.000138	0.023262	2000	808	1192
+Others	6 lines and 10 words	All	Slope	Page	Width over height	67	27	1861	38	0.036207	3.687035	-0.043247	-0.000692	0.044199	2000	113	1887
+Others	6 lines and 10 words	All	Slope	Sheet	Width	67	27	1861	19	0.043203	4.414958	-0.028504	-0.000344	0.029903	2000	3	1997
+Others	6 lines and 10 words	All	Slope	Sheet	Height	67	27	1861	15	-0.003252	-0.324627	-0.024558	0.000428	0.025908	2000	1217	783
+Others	6 lines and 10 words	All	Slope	Sheet	Width over height	67	27	1861	17	0.046454	4.755022	-0.03631	-0.0009	0.037616	2000	11	1989
+Others	6 lines and 10 words	Back	Halves	Page	Width	29	19	654	19	0.025146	2.546446	-0.019348	-0.000276	0.020329	2000	16	1984
+Others	6 lines and 10 words	Back	Halves	Page	Height	29	19	654	15	0.006328	0.63476	-0.030422	9.9e-05	0.031522	2000	665	1335
+Others	6 lines and 10 words	Back	Halves	Page	Width over height	29	19	654	17	0.018818	1.899629	-0.033469	0.000632	0.034351	2000	268	1732
+Others	6 lines and 10 words	Back	Halves	Sheet	Width	29	19	654	12	0.027154	2.752594	-0.021308	-0.000431	0.02316	2000	28	1972
+Others	6 lines and 10 words	Back	Halves	Sheet	Height	29	19	654	11	0.009583	0.96293	-0.030378	-9.3e-05	0.032391	2000	558	1442
+Others	6 lines and 10 words	Back	Halves	Sheet	Width over height	29	19	654	13	0.017571	1.772596	-0.037371	0.000533	0.037091	2000	352	1648
+Others	6 lines and 10 words	Back	Slope	Page	Width	29	19	654	20	0.034222	3.481423	-0.046771	-0.00639	0.068664	2000	334	1666
+Others	6 lines and 10 words	Back	Slope	Page	Height	29	19	654	16	0.024175	2.446971	-0.037348	0.000199	0.037838	2000	211	1789
+Others	6 lines and 10 words	Back	Slope	Page	Width over height	29	19	654	17	0.010047	1.009745	-0.057664	-0.006255	0.079233	2000	635	1365
+Others	6 lines and 10 words	Back	Slope	Sheet	Width	29	19	654	11	0.038328	3.907203	-0.042728	-0.003922	0.057355	2000	223	1777
+Others	6 lines and 10 words	Back	Slope	Sheet	Height	29	19	654	13	0.031323	3.181897	-0.039441	0.000476	0.040099	2000	140	1860
+Others	6 lines and 10 words	Back	Slope	Sheet	Width over height	29	19	654	12	0.007005	0.702939	-0.056203	-0.00364	0.069578	2000	727	1273
+Others	6 lines and 10 words	Front	Halves	Page	Width	38	25	1207	23	0.015446	1.556566	-0.033826	0.000418	0.029995	2000	332	1668
+Others	6 lines and 10 words	Front	Halves	Page	Height	38	25	1207	18	-0.008671	-0.863315	-0.022194	0.000235	0.02319	2000	1539	461
+Others	6 lines and 10 words	Front	Halves	Page	Width over height	38	25	1207	22	0.024116	2.440954	-0.042038	0.000342	0.039607	2000	221	1779
+Others	6 lines and 10 words	Front	Halves	Sheet	Width	38	25	1207	15	0.023853	2.414012	-0.033786	9.5e-05	0.031421	2000	149	1851
+Others	6 lines and 10 words	Front	Halves	Sheet	Height	38	25	1207	11	-0.010286	-1.023325	-0.023508	0.000294	0.025485	2000	1593	407
+Others	6 lines and 10 words	Front	Halves	Sheet	Width over height	38	25	1207	16	0.034139	3.472876	-0.043611	-0.000135	0.0393	2000	93	1907
+Others	6 lines and 10 words	Front	Slope	Page	Width	38	25	1207	24	0.043296	4.424725	-0.044992	0.001388	0.040167	2000	30	1970
+Others	6 lines and 10 words	Front	Slope	Page	Height	38	25	1207	17	-0.012875	-1.279237	-0.026828	0.000114	0.029107	2000	1634	366
+Others	6 lines and 10 words	Front	Slope	Page	Width over height	38	25	1207	21	0.056171	5.777874	-0.057645	0.000307	0.051167	2000	29	1971
+Others	6 lines and 10 words	Front	Slope	Sheet	Width	38	25	1207	17	0.049514	5.075983	-0.044573	0.0004	0.040955	2000	12	1988
+Others	6 lines and 10 words	Front	Slope	Sheet	Height	38	25	1207	11	-0.013086	-1.300096	-0.027399	0.00022	0.03055	2000	1630	370
+Others	6 lines and 10 words	Front	Slope	Sheet	Width over height	38	25	1207	15	0.0626	6.460066	-0.054461	-0.000801	0.049374	2000	8	1992
+Others	6 lines and 10 words	Hand 1	Halves	Page	Width	41	18	775	28	0.03321	3.376765	-0.030397	0.000831	0.02674	2000	7	1993
+Others	6 lines and 10 words	Hand 1	Halves	Page	Height	41	18	775	20	0.00136	0.136127	-0.024403	0.00067	0.024857	2000	961	1039
+Others	6 lines and 10 words	Hand 1	Halves	Page	Width over height	41	18	775	24	0.03185	3.236233	-0.039812	-9.7e-05	0.036893	2000	91	1909
+Others	6 lines and 10 words	Hand 1	Halves	Sheet	Width	41	18	775	13	0.038259	3.900042	-0.024901	0.000455	0.024388	2000	1	1999
+Others	6 lines and 10 words	Hand 1	Halves	Sheet	Height	41	18	775	9	-0.009899	-0.98506	-0.027316	0.000218	0.028583	2000	1538	462
+Others	6 lines and 10 words	Hand 1	Halves	Sheet	Width over height	41	18	775	11	0.048159	4.933702	-0.03922	-0.000574	0.035265	2000	12	1988
+Others	6 lines and 10 words	Hand 1	Slope	Page	Width	41	18	775	27	0.0521	5.348077	-0.052726	-0.002961	0.059668	2000	84	1916
+Others	6 lines and 10 words	Hand 1	Slope	Page	Height	41	18	775	22	0.010363	1.041655	-0.028668	0.000417	0.030054	2000	540	1460
+Others	6 lines and 10 words	Hand 1	Slope	Page	Width over height	41	18	775	23	0.041737	4.262027	-0.059523	-0.002729	0.06796	2000	205	1795
+Others	6 lines and 10 words	Hand 1	Slope	Sheet	Width	41	18	775	13	0.053899	5.537834	-0.039236	-0.000524	0.041324	2000	7	1993
+Others	6 lines and 10 words	Hand 1	Slope	Sheet	Height	41	18	775	10	-0.006522	-0.650096	-0.032743	0.000591	0.035345	2000	1325	675
+Others	6 lines and 10 words	Hand 1	Slope	Sheet	Width over height	41	18	775	11	0.060421	6.22842	-0.049647	-0.001322	0.051429	2000	24	1976
+Others	6 lines and 10 words	Hand 2	Halves	Page	Width	23	7	920	13	-0.002763	-0.27592	-0.023962	-0.00194	0.028583	2000	1037	963
+Others	6 lines and 10 words	Hand 2	Halves	Page	Height	23	7	920	10	-0.012588	-1.250912	-0.028382	-7.7e-05	0.027787	2000	1603	397
+Others	6 lines and 10 words	Hand 2	Halves	Page	Width over height	23	7	920	14	0.009825	0.987342	-0.036878	-0.001277	0.040759	2000	632	1368
+Others	6 lines and 10 words	Hand 2	Halves	Sheet	Width	23	7	920	3	0.003072	0.307713	-0.020844	-0.001668	0.024556	2000	748	1252
+Others	6 lines and 10 words	Hand 2	Halves	Sheet	Height	23	7	920	3	-0.010397	-1.034288	-0.025387	-2.8e-05	0.024356	2000	1578	422
+Others	6 lines and 10 words	Hand 2	Halves	Sheet	Width over height	23	7	920	5	0.013469	1.356026	-0.032265	-0.000902	0.036012	2000	461	1539
+Others	6 lines and 10 words	Hand 2	Slope	Page	Width	23	7	920	16	0.02081	2.102841	-0.037114	-0.00154	0.037204	2000	350	1650
+Others	6 lines and 10 words	Hand 2	Slope	Page	Height	23	7	920	8	-0.013566	-1.347454	-0.034871	-0.000496	0.034603	2000	1545	455
+Others	6 lines and 10 words	Hand 2	Slope	Page	Width over height	23	7	920	14	0.034377	3.49742	-0.056333	-0.000861	0.054956	2000	250	1750
+Others	6 lines and 10 words	Hand 2	Slope	Sheet	Width	23	7	920	5	0.027245	2.761991	-0.03196	-0.001337	0.032269	2000	101	1899
+Others	6 lines and 10 words	Hand 2	Slope	Sheet	Height	23	7	920	3	-0.008349	-0.831405	-0.032051	-0.000522	0.031748	2000	1400	600
+Others	6 lines and 10 words	Hand 2	Slope	Sheet	Width over height	23	7	920	5	0.035594	3.623522	-0.049621	-0.000671	0.048818	2000	151	1849
+Others	6 lines and 10 words	Hand 3	Halves	Page	Width	1	1	131	0	-0.01499	-1.487812	-0.032385	0.000223	0.033936	2000	1619	381
+Others	6 lines and 10 words	Hand 3	Halves	Page	Height	1	1	131	1	0.062325	6.430768	-0.060018	0.001481	0.057057	2000	32	1968
+Others	6 lines and 10 words	Hand 3	Halves	Page	Width over height	1	1	131	0	-0.077314	-7.440124	-0.068887	-0.000778	0.070144	2000	1974	26
+Others	6 lines and 10 words	Hand 3	Halves	Sheet	Width	1	1	131	0	-0.01499	-1.487812	-0.032385	0.000223	0.033936	2000	1619	381
+Others	6 lines and 10 words	Hand 3	Halves	Sheet	Height	1	1	131	1	0.062325	6.430768	-0.060018	0.001481	0.057057	2000	32	1968
+Others	6 lines and 10 words	Hand 3	Halves	Sheet	Width over height	1	1	131	0	-0.077314	-7.440124	-0.068887	-0.000778	0.070144	2000	1974	26
+Others	6 lines and 10 words	Hand 3	Slope	Page	Width	1	1	131	0	-0.01183	-1.176032	-0.040811	-0.000605	0.045972	2000	1375	625
+Others	6 lines and 10 words	Hand 3	Slope	Page	Height	1	1	131	1	0.077114	8.016489	-0.082434	0.001305	0.084174	2000	75	1925
+Others	6 lines and 10 words	Hand 3	Slope	Page	Width over height	1	1	131	0	-0.088944	-8.510295	-0.099304	-0.000709	0.09571	2000	1915	85
+Others	6 lines and 10 words	Hand 3	Slope	Sheet	Width	1	1	131	0	-0.01183	-1.176032	-0.040811	-0.000605	0.045972	2000	1375	625
+Others	6 lines and 10 words	Hand 3	Slope	Sheet	Height	1	1	131	1	0.077114	8.016489	-0.082434	0.001305	0.084174	2000	75	1925
+Others	6 lines and 10 words	Hand 3	Slope	Sheet	Width over height	1	1	131	0	-0.088944	-8.510295	-0.099304	-0.000709	0.09571	2000	1915	85
+Others	6 lines and 10 words	Hand 5	Halves	Page	Width	2	1	35	1	0.016545	1.668264	-0.053345	-0.002338	0.064584	2000	612	1394
+Others	6 lines and 10 words	Hand 5	Halves	Page	Height	2	1	35	2	0.01272	1.280143	-0.122563	0.003188	0.115937	2000	872	1143
+Others	6 lines and 10 words	Hand 5	Halves	Page	Width over height	2	1	35	1	0.003825	0.383215	-0.13258	-0.003153	0.129859	2000	915	1085
+Others	6 lines and 10 words	Hand 5	Halves	Sheet	Width	2	1	35	1	0.016545	1.668264	-0.053345	-0.002338	0.064584	2000	612	1394
+Others	6 lines and 10 words	Hand 5	Halves	Sheet	Height	2	1	35	1	0.01272	1.280143	-0.122563	0.003188	0.115937	2000	872	1143
+Others	6 lines and 10 words	Hand 5	Halves	Sheet	Width over height	2	1	35	1	0.003825	0.383215	-0.13258	-0.003153	0.129859	2000	915	1085
+Others	6 lines and 10 words	Hand 5	Slope	Page	Width	2	1	35	1	0.017399	1.755156	-0.064573	-0.001754	0.074891	2000	620	1380
+Others	6 lines and 10 words	Hand 5	Slope	Page	Height	2	1	35	2	0.010935	1.099524	-0.136804	0.003001	0.132628	2000	911	1089
+Others	6 lines and 10 words	Hand 5	Slope	Page	Width over height	2	1	35	1	0.006464	0.648501	-0.146339	-0.003815	0.148532	2000	907	1093
+Others	6 lines and 10 words	Hand 5	Slope	Sheet	Width	2	1	35	1	0.017399	1.755156	-0.064573	-0.001754	0.074891	2000	620	1380
+Others	6 lines and 10 words	Hand 5	Slope	Sheet	Height	2	1	35	1	0.010935	1.099524	-0.136804	0.003001	0.132628	2000	911	1089
+Others	6 lines and 10 words	Hand 5	Slope	Sheet	Width over height	2	1	35	1	0.006464	0.648501	-0.146339	-0.003815	0.148532	2000	907	1093
