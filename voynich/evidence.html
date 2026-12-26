@@ -5056,6 +5056,22 @@
   <div class="data" data-src="data/tests/star-okee-initial.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-initial.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-initial.py" download>Get star-okee-initial.py</a> <a href="data/tests/code/star-okee-echo.py" download>star-okee-echo.py</a> <a href="data/tests/code/star-okee-spans.py" download>star-okee-spans.py</a></p>
 
+  <h2 id="plant-edge-guess">Can I pick the drawing with smooth leaves by the words?</h2>
+  <p>I took the first writer’s plant pages with a single plant and a description of the leaf edge. I used the same layouts as the <a href="fake.html">maker</a> after its two practice pages. Of 76 plants, 41 had smooth edges. The others had teeth, lobes or waves.</p>
+  <p>I hid one sheet. I compared each page on it with the smooth ones on other sheets, then with the others. I counted the different words the two pages shared and divided by all the different words between them.</p>
+  <p>I compared the two averages. In each pair on the hidden sheet I picked the page that leaned more toward the smooth ones. I gave ties half a point and each sheet the same vote. Longer picks the page with more words.</p>
+  <p>I tried the guesses again after mixing the pictures on each sheet and with <a href="#star-bath-fake">made-up writing</a> in the same places. For other comparisons see <a href="#redrawn-rare">Harks’s question about plants</a> and the groups in the next test.</p>
+  <div class="data" data-src="data/tests/plant-edge-guess.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-edge-guess.tsv" download>Download the scores</a> <a href="data/tests/code/plant-edge-guess.py" download>Get plant-edge-guess.py</a> <a href="data/tests/code/star-bath-fake.py" download>star-bath-fake.py</a></p>
+
+  <h2 id="plant-chol-size">Is chol more common beside big leaves?</h2>
+  <p><a href="https://github.com/Workwrite-Niidome/voynich-manuscript-analysis/blob/master/analysis/illustration/illustration_correlation_expanded.md">Workwrite-Niidome</a> compared 18 pages by which part of the plant stood out. I tried a related question using the descriptions I already had for <a href="#plant-edge-guess">76 pages</a>.</p>
+  <p>I looked in the leaf description for “large,” “huge” or “giant.” Eight pages fit, including a large whorl on f28r. Five still fit if I required “very large,” “huge” or “giant.” Exact counts <i>chol</i> alone. Contains counts it anywhere in a word.</p>
+  <p>I compared percentages of words. I tried every place I could put the mark on the same sheet. For Pairs I sorted pages by word count and took neighbors two at a time. A page left over stayed put.</p>
+  <p>At least counts choices that gave that gap or higher. Either way counts gaps as far from zero or farther. I also tried 4,999 random mixes. Low and High leave out one marked sheet at a time.</p>
+  <div class="data" data-src="data/tests/plant-chol-size.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-chol-size.tsv" download>Download the scores</a> <a href="data/tests/code/plant-chol-size.py" download>Get plant-chol-size.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
