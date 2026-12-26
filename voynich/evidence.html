@@ -5499,6 +5499,40 @@
   <div class="data" data-src="data/tests/bath-letter-choices.tsv">Loading…</div>
   <p class="get"><a href="data/tests/bath-letter-choices.tsv" download>Download the scores</a> <a href="data/tests/code/bath-letter-choices.py" download>Get bath-letter-choices.py</a> <a href="data/tests/code/bath-letter-home.py" download>bath-letter-home.py</a> <a href="data/tests/code/plant-letter-second.py" download>plant-letter-second.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a></p>
 
+  <h2 id="bath-letter-books">Try all pairs of bath pages and long chapters</h2>
+  <p>I compared the 16 bath pages with the first 16 long enough chapters in the <a href="#plant-endings">German herbal in Gaskell and Bowern’s collection</a> and <a href="#star-verse">Choulant’s edition of Macer</a>. I dropped the German headings. I could get just two long enough chapters from the Latin prose book.</p>
+  <p>I used the <a href="#bath-letter-home">same four stretches</a> of 36 words. This time I took all 120 pairs of pages and kept the ones where I could try a guess. Page pairs adds those counts for the four stretches.</p>
+  <p>I used letters present in 5% to 95% of the 2,304 words in each sample. I averaged scores by page pair and then by stretch. As good counts how often I did as well in 199 tries trading the letter counts between pages.</p>
+  <p>I tried twelve starts with the usual writer and each of the <a href="#bath-letter-choices">two extra preferences</a>.</p>
+  <div class="data" data-src="data/tests/bath-letter-books.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/bath-letter-books.tsv" download>Download the scores</a> <a href="data/tests/code/bath-letter-books.py" download>Get bath-letter-books.py</a> <a href="data/tests/code/bath-letter-choices.py" download>bath-letter-choices.py</a> <a href="data/tests/code/bath-letter-home.py" download>bath-letter-home.py</a> <a href="data/tests/code/plant-four.py" download>plant-four.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
+  <h2 id="plant-word-after">What word comes next in another chapter?</h2>
+  <p>I took the first forty words from 60 plant pages on 15 sheets. I tried 60 <a href="#plant-four-headings">Latin prose entries without headings</a> and 60 from <a href="#star-verse">Macer in verse</a>. For Latin I grouped every four chapters together. Longer uses 72 prose entries.</p>
+  <p>I took the first use on each page, with room for one word after it. I wanted at least eight pages and four groups for each word. I guessed the most common word after it in the other groups, breaking ties alphabetically.</p>
+  <p>Next and Uses give the favorite and how often it followed in the whole sample. For Ordinary I always guessed the commonest word in the other groups after leaving out first positions. Gain counts the extra right answers.</p>
+  <p>I traded whole lists of following words between pages 499 times, keeping the positions in each list. Same counts mixes with as big a gain for this word. Any lets the mix choose its best word.</p>
+  <div class="data" data-src="data/tests/plant-word-after.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-word-after.tsv" download>Download the scores</a> <a href="data/tests/code/plant-word-after.py" download>Get plant-word-after.py</a> <a href="data/tests/code/plant-four-headings.py" download>plant-four-headings.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
+  <h2 id="bath-letter-fold">Are the two halves of a made-up sheet too much alike?</h2>
+  <p>I tried the <a href="#bath-letter-home">four stretches of bath text</a> on every pair of leaves. I took a score for each pair by averaging across the two sides of each leaf and the four stretches of text.</p>
+  <p>Gain is how many more pairs of words I got right on leaves from different sheets. I tried all 105 ways to pair the eight leaves. As low counts how many gave a score as low as the actual pairs or lower. I also tried twelve fresh starts for <a href="#bath-letter-choices">each writer</a>.</p>
+  <div class="data" data-src="data/tests/bath-letter-fold.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/bath-letter-fold.tsv" download>Download the scores</a> <a href="data/tests/code/bath-letter-fold.py" download>Get bath-letter-fold.py</a> <a href="data/tests/code/bath-letter-home.py" download>bath-letter-home.py</a> <a href="data/tests/code/bath-letter-choices.py" download>bath-letter-choices.py</a></p>
+
+  <h2 id="recipe-word-after">Can I guess the next word in old recipes?</h2>
+  <p>I tried the <a href="#plant-word-after">same guess</a> in every file in the University of Graz’s <a href="#recipe-wide">CoReMA collection</a> with 60 long enough recipes. I left out headings I could identify at the start. Titles out counts how many I cut in the 60 recipes I tried.</p>
+  <p>I took the word with the most extra right answers. To pass I wanted at most 24 of 499 mixes to do as well with their best word. Some files have recipes in common.</p>
+  <div class="data" data-src="data/tests/recipe-word-after.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-after.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-after.py" download>Get recipe-word-after.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a> <a href="data/tests/code/recipe-wide.py" download>recipe-wide.py</a> <a href="data/tests/code/note-so-nim.py" download>note-so-nim.py</a></p>
+
+  <h2 id="recipe-word-cuts">What if I skip the first ten words?</h2>
+  <p>I tried the <a href="#recipe-word-after">same recipe test</a> three ways. I took the first forty words, then forty starting at the eleventh word, then the last forty. I wanted at least fifty words on each page. I kept 13 whole sheets, or 52 pages, in all three copies.</p>
+  <p>I took the first 52 chapters long enough from each of the two Latin herb books and each recipe file with that many. I also used 24 fresh fakes. Shared counts word positions in both the first forty and last forty, out of 2,080.</p>
+  <div class="data" data-src="data/tests/recipe-word-cuts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-cuts.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-cuts.py" download>Get recipe-word-cuts.py</a> <a href="data/tests/code/recipe-word-after.py" download>recipe-word-after.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a> <a href="data/tests/code/recipe-wide.py" download>recipe-wide.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
