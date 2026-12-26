@@ -5220,6 +5220,18 @@ SAVED = {
         ("high", "High", str),
         ("closer", "As close", str),
     ], None),
+    "round-ruler": ("round-ruler", "round-ruler.py", [
+        ("hand", "Writer", str),
+        ("skip", "Skip sheet", str),
+        ("rule", "Guide", str),
+        ("pages", "Pages", str),
+        ("lines", "Lines", str),
+        ("advantage", "In the book", str),
+        ("made", "Made up", str),
+        ("low", "Low", str),
+        ("high", "High", str),
+        ("asbig", "As big", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
