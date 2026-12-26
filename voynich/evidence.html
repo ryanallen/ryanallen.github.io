@@ -4350,6 +4350,31 @@
   <div class="data" data-src="data/tests/plant-readings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-readings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-readings.py" download>Get plant-readings.py</a> <a href="data/tests/plant-third-places.tsv" download>plant-third-places.tsv</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
 
+  <h2 id="plant-ring">Is the first word the same as the fifth?</h2>
+  <p>Look at <a href="https://collections.library.yale.edu/iiif/2/1006145/870,578,1085,170/full/0/default.jpg">line two on 36v at Yale</a>. In the first word look just before the last sign. I see a gap at the bottom and a downstroke on the right. In the fifth word I see a closed ring.</p>
+  <p>I found eight other words on the page I could locate where all three copies gave the same spelling ending in <i>ar</i> or <i>or</i>. I mixed them up with the first word and put three in twice. I knew the readings going in.</p>
+  <p>I picked the same letter as the copies on all eight. Only two were <i>a</i>. The numbers give the top left of a view 127 pixels across and 99 high in Yale’s full picture.</p>
+  <div class="data" data-src="data/tests/plant-ring.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-ring.tsv" download>Download the scores</a> <a href="data/tests/code/plant-ring.py" download>Get plant-ring.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a></p>
+
+  <h2 id="plant-visitor-memory">Does remembering a third word help on the page you see?</h2>
+  <p>I tried the <a href="#plant-long-memory">same two settings</a> on the page you get after two practice pages. I kept all six plant options on. I let the writer try to remember a third word on the last page only.</p>
+  <p>The two practice pages are different each time. If the writer copies three words from one of them I won’t find that original on any of the pages I kept.</p>
+  <div class="data" data-src="data/tests/plant-visitor-memory.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-visitor-memory.tsv" download>Download the scores</a> <a href="data/tests/code/plant-visitor-memory.py" download>Get plant-visitor-memory.py</a> <a href="data/tests/code/plant-long-memory.py" download>plant-long-memory.py</a> <a href="data/tests/code/plant-three-different.py" download>plant-three-different.py</a></p>
+
+  <h2 id="plant-same-lines">What if I start from scratch in each copy?</h2>
+  <p>I searched the three copies again. I tried opening and closing doubtful spaces. This time I only used lines with the same number of words all six ways. I left out words with uncertain signs and stopped at drawings.</p>
+  <p>I had 1,611 places left to try. Zero in the Shuffle column gives the words as they are. I mixed them up 99 times within the same stretches of each line. Eight shuffles in each reading gave me at least two repeated runs of three different words.</p>
+  <div class="data" data-src="data/tests/plant-same-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-same-lines.tsv" download>Download the scores</a> <a href="data/tests/code/plant-same-lines.py" download>Get plant-same-lines.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a></p>
+
+  <h2 id="plant-shifts">What if I let a word move along the line?</h2>
+  <p>I found all 682 lines without a picture break in each copy. I let each reader split the words differently. I stopped at signs I couldn’t use. This lets me check more places on these lines. I lose the lines with drawings in the way.</p>
+  <p>Four repeated runs were there all six ways. I also got <i>chaiin chcthy ctho</i> in Takahashi and when I opened the doubtful spaces in Zandbergen and Landini. I didn’t find it twice in the reference copy.</p>
+  <div class="data" data-src="data/tests/plant-shifts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-shifts.tsv" download>Download the scores</a> <a href="data/tests/code/plant-shifts.py" download>Get plant-shifts.py</a> <a href="data/tests/code/plant-same-lines.py" download>plant-same-lines.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
