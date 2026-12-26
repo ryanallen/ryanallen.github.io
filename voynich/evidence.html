@@ -4642,6 +4642,27 @@
   <div class="data" data-src="data/tests/star-by-use.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-by-use.tsv" download>Download the scores</a> <a href="data/tests/code/star-by-use.py" download>Get star-by-use.py</a> <a href="data/tests/star-all-doubles.tsv" download>star-all-doubles.tsv</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
 
+  <h2 id="star-one-back">What if the fake pays more attention to the last word it wrote?</h2>
+  <p>When my fake copies a word, it gives the last word a little extra weight. I tried multiplying that weight by one and a half and by two. Zero marks the book. One is the usual fake.</p>
+  <p>I counted <a href="#star-repeat-share">doubles</a> and repeats two to five words apart on the same line. I also checked the number of different words per page and <a href="#star-whole">the words shared on each sheet</a>.</p>
+  <p>Most gives the biggest number of doubles for any one word. I kept the same sixteen starts at each weight.</p>
+  <div class="data" data-src="data/tests/star-one-back.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-one-back.tsv" download>Download the scores</a> <a href="data/tests/code/star-one-back.py" download>Get star-one-back.py</a> <a href="data/tests/code/star-borrow.py" download>star-borrow.py</a> <a href="data/tests/code/star-repeat-share.py" download>star-repeat-share.py</a> <a href="data/tests/code/star-all-doubles.py" download>star-all-doubles.py</a></p>
+
+  <h2 id="star-fixed-words">What happens when I use the same word lists in all the books?</h2>
+  <p>I made <a href="#star-by-use">the lists</a> once from my first reading. I used them in the other copies and in each fake. Other includes words I saw only once in that reading or never saw at all.</p>
+  <p>Places counts words with a neighbor to the right in the same clear stretch. I took the three words I saw a hundred times or more and showed each on its own too. I used the <a href="#star-one-back">same weights</a> as before.</p>
+  <p>The book gets an advantage because I picked its words. A minus one means I had no places to compare.</p>
+  <div class="data" data-src="data/tests/star-fixed-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-fixed-words.tsv" download>Download the scores</a> <a href="data/tests/code/star-fixed-words.py" download>Get star-fixed-words.py</a> <a href="data/tests/code/star-one-back.py" download>star-one-back.py</a> <a href="data/tests/star-one-back.tsv" download>star-one-back.tsv</a> <a href="data/tests/code/star-by-use.py" download>star-by-use.py</a></p>
+
+  <h2 id="star-tall">Do other words that look like <i>qokeedy</i> do it too?</h2>
+  <p>My fake already groups words ending in a tall sign, one or more <i>e</i> signs and either <i>dy</i> or <i>y</i>. I took <a href="#star-all-doubles">the two leaders</a> out of that group.</p>
+  <p>I split the rest by ending and by whether the word starts with <i>qo</i>. Rest puts those four groups back together. I counted doubles per thousand places with a word right after them.</p>
+  <p>For the weighted rate I gave each spelling as many chances as it had in the first reading of the book. Covered counts the chances I could use. I needed to see the spelling with a neighbor in both texts.</p>
+  <div class="data" data-src="data/tests/star-tall.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-tall.tsv" download>Download the scores</a> <a href="data/tests/code/star-tall.py" download>Get star-tall.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
