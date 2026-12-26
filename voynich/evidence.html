@@ -5121,6 +5121,22 @@
   <div class="data" data-src="data/tests/plant-leaf-search.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-leaf-search.tsv" download>Download the scores</a> <a href="data/tests/code/plant-leaf-search.py" download>Get plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
 
+  <h2 id="plant-leaf-planted">Could I find a word I put there myself?</h2>
+  <p>I gave a pretend word 16 pages and used it twice on six of them. That’s 22 uses, like <a href="#plant-leaf-search">cheor</a>. I kept the other 34 words where they were and mixed the pictures on each sheet first.</p>
+  <p>I put the word on random pages, then tried it with a fixed number of smooth edges among the 16 pictures. I let the pages fall on different sheets each time. I tried all three clues for every word.</p>
+  <p>First alone counts how often the pretend word and smooth leaves beat every other pair. Found it counts those wins where fewer than 250 of 4,999 mixes scored as high. I used the same set of mixes throughout.</p>
+  <p>Any word passed includes a wrong answer that cleared the same bar. I got 27 of those in 500 tries with the word on random pages.</p>
+  <div class="data" data-src="data/tests/plant-leaf-planted.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-leaf-planted.tsv" download>Download the scores</a> <a href="data/tests/code/plant-leaf-planted.py" download>Get plant-leaf-planted.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
+
+  <h2 id="plant-leaf-limits">What’s the most matches a word could get?</h2>
+  <p>Suppose a sheet has four pages. Three have the word and two have smooth leaves. Even if I put both drawings with smooth leaves beside the word, one page with the word has to miss.</p>
+  <p>I added up the most matches possible on each sheet. At least counts ways to get as many matches as I saw or more, keeping the number of pages with the word on each sheet. Ways counts all such placements, hits or misses.</p>
+  <p>I compared each word’s best possible score with the <a href="#plant-leaf-search">best scores in 4,999 mixes</a>. If fewer than 250 mixes scored that high, the word had a shot at passing. A word whose score couldn’t change had no shot.</p>
+  <p>Of the 35 words, 29 had a shot with smooth leaves. Eleven did with large leaves. With very large leaves just two did.</p>
+  <div class="data" data-src="data/tests/plant-leaf-limits.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-leaf-limits.tsv" download>Download the scores</a> <a href="data/tests/code/plant-leaf-limits.py" download>Get plant-leaf-limits.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
