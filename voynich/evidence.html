@@ -1915,6 +1915,13 @@
   <div class="data" data-src="data/tests/room-back.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-back.tsv" download>Download the scores</a> <a href="data/tests/code/room-back.py" download>Get room-back.py</a> <a href="data/tests/code/room-lastink.py" download>room-lastink.py</a> <a href="data/tests/room-lastink.tsv" download>room-lastink.tsv</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a></p>
 
+  <h2 id="room-copies">What if all three copies agree on the last words?</h2>
+  <p>I used the ends of 130 lines in <a href="https://www.voynich.nu/transcr.html">three typed copies</a>. A comma marks an uncertain space. I joined the pieces on either side of it. I kept the measurements from <a href="#room-back">the same scans</a> all the way through. I’m asking where the copies agree on the words I measured.</p>
+  <p>Same lengths just compares the lengths of the last three spellings. Same letters looks for the same string at the end, ignoring spaces. Same words requires all three words to match. Divided asks whether splitting at commas in all three copies still gives me the three words I measured. Both ways requires both answers. Other is everything outside Same words.</p>
+  <p>The reference copy draws on Zandbergen and Landini and on Glen Claston. The three copies can share a mistake. I used the <a href="#room-back">same swaps</a> for the spaces and widths.</p>
+  <div class="data" data-src="data/tests/room-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-copies.tsv" download>Download the scores</a> <a href="data/tests/code/room-copies.py" download>Get room-copies.py</a> <a href="data/tests/code/room-back.py" download>room-back.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/room-back.tsv" download>room-back.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
