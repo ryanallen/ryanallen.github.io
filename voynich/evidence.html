@@ -3783,6 +3783,24 @@
   <div class="data" data-src="data/tests/note-balden.tsv">Loading…</div>
   <p class="get"><a href="data/tests/note-balden.tsv" download>Download the scores</a> <a href="data/tests/code/note-balden.py" download>Get note-balden.py</a> <a href="data/tests/code/note-one-cure.py" download>note-one-cure.py</a></p>
 
+  <h2 id="plant-size">Where do the extra letters turn up?</h2>
+  <p><a href="#room-lengths">Jorge Stolfi and Elmar Vogt</a> studied what happens at line ends. <a href="https://home.hccnet.nl/ger.hungerink/Voynich/1L-wordlengths.htm">Ger Hungerink</a> compared the first and last words with the others. Here I’m checking the lengths my <a href="fake.html#sheet-words">made-up writer</a> gets wrong.</p>
+  <p>Run 0 is the book. I used 78 plant pages in the first hand. I joined doubtful spaces and counted <i>ch</i> as one sign. I used the same rule for <i>sh</i> and the four tall signs with a bench.</p>
+  <p>I made 24 books with the same number of places in each line. I left out gaps for pictures. I used all four options in the download, including the one that remembers words from the same sheet. I scored only the places where I had a readable word in the book.</p>
+  <p>“Paragraph” is the opening word. “Other” covers everything left. I split that second group into first, middle and last words, with a separate row for a word alone on a line. There are only four of those.</p>
+  <p>I kept the paragraph openings in place and mixed the rest of each page. The table gives the average over every possible mix. I also tried 199 random mixes and counted how many were at least as far from that average in either direction. The two big groups keep their averages by design.</p>
+  <p>Inside the lines, the words came out shorter than I’d expect from mixing. The made-up books did that every time too. The length itself was off. The book averaged 4.16 signs inside the lines and my closest try averaged 4.24.</p>
+  <div class="data" data-src="data/tests/plant-size.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-size.tsv" download>Download the scores</a> <a href="data/tests/code/plant-size.py" download>Get plant-size.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a></p>
+
+  <h2 id="plant-small">What if I fix just the tiny words?</h2>
+  <p>I took the <a href="#plant-size">4,051 words inside the lines</a> and sorted them by length. I did the same with each of my 24 made-up books. The book has 120 words of one sign and 399 of two. Every try came up short on both.</p>
+  <p>I used a word of four signs as a ruler. Every missing two-sign word counts as two extra signs. Every extra five-sign word counts as one. The total comes out the same whatever size ruler I use, since each try has the same number of words.</p>
+  <p>“Writer” shows what came out of the pen. In “Match” I gave each try the same number of one- and two-sign words as the book. I cut the counts of all the other lengths by the same percentage to make room. The fractions are averages. I didn’t change any actual words.</p>
+  <p>The excess fell from about 735 signs to 280 on average. In at least one try it went below zero. I still have to see what happens when the writer picks the words itself.</p>
+  <div class="data" data-src="data/tests/plant-small.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-small.tsv" download>Download the scores</a> <a href="data/tests/code/plant-small.py" download>Get plant-small.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a> <a href="data/tests/plant-size.tsv" download>plant-size.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
