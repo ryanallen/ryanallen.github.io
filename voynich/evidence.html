@@ -2678,6 +2678,25 @@
   <div class="data" data-src="data/tests/star-leaves.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-leaves.tsv" download>Download the scores</a> <a href="data/tests/code/star-leaves.py" download>Get star-leaves.py</a> <a href="data/tests/code/plant-ending.py" download>plant-ending.py</a></p>
 
+  <h2 id="star-chunks">What happens if I move whole paragraphs?</h2>
+  <p>I could get <a href="#star-leaves">a difference as big as the one on 58</a> by making the same choice for a hundred words in a row. I looked at how long the real runs were.</p>
+  <p>On either side of 58 I never found more than four words in a row with <i>al</i>. I never even got two in a row with <i>ed</i>. I counted across line breaks and stopped at the end of the side.</p>
+  <p>I mixed up all 6,159 words on the seven leaves. I kept the same number of words per side. Then I moved whole lines instead, keeping the number of lines. Then whole paragraphs, keeping the number of paragraphs.</p>
+  <p>I tried each mix 5,000 times. Moving whole paragraphs I got a leaf that far from the rest ten times for the ending <i>dy</i>, once for <i>ed</i> and never for <i>al</i>. Moving lines or words I never got there.</p>
+  <p>Difference compares one leaf with the average of the other six. I counted a difference either way. All needs every difference on one leaf at once in the same direction as on 58.</p>
+  <p>Moving paragraphs keeps neighbors together. It can still put little paragraphs where long ones belong. And 58 has just seven paragraphs on the two sides together.</p>
+  <div class="data" data-src="data/tests/star-chunks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-chunks.tsv" download>Download the scores</a> <a href="data/tests/code/star-chunks.py" download>Get star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
+
+  <h2 id="star-backs">Do the fronts go with the right backs?</h2>
+  <p>I kept <a href="#star-leaves">the seven leaves</a> together. I tried every way to give each front a back. I measured how far apart the two sides came out on the three counts and averaged the differences, ignoring which was bigger.</p>
+  <p>Only 25 of 5,040 ways got the two sides as close as they really are, including the right answer. I left 58 out. Then it was 25 out of 720.</p>
+  <p>I made up backs as long as the real ones. For each word I picked a word at random from the front and copied just the three yes or no answers. I could pick the same word again.</p>
+  <p>I got a gap as big as the one on the back of 58 in all three directions 2,187 times in 5,000 tries. I tried making fronts from backs. That worked once. When I picked from the other leaves I never got there either way.</p>
+  <p>Whole leaf counts the same thing with the real side included. It has to give the same answer since the real side stays put. The three counts overlap. A word ending in <i>edy</i> gets counted twice.</p>
+  <div class="data" data-src="data/tests/star-backs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-backs.tsv" download>Download the scores</a> <a href="data/tests/code/star-backs.py" download>Get star-backs.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
