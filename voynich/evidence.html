@@ -4582,6 +4582,19 @@
   <div class="data" data-src="data/tests/star-verse.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-verse.tsv" download>Download the scores</a> <a href="data/tests/code/star-verse.py" download>Get star-verse.py</a> <a href="data/tests/code/star-books.py" download>star-books.py</a> <a href="data/tests/code/star-trades.py" download>star-trades.py</a></p>
 
+  <h2 id="star-folds">Do the words tell me which leaves belong together?</h2>
+  <p>I kept the front and back of <a href="#pages-trade">each leaf together</a>. I had both sides of six leaves and one side each of two others. I kept those last two apart. That gave me 90 ways to pair the leaves.</p>
+  <p>I took <a href="#star-even">200 words per page</a> and counted words on a pair of pages and nowhere else in the draw. One page had to be on each half of the sheet. I averaged over page pairs and then over the four sheets.</p>
+  <p>As high counts arrangements that tied or beat the real average. As high a pair does the same for the best single pair. Mixed shuffles words of the same length. Shared and Separate are <a href="#star-fair-draw">the two fakes</a>.</p>
+  <div class="data" data-src="data/tests/star-folds.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-folds.tsv" download>Download the scores</a> <a href="data/tests/code/star-folds.py" download>Get star-folds.py</a> <a href="data/tests/code/star-first.py" download>star-first.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
+  <h2 id="star-agreed-folds">Can I pair the leaves just from the words the readers agree on?</h2>
+  <p>I took <a href="#star-clear">all the clear words</a>. I wanted at least one line on each leaf where everyone read the same word. I dropped it if anyone saw it on any of the other six leaves.</p>
+  <p>I tried <a href="#star-folds">all 90 arrangements</a> again. As many includes ties. Mixed trades whole lines and keeps the readings of each line together. Longer pages still get more chances.</p>
+  <div class="data" data-src="data/tests/star-agreed-folds.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-agreed-folds.tsv" download>Download the scores</a> <a href="data/tests/code/star-agreed-folds.py" download>Get star-agreed-folds.py</a> <a href="data/tests/code/star-clear.py" download>star-clear.py</a> <a href="data/tests/code/star-folds.py" download>star-folds.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
