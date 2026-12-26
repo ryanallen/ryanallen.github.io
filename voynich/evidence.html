@@ -2020,6 +2020,20 @@
   <div class="data" data-src="data/tests/stack-readers.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-readers.tsv" download>Download the scores</a> <a href="data/tests/code/stack-readers.py" download>Get stack-readers.py</a> <a href="data/tests/stack-once.tsv" download>stack-once.tsv</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a></p>
 
+  <h2 id="room-stretch">How much room does the writer need to stretch a word?</h2>
+  <p>I let my <a href="#room-drift">fake writer</a> see the whole line before writing it. It can make all the words on that line a little narrower or wider by the same percentage. It can still take up to an eighth of a letter out of the last space. I used exactly the same words for every limit on each kind of edge.</p>
+  <p>The mark stays put, slopes two letters or jumps two letters. Each row has 500 sets. Seven counts sets that came close on the first five checks and reached or beat both scores for the order of the lines. <a href="#room-ranks">That last rule can reward an edge that’s too regular.</a></p>
+  <p>Mean change gives the average size of the adjustment in either direction. The next three percentages count lines. Passing mean uses only the sets that got all seven.</p>
+  <div class="data" data-src="data/tests/room-stretch.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-stretch.tsv" download>Download the scores</a> <a href="data/tests/code/room-stretch.py" download>Get room-stretch.py</a> <a href="data/tests/code/room-drift.py" download>room-drift.py</a> <a href="data/tests/room-drift.tsv" download>room-drift.tsv</a> <a href="data/tests/code/room-option.py" download>room-option.py</a> <a href="data/tests/code/room-tilt.py" download>room-tilt.py</a></p>
+
+  <h2 id="room-ranks">Where does the book fall among the fakes?</h2>
+  <p>The <a href="#room-stretch">first test</a> lets either of the two scores for order go as high as it likes. Here I checked for going too high as well as too low. I put the book in with 500 fake sets of eleven pages and ranked each measurement from 0 to 100. Ties share the middle of their places. A zero puts the book below every fake.</p>
+  <p>I took the rank farthest from 50 for each set. As far counts the fakes whose worst rank is at least as far from 50 as the book’s. The last seven columns give the middle measurements for the fakes. Batch zero repeats the earlier pages. The next five have fresh draws.</p>
+  <p>I picked these settings after seeing what worked. I’m still using the starts and a target from the page I’m trying to imitate.</p>
+  <div class="data" data-src="data/tests/room-ranks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-ranks.tsv" download>Download the scores</a> <a href="data/tests/code/room-ranks.py" download>Get room-ranks.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a> <a href="data/tests/room-stretch.tsv" download>room-stretch.tsv</a> <a href="data/tests/code/room-drift.py" download>room-drift.py</a> <a href="data/tests/code/room-option.py" download>room-option.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
