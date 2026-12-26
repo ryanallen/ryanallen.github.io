@@ -3213,6 +3213,17 @@
   <div class="data" data-src="data/tests/first-once.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-once.tsv" download>Download the scores</a> <a href="data/tests/code/first-once.py" download>Get first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-unused">What if I try to start each paragraph with a new word?</h2>
+  <p>Say I start a paragraph with a word I’ve already used. What if I get to pick another one? I tried it with the 16 copies my fake writer made for <a href="#first-once">the count of rare first words</a>.</p>
+  <p>I took the first word from the same paragraph in each fake. I kept the ones that started with the same sign and had the same number of signs as mine. That gave me a choice about 260 times in 543 tries.</p>
+  <p>I mixed those choices up and took the first word I hadn’t used yet. If I’d used them all I took the first one in the pile. I never checked where a word would turn up later.</p>
+  <p>In the book, 301 opening words showed up just once on the pages I counted. My usual fakes averaged 197 or so. Picking at random got me about 200. Looking for an unused word got me 248. Even the best try stopped at 265.</p>
+  <p>“Pages” ignores words I’ve used on the page I’m writing. “All earlier” remembers those too. I also tried starting halfway through the book and going back for the first half. I got about 46 percent each way.</p>
+  <p>For the other lines I asked how often their first word turned up just once in the whole copy. “Repeats” counts every copy after the first on its page.</p>
+  <p>“Matched” counts the openings I could trade with another line start on the page under the same two rules. The last column gives the extra percentage points over what I’d expect from trading those words.</p>
+  <div class="data" data-src="data/tests/first-unused.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-unused.tsv" download>Download the scores</a> <a href="data/tests/code/first-unused.py" download>Get first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
