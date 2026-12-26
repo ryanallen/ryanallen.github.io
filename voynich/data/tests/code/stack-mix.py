@@ -14,7 +14,7 @@ readers=importlib.import_module("stack-readers")
 N=500
 
 
-def samples():
+def samples(named=False):
     data=[r for r in grid.read_voynich() if r["unit"]=="P" and not r["sequence"]]
     book=readers.load(data,{r["locus"] for r in data})
     for label,page,locs in span.original(named=True):
@@ -28,7 +28,13 @@ def samples():
                     continue
                 if any(y<z for w,f,x,y in a[1] if not f for v,g,u,z in b[1] if not g):
                     pairs.append((j,i))
-        yield label,[book[l] for l in locs],pairs
+        row=label,[book[l] for l in locs],pairs
+        if named:
+            yield (*row,locs[0].split(".")[0])
+        else:
+            yield row
+    if named:
+        return
     toy=random.Random(387)
     for name in ["Independent","Planted"]:
         for _ in range(25):

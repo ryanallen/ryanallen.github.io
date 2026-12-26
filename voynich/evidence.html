@@ -2074,6 +2074,26 @@
   <div class="data" data-src="data/tests/room-skips.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-skips.tsv" download>Download the scores</a> <a href="data/tests/code/room-skips.py" download>Get room-skips.py</a> <a href="data/tests/code/room-steps.py" download>room-steps.py</a> <a href="data/tests/room-steps.tsv" download>room-steps.tsv</a> <a href="data/tests/code/room-blend.py" download>room-blend.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a></p>
 
+  <h2 id="stack-shedy">How many repeats need a q?</h2>
+  <p>I kept the <a href="#stack-breaks">first space after four signs</a>. I left out certain matches in the book and the same kinds in the 500 shuffles. Omit sh looks at the first word. Omit q looks at the start of the second. Omit either drops <i>shedy</i> and any word starting with <i>sh</i> followed by one starting with <i>q</i>.</p>
+  <p>I left out each page in turn. I give the least and most matches left over after taking off the average shuffled count, a page that gives the least and the biggest count of shuffles that did as well. Low and high cover the middle 95% with all the pages.</p>
+  <p>I also made up lines with six words. I put <i>shedy</i> in one of the first five places and a word starting with <i>qo</i> in another place, either picked at random or right after it. The shuffles can move <i>shedy</i> to last place where there’s nothing after it. That gives even the separate words an advantage before mixing.</p>
+  <div class="data" data-src="data/tests/stack-shedy.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-shedy.tsv" download>Download the scores</a> <a href="data/tests/code/stack-shedy.py" download>Get stack-shedy.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a> <a href="data/tests/stack-breaks.tsv" download>stack-breaks.tsv</a></p>
+
+  <h2 id="room-links">What happens to the last word on a line that goes farther right?</h2>
+  <p>I took the <a href="#room-copies">130 lines with two words and two spaces measured</a>. I also tried just the 51 where three copies agree on the last three words both ways of counting uncertain spaces. Earlier means one word back.</p>
+  <p>I took off each page’s average and looked at how the width and the end of the line go together. A negative score means narrower words or spaces tend to go with ends farther to the right. The width of the last word and the end of the line share a measuring point.</p>
+  <p>Mixed moves the readings together to another place on the same page at random, leaving the line ends in place. I also checked the <a href="#room-blend">fake writers</a> on the same selection of lines. Low and high mark the middle 95% of the 3,000 tries.</p>
+  <div class="data" data-src="data/tests/room-links.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-links.tsv" download>Download the scores</a> <a href="data/tests/code/room-links.py" download>Get room-links.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-blend.py" download>room-blend.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a> <a href="data/tests/code/room-option.py" download>room-option.py</a></p>
+
+  <h2 id="room-leave">Does the widest reading explain it?</h2>
+  <p>I repeated the <a href="#room-links">comparison with the end of the line</a>, taking away one page at a time. No long word drops f107r.24. No pool or hole drops f84r and f116r together.</p>
+  <p>I used the measurements themselves and then their ranks on each page, sharing the middle rank for ties. Together combines the lines after taking off each page’s average. Page mean gives every page with variation the same say. Some of those pages have very few lines. I moved the word and its space together to random positions on their page 3,000 times.</p>
+  <div class="data" data-src="data/tests/room-leave.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-leave.tsv" download>Download the scores</a> <a href="data/tests/code/room-leave.py" download>Get room-leave.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -1,0 +1,49 @@
+Book	Distance	Leave out	Matches	Mixed mean	Low	High	Shuffles	As many	Pages	With hits	Page left out	Least extra	Most extra	Most as high
+Voynich A	Near	All	3	0.794	0.0	3.0	500	16	89	3	f58r	1.222	2.28	97
+Voynich A	Near	Omit shedy	3	0.794	0.0	3.0	500	16	89	3	f58r	1.222	2.28	97
+Voynich A	Near	Omit sh then q	3	0.754	0.0	3.0	500	14	89	3	f58r	1.262	2.312	88
+Voynich A	Near	Omit either	3	0.754	0.0	3.0	500	14	89	3	f58r	1.262	2.312	88
+Voynich A	Near	Omit sh	3	0.72	0.0	3.0	500	14	89	3	f58r	1.296	2.346	75
+Voynich A	Near	Omit q	3	0.576	0.0	2.0	500	4	89	3	f58r	1.44	2.49	53
+Voynich A	Far	All	0	0.438	0.0	2.0	500	500	89	0	f100r	-0.438	-0.23	500
+Voynich A	Far	Omit shedy	0	0.438	0.0	2.0	500	500	89	0	f100r	-0.438	-0.23	500
+Voynich A	Far	Omit sh then q	0	0.438	0.0	2.0	500	500	89	0	f100r	-0.438	-0.23	500
+Voynich A	Far	Omit either	0	0.438	0.0	2.0	500	500	89	0	f100r	-0.438	-0.23	500
+Voynich A	Far	Omit sh	0	0.438	0.0	2.0	500	500	89	0	f100r	-0.438	-0.23	500
+Voynich A	Far	Omit q	0	0.202	0.0	1.0	500	500	89	0	f100r	-0.202	-0.108	500
+Voynich B	Near	All	17	8.236	3.0	14.0	500	0	64	10	f83v	4.828	9.828	26
+Voynich B	Near	Omit shedy	7	5.016	2.0	10.0	500	114	64	6	f104v	0.35	2.764	240
+Voynich B	Near	Omit sh then q	6	5.406	2.0	10.0	500	224	64	5	f104v	-1.04	1.374	367
+Voynich B	Near	Omit either	6	4.624	1.0	9.0	500	154	64	5	f104v	-0.258	2.156	305
+Voynich B	Near	Omit sh	6	4.526	1.0	9.0	500	146	64	5	f104v	-0.16	2.254	295
+Voynich B	Near	Omit q	2	2.786	0.0	6.0	500	388	64	2	f55v	-1.718	-0.458	465
+Voynich B	Far	All	50	20.156	12.0	29.0	500	0	64	18	f83v	22.184	30.564	0
+Voynich B	Far	Omit shedy	28	13.376	6.0	21.0	500	0	64	17	f104v	12.46	15.482	1
+Voynich B	Far	Omit sh then q	25	15.076	8.0	23.525	500	7	64	15	f104v	7.76	10.624	22
+Voynich B	Far	Omit either	23	12.258	6.0	20.0	500	0	64	14	f104v	8.578	11.552	8
+Voynich B	Far	Omit sh	22	12.016	6.0	19.0	500	2	64	14	f104v	7.82	10.794	12
+Voynich B	Far	Omit q	8	8.12	3.0	14.0	500	280	64	7	f108v	-1.612	0.896	382
+Separate	Near	All	28	19.302	11.0	29.0	500	22	20	16	2	5.66	9.608	69
+Separate	Near	Omit shedy	1	0.632	0.0	2.0	500	244	20	1	17	-0.554	0.482	500
+Separate	Near	Omit sh then q	12	6.536	2.0	12.0	500	21	20	9	16	3.648	6.032	54
+Separate	Near	Omit either	1	0.632	0.0	2.0	500	244	20	1	17	-0.554	0.482	500
+Separate	Near	Omit sh	1	0.632	0.0	2.0	500	244	20	1	17	-0.554	0.482	500
+Separate	Near	Omit q	12	6.438	2.0	12.0	500	20	20	9	16	3.746	6.1	50
+Separate	Far	All	103	68.19	46.0	91.0	500	3	20	19	6	26.35	38.336	6
+Separate	Far	Omit shedy	3	2.928	0.0	6.0	500	279	20	3	13	-0.742	0.468	378
+Separate	Far	Omit sh then q	39	22.512	14.0	32.525	500	2	20	14	7	11.52	17.98	7
+Separate	Far	Omit either	3	2.928	0.0	6.0	500	279	20	3	13	-0.742	0.468	378
+Separate	Far	Omit sh	3	2.928	0.0	6.0	500	279	20	3	13	-0.742	0.468	378
+Separate	Far	Omit q	38	21.962	14.0	32.0	500	0	20	14	7	11.038	17.466	8
+Together	Near	All	461	18.73	11.0	27.0	500	0	20	20	4	419.36	420.372	0
+Together	Near	Omit shedy	1	0.76	0.0	3.0	500	273	20	1	4	-0.602	0.408	500
+Together	Near	Omit sh then q	1	6.082	2.0	11.0	500	500	20	1	4	-5.628	-4.612	500
+Together	Near	Omit either	1	0.76	0.0	3.0	500	273	20	1	4	-0.602	0.408	500
+Together	Near	Omit sh	1	0.76	0.0	3.0	500	273	20	1	4	-0.602	0.408	500
+Together	Near	Omit q	1	5.852	2.0	11.0	500	499	20	1	4	-5.454	-4.412	500
+Together	Far	All	1643	68.958	48.0	91.0	500	0	20	20	6	1493.482	1495.812	0
+Together	Far	Omit shedy	3	3.286	0.0	7.0	500	328	20	2	6	-2.05	0.052	483
+Together	Far	Omit sh then q	3	24.068	16.0	33.0	500	500	20	2	6	-21.88	-19.55	500
+Together	Far	Omit either	3	3.286	0.0	7.0	500	328	20	2	6	-2.05	0.052	483
+Together	Far	Omit sh	3	3.286	0.0	7.0	500	328	20	2	6	-2.05	0.052	483
+Together	Far	Omit q	3	23.42	15.0	32.525	500	500	20	2	6	-21.232	-18.934	500
