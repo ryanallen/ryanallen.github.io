@@ -4650,6 +4650,18 @@ SAVED = {
         ("ea", "ed and al", str),
         ("all", "All", str),
     ], None),
+    "star-flips": ("star-flips", "star-flips.py", [
+        ("test", "Test", str),
+        ("leaf", "Leaf", str),
+        ("feature", "Letters", str),
+        ("difference", "Difference", str),
+        ("flips", "Flips", str),
+        ("far", "Flips as far", str),
+        ("tries", "Tries", str),
+        ("hits", "Fakes as far", str),
+        ("low", "Low", str),
+        ("high", "High", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
