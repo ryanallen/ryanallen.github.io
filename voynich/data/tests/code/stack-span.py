@@ -12,7 +12,7 @@ ruler = importlib.import_module("stack-ruler")
 grid = width.grid
 
 
-def original():
+def original(named=False):
     pages = defaultdict(list)
     for r in grid.read_voynich():
         if r["unit"]=="P" and not r["sequence"] and r["currier"] in ("A","B"):
@@ -37,7 +37,11 @@ def original():
                 continue
             group = [r for r in runs[i] if a[1]/unit<=r[2]<b[1]/unit and abs(r[3]-a[3])<=5*unit]
             page.append(((b[2]-a[1])/unit,group))
-        yield "Voynich "+lines[0]["currier"],page
+        label="Voynich "+lines[0]["currier"]
+        if named:
+            yield label,page,[r["locus"] for r in lines]
+        else:
+            yield label,page
 
 
 def invented():
