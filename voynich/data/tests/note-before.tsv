@@ -1,0 +1,602 @@
+Opening	Book	Entry	Words before	First pair	Next pair	Instruction	Where	Ten before	Phrase	Used	Found	Tries	Low	High	As many
+Take	a1	127	4	loroell das	mach also	nym lorberr vnd auch	Inside	1	-	-	-	-	-	-	-
+So	b1	8	4	wiltu machen	gefult krebische	so nym grosz krebische vnd	Inside	1	-	-	-	-	-	-	-
+So	b1	18	4	wjltu machen	ein lebermusz	so nym ein hyrcze lebern	Inside	1	-	-	-	-	-	-	-
+So	b1	23	4	wiltu machen	ein lauchmusz	so nym wyszen lauch vnd	Inside	1	-	-	-	-	-	-	-
+So	b1	32	4	wiltu ein	rechleber machen	so nym die leber vnd	Inside	1	-	-	-	-	-	-	-
+So	b1	39	3	gebraten wiltu	basteden machen	so nym harten wol gewallen	Split	1	-	-	-	-	-	-	-
+So	b1	43	4	wiltu machen	gulden snydden	so nym eyer doderen saffran	Inside	1	-	-	-	-	-	-	-
+So	b1	44	4	wiltu gebacken	morach machen	so nym clein morech vnd	Inside	1	-	-	-	-	-	-	-
+So	b1	45	4	wiltu gebraden	eyer backen	so nym eyer vnde brade	Inside	1	-	-	-	-	-	-	-
+So	b1	48	4	wiltu gebraden	struben machen	so nym struben vnd hacke	Inside	1	-	-	-	-	-	-	-
+Take	b1	57	3	gewonlich wber	ein fulle	nym specke vnd grune	Split	1	-	-	-	-	-	-	-
+So	b2	4	3	wol von	gepraten arbeis	so nym gesoten arbeis vnd	Split	1	-	-	-	-	-	-	-
+Take	b3	1	4	ain aersen	muoss item	nym guoten win er	Inside	0	-	-	-	-	-	-	-
+Take	b3	2	4	ain brun	muoss item	nym guoten win vnd	Inside	1	-	-	-	-	-	-	-
+Take	b3	5	3	guot leber	muoss item	nym die leber von	Split	1	-	-	-	-	-	-	-
+Take	b3	6	3	guot mandel	milch item	nym hasen blater zerschnid	Split	1	-	-	-	-	-	-	-
+Take	b3	9	3	ayer gebrennte	kuechlin item	nym ain hayss wasser	Split	1	-	-	-	-	-	-	-
+Take	b3	10	3	sy schwinem	braten item	nym ain schwinen braten	Split	1	-	-	-	-	-	-	-
+Take	b3	12	4	gallren mit	fyschen item	nym leber von den	Inside	1	-	-	-	-	-	-	-
+Take	b3	14	3	bratten ain	zisindel item	nym oepfel zwen tayl	Split	1	-	-	-	-	-	-	-
+Take	b3	15	4	visch inainem	pfeffer item	nym gesotten visch vnd	Inside	1	-	-	-	-	-	-	-
+Take	b3	16	3	schmaltz sultz	visch item	nym win vnd essich	Split	1	-	-	-	-	-	-	-
+Take	b3	17	3	visch kuttin	lattwerin item	nym ainen hafen da	Split	1	-	-	-	-	-	-	-
+Take	b4	12	3	trukchen ain	geprattens von	nym ein hecht ainem	Split	1	-	-	-	-	-	-	-
+Take	b4	22	4	ain pratten	schaid zagel	nym den zagel als	Inside	1	-	-	-	-	-	-	-
+Take	b4	25	2	gut condimentt	von ainem	nym ein spenvaerel vnd	Previous	1	-	-	-	-	-	-	-
+Take	b4	38	2	in hin	von einem	nim ein phunntt rotten	Previous	1	-	-	-	-	-	-	-
+Take	b4	52	4	von ainem	haniff schotten	nym rachen haniff vnd	Inside	1	-	-	-	-	-	-	-
+Take	b4	54	3	muess ain	haniff muess	nim gesotten haniff vnd	Split	1	-	-	-	-	-	-	-
+Take	b4	60	4	aber ein	ander gemuess	nym ein phuntt mandel	Inside	1	-	-	-	-	-	-	-
+Take	b4	63	4	ein keas	von magen	nym magen vnd mach	Inside	1	-	-	-	-	-	-	-
+Take	b4	75	3	hin ain	prawnn gemuess	nym ain phuntt weinper	Split	1	-	-	-	-	-	-	-
+Take	b4	76	2	es damit	ain muess	nym ein trukchen haffen	Previous	1	-	-	-	-	-	-	-
+Take	b4	77	3	daran aber	ain gemuss	nim rinttfleisch es sey	Split	1	-	-	-	-	-	-	-
+Take	b4	80	2	versotten sey	ain gemuess	nim ein stukch von	Previous	1	-	-	-	-	-	-	-
+Take	b4	86	3	hin von	gepratten maurrochen	nim welhischew weinper vnd	Split	1	-	-	-	-	-	-	-
+Take	b4	87	2	gibs hin	ein fleisch	nim sweinein fleisch mueess	Previous	1	-	-	-	-	-	-	-
+Take	b4	89	4	von iungen	weissen krautt	nim iunges weiss krautt	Inside	1	-	-	-	-	-	-	-
+Take	b4	94	3	aewgsten mawrochen	von hunern	nim das fleisch von	Split	1	-	-	-	-	-	-	-
+Take	b4	97	3	wild von	gefullten ayeren	nim air slach sy	Split	1	-	-	-	-	-	-	-
+Take	b4	114	3	hin aber	von weychsel	nim weichsel vnd sewd	Split	1	-	-	-	-	-	-	-
+Take	b4	117	4	aber ain	ander muess	nym die pain von	Inside	1	-	-	-	-	-	-	-
+Take	b4	120	3	gemuess ein	chalt gemuess	nim esseach honig leczellten	Split	1	-	-	-	-	-	-	-
+Take	b4	121	4	ain gemuss	von vischen	nim visch rogen aber	Inside	1	-	-	-	-	-	-	-
+Take	b4	146	3	nicht ain	weyss zottacz	nim schon semmelmel gemuess	Split	1	-	-	-	-	-	-	-
+Take	b4	158	3	hin von	haymischen hunner	nym swais von iungen	Split	1	-	-	-	-	-	-	-
+Take	b4	166	2	sy hin	von repphunnernn	nim repphuner vnd sewd	Previous	1	-	-	-	-	-	-	-
+Take	b4	167	4	ein anders	von repphunernn	nim repphuner vnd sewd	Inside	1	-	-	-	-	-	-	-
+Take	b4	169	3	wol von	chlain vogelein	nym vnd tue chlain	Split	1	-	-	-	-	-	-	-
+Take	b4	170	2	mit gewurcz	von wachtel	nim wachtel vnd virtails	Previous	1	-	-	-	-	-	-	-
+Take	b4	176	4	von ainer	gutten gallrat	nim sweinein fuezz lass	Inside	1	-	-	-	-	-	-	-
+Take	b4	182	4	ein essen	von huennernn	nim drew hunner auff	Inside	1	-	-	-	-	-	-	-
+Take	b4	189	4	ein sulcz	von weinperen	nim ein phuntt weinper	Inside	1	-	-	-	-	-	-	-
+Take	b4	217	3	zukcher von	aber kraphen	nim hertten cheas vnd	Split	1	-	-	-	-	-	-	-
+Take	b4	229	3	nicht ein	vasten fladen	nim lungel vnd sewd	Split	1	-	-	-	-	-	-	-
+Take	b4	231	4	aber ein	vasten kraphen	nim gutte mandel milich	Inside	1	-	-	-	-	-	-	-
+Take	b4	244	3	hin von	gestukchten fleisch	nim gesotten fleisch das	Split	1	-	-	-	-	-	-	-
+Take	b4	258	2	es hin	von naturleicher	nim drew haubt knoblach	Previous	1	-	-	-	-	-	-	-
+Take	b6	1	4	von leberenn	ein gericht	nym ein lebern und	Inside	0	-	-	-	-	-	-	-
+Take	b6	2	4	eynne speissle	vonn hunerenn	nym huner die gebrotenn	Inside	1	-	-	-	-	-	-	-
+So	b6	4	4	willtu machenn	gehalwirtt oppffel	so nim ein gerurtte eir	Inside	1	-	-	-	-	-	-	-
+So	b6	9	4	grun sulcz	vonn hunerenn	so nim hawssenn plossenn vnd	Inside	1	-	-	-	-	-	-	-
+Take	b6	11	3	feweere zu	grunn hunerenn	nim petterlenn den stos	Split	1	-	-	-	-	-	-	-
+Take	b6	12	3	feir zu	swarzenn huner	nim leckcocheinz vnd bronn	Split	1	-	-	-	-	-	-	-
+So	b6	13	4	wilthu machenn	kungs huner	so nim gebrottenn huner vnd	Inside	1	-	-	-	-	-	-	-
+Take	b6	19	3	rindenn eym	gudt bastede	nim fisch vnd schoppe	Split	1	-	-	-	-	-	-	-
+So	b6	27	4	salczen zu	rotten hunerenn	so nym petterlenn vnd essig	Inside	1	-	-	-	-	-	-	-
+So	b6	28	2	ein ander	sawarzes huneres	so nime mandell vnd weinber	Previous	1	-	-	-	-	-	-	-
+So	br1	1	4	ein reindel	von mandel	so nim ein gut milich	Inside	0	-	-	-	-	-	-	-
+So	br1	29	2	vorgenant essen	czoten gepachen	so nim ain chochloffel vol	Previous	1	-	-	-	-	-	-	-
+So	br1	30	2	ez perait	zwilich gepachen	so nim vnd mach ain	Previous	1	-	-	-	-	-	-	-
+So	br1	42	2	sincz perait	gefullet opphel	so nim sy also gancz	Previous	1	-	-	-	-	-	-	-
+Take	bs1	17	4	knodel mach	also item	nym ain kalbflaisch vnd	Inside	1	-	-	-	-	-	-	-
+Take	bs1	137	2	gabraid zergeet	enigemachte item	nym repphoner repphoenner vnd	Previous	1	-	-	-	-	-	-	-
+Take	bs1	138	3	sy von	klain item	nym en walt vogelein	Split	1	-	-	-	-	-	-	-
+Take	bs1	140	4	aber ain	gepachenns item	nym siedenncz wasser vnd	Inside	1	-	-	-	-	-	-	-
+Take	bs1	142	4	die fleisch	krappfen item	nym kalbfleisch mach also	Inside	1	-	-	-	-	-	-	-
+Take	bs1	143	4	ain condiment	von item	nym vnd mach allerlaj	Inside	1	-	-	-	-	-	-	-
+Take	bs1	146	4	seniff ze	machen item	nym vnd stampff den	Inside	1	-	-	-	-	-	-	-
+Take	bs1	147	3	zynamonium ain	gepacheins item	nym herten kaes von	Split	1	-	-	-	-	-	-	-
+Take	bs1	148	3	wol eingemacht	vische item	nym visch hecht vnd	Split	1	-	-	-	-	-	-	-
+Take	bs1	149	3	also aesch	zw item	nym ain aschen praten	Split	1	-	-	-	-	-	-	-
+Take	bs1	174	4	ain dimpten	mach item	nym ain guoten essich	Inside	1	-	-	-	-	-	-	-
+Take	bs1	189	3	zucker aber	etwas item	nym von hunern ze	Split	1	-	-	-	-	-	-	-
+Take	bs1	213	4	von einem	ge item	nym ein pachen mach	Inside	1	-	-	-	-	-	-	-
+Take	bs1	226	3	essen von	morser item	nym hunern ze beraitten	Split	1	-	-	-	-	-	-	-
+Take	bs1	251	4	zue willpraett	beraitten item	nym den swaiss von	Inside	1	-	-	-	-	-	-	-
+Take	bs1	272	3	muosz von	ainem item	nym vnd pieren muoss	Split	1	-	-	-	-	-	-	-
+Take	bs1	288	3	essen aber	etwas item	nym arbaiss von arbassen	Split	1	-	-	-	-	-	-	-
+So	bs2	4	4	ein sals	von leczelten	so nym einen gutten lekuchen	Inside	1	-	-	-	-	-	-	-
+Take	ds1	11	4	ein spise	von biren	nym gebraten biren vnd	Inside	1	-	-	-	-	-	-	-
+Take	ds1	21	3	hin ein	gut spise	nim gesoten swinsdarm vnd	Split	1	-	-	-	-	-	-	-
+Take	ds1	23	2	hin heisz	von morchen	nim von der brust	Previous	1	-	-	-	-	-	-	-
+Take	ds1	27	3	hin eyn	gute getrahte	nym gebraten biren vnd	Split	1	-	-	-	-	-	-	-
+Take	ds1	28	3	hin eyn	gut fulle	nym lampreden vnd snyt	Split	1	-	-	-	-	-	-	-
+Take	ds1	30	3	hunre ein	gut lebern	nym ein rindes lebern	Split	1	-	-	-	-	-	-	-
+Take	ds1	31	3	spise eyn	gut spise	nim hunre die brat	Split	1	-	-	-	-	-	-	-
+Take	ds1	35	3	fischen aber	ein condiment	nim aschlauch vnd schelin	Split	1	-	-	-	-	-	-	-
+Take	ds1	36	2	rinderm braten	ein salse	nim sawer winber vnd	Previous	1	-	-	-	-	-	-	-
+Take	ds1	37	2	gute salse	ein agram	nim holcz oppfel vnd	Previous	1	-	-	-	-	-	-	-
+Take	ds1	38	3	agram von	eynem hechte	nim eynen frischen hechte	Split	1	-	-	-	-	-	-	-
+Take	ds1	39	3	hin von	elen gefullet	nim frische ele zuch	Split	1	-	-	-	-	-	-	-
+Take	ds1	40	2	in hin	von stockfischen	nim eynen stockfisch der	Previous	1	-	-	-	-	-	-	-
+Take	ds1	41	2	in hin	ein fulle	nim mandelkern mach in	Previous	1	-	-	-	-	-	-	-
+Take	ds1	42	4	ein getrachte	heyst laxis	nim huner lebern vnd	Inside	1	-	-	-	-	-	-	-
+Take	ds1	43	4	von einer	iungen gense	nim ein iunge gansz	Inside	1	-	-	-	-	-	-	-
+Take	ds1	46	4	aber ein	gut gericht	nim gesoten erbeisz vnd	Inside	1	-	-	-	-	-	-	-
+Take	ds1	60	2	oder warm	heydenisch erbeysz	nym mandelkeren vnd stosz	Previous	1	-	-	-	-	-	-	-
+Take	ds1	61	4	ein musz	von lauche	nym weyssen lauch vnd	Inside	1	-	-	-	-	-	-	-
+Take	ds1	67	2	versalczs nicht	oppfel musz	nym schon oppfel schele	Previous	1	-	-	-	-	-	-	-
+Take	er1	3	4	ziger inn	der fasten	nim gescheltten mandel vnd	Inside	1	-	-	-	-	-	-	-
+Take	er1	4	4	fladen inn	der fasten	nim man del vnd	Inside	1	-	-	-	-	-	-	-
+Take	er1	11	4	ain richt	von pachen	nim geriben kasz vnd	Inside	1	-	-	-	-	-	-	-
+Take	er1	17	3	eszich ain	guot holdermuosz	nim holderplud vnd leg	Split	1	-	-	-	-	-	-	-
+Take	er1	18	4	ain gemyesz	von reysz	nim reysz vnd masch	Inside	1	-	-	-	-	-	-	-
+Take	er1	20	2	anderem obsze	gemacht pirn	nim walsch weinber schon	Previous	1	-	-	-	-	-	-	-
+Take	er1	22	4	flaysch muosz	von honern	nim ain hon vnd	Inside	1	-	-	-	-	-	-	-
+Take	er1	23	3	syeden gepravt	nw honer	nim iungw honer vnd	Split	1	-	-	-	-	-	-	-
+Take	er1	32	3	sy aber	von repphoneren	nim repphoner vnd sewd	Split	1	-	-	-	-	-	-	-
+Take	er1	33	3	saffran galraytt	von repphoner	nim repphoner vnd sewd	Split	1	-	-	-	-	-	-	-
+Take	er1	37	4	ain richt	von pachen	nim sye dens wasser	Inside	1	-	-	-	-	-	-	-
+Take	er1	38	3	zuker krapffen	mach also	nim ayr vnd schlach	Split	1	-	-	-	-	-	-	-
+Take	er1	39	2	einen tayg	flayschs krappffen	nim kalbflayschs oder rinttflaysch	Previous	1	-	-	-	-	-	-	-
+Take	er1	40	3	tayg von	gepachen kuochen	nim vnd mach ein	Split	1	-	-	-	-	-	-	-
+Take	er1	43	4	ain salcz	von saluay	nim saluay vnd timentrind	Inside	1	-	-	-	-	-	-	-
+Take	er1	46	4	ain richt	von pachenn	nim hartten kasz vnd	Inside	1	-	-	-	-	-	-	-
+Take	er1	48	2	ge stand	gebrawtten visch	nim ain aschen vnd	Previous	1	-	-	-	-	-	-	-
+Take	er2	64	3	etc ain	arbays mus	nym arbais dew woll	Split	1	-	-	-	-	-	-	-
+Take	er2	166	4	ein essen	von veygenn	nym ein phunt veygen	Inside	1	-	-	-	-	-	-	-
+Take	er2	167	3	etc aber	ander lay	nym hausenplater dy sewd	Split	1	-	-	-	-	-	-	-
+Take	er2	168	2	verstee etc	mandel milich	nym ein libra mandell	Previous	1	-	-	-	-	-	-	-
+Take	er2	169	4	ain essen	von weinper	nym j libra weinper	Inside	1	-	-	-	-	-	-	-
+Take	er2	170	4	ainen ches	von magen	nym magen vnd wasch	Inside	1	-	-	-	-	-	-	-
+Take	er2	177	3	etc von	morchenn item	nym welchs weinperen vnd	Split	1	-	-	-	-	-	-	-
+Take	er2	178	4	ein naturleich	salssenn item	nim drew haubt knoffleich	Inside	1	-	-	-	-	-	-	-
+So	gr1	31	4	item wildw	machen vischair	so nym das gepra t	Inside	1	-	-	-	-	-	-	-
+So	gr1	50	4	item mer	von mandel	so nym man del vnd	Inside	1	-	-	-	-	-	-	-
+Take	gr1	148	3	air item	von maurochen	nym welischweinper vnd lass	Split	1	-	-	-	-	-	-	-
+Take	gr1	149	4	item von	flewsch muess	nym sbeinen fleisch an	Inside	1	-	-	-	-	-	-	-
+Take	gr1	151	4	item von	der geyslicz	nym geyslicz vnd lass	Inside	1	-	-	-	-	-	-	-
+So	gr1	181	4	item mer	von weichsellen	so nym frisch weichsell die	Inside	1	-	-	-	-	-	-	-
+Take	gr1	184	4	item von	eingemachten kutten	nym chutten vnd viertaill	Inside	1	-	-	-	-	-	-	-
+Take	gr1	185	3	seczen item	von schlechen	nym slechen die wol	Split	1	-	-	-	-	-	-	-
+Take	gr1	187	4	item ein	guett ckrawtt	nym piersen ckrawtt wol	Inside	1	-	-	-	-	-	-	-
+Take	gr1	188	3	etc item	ein ckrawtt	nym ein weiss hawbt	Split	1	-	-	-	-	-	-	-
+Take	gr1	191	3	essen item	von posteten	nym bybpra t vnd	Split	1	-	-	-	-	-	-	-
+Take	gr1	195	3	etc item	kraft mell	nym schon lawtter waicz	Split	1	-	-	-	-	-	-	-
+Take	gr1	197	3	etc item	holler prein	nym holler plue vnd	Split	1	-	-	-	-	-	-	-
+Take	gr1	258	4	item ein	besunders ckostel	nym guetten wein vnd	Inside	1	-	-	-	-	-	-	-
+Take	h2	3	3	dabey ein	gesunt sallsenn	nym salbey pleter vnd	Split	1	-	-	-	-	-	-	-
+So	h2	69	4	ein salssen	von leczellten	so nym ein guten leczelten	Inside	1	-	-	-	-	-	-	-
+Take	h3	72	3	keren aliud	pulmentum item	nym mandel keren vnd	Split	1	-	-	-	-	-	-	-
+Take	h3	74	4	ein haniff	gemues item	nym gesoten haniff vnd	Inside	1	-	-	-	-	-	-	-
+Take	h3	77	4	ain kass	von magen	nym magen vnd mach	Inside	1	-	-	-	-	-	-	-
+So	h3	78	4	ain kas	von haniff	so nym haniff der roh	Inside	1	-	-	-	-	-	-	-
+Take	h3	82	4	ein gemues	von nussen	nym nuskeren vnd stos	Inside	1	-	-	-	-	-	-	-
+So	h3	83	2	mit saffran	reyss gmuess	so nym mandel milich vnd	Previous	1	-	-	-	-	-	-	-
+Take	h4	2	2	hecht bratten	rechbraten etc	nim grosz visch welherlay	Previous	1	-	-	-	-	-	-	-
+Take	h4	3	4	ziger in	der uasten	nim geschelten mandel vnd	Inside	1	-	-	-	-	-	-	-
+Take	h4	4	4	fladen in	der uasten	nim mandel vnd hack	Inside	1	-	-	-	-	-	-	-
+Take	h4	8	4	ain richt	von krepsen	nim kreps vnd schnid	Inside	1	-	-	-	-	-	-	-
+Take	h4	11	4	ain richt	von bachen	nim geriben kaes vnd	Inside	1	-	-	-	-	-	-	-
+Take	h4	16	2	mit essich	gut holdermusz	nim holder plu vnd	Previous	1	-	-	-	-	-	-	-
+Take	h4	17	4	ain gemusz	von reysz	nim reys vnd waesch	Inside	1	-	-	-	-	-	-	-
+Take	h4	19	2	von birn	gemacht birn	nim welsch weinber schon	Previous	1	-	-	-	-	-	-	-
+Take	h4	22	2	vnd essich	gebraten huoner	nim junge huner vnd	Previous	1	-	-	-	-	-	-	-
+Take	h4	28	4	ain richt	von bachen	nim siedentz wasser wirf	Inside	1	-	-	-	-	-	-	-
+Take	h4	30	2	ain taig	flaisch krapfen	nim kalbflaisch oder rintflaisch	Previous	1	-	-	-	-	-	-	-
+Take	h4	31	3	taig von	bachen kuchen	nim vnd mach ain	Split	1	-	-	-	-	-	-	-
+Take	h4	47	3	schweinkopf gebachens	von reys	nim reys vnd wasch	Split	1	-	-	-	-	-	-	-
+Take	h4	55	4	weysen knobloch	zu gemusz	nim vnd reib mandelkern	Inside	1	-	-	-	-	-	-	-
+Take	h4	57	4	ain richt	von bachen	nim herten kaesz vnd	Inside	1	-	-	-	-	-	-	-
+Take	ha1	2	3	essich fladen	inder vasten	nim allerley rogen von	Split	1	-	-	-	-	-	-	-
+Take	ha1	4	2	zuo essend	gebratten milch	nim gelich milch vnd	Previous	1	-	-	-	-	-	-	-
+Take	ha1	5	2	mit schmalcz	ain basteten	nim ein hertten woll	Previous	1	-	-	-	-	-	-	-
+Take	ha1	8	3	etc ein	vastun bratten	nim gross visch weller	Split	1	-	-	-	-	-	-	-
+Take	ha1	11	4	ains kalbs	ars darm	nim von einem kalb	Inside	1	-	-	-	-	-	-	-
+Take	ha1	12	3	drucknen zu	einem furhess	nim lungen vnd leberen	Split	1	-	-	-	-	-	-	-
+Take	ha1	14	3	etc geuillte	iunge schwin	nim ein iung sug	Split	1	-	-	-	-	-	-	-
+Take	ha1	15	3	fur ein	guetten senff	nim senff samen vnd	Split	1	-	-	-	-	-	-	-
+Take	ha1	16	3	etc ein	leber pffeffer	nim ein leber vnd	Split	1	-	-	-	-	-	-	-
+Take	ha1	18	4	ein pffeffer	an krebs	nim krebs vnd sud	Inside	1	-	-	-	-	-	-	-
+Take	ha1	19	4	cronret vogel	ge machett	nim kronett vogel die	Inside	1	-	-	-	-	-	-	-
+Take	ha1	20	2	dar in	ein sass	nim gebett brott tuo	Previous	1	-	-	-	-	-	-	-
+Take	ha1	37	2	sud sie	kelwnaier item	nim aier vnnd suied	Previous	1	-	-	-	-	-	-	-
+Take	ha1	38	3	sie ander	lai item	nim aier vnnd sied	Split	1	-	-	-	-	-	-	-
+Take	ha1	39	3	sie gel	pefer item	nim wecken vnnd rib	Split	1	-	-	-	-	-	-	-
+Take	ha1	40	2	es siedenn	rempfinger item	nim ruckein brot vnnd	Previous	1	-	-	-	-	-	-	-
+Take	ha1	41	4	sch lethenn	rempinger item	nim sticklenn brot ied	Inside	1	-	-	-	-	-	-	-
+Take	ha1	42	3	eszig brun	pefer item	nim ain rucken laib	Split	1	-	-	-	-	-	-	-
+So	ha1	43	4	wilt scharsz	pefer machenn	so nim pefer mel vnnd	Inside	1	-	-	-	-	-	-	-
+Take	ha1	46	3	sieden ander	lai item	nim wecken vnd schn	Split	1	-	-	-	-	-	-	-
+Take	k1	23	2	ader krude	gute suppen	nym die durren ruben	Previous	1	-	-	-	-	-	-	-
+Take	k1	47	4	ein ander	gut gebacks	nym figen wimper vnd	Inside	1	-	-	-	-	-	-	-
+Take	k1	54	4	ein pasteden	van crebsen	nym einen starken teig	Inside	1	-	-	-	-	-	-	-
+Take	k1	62	4	von anderem	gestossen vleische	nym kalphfleisch wiltbrod ader	Inside	1	-	-	-	-	-	-	-
+Take	k1	69	2	luft erkalten	lungen kuchen	nym kalbslungen miltz vnd	Previous	1	-	-	-	-	-	-	-
+Take	k1	76	4	ein gut	lumel brode	nym die niern vnd	Inside	1	-	-	-	-	-	-	-
+Take	k1	77	3	ab ein	gut rechmusz	nym die beyne vsz	Split	1	-	-	-	-	-	-	-
+Take	k1	86	4	ein hofeliches	eier essen	nym eiger vnd mele	Inside	1	-	-	-	-	-	-	-
+Take	k1	88	3	verwondert ein	angeschreisch geback	nym eyer geribben kese	Split	1	-	-	-	-	-	-	-
+Take	k1	93	4	vergulte kulchen	zu backenn	nym geslagen golt wol	Inside	1	-	-	-	-	-	-	-
+Take	k1	94	4	gute strubenn	zu backenn	nym ein hant fulle	Inside	1	-	-	-	-	-	-	-
+Take	k1	98	4	crepphen mit	vischlebernn gefult	nym hechts vogel ader	Inside	1	-	-	-	-	-	-	-
+Take	k1	103	3	bedarff ein	ander gebacks	nym peterlin dau menten	Split	1	-	-	-	-	-	-	-
+Take	k1	114	3	vf van	gebacken eppheln	nym suer epphel winter	Split	1	-	-	-	-	-	-	-
+Take	k1	130	4	ein ander	eier musz	nym eier vnd mele	Inside	1	-	-	-	-	-	-	-
+Take	k1	132	4	gruen sulsze	zu machen	nym phefferkrud daumenten mangolt	Inside	1	-	-	-	-	-	-	-
+Take	k1	139	3	brode ein	poley salsz	nym ydel poley stois	Split	1	-	-	-	-	-	-	-
+Take	k1	150	2	musz haben	birn latwerge	nim gute birn sued	Previous	1	-	-	-	-	-	-	-
+Take	k1	152	4	ein latwerge	zcur brost	nym wiessen retich isop	Inside	1	-	-	-	-	-	-	-
+Take	k1	155	2	also kalt	zcum irsten	nym die aller suersten	Previous	1	-	-	-	-	-	-	-
+Take	k1	162	2	hastu essig	ader also	nym hebe von essig	Previous	1	-	-	-	-	-	-	-
+Take	k1	163	2	hastu essig	ader also	nim winsteyn wol gereben	Previous	1	-	-	-	-	-	-	-
+Take	k1	167	3	kreftigt vinum	de morisrubi	nym ein moisz honigseym	Split	1	-	-	-	-	-	-	-
+Take	k1	176	3	oley stomachum	frigidum reformando	nym kumel j loth	Split	1	-	-	-	-	-	-	-
+Take	k1	178	4	salsa ad	excitandum appetitum	nym knoblauch vnd iij	Inside	1	-	-	-	-	-	-	-
+Take	ka1	4	3	etc bastet	ain bastet	nim ain herten wol	Split	1	-	-	-	-	-	-	-
+Take	ka1	8	2	vf etc	leber nun	nim ain schaefin oder	Previous	1	-	-	-	-	-	-	-
+Take	ka1	36	4	saltz in	ainem lempravtten	nim ainen lemprautten von	Inside	1	-	-	-	-	-	-	-
+Take	ka1	47	4	milch brauten	gebrauten milch	nim aiger vnd milch	Inside	1	-	-	-	-	-	-	-
+Take	ka1	66	4	sultz zuo	sultz vischen	nim win wasser vnd	Inside	1	-	-	-	-	-	-	-
+Take	ka1	83	2	ainem rost	bachen morachen	nim klain morochen vnd	Previous	1	-	-	-	-	-	-	-
+Take	ka1	88	2	elsasser knoblovch	saltz ovch	nim lunggen zibellen peterlin	Previous	1	-	-	-	-	-	-	-
+Take	ka1	95	2	tuon etc	sschlechn kumpost	nim win vnd hong	Previous	1	-	-	-	-	-	-	-
+Take	ka1	97	3	werd nuss	lat warin	nim bovm nuss die	Split	1	-	-	-	-	-	-	-
+Take	ka1	100	2	vnder ainander	wachtel krut	nim peterlin vnd mangolt	Previous	1	-	-	-	-	-	-	-
+Take	ka1	104	2	dem flaisch	von bluost	nim buonn bluost oder	Previous	1	-	-	-	-	-	-	-
+Take	ka2	2	4	ein smetten	zu machen	nim milichram in ein	Inside	1	-	-	-	-	-	-	-
+Take	ka2	4	4	zu ainem	chrewssen mues	nim chrewssen vnd sneid	Inside	1	-	-	-	-	-	-	-
+Take	ka2	12	4	herbst milich	zu machen	nim ain newe milich	Inside	1	-	-	-	-	-	-	-
+Take	ka2	13	3	werd von	eingepickten hunern	nim weinper zwifal mandel	Split	1	-	-	-	-	-	-	-
+Take	ka2	14	3	an von	rohen hunern	nim das fleisch ab	Split	1	-	-	-	-	-	-	-
+Take	ka2	16	4	von einem	andern gehurnn	nim einen chalber schedel	Inside	1	-	-	-	-	-	-	-
+Take	ka2	32	4	von vischen	ein furhess	nim mel vnd prenn	Inside	1	-	-	-	-	-	-	-
+Take	ka2	44	2	zuker zymatrintten	sulcz visch	nim das pech von	Previous	1	-	-	-	-	-	-	-
+Take	ka2	45	2	es zehannt	sulcz visch	nim einen chalber schedel	Previous	1	-	-	-	-	-	-	-
+Take	ka2	48	3	darein aber	ein pachens	nim auf j essen	Split	1	-	-	-	-	-	-	-
+Take	ko1	25	3	es wiltu	machen bonabengel	nim milch vnd mel	Split	1	-	-	-	-	-	-	-
+Take	ko1	32	3	bratten wiltu	fisch vahen	nim habermel vnd schwebel	Split	1	-	-	-	-	-	-	-
+Take	m10	14	3	richten ain	pachen item	nym geriben kass vnd	Split	1	-	-	-	-	-	-	-
+Take	m10	18	2	ein sultz	furhess item	nym die lungel vnd	Previous	1	-	-	-	-	-	-	-
+Take	m10	20	4	pachen von	rogen item	nym visch rogen vnd	Inside	1	-	-	-	-	-	-	-
+Take	m10	21	2	daz essen	pachen item	nym eins kalbs lungel	Previous	1	-	-	-	-	-	-	-
+Take	m10	50	4	item ein	wein muss	nym x ayr toter	Inside	1	-	-	-	-	-	-	-
+Take	m10	52	4	item einen	arbas praten	nymm gut arbas vnd	Inside	1	-	-	-	-	-	-	-
+Take	m11	19	4	von frischen	elen xviij	nim frische ele vnd	Inside	1	-	-	-	-	-	-	-
+Take	m11	22	4	ein guot	spise xxj	nim gesotene swins darme	Inside	1	-	-	-	-	-	-	-
+Take	m11	23	4	ein guot	geriht xxij	nim dri gesotene smale	Inside	1	-	-	-	-	-	-	-
+Take	m11	24	2	heyz hin	ein xxiij	nim von der brust	Previous	1	-	-	-	-	-	-	-
+Take	m11	28	4	ein guot	getrahte xxvij	nim gebratene byern vnd	Inside	1	-	-	-	-	-	-	-
+Take	m11	29	3	hin ein	guot fuelle	nim lampriden vnd snit	Split	1	-	-	-	-	-	-	-
+Take	m11	32	4	ein guot	spise xxx	nim huenre die brat	Inside	1	-	-	-	-	-	-	-
+Take	m11	36	4	aber ein	condiment xxxiij	nim aschlauch vnd scheln	Inside	1	-	-	-	-	-	-	-
+Take	m11	38	3	salse ein	agraz xxxv	nim holtzepfele vnd peterlin	Split	1	-	-	-	-	-	-	-
+Take	m11	42	4	ein guot	fuelle xxxviiij	nim mandelkern mache in	Inside	1	-	-	-	-	-	-	-
+Take	m11	43	4	ein guot	trahte xl	nim huenre magen vnd	Inside	1	-	-	-	-	-	-	-
+Take	m11	44	3	snit ein	condimentelin xlj	nim rintfleisch als ez	Split	1	-	-	-	-	-	-	-
+Take	m11	48	4	ein guot	gerihtlin xlv	nim gesoten erbeiz vnd	Inside	1	-	-	-	-	-	-	-
+Take	m11	50	3	hin ein	geriht xlvij	nim frische mandelkern vnd	Split	1	-	-	-	-	-	-	-
+Take	m11	52	4	ein guot	salse xlviiij	nim win vnd honigsaum	Inside	1	-	-	-	-	-	-	-
+Take	m2	9	4	schlech gumpost	schlech gumpost	nym win vnd honig	Inside	1	-	-	-	-	-	-	-
+Take	m2	10	4	latwaerin niem	buratz latwarin	nym ij lib buratz	Inside	1	-	-	-	-	-	-	-
+Take	m2	11	4	nusz latware	nuss latware	nym bon nusz die	Inside	1	-	-	-	-	-	-	-
+Take	m2	51	3	brauten muosz	gebrauten muosz	nym ytalayer vnd als	Split	1	-	-	-	-	-	-	-
+Take	m5	8	4	item ain	leber musz	nym dy leber von	Inside	1	-	-	-	-	-	-	-
+So	m5	11	3	lawttwerig schweinen	pratten item	so nym ain sweinen pratten	Split	1	-	-	-	-	-	-	-
+Take	m5	13	4	ain gepratten	milich item	nymm ain wenig mell	Inside	1	-	-	-	-	-	-	-
+Take	m5	14	3	vmb sulcz	visch item	nym dy leber von	Split	1	-	-	-	-	-	-	-
+Take	m5	17	4	guett sulcz	visch item	nym wein vnd essig	Inside	1	-	-	-	-	-	-	-
+Take	m5	21	3	ayr geprantte	kuchlach item	nym ain haissz wasser	Split	1	-	-	-	-	-	-	-
+So	m8	1	4	v iltu	machen diacitonieon	so nym eyn halbes pfunt	Inside	0	-	-	-	-	-	-	-
+Take	m9	10	4	ain thur	von vogel	nim geprut vogel vnd	Inside	1	-	-	-	-	-	-	-
+So	m9	13	4	wildw gesulczt	schlehen machen	so nimm schlehen vnd seud	Inside	1	-	-	-	-	-	-	-
+So	m9	14	4	ain gmus	ayr totteren	so nimm darzw wel hisch	Inside	1	-	-	-	-	-	-	-
+So	m9	17	4	zw ainem	guetem senft	so nimm senft samenn vnd	Inside	1	-	-	-	-	-	-	-
+Take	m9	30	4	von mandel	mus merck	nym reisch vnd wasch	Inside	1	-	-	-	-	-	-	-
+So	m9	33	3	kum von	fleischs mus	so nim ain schbeinen fleisch	Split	1	-	-	-	-	-	-	-
+Take	m9	36	3	gburcz zu	guten piren	nym welhische weinpir vnd	Split	1	-	-	-	-	-	-	-
+Take	m9	37	3	stingel ain	prantz gepachen	nym ain sieduncz ge	Split	1	-	-	-	-	-	-	-
+Take	m9	41	4	ain sulcz	von vischenn	nym wasser vnd essick	Inside	1	-	-	-	-	-	-	-
+Take	m9	43	3	kernen ain	gepraten milch	nym milch vnd ayr	Split	1	-	-	-	-	-	-	-
+So	m9	44	3	essen ain	kreussenn mus	so nimm krebsenn vnd schneid	Split	1	-	-	-	-	-	-	-
+Take	m9	54	4	von ainer	hirs leber	nym ain hirs leber	Inside	1	-	-	-	-	-	-	-
+So	m9	56	4	von ainer	pochs leber	so nimm ain pochs leber	Inside	1	-	-	-	-	-	-	-
+Take	m9	58	4	zu ainem	geprants mus	nym latig ayr vnd	Inside	1	-	-	-	-	-	-	-
+Take	m9	59	3	mus von	dem kalbfleisch	nym fleisch vnd hack	Split	1	-	-	-	-	-	-	-
+Take	m9	63	3	thust aber	anderlay honer	nym ain gepraten huen	Split	1	-	-	-	-	-	-	-
+Take	m9	73	3	hin von	kendlein merck	nim gesotten fleisch gehackty	Split	1	-	-	-	-	-	-	-
+Take	m9	81	4	ein nattur	leich salssen	nym drew haupp knoflach	Inside	1	-	-	-	-	-	-	-
+Take	m9	83	3	huner ein	condiment merck	nym sauere oppefel nach	Split	1	-	-	-	-	-	-	-
+So	m9	96	4	wildu machen	morser kuten	so nym semel schneidt sy	Inside	1	-	-	-	-	-	-	-
+Take	m9	104	3	wild ein	andre salssen	nym salua munczen polann	Split	1	-	-	-	-	-	-	-
+Take	mi1	9	4	item ein	grun turken	nym air vnd semel	Inside	1	-	-	-	-	-	-	-
+So	mi1	12	4	item wiltdw	machen hacharbaz	so nym weiss arbass vnd	Inside	1	-	-	-	-	-	-	-
+Take	n1	12	4	ain buobenpfulben	ain buobenpfvlben	nim ain kalps zung	Inside	1	-	-	-	-	-	-	-
+Take	n1	15	2	welschen winberen	krosaiger krosaiger	nim aiger vnd brich	Previous	1	-	-	-	-	-	-	-
+So	pa1	24	4	wildw machen	guet ayrkuechelen	so nym semel mel vnd	Inside	1	-	-	-	-	-	-	-
+So	pa1	42	4	wildw es	rot haben	so nym erdper wan sy	Inside	1	-	-	-	-	-	-	-
+So	pa1	43	3	etc ainen	weissen igel	so nym j libra mandel	Split	1	-	-	-	-	-	-	-
+So	pa1	44	3	maul ainen	schwarczen igel	so nym j libra weinper	Split	1	-	-	-	-	-	-	-
+So	pa1	45	3	gesund ainen	roten igel	so nym j libra feygen	Split	1	-	-	-	-	-	-	-
+Take	pa1	49	4	item zu	salcz vischen	nym wasser vnd wein	Inside	1	-	-	-	-	-	-	-
+Take	pa1	50	4	item zw	einer gall	nym essig vnd honig	Inside	1	-	-	-	-	-	-	-
+Take	pa1	59	4	item zw	ainem essen	nym ein chalbs lungen	Inside	1	-	-	-	-	-	-	-
+So	pa1	61	4	item ayn	wein mues	so nym libra mandel vnd	Inside	1	-	-	-	-	-	-	-
+Take	pa1	67	4	item von	milch rawm	nym iiij ayer dotter	Inside	1	-	-	-	-	-	-	-
+Take	pa1	68	4	item zu	mandel zeger	nym gesch elten mandel	Inside	1	-	-	-	-	-	-	-
+Take	pa1	70	3	chalt von	krebssen musseren	nym sy vnd schneyd	Split	1	-	-	-	-	-	-	-
+Take	pa1	74	4	von vischen	zum ersten	nym grosss visch welcherley	Inside	1	-	-	-	-	-	-	-
+Take	pr1	11	4	item von	eingemachten nuzzen	nym walichs nuss dye	Inside	1	-	-	-	-	-	-	-
+Take	pr1	12	3	czway von	eingemachten weichseln	nym guet frisch weichseln	Split	1	-	-	-	-	-	-	-
+Take	pr1	19	3	ezzich von	stokchuischen item	nym ein stokchuisch so	Split	1	-	-	-	-	-	-	-
+Take	pr1	25	4	ain holermuz	zw machen	nym holer der wol	Inside	1	-	-	-	-	-	-	-
+Take	pr1	31	3	zuker kuchel	von kass	nym ain gueten frischen	Split	1	-	-	-	-	-	-	-
+Take	pr1	33	2	zw ezzen	gefult semel	nym chlain vogel schon	Previous	1	-	-	-	-	-	-	-
+Take	pr1	48	4	ein gepikchts	von hunern	nym alte oder iunge	Inside	1	-	-	-	-	-	-	-
+Take	pr1	60	4	ein gemuz	von kloczen	nym vnd wasch dye	Inside	1	-	-	-	-	-	-	-
+So	sb1	2	4	wildu gut	ran machen	so nym der mitteristen ran	Inside	1	-	-	-	-	-	-	-
+Take	sb1	3	4	weichsel wein	mach also	nym weichselen ayn michele	Inside	1	-	-	-	-	-	-	-
+So	sb2	20	4	plamantschir wildu	machen plamantschir	so nym alte hunr vnd	Inside	1	-	-	-	-	-	-	-
+Take	so1	15	4	xlvii holdermuos	zuo machennd	nim holder bluost vnd	Inside	1	-	-	-	-	-	-	-
+Take	so1	119	2	guoter essig	iij item	nim ein kruog der	Previous	1	-	-	-	-	-	-	-
+Take	so1	125	3	essig viiij	item oder	nim heffenn von essig	Split	1	-	-	-	-	-	-	-
+Take	so1	126	2	hastu essig	oder also	nim winstein wol geribenn	Previous	1	-	-	-	-	-	-	-
+So	st1	1	4	woultu vorgulden	dynck maken	so nym dey galle van	Inside	0	-	-	-	-	-	-	-
+So	st1	4	4	item wultu	etek maken	so nym stal vnde make	Inside	1	-	-	-	-	-	-	-
+Take	w1	22	4	ein praten	schaid czagel	nim den czagel als	Inside	1	-	-	-	-	-	-	-
+Take	w1	23	3	wilpret vom	stokch visch	nim ein stokchvisch tue	Split	1	-	-	-	-	-	-	-
+Take	w1	25	2	gut condiment	ein spenvearl	nim ein spenfearhl vnd	Previous	1	-	-	-	-	-	-	-
+Take	w1	28	3	praten von	dem rukpraten	nim den ruk praten	Split	1	-	-	-	-	-	-	-
+Take	w1	253	4	aber ein	ander salsen	nim mandel vnd wechlisch	Inside	1	-	-	-	-	-	-	-
+So	w4	1	4	wildu machen	geprestew milch	so nim zwei tail milch	Inside	0	-	-	-	-	-	-	-
+So	w4	7	4	wildu ein	weichselmuz machen	so nim waichsel in ein	Inside	1	-	-	-	-	-	-	-
+So	w4	41	4	wildu machen	eyn galrat	so nim wein vnd honig	Inside	1	-	-	-	-	-	-	-
+So	w4	88	4	wildu machen	ein pasteten	so nim ayer vnd di	Inside	1	-	-	-	-	-	-	-
+So	w4	104	4	wildu machen	ein paches	so nim semel vnd ayer	Inside	1	-	-	-	-	-	-	-
+So	w4	114	4	wildu machen	ein salsen	so nym petersily vnd saluay	Inside	1	-	-	-	-	-	-	-
+So	w4	123	3	etc item	plabew salss	so nym hayper di mach	Split	1	-	-	-	-	-	-	-
+So	w4	140	4	wildu sawfuzz	ein machen	so nim ein semel vnd	Inside	1	-	-	-	-	-	-	-
+So	w4	147	4	wildu ein	durden machen	so nym mangolt vnd saluay	Inside	1	-	-	-	-	-	-	-
+So	w4	150	3	etc wildu	chuechel pachen	so nym ein labs wasserer	Split	1	-	-	-	-	-	-	-
+So	w4	156	4	wildu pratne	gestosnew chuechel	so nym hais wazzer vnd	Inside	1	-	-	-	-	-	-	-
+So	w4	159	4	wildu chuten	latwergen machen	so nym chutten vnd leg	Inside	1	-	-	-	-	-	-	-
+So	w4	162	4	ein gesulcz	von kes	so nym ein morben kes	Inside	1	-	-	-	-	-	-	-
+Take	wo1	8	4	rechpraten in	der vasten	nim grosz fisch welherlay	Inside	1	-	-	-	-	-	-	-
+Take	wo1	9	4	ziger in	der vasten	nim geschelten mandel vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo1	10	4	fladen jn	der vasten	nim mandel vnd hack	Inside	1	-	-	-	-	-	-	-
+Take	wo1	14	4	ain richt	von krepssen	nim kreppssen vnd sneid	Inside	1	-	-	-	-	-	-	-
+Take	wo1	17	4	ain richt	von pachein	nim geriben kaes vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo1	19	4	ain richt	von sueltz	nim rechhawt vnd pruee	Inside	1	-	-	-	-	-	-	-
+Take	wo1	22	4	airymsmaltz jn	der vasten	nim geschelten mandel vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo1	24	3	etc guotew	holermuosz etc	nim holerpluod vnd leg	Split	1	-	-	-	-	-	-	-
+Take	wo1	25	4	ain gemuesz	von reisz	nim reisz vnd wasch	Inside	1	-	-	-	-	-	-	-
+Take	wo1	27	2	von kuetten	gemacht piren	nim waelsch weinber schoen	Previous	1	-	-	-	-	-	-	-
+Take	wo1	31	4	ain richt	von krepssen	nim krepssen vnd von	Inside	1	-	-	-	-	-	-	-
+Take	wo1	34	3	sieden gebranne	huener etc	nim jungu huener vnd	Split	1	-	-	-	-	-	-	-
+Take	wo1	36	4	aber jungn	huoner etc	nim ain jungs huon	Inside	1	-	-	-	-	-	-	-
+Take	wo1	37	4	aber jungen	huener etc	nim jung huoner vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo1	43	3	etc aber	von rephuener	nim rephuoner vnd sewd	Split	1	-	-	-	-	-	-	-
+Take	wo1	44	4	galrait von	rephuener etc	nim rephuener vnd swd	Inside	1	-	-	-	-	-	-	-
+Take	wo1	50	4	ain richt	von pachem	nim siedens wasser wurff	Inside	1	-	-	-	-	-	-	-
+Take	wo1	52	2	taig etc	flaisch krapffen	nim kalpflaisch oder rintflaisch	Previous	1	-	-	-	-	-	-	-
+Take	wo1	53	4	von gepachen	kuochen etc	nim vnd mach ain	Inside	1	-	-	-	-	-	-	-
+Take	wo1	54	3	etc gepachen	aerbis etc	nim vnd mach ain	Split	1	-	-	-	-	-	-	-
+Take	wo1	64	3	etc gebraten	visch etc	nim ain aschen vnd	Split	1	-	-	-	-	-	-	-
+Take	wo1	65	2	praechsen etc	item etc	nim ain jungen hecht	Previous	1	-	-	-	-	-	-	-
+Take	wo1	84	4	gepachens von	reisz etc	nim reisz vnd wasch	Inside	1	-	-	-	-	-	-	-
+Take	wo1	90	3	etc von	gemuesz etc	nim kram heb ich	Split	1	-	-	-	-	-	-	-
+Take	wo1	92	4	von swartzem	gemuesz etc	nim weinper oepfel piren	Inside	1	-	-	-	-	-	-	-
+Take	wo10	101	3	pfannen brietten	kiechlen zubachen	nim ain siedigs haiss	Split	1	-	-	-	-	-	-	-
+Take	wo10	108	3	dortten ein	model bachas	nim ayr souil du	Split	1	-	-	-	-	-	-	-
+Take	wo10	109	3	etc weissen	streiblen zubachen	nim das weiss von	Split	1	-	-	-	-	-	-	-
+Take	wo10	111	4	ein spritzen	bachas zubachen	nim ein milch in	Inside	1	-	-	-	-	-	-	-
+Take	wo10	113	2	die krapffen	wafolen zubachen	nim ayr klopff sy	Previous	1	-	-	-	-	-	-	-
+Take	wo11	22	4	rosenn honig	machenn item	nim ain warms wasser	Inside	1	-	-	-	-	-	-	-
+Take	wo11	28	4	ain kuttin	lattwergenn item	nim guett kittinen vnnd	Inside	1	-	-	-	-	-	-	-
+Take	wo11	30	3	etc confect	stritzelenn item	nim am pfundt zuckher	Split	1	-	-	-	-	-	-	-
+Take	wo11	31	3	damit rosenn	wasserr item	nim rosenn vnnd thue	Split	1	-	-	-	-	-	-	-
+Take	wo11	32	3	kuell gutts	rosenwasserr item	nim negelen assa dulcis	Split	1	-	-	-	-	-	-	-
+So	wo2	3	3	cetera wiltu	machen sluperlin	so nim marck von eime	Split	1	-	-	-	-	-	-	-
+So	wo2	4	4	wiltu machen	paris fledelin	so nim rickelin von rindern	Inside	1	-	-	-	-	-	-	-
+So	wo2	6	3	bnut fur	den krebiss	so nim galitien stein vnd	Split	1	-	-	-	-	-	-	-
+So	wo2	17	4	wiltu ein	gebachens machen	so nim biren mandeln vnd	Inside	1	-	-	-	-	-	-	-
+So	wo2	19	3	cetera wiltu	krappelen machen	so nim kalbes lunge vnd	Split	1	-	-	-	-	-	-	-
+So	wo2	20	4	wiltu hirne	kuechelin machen	so nim eines kalbes hirn	Inside	1	-	-	-	-	-	-	-
+So	wo2	21	4	wiltu milch	fladen machen	so nim des vorugen geheckedes	Inside	1	-	-	-	-	-	-	-
+So	wo2	23	4	wiltu gefullete	ofloten machen	so nim ofelotten vnd zuch	Inside	1	-	-	-	-	-	-	-
+So	wo2	24	4	wiltu geteilete	fladen machen	so nim weichen kese vnd	Inside	1	-	-	-	-	-	-	-
+So	wo2	30	3	cetera wiltu	rufolken fullen	so nim vigen man deln	Split	1	-	-	-	-	-	-	-
+So	wo2	35	3	et wiltu	huben bachen	so nim safferon vnd eger	Split	1	-	-	-	-	-	-	-
+So	wo2	36	4	wiltu rogen	kuechelin machen	so nim rogen von hecheden	Inside	1	-	-	-	-	-	-	-
+So	wo2	37	3	cetera wiltu	inoley bachen	so nim vigen mertu bel	Split	1	-	-	-	-	-	-	-
+So	wo2	38	4	wiltu lungen	kuechelin bachen	so nim lunge vnd spint	Inside	1	-	-	-	-	-	-	-
+So	wo2	39	4	wiltu kese	kuechelin machen	so nim drucken kese der	Inside	1	-	-	-	-	-	-	-
+So	wo2	40	4	wiltu herbest	milch machen	so nim milch zwuischent den	Inside	1	-	-	-	-	-	-	-
+So	wo2	41	4	wiltu ein	gebachens machen	so nim nuss kernen vnd	Inside	1	-	-	-	-	-	-	-
+So	wo2	42	4	wiltu lovch	muoss machen	so nim das wiseste an	Inside	1	-	-	-	-	-	-	-
+So	wo2	45	4	wiltu denne	butterwecken machen	so nim des selben zigers	Inside	1	-	-	-	-	-	-	-
+So	wo2	50	4	wiltu machen	verbachen muoss	so nim guot mel vnd	Inside	1	-	-	-	-	-	-	-
+So	wo2	52	4	wiltu eine	amelunck machen	so nim den besten weissen	Inside	1	-	-	-	-	-	-	-
+So	wo2	53	4	wiltu ein	kirsemuos machen	so nim rote kirsen vnd	Inside	1	-	-	-	-	-	-	-
+So	wo2	54	3	wilt wiltu	losen bachen	so nim mandel milch vnd	Split	1	-	-	-	-	-	-	-
+So	wo2	55	3	hunige wiltu	gebachens machen	so nim mandel milch vnd	Split	1	-	-	-	-	-	-	-
+So	wo2	60	3	cetrea wiltu	struben bachen	so nim hechedes rogen vnd	Split	1	-	-	-	-	-	-	-
+So	wo2	63	4	wiltu ein	savssenige machen	so nim clov belovch ein	Inside	1	-	-	-	-	-	-	-
+So	wo2	64	3	cetera wiltu	tarten bachen	so nim geriben weisen kese	Split	1	-	-	-	-	-	-	-
+So	wo2	65	4	wiltu ein	klesselin machen	so nim swinen fleisch oder	Inside	1	-	-	-	-	-	-	-
+So	wo2	71	4	wiltu verbruegete	kuechelin machen	so nim fleisch bruege daz	Inside	1	-	-	-	-	-	-	-
+So	wo3	17	3	etc wiltu	machen plamantschyr	so nym alte huener dy	Split	1	-	-	-	-	-	-	-
+So	wo3	19	4	wiltu machen	eingemacht nuessz	so nym dy nuesz acht	Inside	1	-	-	-	-	-	-	-
+Take	wo3	69	4	zu sulcz	fischen item	nym raynes wasser vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo3	70	4	zu einer	salszen item	nym wein essig vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo3	77	4	von hirsz	galrad item	nym ein hirsz leber	Inside	1	-	-	-	-	-	-	-
+Take	wo3	78	4	von einem	furhesz item	nym lungel vnd leber	Inside	1	-	-	-	-	-	-	-
+Take	wo3	79	4	von pochs	leberen item	nym ein pochs leberen	Inside	1	-	-	-	-	-	-	-
+Take	wo3	86	4	von mandel	mus item	nym reysz vnd wasch	Inside	1	-	-	-	-	-	-	-
+Take	wo3	88	3	piren von	mawrochen item	nym welisch weinper vnd	Split	1	-	-	-	-	-	-	-
+Take	wo3	93	4	von iungem	kraut item	nym iung weiss kraut	Inside	1	-	-	-	-	-	-	-
+Take	wo3	94	4	von gutem	lauch item	nym dy weissen kil	Inside	1	-	-	-	-	-	-	-
+Take	wo3	95	4	von iungen	huneren item	nym iunge hunr vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo3	96	4	von kalten	huneren item	nym iung oder alt	Inside	1	-	-	-	-	-	-	-
+Take	wo3	101	2	darynn sieden	rebhuner item	nym rebhuner vnd seud	Previous	1	-	-	-	-	-	-	-
+Take	wo3	102	3	etc anderley	dauon item	nym rebhuner vnd seud	Split	1	-	-	-	-	-	-	-
+Take	wo3	103	3	wol von	vogellen item	nym vnd thue kleyne	Split	1	-	-	-	-	-	-	-
+Take	wo3	105	4	von den	wachtellen item	nym wachtel vnd virteil	Inside	1	-	-	-	-	-	-	-
+Take	wo3	108	4	zu kas	krapffen item	nym herten kas vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo3	112	4	von maurochen	kostell item	nym vnd mach einen	Inside	1	-	-	-	-	-	-	-
+Take	wo3	115	3	genug von	hechten merck	nym vnd seud hechten	Split	1	-	-	-	-	-	-	-
+So	wo3	119	4	ein andere	salsen item	so nym paisselper der roten	Inside	1	-	-	-	-	-	-	-
+Take	wo3	128	3	visch von	aschen vorhen	nym ainen aschen vnd	Split	1	-	-	-	-	-	-	-
+Take	wo3	130	4	von dem	al item	nym einen frischen al	Inside	1	-	-	-	-	-	-	-
+Take	wo3	134	4	von stock	vischen item	nym den czagel als	Inside	1	-	-	-	-	-	-	-
+Take	wo3	136	4	aber von	stockfischen item	nym ein stock fisch	Inside	1	-	-	-	-	-	-	-
+Take	wo3	139	3	tust anderley	huner item	nym ein gepraten hun	Split	1	-	-	-	-	-	-	-
+Take	wo4	16	4	item ander	guot suppen	nym weyss mel vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo4	26	4	item ain	schwartzen prew	nym wurtz vnd la	Inside	1	-	-	-	-	-	-	-
+Take	wo4	42	4	item weiss	gepraten henr	nym daz weiss von	Inside	1	-	-	-	-	-	-	-
+Take	wo4	43	4	item zuo	schwartzen hunern	nym letzelten vnd prenn	Inside	1	-	-	-	-	-	-	-
+Take	wo4	44	4	item zuo	grun henr	nym petersilig mit ayr	Inside	1	-	-	-	-	-	-	-
+Take	wo4	50	3	hin item	schwartz gemuss	nym kalbflasch macht du	Split	1	-	-	-	-	-	-	-
+Take	wo4	62	3	magen item	pon prey	nym die pon vnd	Split	1	-	-	-	-	-	-	-
+Take	wo4	70	4	item ain	schwartzen igel	nym fierdung weinper waschs	Inside	1	-	-	-	-	-	-	-
+Take	wo4	71	4	item ain	roten igel	nym libra feigen waschs	Inside	1	-	-	-	-	-	-	-
+Take	wo4	74	4	item sultz	von feigen	nym i fierdung feigen	Inside	1	-	-	-	-	-	-	-
+Take	wo4	75	4	item sultz	von weinperen	nym i fierdung weinper	Inside	1	-	-	-	-	-	-	-
+Take	wo4	77	4	item sultz	zuo vyschen	nym wein vnd wasser	Inside	1	-	-	-	-	-	-	-
+Take	wo4	78	4	item zuo	ainer gall	nym essich vnd honig	Inside	1	-	-	-	-	-	-	-
+Take	wo4	79	4	item lung	vnd leber	nym die von ainem	Inside	1	-	-	-	-	-	-	-
+Take	wo4	104	4	item ain	prey muoss	nym weinper wol gestossen	Inside	1	-	-	-	-	-	-	-
+Take	wo4	106	3	etc item	gefult oppffel	nym gelich alz zuo	Split	1	-	-	-	-	-	-	-
+Take	wo4	107	3	etc item	gefult birn	nym ingwer weinper geriben	Split	1	-	-	-	-	-	-	-
+Take	wo4	108	4	item ain	gefilt leber	nym alz zuo den	Inside	1	-	-	-	-	-	-	-
+Take	wo4	112	4	item ain	guot salsen	nym petersilig vnd mintzen	Inside	1	-	-	-	-	-	-	-
+Take	wo4	119	4	item salsen	von weichsselen	nym zeyttige weischsselen vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo4	125	4	item ain	pasten mach	nym lungen vnd flaischs	Inside	1	-	-	-	-	-	-	-
+Take	wo4	126	4	item ain	haidnisch erbis	nym mantel vnd stoss	Inside	1	-	-	-	-	-	-	-
+Take	wo4	131	3	hin item	ain turten	nym oppffel vnd reib	Split	1	-	-	-	-	-	-	-
+Take	wo7	3	2	oder wharm	manndel muesz	nim ain dickh mandel	Previous	1	-	-	-	-	-	-	-
+Take	wo7	4	4	gerennte milch	reiss denn	nim vnd stoss in	Inside	1	-	-	-	-	-	-	-
+So	wo7	8	4	ein reindl	von manndl	so nim ein gute dickhe	Inside	1	-	-	-	-	-	-	-
+Take	wo7	10	3	gelb pfifferling	von mandl	nim geriben mandl denn	Split	1	-	-	-	-	-	-	-
+So	wo7	12	3	tisch ayrenschmaltz	von mandl	so nim geschlecht mandlkhern ein	Split	1	-	-	-	-	-	-	-
+So	wo7	25	3	bereith ein	rothen igl	so nim ein pfundt feigen	Split	1	-	-	-	-	-	-	-
+Take	wo7	26	2	innss mauhl	ein feigensultzen	nim allweg sechss feigen	Previous	1	-	-	-	-	-	-	-
+Take	wo7	27	4	ein reindl	von weinbern	nim mandl ein vierdung	Inside	1	-	-	-	-	-	-	-
+Take	wo7	30	4	ein torten	von manndel	nim mandl gestossen gar	Inside	1	-	-	-	-	-	-	-
+Take	wo7	31	4	weinbehr supen	zu machen	nim weinbeer klaubss schon	Inside	1	-	-	-	-	-	-	-
+Take	wo7	32	2	krankch leuthen	weinbeer mueszlein	nim weinbeer hackh sie	Previous	1	-	-	-	-	-	-	-
+Take	wo7	38	2	gibss wharm	schwartz torten	nim gueth birn eine	Previous	1	-	-	-	-	-	-	-
+Take	wo7	39	3	hafendeckh torten	von opffeln	nim opfel hackhs gar	Split	1	-	-	-	-	-	-	-
+Take	wo7	40	3	thun reindl	von opffeln	nim guth opffel schneyds	Split	1	-	-	-	-	-	-	-
+So	wo7	42	4	gefult opffel	zu machen	so nim gueth opfel nit	Inside	1	-	-	-	-	-	-	-
+Take	wo7	53	4	torten von	gronen kraut	nim ayer vogel speiss	Inside	1	-	-	-	-	-	-	-
+Take	wo7	54	4	gemuesz pastetten	dotter muesz	nim ein halb mass	Inside	1	-	-	-	-	-	-	-
+Take	wo7	56	2	halbe stundt	ayer khochlin	nim zwelf ayr vnnd	Previous	1	-	-	-	-	-	-	-
+Take	wo7	57	3	tragen mehr	ein torten	nim ein guete millich	Split	1	-	-	-	-	-	-	-
+So	wo7	60	4	torten von	grunem kraudt	so nim gruns khraut pertram	Inside	1	-	-	-	-	-	-	-
+So	wo7	64	3	sonnst schusselmuesz	zu machen	so nim auf ein disch	Split	1	-	-	-	-	-	-	-
+Take	wo7	65	4	auffgangens reindl	machs also	nim viii ayr vnd	Inside	1	-	-	-	-	-	-	-
+Take	wo7	67	3	dar hasume	koch zumachen	nim ayr auf einen	Split	1	-	-	-	-	-	-	-
+Take	wo7	69	4	scherbl koch	allso mach	nim ayr vnnd gute	Inside	1	-	-	-	-	-	-	-
+Take	wo7	76	2	zuckher drauf	ein annders	nim ayr milch semmelschniten	Previous	1	-	-	-	-	-	-	-
+Take	wo7	78	2	aderlasser essen	schnee milch	nim ein suessen raum	Previous	1	-	-	-	-	-	-	-
+Take	wo7	80	2	drauf etc	gesultzte milch	nim ein suessen milch	Previous	1	-	-	-	-	-	-	-
+Take	wo7	81	2	letztenn etc	tauffte milch	nim ayr souil du	Previous	1	-	-	-	-	-	-	-
+Take	wo7	82	4	geschniten flecken	von airn	nim ayr alss vil	Inside	1	-	-	-	-	-	-	-
+Take	wo7	97	2	feur darunder	die kappenn	nim die cappen geus	Previous	1	-	-	-	-	-	-	-
+Take	wo7	100	3	etc pfrillen	im buter	nim die pfrillen vnnd	Split	1	-	-	-	-	-	-	-
+So	wo7	113	4	gesultzte visch	zu machen	so nim denn fisch ess	Inside	1	-	-	-	-	-	-	-
+So	wo7	129	3	prathen pasteten	von vischen	so nim ein grossen visch	Split	1	-	-	-	-	-	-	-
+Take	wo7	133	4	auff ain	andre form	nim ein stuckh gewessert	Inside	1	-	-	-	-	-	-	-
+Take	wo7	136	4	krepsenn eiterlein	zu machen	nim chleine krebssen thu	Inside	1	-	-	-	-	-	-	-
+Take	wo7	151	2	auch also	hierschen leebern	nim die vnd bratts	Previous	1	-	-	-	-	-	-	-
+So	wo7	159	4	wuerst von	khelbern fleisch	so nim ein pretigs von	Inside	1	-	-	-	-	-	-	-
+So	wo7	162	4	kelbern fleisch	ein zumachen	so nim auch das dickh	Inside	1	-	-	-	-	-	-	-
+So	wo7	164	3	sonst einbaist	zungen zumachen	so nim ein zung schneit	Split	1	-	-	-	-	-	-	-
+Take	wo7	175	4	ein essen	von khoppaunen	nim ein koppaun vberbrue	Inside	1	-	-	-	-	-	-	-
+Take	wo7	194	4	gefulltt oblatt	oder aufgestrichen	nim oblat schneit die	Inside	1	-	-	-	-	-	-	-
+So	wo7	202	4	golltt handtl	zu machen	so nim ein wasser in	Inside	1	-	-	-	-	-	-	-
+Take	wo7	203	3	kuchell eingerirhtte	kuchell zumachen	nim schon mehl vnd	Split	1	-	-	-	-	-	-	-
+So	wo7	205	4	brod kuchel	zu machen	so nim gar hart semel	Inside	1	-	-	-	-	-	-	-
+Take	wo7	213	2	stupp nehmen	strickh zubachen	nim oder ayer zerschlags	Previous	1	-	-	-	-	-	-	-
+Take	wo7	215	3	bachens hasen	orlein zumachen	nim ein guette milch	Split	1	-	-	-	-	-	-	-
+Take	wo7	234	3	ist inngber	ein zumachen	nim schon inngber alls	Split	1	-	-	-	-	-	-	-
+So	wo7	238	4	bertram sallssen	zu machen	so nim bertram nuhr die	Inside	1	-	-	-	-	-	-	-
+Take	wo7	242	2	zu essenn	griendling lattwergen	nim schon griendling opffel	Previous	1	-	-	-	-	-	-	-
+Take	wo7	324	4	erstlichen ein	lungen muess	nim lungmues mach allen	Inside	1	-	-	-	-	-	-	-
+Take	wo7	353	2	sieden gnug	vogel einzumachen	nim die vogl seut	Previous	1	-	-	-	-	-	-	-
+Take	wo7	354	3	etc mehr	vogell einzumachen	nim die vogl vnnd	Split	1	-	-	-	-	-	-	-
+So	wo7	356	4	willdtu cleine	branndkuchel machenn	so nim ein gut semmel	Inside	1	-	-	-	-	-	-	-
+Take	wo7	358	4	reisch krapffen	zu machen	nim mandel mach ein	Inside	1	-	-	-	-	-	-	-
+Take	wo7	370	3	etc pfrilln	im butter	nim die pfriln salltz	Split	1	-	-	-	-	-	-	-
+Take	wo7	386	4	brattne kuechel	zu machen	nim ein semmel mehl	Inside	1	-	-	-	-	-	-	-
+Take	wo7	391	2	von opffeln	gesturtzte ayer	nim ayer vberseuts nur	Previous	1	-	-	-	-	-	-	-
+Take	wo7	393	3	nehmen hasen	erleth zubachen	nim ein guette milch	Split	1	-	-	-	-	-	-	-
+Take	wo7	407	2	lennger bachen	hierschen lebern	nim die vnd bratts	Previous	1	-	-	-	-	-	-	-
+So	wo7	410	4	ain angelegts	huen zumachen	so nim ein henn oder	Inside	1	-	-	-	-	-	-	-
+Take	wo7	418	2	guetts essenn	zogenne schnittlein	nim ein lauttere milch	Previous	1	-	-	-	-	-	-	-
+So	wo7	432	3	machen berchtram	sallssen zumachen	so nim berthram nur die	Split	1	-	-	-	-	-	-	-
+Take	wo7	437	4	sallssen von	gruenen kreutern	nim die aher die	Inside	1	-	-	-	-	-	-	-
+Take	wo7	443	3	gelb pfifferling	von mandel	nim geriben mandel den	Split	1	-	-	-	-	-	-	-
+So	wo7	445	4	mayen schmalltz	von mandel	so nim geschelt mandelkern ein	Inside	1	-	-	-	-	-	-	-
+Take	wo7	448	4	ein mandtell	schotten zumachn	nim mandel alss vil	Inside	1	-	-	-	-	-	-	-
+Take	wo7	459	3	mauhl ein	feigen sulltzen	nim alweg sechs feigen	Split	1	-	-	-	-	-	-	-
+Take	wo7	460	4	ain beindel	von weinbeer	nim mandel ein viertung	Inside	1	-	-	-	-	-	-	-
+Take	wo7	463	2	es zuckhern	eine torttenn	nim mandel gestossen gar	Previous	1	-	-	-	-	-	-	-
+Take	wo7	464	4	weinbeer suppen	zu machen	nim weinbeer klaubs schon	Inside	1	-	-	-	-	-	-	-
+Take	wo7	472	3	deckh tortten	von opffelln	nim apfel hackhs gar	Split	1	-	-	-	-	-	-	-
+So	wo7	475	3	machenn gefulltt	opffel zumachen	so nim guet opfel nit	Split	1	-	-	-	-	-	-	-
+Take	wo7	487	2	halbe stund	ayer kuechlein	nim ayer vnd ein	Previous	1	-	-	-	-	-	-	-
+So	wo7	488	3	tragen gebrattne	millch zumachen	so nim ayer die schlag	Split	1	-	-	-	-	-	-	-
+So	wo7	493	3	drauff ein	ayermuesz zumachen	so nim daz clahr von	Split	1	-	-	-	-	-	-	-
+So	wo7	494	3	sonnsten schusselmuesz	zu machen	so nim auf ein tisch	Split	1	-	-	-	-	-	-	-
+Take	wo7	500	4	scherbel koch	mach allso	nim ayer vnd guette	Inside	1	-	-	-	-	-	-	-
+Take	wo7	505	4	ein ayer	gemuess zumachen	nim ayer alss vil	Inside	1	-	-	-	-	-	-	-
+Take	wo7	507	2	darauff etc	ein anndter	nim ayermilch semelschnitten wie	Previous	1	-	-	-	-	-	-	-
+Take	wo7	511	2	darauff etc	gesulltzte millch	nim ein suessen milchraumb	Previous	1	-	-	-	-	-	-	-
+Take	wo7	513	2	am letzten	tauffte millch	nim ayer allss vil	Previous	1	-	-	-	-	-	-	-
+Take	wo8	55	4	ein bruhelein	vber wiltprett	nim ein messlein sussen	Inside	1	-	-	-	-	-	-	-
+Take	wo8	175	4	vordeckte eyer	zumachenn etc	nim die eyer mache	Inside	1	-	-	-	-	-	-	-
+Take	wo8	235	4	ein zucker	muess etc	nim ein halb pfundt	Inside	1	-	-	-	-	-	-	-
+Take	wo8	237	3	etc ein	krebs muess	nim krebs vndt seudts	Split	1	-	-	-	-	-	-	-
+Take	wo8	238	4	ein erdtbeer	muess etc	nim ertbeer treibs durch	Inside	1	-	-	-	-	-	-	-
+Take	wo8	240	4	ein brodt	muess etc	nim ein semmell brodt	Inside	1	-	-	-	-	-	-	-
+Take	wo8	261	4	morssell kuchlein	zubacken etc	nim ein messlein wasser	Inside	1	-	-	-	-	-	-	-
+Take	wo8	272	4	kraess kuchlein	zubackenn etc	nim ein gruhn gesottene	Inside	1	-	-	-	-	-	-	-
+Take	wo8	277	4	ein redelein	gebackens etc	nim ein gutes mehl	Inside	1	-	-	-	-	-	-	-
+Take	wo8	282	4	gebackenes reiss	zuemachen etc	nim reiss vndt seudts	Inside	1	-	-	-	-	-	-	-
+Take	wo9	137	2	recht etc	geklopffte huener	nim die huener zur	Previous	1	-	-	-	-	-	-	-
+Take	wo9	138	4	geklopffte huner	mit meyeran	nim die huener zur	Inside	1	-	-	-	-	-	-	-
+Take	wo9	145	4	huener in	einer nelckenbrue	nim die hunner lass	Inside	1	-	-	-	-	-	-	-
+Take	wo9	152	4	huener mit	klosen etc	nim ein hun das	Inside	1	-	-	-	-	-	-	-
+Take	wo9	155	3	etc ein	gestossen cappaunen	nim ein cappaunen setz	Split	1	-	-	-	-	-	-	-
+Take	wo9	160	4	ein andere	crafft gallert	nim ein cappaunen lass	Inside	1	-	-	-	-	-	-	-
+Take	wo9	161	3	etc wurst	von cappaunen	nim den cappaunen so	Split	1	-	-	-	-	-	-	-
+Take	wo9	162	4	gebrattene zame	huner gespickt	nim die hunner wurtze	Inside	1	-	-	-	-	-	-	-
+Take	wo9	172	4	gebrattene rep	huner etc	nim die rebhuner wesche	Inside	1	-	-	-	-	-	-	-
+Take	wo9	175	4	ein schopssen	topff bratten	nim ein schopssen brust	Inside	1	-	-	-	-	-	-	-
+Take	wo9	179	3	etc kalbfleisch	mit lemonien	nim kalb fleisch von	Split	1	-	-	-	-	-	-	-
+Take	wo9	181	4	kalbfleisch mit	kloszlein etc	nim ein kelber keulen	Inside	1	-	-	-	-	-	-	-
+Take	wo9	186	3	etc gebruszlein	vom kalbe	nim die selbige leg	Split	1	-	-	-	-	-	-	-
+Take	wo9	187	4	ein gebacken	kalbs kopff	nim ein kalbes kopff	Inside	1	-	-	-	-	-	-	-
+Take	wo9	199	2	wurtzel mit	baumohl etc	nim pettersilgen wurtzel mache	Previous	1	-	-	-	-	-	-	-
+Take	wo9	202	4	ein gefultten	gebratten hecht	nim ein hecht schneid	Inside	1	-	-	-	-	-	-	-
+Take	wo9	205	4	hecht mit	steckrueblein etc	nim steck rueblein schabe	Inside	1	-	-	-	-	-	-	-
+Take	wo9	214	4	ein gelbe	hecht gallert	nim ein halb stuebigen	Inside	1	-	-	-	-	-	-	-
+Take	wo9	216	4	eine weise	gallertt etc	nim hauss blassen essig	Inside	1	-	-	-	-	-	-	-
+Take	wo9	218	4	ein grune	gallertt etc	nim wein essig nicht	Inside	1	-	-	-	-	-	-	-
+Take	wo9	240	4	gefultte gebrattene	streiff peschken	nim die streiff perschken	Inside	1	-	-	-	-	-	-	-
+Take	wo9	241	3	etc gebrattene	schleyen etc	nim die schleyen schiepffe	Split	1	-	-	-	-	-	-	-
+Take	wo9	243	4	krebss sauer	vnd suesze	nime die krebsse seudt	Inside	1	-	-	-	-	-	-	-
+Take	wo9	244	4	krebs in	der rindtfleischbrue	nim krebss mache sie	Inside	1	-	-	-	-	-	-	-
+Take	wo9	245	4	rohe ausgemachte	krebsz etc	nim die krebss mache	Inside	1	-	-	-	-	-	-	-
+Take	wo9	246	3	etc gefultte	krebsz etc	nim die krebss seudt	Split	1	-	-	-	-	-	-	-
+Take	wo9	247	3	etc andere	gebackene krebsz	nim die krebss seudt	Split	1	-	-	-	-	-	-	-
+Take	wo9	248	4	gestossene krebsz	milch etc	nim die krebss thue	Inside	1	-	-	-	-	-	-	-
+Take	wo9	250	2	recht etc	schnecken etc	nim die schnecken wasch	Previous	1	-	-	-	-	-	-	-
+Take	wo9	252	3	etc frische	austern etc	nim die austern wen	Split	1	-	-	-	-	-	-	-
+Take	wo9	253	3	etc ein	gemachte austern	nim die austern aus	Split	1	-	-	-	-	-	-	-
+Take	wo9	254	4	ein gebresten	schweinsz kopff	nim den kopff wesche	Inside	1	-	-	-	-	-	-	-
+So	All	-	-	-	-	-	Inside	-	-	717	681	5000	680.0	699.0	4822
+So	All	-	-	-	-	-	Previous	-	-	717	5	5000	4.0	15.0	4757
+So	All	-	-	-	-	-	Split	-	-	717	31	5000	4.0	15.0	0
+So	All	-	-	-	-	-	Four	-	-	717	78	-	-	-	-
+So	All	-	-	-	-	-	Search	1	nu spricht	706	0	-	-	-	-
+So	All	-	-	-	-	-	Search	1	spricht dioscorides	706	0	-	-	-	-
+So	All	-	-	-	-	-	Search	1	so ist er gerecht	706	0	-	-	-	-
+So	All	-	-	-	-	-	Search	1	er gerecht	706	0	-	-	-	-
+So	All	-	-	-	-	-	Search	1	amen	706	0	-	-	-	-
+So	All	-	-	-	-	-	Search	1	ave maria	706	0	-	-	-	-
+Take	All	-	-	-	-	-	Inside	-	-	1473	1235	5000	1406.0	1433.0	5000
+Take	All	-	-	-	-	-	Previous	-	-	1473	82	5000	10.0	26.0	0
+Take	All	-	-	-	-	-	Split	-	-	1473	156	5000	10.0	26.0	0
+Take	All	-	-	-	-	-	Four	-	-	1473	229	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	nu spricht	1468	0	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	spricht dioscorides	1468	0	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	so ist er gerecht	1468	0	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	er gerecht	1468	0	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	amen	1468	0	-	-	-	-
+Take	All	-	-	-	-	-	Search	1	ave maria	1468	0	-	-	-	-
