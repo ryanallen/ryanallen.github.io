@@ -4904,6 +4904,40 @@
   <div class="data" data-src="data/tests/star-bath-stems.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-bath-stems.tsv" download>Download the scores</a> <a href="data/tests/code/star-bath-stems.py" download>Get star-bath-stems.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a></p>
 
+  <h2 id="star-sheet-split">What if I keep each folded sheet together?</h2>
+  <p>I took the four bath sheets and four star sheets in the second spelling group. That leaves out leaf 58. I tried all 70 ways of picking four sheets for the first pile. Book marks the one where I put all the baths first.</p>
+  <p>I found the <a href="#star-bath-stems">shared beginnings</a> again each time. I compared how often each took <i>dy</i> in the first pile and the second. Both gaps are in percentage points.</p>
+  <p>If I saw a beginning <i>n</i> times in one pile and <i>m</i> in the other, I gave its gap weight <i>nm</i> divided by <i>n + m</i>. Equal votes gives every beginning the same say. The last two columns mark gaps at least as big as the book’s either way.</p>
+  <div class="data" data-src="data/tests/star-sheet-split.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-sheet-split.tsv" download>Download the scores</a> <a href="data/tests/code/star-sheet-split.py" download>Get star-sheet-split.py</a> <a href="data/tests/code/star-bath-stems.py" download>star-bath-stems.py</a></p>
+
+  <h2 id="star-same-hand">Can I compare two subjects in the same handwriting?</h2>
+  <p>I looked for at least two separate sheets on each side in the second spelling group. Pages gives the counts before I required a beginning to occur on both sides. The page and word counts apply only to these first seven rows.</p>
+  <p>Only the baths and plants in <a href="#plant-ending">hand 2</a> gave me enough sheets. Split compares four sheets with the other five, <a href="#star-sheet-split">keeping each sheet together</a>. I took the baths first for the book.</p>
+  <div class="data" data-src="data/tests/star-same-hand.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-same-hand.tsv" download>Download the scores</a> <a href="data/tests/code/star-same-hand.py" download>Get star-same-hand.py</a> <a href="data/tests/code/star-sheet-split.py" download>star-sheet-split.py</a></p>
+
+  <h2 id="star-okee">Does every bath sheet beat every star sheet?</h2>
+  <p><a href="https://mail.voynich.nu/hist/stolfi/plots-word.html">Jorge Stolfi</a> used both <i>okeey</i> and <i>okeedy</i> among 50 words to compare pages. I wanted to know how often one came up instead of the other.</p>
+  <p>I took each beginning I could find on all <a href="#star-sheet-split">eight sheets</a> with both endings somewhere among them. I gave a bath sheet a win if it had a larger share ending in <i>dy</i> than a star sheet. A tie got half a win.</p>
+  <p>I compared each of the four M sheets with each of the four T sheets. The last columns count ways to get at least as far from eight wins in either direction. I tried one beginning at a time and then let any of them win.</p>
+  <p>The first two counts belong to the sheet. The remaining scores belong to the whole comparison and repeat on all eight rows.</p>
+  <div class="data" data-src="data/tests/star-okee.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee.py" download>Get star-okee.py</a> <a href="data/tests/code/star-bath-stems.py" download>star-bath-stems.py</a></p>
+
+  <h2 id="star-bath-fake">Can a fake separate the sheets that neatly?</h2>
+  <p>I had one fake writer do all 30 pages in order after two practice pages. I used <a href="#star-sheet-split">the same word places</a> as in the first typed copy. I tried each start again with <a href="#star-offer">both endings favored on star pages</a>. I checked that every bath word stayed the same.</p>
+  <p>The three gaps are in percentage points. Without okee uses the same weights as Weighted. Bath wins is for <a href="#star-okee">that one beginning</a>. Best distance tells how far any beginning got from eight wins.</p>
+  <div class="data" data-src="data/tests/star-bath-fake.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-bath-fake.tsv" download>Download the scores</a> <a href="data/tests/code/star-bath-fake.py" download>Get star-bath-fake.py</a> <a href="data/tests/code/star-sheet-split.py" download>star-sheet-split.py</a> <a href="data/tests/code/star-okee.py" download>star-okee.py</a></p>
+
+  <h2 id="star-okee-neighbors">How much do the words next door matter?</h2>
+  <p>Plain requires a stretch of at least three clear words. Numbered lets the neighbors have signs the reader wrote as numbers. Alone counts each <i>okeey</i> and <i>okeedy</i> even if I can’t read anything else on the line.</p>
+  <p>I kept the same <a href="#star-okee">eight sheets</a> and closed up doubtful spaces. Bath wins is for the eight together. The other counts are for one sheet.</p>
+  <p>I looked for lines where ZL had at least one of the two words and IT gave the same counts for both. Agreed hits tells how many of the ZL words fell on those lines. The last three counts are for the lines where RF gave different counts.</p>
+  <div class="data" data-src="data/tests/star-okee-neighbors.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-neighbors.py" download>Get star-okee-neighbors.py</a> <a href="data/tests/code/star-okee.py" download>star-okee.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
