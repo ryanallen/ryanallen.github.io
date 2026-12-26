@@ -1846,6 +1846,21 @@
   <div class="data" data-src="data/tests/room-views.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-views.tsv" download>Download the scores</a> <a href="data/tests/code/room-views.py" download>Get room-views.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a> <a href="data/tests/code/room-lengths.py" download>room-lengths.py</a> <a href="data/tests/room-original.tsv" download>room-original.tsv</a> <a href="data/tests/code/gap-blind.py" download>gap-blind.py</a></p>
 
+  <h2 id="room-tape">How much narrower are the words themselves?</h2>
+  <p>I took <a href="#room-views">those same pairs</a> and showed each word on its own with a numbered ruler. I gave it more room on both sides and moved it left or right by up to 15 pixels. I showed the spelling so I could find it. I knew the words from the first look.</p>
+  <p>I used twice the size of the scan and estimated where the ink started and stopped, including the tails. The table gives pixels on the original scan. I got within a pixel on all four drawings and all eight repeats. Those are a check on how I read the ruler.</p>
+  <p>I took the first look at each word. I traded places at random within each pair 100,000 times. Measured in the width of a typical sign on the page, 47,927 mixes gave at least as big a drop as I got by eye.</p>
+  <p>I also left out the four pairs where a word ran off the side or I couldn’t tell in the first test. That left a difference of less than a pixel by eye and about four pixels by the boxes.</p>
+  <div class="data" data-src="data/tests/room-tape.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-tape.tsv" download>Download the scores</a> <a href="data/tests/code/room-tape.py" download>Get room-tape.py</a> <a href="data/tests/code/room-views.py" download>room-views.py</a> <a href="data/tests/room-views.tsv" download>room-views.tsv</a></p>
+
+  <h2 id="room-misses">Where did those nine pixels go?</h2>
+  <p>I put <a href="#room-tape">the ruler readings</a> back in the coordinates of the original scans. A positive number in either error column means I saw that edge farther to the right. If both edges move the same amount the width stays the same.</p>
+  <p>Four words at line ends ran at least 40 pixels past the right side of the box by my reading. None of the words inside a line did. The two biggest misses in width were on f103v and f104v.</p>
+  <p>I picked those two because they were the worst. Leave both pairs out and the last words average three pixels narrower by the boxes and one pixel wider by eye.</p>
+  <div class="data" data-src="data/tests/room-misses.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-misses.tsv" download>Download the scores</a> <a href="data/tests/code/room-misses.py" download>Get room-misses.py</a> <a href="data/tests/room-tape.tsv" download>room-tape.tsv</a> <a href="data/tests/code/room-tape.py" download>room-tape.py</a> <a href="data/tests/code/room-views.py" download>room-views.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
