@@ -3877,6 +3877,32 @@
   <div class="data" data-src="data/tests/plant-second.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-second.tsv" download>Download the scores</a> <a href="data/tests/code/plant-second.py" download>Get plant-second.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a></p>
 
+  <h2 id="plant-extremes">What happens to the bigger words?</h2>
+  <p>I found 230 lines with a single break for a drawing that I could use in three typed copies. I needed a word just before the break and at least one other inside the line. I left out the word just after the break.</p>
+  <p>ZL is Zandbergen and Landini, IT is Takahashi and RF is the reference copy. I counted the words once joining doubtful spaces and once splitting them. Takahashi gives the same answer both ways. My twelve inventions use the breaks and word counts from ZL with doubtful spaces joined.</p>
+  <p>A tiny word has one or two signs. A long one has at least seven. I counted how often I got each just before the break. For “elsewhere” I worked out what I’d expect if I picked one of the other words on each line at random.</p>
+  <p>I also left out every tiny word on both sides of the comparison. The last three columns tell you how many lines I could still use and the average lengths in signs.</p>
+  <p>With doubtful spaces joined, ZL has 45 tiny words before a break where I’d expect about 27. Takahashi has 61 where I’d expect about 31.</p>
+  <p>The long words are trickier. I got 29 against about 20 in ZL, and 15 against about 14 in Takahashi.</p>
+  <div class="data" data-src="data/tests/plant-extremes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-extremes.tsv" download>Download the scores</a> <a href="data/tests/code/plant-extremes.py" download>Get plant-extremes.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a></p>
+
+  <h2 id="plant-votes">Could one sheet account for the little words?</h2>
+  <p>I used <a href="#plant-extremes">the same 230 lines</a>. For each line I compared the word before the drawing with the other words I could use. I gave each page equal weight. Then I averaged the pages on each sheet and gave each sheet equal weight.</p>
+  <p>With Zandbergen and Landini’s copy and the doubtful spaces joined, 23 pages had a higher share of tiny words before drawings. Nineteen went the other way. Eight tied. The average difference was a little over nine percentage points.</p>
+  <p>I took out one sheet at a time. The average stayed positive in all three copies both ways I counted the spaces. Early and late split the plant pages in half in book order and give each page equal weight.</p>
+  <p>I let a different word take the place before the drawing 9,999 times. I drew from the words in the comparison on that line, including the one already there. The last column counts how often that gave me at least as big a difference.</p>
+  <p>The copies are readings of the same writing. I also checked twelve runs of the made-up writer. Even its biggest difference by page was under five percentage points.</p>
+  <div class="data" data-src="data/tests/plant-votes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-votes.tsv" download>Download the scores</a> <a href="data/tests/code/plant-votes.py" download>Get plant-votes.py</a> <a href="data/tests/code/plant-extremes.py" download>plant-extremes.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
+  <h2 id="plant-little">What if I pass up an ordinary short word?</h2>
+  <p>My writer <a href="#plant-second">went too far</a> when I had it pick the shorter of two words before a picture. “Little” keeps the first word unless it has at least three signs and the other has just one or two. “Short” takes the shorter and “Same” leaves the writer alone.</p>
+  <p>I wanted the tiny count and the average length before a picture to get closer in at least twelve of sixteen tries apiece against the usual writer. Both got closer every time. Against “Short” I got closer on length every time and on the tiny count just six times.</p>
+  <p>There’s still plenty wrong. I got about eight copies of <i>s</i> and <i>sy</i> together where the book has 25. And I got closer on repeated pairs only six times in sixteen against the usual writer.</p>
+  <div class="data" data-src="data/tests/plant-little.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-little.tsv" download>Download the scores</a> <a href="data/tests/code/plant-little.py" download>Get plant-little.py</a> <a href="data/tests/code/plant-second.py" download>plant-second.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -12,7 +12,7 @@ readers = importlib.import_module("labels-readers")
 
 def marks(t,w):
     pages = {p[0] for p in t["pages"]}
-    assert len(pages)==80 and pages<=readers.t.DEV
+    assert pages and len(pages)==len(t["pages"]) and pages<=readers.t.DEV
     rows = {}
     for page in sorted(pages):
         for line in (grid.TEXT/(page+".txt")).read_text(encoding="utf8").splitlines():
