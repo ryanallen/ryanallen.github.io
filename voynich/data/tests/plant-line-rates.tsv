@@ -1,0 +1,217 @@
+Copy	Try	Test	Words	Guess	Drop	Expected	Left over
+ZL	0	One	chor	Length	16.356663	3.861713	12.49495
+ZL	0	One	chor	Place	16.356663	5.454627	10.902036
+ZL	0	Two	chol	Length	7.127204	6.291919	0.835284
+ZL	0	Two	chol	Place	7.127204	8.142168	-1.014964
+ZL	0	Together	chor chol	Length	23.483867	10.153632	13.330235
+ZL	0	Together	chor chol	Place	23.483867	13.596795	9.887072
+ZL	0	Leaders	chol chor	Length	23.483867	10.153632	13.330235
+ZL	0	Leaders	chol chor	Place	23.483867	13.596795	9.887072
+IT	0	One	chor	Length	11.277724	3.362433	7.915292
+IT	0	One	chor	Place	11.277724	4.872002	6.405722
+IT	0	Two	chol	Length	5.826616	5.486643	0.339974
+IT	0	Two	chol	Place	5.826616	7.389487	-1.562871
+IT	0	Together	chor chol	Length	17.104341	8.849075	8.255265
+IT	0	Together	chor chol	Place	17.104341	12.261489	4.842852
+IT	0	Leaders	chol chor	Length	17.104341	8.849075	8.255265
+IT	0	Leaders	chol chor	Place	17.104341	12.261489	4.842852
+RF	0	One	chor	Length	12.740591	4.161377	8.579215
+RF	0	One	chor	Place	12.740591	5.712834	7.027757
+RF	0	Two	chol	Length	6.078618	5.949847	0.128771
+RF	0	Two	chol	Place	6.078618	7.608268	-1.529651
+RF	0	Together	chor chol	Length	18.819209	10.111223	8.707986
+RF	0	Together	chor chol	Place	18.819209	13.321102	5.498106
+RF	0	Leaders	chol chor	Length	18.819209	10.111223	8.707986
+RF	0	Leaders	chol chor	Place	18.819209	13.321102	5.498106
+Usual	792000	One	chor	Length	-3.33864	-1.397144	-1.941495
+Usual	792000	One	chor	Place	-3.33864	-1.537711	-1.800928
+Usual	792000	Two	chol	Length	-6.079114	-1.275313	-4.8038
+Usual	792000	Two	chol	Place	-6.079114	-1.538183	-4.540931
+Usual	792000	Together	chor chol	Length	-9.417753	-2.672458	-6.745295
+Usual	792000	Together	chor chol	Place	-9.417753	-3.075895	-6.341859
+Usual	792000	Leaders	chol chor	Length	-9.417753	-2.672458	-6.745295
+Usual	792000	Leaders	chol chor	Place	-9.417753	-3.075895	-6.341859
+Both	792000	One	chor	Length	-1.804952	2.7832	-4.588152
+Both	792000	One	chor	Place	-1.804952	2.076743	-3.881695
+Both	792000	Two	chol	Length	5.160413	2.220186	2.940227
+Both	792000	Two	chol	Place	5.160413	1.076397	4.084016
+Both	792000	Together	chor chol	Length	3.355461	5.003386	-1.647926
+Both	792000	Together	chor chol	Place	3.355461	3.15314	0.202321
+Both	792000	Leaders	chol chor	Length	3.355461	5.003386	-1.647926
+Both	792000	Leaders	chol chor	Place	3.355461	3.15314	0.202321
+Usual	792100	One	chor	Length	1.714189	1.791861	-0.077671
+Usual	792100	One	chor	Place	1.714189	1.672493	0.041696
+Usual	792100	Two	chol	Length	2.857445	1.0724	1.785045
+Usual	792100	Two	chol	Place	2.857445	1.282856	1.574589
+Usual	792100	Together	chor chol	Length	4.571634	2.864261	1.707373
+Usual	792100	Together	chor chol	Place	4.571634	2.955349	1.616285
+Usual	792100	Leaders	chor chol	Length	4.571634	2.864261	1.707373
+Usual	792100	Leaders	chor chol	Place	4.571634	2.955349	1.616285
+Both	792100	One	chor	Length	-8.412323	2.801588	-11.213911
+Both	792100	One	chor	Place	-8.412323	1.891918	-10.304241
+Both	792100	Two	chol	Length	7.655006	1.720665	5.934341
+Both	792100	Two	chol	Place	7.655006	0.509277	7.145729
+Both	792100	Together	chor chol	Length	-0.757317	4.522253	-5.27957
+Both	792100	Together	chor chol	Place	-0.757317	2.401195	-3.158512
+Both	792100	Leaders	chol chor	Length	-0.757317	4.522253	-5.27957
+Both	792100	Leaders	chol chor	Place	-0.757317	2.401195	-3.158512
+Usual	792200	One	chor	Length	2.962345	1.837451	1.124894
+Usual	792200	One	chor	Place	2.962345	2.908033	0.054311
+Usual	792200	Two	chol	Length	8.644	1.522041	7.12196
+Usual	792200	Two	chol	Place	8.644	2.413698	6.230302
+Usual	792200	Together	chor chol	Length	11.606345	3.359492	8.246854
+Usual	792200	Together	chor chol	Place	11.606345	5.321732	6.284614
+Usual	792200	Leaders	chol chor	Length	11.606345	3.359492	8.246854
+Usual	792200	Leaders	chol chor	Place	11.606345	5.321732	6.284614
+Both	792200	One	chor	Length	9.102049	-2.121506	11.223555
+Both	792200	One	chor	Place	9.102049	-2.857808	11.959857
+Both	792200	Two	chol	Length	0.537664	-1.235603	1.773267
+Both	792200	Two	chol	Place	0.537664	-0.874512	1.412176
+Both	792200	Together	chor chol	Length	9.639713	-3.35711	12.996822
+Both	792200	Together	chor chol	Place	9.639713	-3.73232	13.372032
+Both	792200	Leaders	chol chor	Length	9.639713	-3.35711	12.996822
+Both	792200	Leaders	chol chor	Place	9.639713	-3.73232	13.372032
+Usual	792300	One	chor	Length	2.142353	-1.954576	4.096929
+Usual	792300	One	chor	Place	2.142353	-2.169774	4.312127
+Usual	792300	Two	chol	Length	-5.547307	-1.050988	-4.49632
+Usual	792300	Two	chol	Place	-5.547307	-1.176408	-4.3709
+Usual	792300	Together	chor chol	Length	-3.404954	-3.005563	-0.399391
+Usual	792300	Together	chor chol	Place	-3.404954	-3.346181	-0.058773
+Usual	792300	Leaders	chor chol	Length	-3.404954	-3.005563	-0.399391
+Usual	792300	Leaders	chor chol	Place	-3.404954	-3.346181	-0.058773
+Both	792300	One	chor	Length	-3.061682	1.041777	-4.103459
+Both	792300	One	chor	Place	-3.061682	1.024292	-4.085974
+Both	792300	Two	chol	Length	4.509872	-0.161797	4.671668
+Both	792300	Two	chol	Place	4.509872	0.282524	4.227348
+Both	792300	Together	chor chol	Length	1.44819	0.879981	0.568209
+Both	792300	Together	chor chol	Place	1.44819	1.306815	0.141375
+Both	792300	Leaders	chol chor	Length	1.44819	0.879981	0.568209
+Both	792300	Leaders	chol chor	Place	1.44819	1.306815	0.141375
+Usual	792400	One	chor	Length	-3.275243	-0.638561	-2.636682
+Usual	792400	One	chor	Place	-3.275243	-1.832133	-1.443109
+Usual	792400	Two	chol	Length	-10.897286	-0.214069	-10.683218
+Usual	792400	Two	chol	Place	-10.897286	-1.553575	-9.343711
+Usual	792400	Together	chor chol	Length	-14.172529	-0.85263	-13.319899
+Usual	792400	Together	chor chol	Place	-14.172529	-3.385708	-10.786821
+Usual	792400	Leaders	chor chol	Length	-14.172529	-0.85263	-13.319899
+Usual	792400	Leaders	chor chol	Place	-14.172529	-3.385708	-10.786821
+Both	792400	One	chor	Length	-1.069163	-0.550916	-0.518247
+Both	792400	One	chor	Place	-1.069163	0.319489	-1.388652
+Both	792400	Two	chol	Length	0.220713	-0.576772	0.797484
+Both	792400	Two	chol	Place	0.220713	-0.647604	0.868317
+Both	792400	Together	chor chol	Length	-0.848451	-1.127688	0.279237
+Both	792400	Together	chor chol	Place	-0.848451	-0.328115	-0.520335
+Both	792400	Leaders	chor chol	Length	-0.848451	-1.127688	0.279237
+Both	792400	Leaders	chor chol	Place	-0.848451	-0.328115	-0.520335
+Usual	792500	One	chor	Length	-11.986637	-2.807444	-9.179193
+Usual	792500	One	chor	Place	-11.986637	-3.315095	-8.671541
+Usual	792500	Two	chol	Length	-7.541047	-3.283196	-4.257851
+Usual	792500	Two	chol	Place	-7.541047	-3.44524	-4.095807
+Usual	792500	Together	chor chol	Length	-19.527684	-6.09064	-13.437044
+Usual	792500	Together	chor chol	Place	-19.527684	-6.760335	-12.767348
+Usual	792500	Leaders	chor chol	Length	-19.527684	-6.09064	-13.437044
+Usual	792500	Leaders	chor chol	Place	-19.527684	-6.760335	-12.767348
+Both	792500	One	chor	Length	7.012159	-2.49556	9.507719
+Both	792500	One	chor	Place	7.012159	-2.558148	9.570306
+Both	792500	Two	chol	Length	4.356799	-1.977225	6.334024
+Both	792500	Two	chol	Place	4.356799	-1.257143	5.613942
+Both	792500	Together	chor chol	Length	11.368958	-4.472785	15.841743
+Both	792500	Together	chor chol	Place	11.368958	-3.81529	15.184248
+Both	792500	Leaders	chol chor	Length	11.368958	-4.472785	15.841743
+Both	792500	Leaders	chol chor	Place	11.368958	-3.81529	15.184248
+Usual	792600	One	chor	Length	5.896942	-1.544322	7.441263
+Usual	792600	One	chor	Place	5.896942	-0.861188	6.758129
+Usual	792600	Two	chol	Length	8.559826	-2.018311	10.578137
+Usual	792600	Two	chol	Place	8.559826	-1.16585	9.725676
+Usual	792600	Together	chor chol	Length	14.456767	-3.562633	18.0194
+Usual	792600	Together	chor chol	Place	14.456767	-2.027038	16.483805
+Usual	792600	Leaders	chol chor	Length	14.456767	-3.562633	18.0194
+Usual	792600	Leaders	chol chor	Place	14.456767	-2.027038	16.483805
+Both	792600	One	chor	Length	7.28746	0.461729	6.825731
+Both	792600	One	chor	Place	7.28746	-0.402645	7.690105
+Both	792600	Two	chol	Length	-5.29352	1.364486	-6.658006
+Both	792600	Two	chol	Place	-5.29352	0.674638	-5.968157
+Both	792600	Together	chor chol	Length	1.99394	1.826215	0.167725
+Both	792600	Together	chor chol	Place	1.99394	0.271993	1.721948
+Both	792600	Leaders	chol chor	Length	1.99394	1.826215	0.167725
+Both	792600	Leaders	chol chor	Place	1.99394	0.271993	1.721948
+Usual	792700	One	chor	Length	6.422416	2.855751	3.566665
+Usual	792700	One	chor	Place	6.422416	2.680853	3.741563
+Usual	792700	Two	chol	Length	1.773682	3.316281	-1.542599
+Usual	792700	Two	chol	Place	1.773682	3.354417	-1.580735
+Usual	792700	Together	chor chol	Length	8.196098	6.172033	2.024066
+Usual	792700	Together	chor chol	Place	8.196098	6.035271	2.160828
+Usual	792700	Leaders	chol chor	Length	8.196098	6.172033	2.024066
+Usual	792700	Leaders	chol chor	Place	8.196098	6.035271	2.160828
+Both	792700	One	chor	Length	-3.906956	-1.337443	-2.569513
+Both	792700	One	chor	Place	-3.906956	-0.311283	-3.595672
+Both	792700	Two	chol	Length	-6.010524	-1.498855	-4.511669
+Both	792700	Two	chol	Place	-6.010524	-0.617948	-5.392577
+Both	792700	Together	chor chol	Length	-9.91748	-2.836298	-7.081182
+Both	792700	Together	chor chol	Place	-9.91748	-0.929231	-8.988249
+Both	792700	Leaders	chol chor	Length	-9.91748	-2.836298	-7.081182
+Both	792700	Leaders	chol chor	Place	-9.91748	-0.929231	-8.988249
+Usual	792800	One	chor	Length	-3.944556	-2.435593	-1.508963
+Usual	792800	One	chor	Place	-3.944556	-3.506796	-0.43776
+Usual	792800	Two	chol	Length	-2.561613	-2.179613	-0.382
+Usual	792800	Two	chol	Place	-2.561613	-3.348214	0.786601
+Usual	792800	Together	chor chol	Length	-6.506169	-4.615206	-1.890963
+Usual	792800	Together	chor chol	Place	-6.506169	-6.85501	0.34884
+Usual	792800	Leaders	chor chol	Length	-6.506169	-4.615206	-1.890963
+Usual	792800	Leaders	chor chol	Place	-6.506169	-6.85501	0.34884
+Both	792800	One	chor	Length	-10.731176	-4.974814	-5.756362
+Both	792800	One	chor	Place	-10.731176	-3.915008	-6.816168
+Both	792800	Two	chol	Length	2.550564	-5.532188	8.082753
+Both	792800	Two	chol	Place	2.550564	-5.112311	7.662876
+Both	792800	Together	chor chol	Length	-8.180612	-10.507002	2.326391
+Both	792800	Together	chor chol	Place	-8.180612	-9.027319	0.846707
+Both	792800	Leaders	chor chol	Length	-8.180612	-10.507002	2.326391
+Both	792800	Leaders	chor chol	Place	-8.180612	-9.027319	0.846707
+Usual	792900	One	chor	Length	-3.436246	-2.083649	-1.352597
+Usual	792900	One	chor	Place	-3.436246	-1.947699	-1.488547
+Usual	792900	Two	chol	Length	-4.194188	-1.842627	-2.351561
+Usual	792900	Two	chol	Place	-4.194188	-2.014342	-2.179845
+Usual	792900	Together	chor chol	Length	-7.630433	-3.926275	-3.704158
+Usual	792900	Together	chor chol	Place	-7.630433	-3.962041	-3.668392
+Usual	792900	Leaders	chol chor	Length	-7.630433	-3.926275	-3.704158
+Usual	792900	Leaders	chol chor	Place	-7.630433	-3.962041	-3.668392
+Both	792900	One	chor	Length	-1.118835	0.115665	-1.2345
+Both	792900	One	chor	Place	-1.118835	1.111595	-2.23043
+Both	792900	Two	chol	Length	6.948102	-0.958056	7.906158
+Both	792900	Two	chol	Place	6.948102	-0.562275	7.510377
+Both	792900	Together	chor chol	Length	5.829267	-0.842391	6.671658
+Both	792900	Together	chor chol	Place	5.829267	0.54932	5.279947
+Both	792900	Leaders	chol chor	Length	5.829267	-0.842391	6.671658
+Both	792900	Leaders	chol chor	Place	5.829267	0.54932	5.279947
+Usual	793000	One	chor	Length	3.763404	1.532577	2.230828
+Usual	793000	One	chor	Place	3.763404	0.690552	3.072853
+Usual	793000	Two	chol	Length	0.285839	1.427096	-1.141256
+Usual	793000	Two	chol	Place	0.285839	1.115526	-0.829687
+Usual	793000	Together	chor chol	Length	4.049244	2.959672	1.089571
+Usual	793000	Together	chor chol	Place	4.049244	1.806078	2.243166
+Usual	793000	Leaders	chol chor	Length	4.049244	2.959672	1.089571
+Usual	793000	Leaders	chol chor	Place	4.049244	1.806078	2.243166
+Both	793000	One	chor	Length	-4.515203	-4.094827	-0.420376
+Both	793000	One	chor	Place	-4.515203	-4.669714	0.154511
+Both	793000	Two	chol	Length	-11.4068	-3.241339	-8.165461
+Both	793000	Two	chol	Place	-11.4068	-3.829704	-7.577095
+Both	793000	Together	chor chol	Length	-15.922003	-7.336166	-8.585837
+Both	793000	Together	chor chol	Place	-15.922003	-8.499418	-7.422584
+Both	793000	Leaders	chol chor	Length	-15.922003	-7.336166	-8.585837
+Both	793000	Leaders	chol chor	Place	-15.922003	-8.499418	-7.422584
+Usual	793100	One	chor	Length	7.112057	2.169203	4.942854
+Usual	793100	One	chor	Place	7.112057	2.649317	4.46274
+Usual	793100	Two	chol	Length	6.731517	1.677868	5.053648
+Usual	793100	Two	chol	Place	6.731517	2.155425	4.576092
+Usual	793100	Together	chor chol	Length	13.843574	3.847072	9.996502
+Usual	793100	Together	chor chol	Place	13.843574	4.804742	9.038832
+Usual	793100	Leaders	chor chol	Length	13.843574	3.847072	9.996502
+Usual	793100	Leaders	chor chol	Place	13.843574	4.804742	9.038832
+Both	793100	One	chor	Length	7.178351	1.58535	5.593001
+Both	793100	One	chor	Place	7.178351	1.123084	6.055267
+Both	793100	Two	chol	Length	3.505241	2.100494	1.404747
+Both	793100	Two	chol	Place	3.505241	1.943992	1.561249
+Both	793100	Together	chor chol	Length	10.683592	3.685844	6.997748
+Both	793100	Together	chor chol	Place	10.683592	3.067076	7.616516
+Both	793100	Leaders	chol chor	Length	10.683592	3.685844	6.997748
+Both	793100	Leaders	chol chor	Place	10.683592	3.067076	7.616516

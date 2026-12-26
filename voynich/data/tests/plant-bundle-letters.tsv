@@ -1,0 +1,365 @@
+Copy	Try	Group	Count	Letters	Place	Letter	First four	Last four	Drop	One letter	Any letter	Left out
+ZL	0	All	Uses	15	1	e	14.92692	28.53619	-13.60927	108	108	-
+ZL	0	All	Uses	15	2	o	62.01388	70.95459	-8.94071	16	308	-
+ZL	0	All	Uses	15	3	n	19.20723	11.61763	7.5896	84	400	-
+ZL	0	All	Uses	15	4	i	20.29351	13.02313	7.27038	74	436	-
+ZL	0	All	Uses	15	5	l	20.06694	25.97445	-5.90751	70	556	-
+ZL	0	All	Uses	15	6	k	19.76826	25.55128	-5.78302	28	558	-
+ZL	0	All	Uses	15	7	s	21.02002	26.59498	-5.57497	204	574	-
+ZL	0	All	Uses	15	8	c	49.28155	45.71107	3.57048	306	630	-
+ZL	0	All	Uses	15	9	a	27.98711	25.33913	2.64798	234	630	-
+ZL	0	All	Uses	15	10	r	20.91994	18.69225	2.22769	186	630	-
+ZL	0	All	Uses	15	11	h	61.01317	58.97105	2.04212	450	630	-
+ZL	0	All	Uses	15	12	q	9.72259	10.69779	-0.9752	350	630	-
+ZL	0	All	Uses	15	13	t	23.46192	24.37521	-0.91329	500	630	-
+ZL	0	All	Uses	15	14	d	28.28053	28.36451	-0.08398	612	630	-
+ZL	0	All	Uses	15	15	y	38.68389	38.6982	-0.01431	626	630	-
+ZL	0	All	Spellings	15	1	e	20.74613	32.24854	-11.50241	168	180	-
+ZL	0	All	Spellings	15	2	i	18.56132	11.37867	7.18264	26	402	-
+ZL	0	All	Spellings	15	3	n	16.36706	9.52051	6.84655	48	432	-
+ZL	0	All	Spellings	15	4	o	68.66442	74.69196	-6.02754	38	490	-
+ZL	0	All	Spellings	15	5	l	21.98049	25.92254	-3.94205	156	614	-
+ZL	0	All	Spellings	15	6	c	51.91648	48.11424	3.80224	310	618	-
+ZL	0	All	Spellings	15	7	k	26.54524	29.88162	-3.33638	152	624	-
+ZL	0	All	Spellings	15	8	y	44.47711	41.55502	2.9221	216	630	-
+ZL	0	All	Spellings	15	9	a	28.42679	25.8347	2.59209	268	630	-
+ZL	0	All	Spellings	15	10	h	62.77867	60.51234	2.26633	416	630	-
+ZL	0	All	Spellings	15	11	s	24.14482	26.011	-1.86618	400	630	-
+ZL	0	All	Spellings	15	12	q	10.61975	12.08992	-1.47017	192	630	-
+ZL	0	All	Spellings	15	13	r	21.31652	20.33242	0.9841	544	630	-
+ZL	0	All	Spellings	15	14	d	27.9461	28.7752	-0.8291	418	630	-
+ZL	0	All	Spellings	15	15	t	26.26246	26.96797	-0.70551	530	630	-
+ZL	0	Less	Uses	15	1	e	16.34331	29.33441	-12.9911	124	126	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	2	o	61.99135	71.31604	-9.32469	10	288	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	3	n	20.52016	11.90401	8.61616	66	338	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	4	i	21.69919	13.37569	8.3235	56	366	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	5	s	20.54956	26.27559	-5.72603	214	572	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	6	l	21.94578	26.98678	-5.041	118	608	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	7	k	21.64453	26.55869	-4.91416	62	608	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	8	a	30.12102	26.14018	3.98084	136	624	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	9	c	46.97357	44.77796	2.1956	422	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	10	d	30.96284	29.38379	1.57905	352	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	11	r	19.04975	17.94296	1.10679	476	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	12	t	23.34992	24.05147	-0.70155	534	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	13	q	10.63098	11.12165	-0.49068	496	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	14	y	38.61803	38.70891	-0.09088	620	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Uses	15	15	h	57.34344	57.40475	-0.06131	628	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	1	e	21.02628	32.68718	-11.66091	168	186	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	2	i	18.62246	11.41258	7.20989	26	414	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	3	n	16.4012	9.51897	6.88223	48	436	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	4	o	68.82538	74.83148	-6.00609	46	500	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	5	l	22.28784	26.35874	-4.0709	150	616	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	6	c	51.63938	47.76651	3.87287	312	618	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	7	k	26.93285	30.36709	-3.43424	148	624	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	8	y	44.5115	41.67071	2.8408	232	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	9	a	28.6136	26.10144	2.51216	274	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	10	h	62.24758	59.84922	2.39835	422	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	11	s	24.08246	25.87387	-1.79141	416	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	12	q	10.77189	12.28724	-1.51535	200	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	13	r	21.21257	20.04508	1.16749	502	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	14	d	28.35439	29.22612	-0.87173	414	630	otchy chor cthy shor chy chaiin sho
+ZL	0	Less	Spellings	15	15	t	26.23761	26.98486	-0.74725	524	630	otchy chor cthy shor chy chaiin sho
+IT	0	All	Uses	15	1	e	14.49782	27.91593	-13.41811	106	108	-
+IT	0	All	Uses	15	2	o	59.7085	69.54209	-9.83359	16	248	-
+IT	0	All	Uses	15	3	n	18.4406	11.07132	7.36928	78	416	-
+IT	0	All	Uses	15	4	i	19.247	12.40482	6.84218	68	470	-
+IT	0	All	Uses	15	5	s	20.1052	25.96923	-5.86403	192	550	-
+IT	0	All	Uses	15	6	l	19.08563	24.82633	-5.7407	70	556	-
+IT	0	All	Uses	15	7	k	18.84978	24.1706	-5.32082	28	574	-
+IT	0	All	Uses	15	8	a	26.92583	23.03233	3.89349	124	626	-
+IT	0	All	Uses	15	9	c	47.47347	43.74673	3.72674	292	626	-
+IT	0	All	Uses	15	10	r	20.38128	17.80003	2.58125	104	630	-
+IT	0	All	Uses	15	11	h	59.08708	56.53212	2.55496	408	630	-
+IT	0	All	Uses	15	12	t	22.34894	23.44355	-1.09461	452	630	-
+IT	0	All	Uses	15	13	q	9.27273	10.21968	-0.94695	328	630	-
+IT	0	All	Uses	15	14	y	37.42193	36.79814	0.6238	520	630	-
+IT	0	All	Uses	15	15	d	27.23421	27.26538	-0.03117	620	630	-
+IT	0	All	Spellings	15	1	e	20.98582	32.94041	-11.95459	158	172	-
+IT	0	All	Spellings	15	2	n	16.11778	9.07815	7.03964	36	426	-
+IT	0	All	Spellings	15	3	i	17.58444	10.93591	6.64853	18	464	-
+IT	0	All	Spellings	15	4	o	67.36308	73.54652	-6.18344	110	496	-
+IT	0	All	Spellings	15	5	a	27.92823	23.84121	4.08703	114	614	-
+IT	0	All	Spellings	15	6	c	50.52946	46.54566	3.9838	292	614	-
+IT	0	All	Spellings	15	7	k	26.00171	29.26583	-3.26412	186	624	-
+IT	0	All	Spellings	15	8	s	22.72155	25.56556	-2.84401	276	628	-
+IT	0	All	Spellings	15	9	l	21.01798	23.80639	-2.78841	226	628	-
+IT	0	All	Spellings	15	10	h	61.05948	58.41897	2.64051	380	630	-
+IT	0	All	Spellings	15	11	r	20.88246	18.95377	1.92869	256	630	-
+IT	0	All	Spellings	15	12	q	10.55868	12.1769	-1.61821	184	630	-
+IT	0	All	Spellings	15	13	d	26.38154	27.98631	-1.60477	326	630	-
+IT	0	All	Spellings	15	14	y	42.04671	40.56306	1.48365	334	630	-
+IT	0	All	Spellings	15	15	t	25.62643	26.68628	-1.05985	446	630	-
+IT	0	Less	Uses	15	1	e	15.92791	28.8829	-12.95499	118	122	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	2	o	59.52034	69.75452	-10.23418	12	236	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	3	n	19.73478	11.43594	8.29884	60	352	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	4	i	20.60684	12.82938	7.77746	50	396	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	5	s	19.36797	25.60246	-6.23449	192	524	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	6	a	29.02408	23.92296	5.10112	62	604	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	7	l	20.9084	25.94119	-5.03279	102	606	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	8	k	20.68348	25.28639	-4.6029	56	614	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	9	c	45.09461	42.55973	2.53487	402	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	10	r	18.61223	16.63276	1.97948	228	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	11	d	29.90243	28.45313	1.4493	356	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	12	t	22.18701	23.27462	-1.08762	458	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	13	h	55.12646	54.57833	0.54813	576	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	14	q	10.16567	10.69427	-0.52861	444	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Uses	15	15	y	37.16301	36.84287	0.32014	578	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	1	e	21.27497	33.4053	-12.13032	158	172	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	2	n	16.15007	9.0829	7.06717	36	436	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	3	i	17.63276	10.97665	6.65611	18	470	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	4	o	67.50531	73.72555	-6.22024	108	498	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	5	c	50.22576	46.11115	4.11461	294	614	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	6	a	28.11391	24.11027	4.00365	122	614	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	7	k	26.38653	29.76188	-3.37534	180	622	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	8	l	21.31837	24.2257	-2.90733	214	628	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	9	h	60.48892	57.67364	2.81528	378	628	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	10	s	22.63466	25.44473	-2.81007	280	628	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	11	r	20.76953	18.67122	2.09832	230	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	12	q	10.71197	12.38324	-1.67127	172	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	13	d	26.77188	28.44118	-1.6693	306	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	14	y	42.04168	40.59828	1.4434	344	630	otchy chor cthy shor chy chaiin sho
+IT	0	Less	Spellings	15	15	t	25.59229	26.72932	-1.13702	420	630	otchy chor cthy shor chy chaiin sho
+RF	0	All	Uses	15	1	e	14.61704	28.39069	-13.77366	98	98	-
+RF	0	All	Uses	15	2	o	61.24234	69.63409	-8.39175	40	350	-
+RF	0	All	Uses	15	3	n	18.52846	11.05597	7.47249	82	414	-
+RF	0	All	Uses	15	4	i	19.51955	12.28444	7.23512	68	442	-
+RF	0	All	Uses	15	5	s	20.13751	26.47775	-6.34023	186	522	-
+RF	0	All	Uses	15	6	l	19.95175	25.60693	-5.65518	76	564	-
+RF	0	All	Uses	15	7	k	19.02991	24.1838	-5.15389	28	594	-
+RF	0	All	Uses	15	8	a	27.52643	23.05412	4.47231	116	618	-
+RF	0	All	Uses	15	9	c	49.09338	45.00848	4.0849	268	624	-
+RF	0	All	Uses	15	10	r	20.86665	17.7647	3.10195	82	630	-
+RF	0	All	Uses	15	11	h	60.24108	57.5021	2.73898	398	630	-
+RF	0	All	Uses	15	12	d	27.35559	25.90535	1.45024	312	630	-
+RF	0	All	Uses	15	13	t	23.47147	24.05379	-0.58232	554	630	-
+RF	0	All	Uses	15	14	y	37.58066	37.16945	0.41121	574	630	-
+RF	0	All	Uses	15	15	q	9.66525	9.77825	-0.113	610	630	-
+RF	0	All	Spellings	15	1	e	20.71823	32.83274	-12.11451	156	170	-
+RF	0	All	Spellings	15	2	i	17.55281	11.32031	6.23249	24	506	-
+RF	0	All	Spellings	15	3	n	15.86158	9.68428	6.17729	56	508	-
+RF	0	All	Spellings	15	4	o	67.52424	73.03241	-5.50817	156	552	-
+RF	0	All	Spellings	15	5	c	51.76893	47.56475	4.20419	290	614	-
+RF	0	All	Spellings	15	6	a	27.84491	24.17227	3.67264	186	624	-
+RF	0	All	Spellings	15	7	l	21.55265	24.87308	-3.32043	180	624	-
+RF	0	All	Spellings	15	8	y	43.70736	40.68917	3.01819	192	628	-
+RF	0	All	Spellings	15	9	k	25.78819	28.78597	-2.99779	166	628	-
+RF	0	All	Spellings	15	10	h	61.9466	59.20908	2.73752	398	630	-
+RF	0	All	Spellings	15	11	s	22.97117	25.56363	-2.59245	322	630	-
+RF	0	All	Spellings	15	12	r	20.64191	18.74734	1.89457	386	630	-
+RF	0	All	Spellings	15	13	t	26.65356	27.21446	-0.5609	568	630	-
+RF	0	All	Spellings	15	14	q	10.66326	11.16962	-0.50636	484	630	-
+RF	0	All	Spellings	15	15	d	26.77853	26.71531	0.06322	602	630	-
+RF	0	Less	Uses	15	1	e	16.03893	29.28486	-13.24593	114	118	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	2	o	61.17933	69.68488	-8.50555	30	348	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	3	n	19.80188	11.3961	8.40578	62	358	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	4	i	20.87724	12.68145	8.19579	48	378	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	5	s	19.56762	26.05694	-6.48932	194	516	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	6	a	29.66105	23.91743	5.74363	66	570	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	7	l	21.84976	26.70118	-4.85142	122	612	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	8	k	20.87622	25.26214	-4.38592	60	622	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	9	d	30.01968	26.99044	3.02924	108	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	10	c	46.7163	43.98049	2.73582	388	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	11	r	18.98824	16.64853	2.33971	214	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	12	h	56.413	55.68225	0.73075	556	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	13	t	23.39174	23.99818	-0.60644	570	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	14	q	10.58723	10.22616	0.36107	528	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Uses	15	15	y	37.3513	37.38565	-0.03436	620	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	1	e	21.01105	33.31663	-12.30558	156	172	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	2	i	17.6018	11.36937	6.23243	24	510	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	3	n	15.88939	9.70053	6.18886	56	512	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	4	o	67.66948	73.20824	-5.53876	150	560	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	5	c	51.47814	47.13162	4.34652	288	614	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	6	a	28.0324	24.46479	3.56761	192	624	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	7	l	21.86563	25.33403	-3.4684	174	624	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	8	k	26.17874	29.29753	-3.11879	146	628	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	9	y	43.73007	40.72527	3.0048	200	628	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	10	h	61.38003	58.44699	2.93304	396	628	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	11	s	22.88625	25.439	-2.55275	328	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	12	r	20.52393	18.44102	2.0829	348	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	13	t	26.63329	27.26929	-0.636	570	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	14	q	10.82083	11.37398	-0.55315	480	630	otchy chor cthy shor chy chaiin sho
+RF	0	Less	Spellings	15	15	d	27.18466	27.17991	0.00475	630	630	otchy chor cthy shor chy chaiin sho
+Usual	792000	All	Uses	15	1	e	21.57228	25.01962	-3.44734	374	570	-
+Usual	792000	All	Uses	15	14	h	60.76741	60.62458	0.14282	608	630	-
+Usual	792000	All	Spellings	15	1	y	42.7364	37.69295	5.04345	16	404	-
+Usual	792000	All	Spellings	15	3	h	65.76259	63.50232	2.26026	312	628	-
+Usual	792000	Less	Uses	15	1	e	22.64297	26.30507	-3.66211	368	554	dam dain shaiin chaiin sho ol cho
+Usual	792000	Less	Uses	15	14	h	61.34042	61.66192	-0.32149	594	630	dam dain shaiin chaiin sho ol cho
+Usual	792000	Less	Spellings	15	1	y	43.31056	38.48421	4.82635	16	452	dam dain shaiin chaiin sho ol cho
+Usual	792000	Less	Spellings	15	7	h	65.87712	63.75425	2.12287	336	628	dam dain shaiin chaiin sho ol cho
+Both	792000	All	Uses	15	1	h	58.08469	65.98468	-7.89999	32	438	-
+Both	792000	All	Spellings	15	1	e	36.52945	24.97119	11.55827	166	210	-
+Both	792000	All	Spellings	15	3	h	63.02188	68.04408	-5.0222	118	568	-
+Both	792000	Less	Uses	15	1	e	30.28923	22.2967	7.99253	264	426	dain sho chody dor dal oty okaiin
+Both	792000	Less	Uses	15	3	h	59.68235	65.92562	-6.24327	44	518	dain sho chody dor dal oty okaiin
+Both	792000	Less	Spellings	15	1	e	37.03612	25.41277	11.62335	168	212	dain sho chody dor dal oty okaiin
+Both	792000	Less	Spellings	15	3	h	63.49373	68.52439	-5.03067	112	566	dain sho chody dor dal oty okaiin
+Usual	792100	All	Uses	15	1	y	40.57155	37.14795	3.42361	122	628	-
+Usual	792100	All	Uses	15	14	h	61.95882	61.66858	0.29023	606	630	-
+Usual	792100	All	Spellings	15	1	y	43.71424	39.62356	4.09068	102	554	-
+Usual	792100	All	Spellings	15	13	h	66.207	65.72231	0.48469	552	630	-
+Usual	792100	Less	Uses	15	1	y	41.67639	38.06293	3.61345	116	616	chy shor s saiin cheey chol dam
+Usual	792100	Less	Uses	15	15	h	61.92768	61.72184	0.20584	618	630	chy shor s saiin cheey chol dam
+Usual	792100	Less	Spellings	15	1	y	43.9391	39.89718	4.04192	116	568	chy shor s saiin cheey chol dam
+Usual	792100	Less	Spellings	15	14	h	66.34151	65.88114	0.46036	556	630	chy shor s saiin cheey chol dam
+Both	792100	All	Uses	15	1	q	16.76863	12.02174	4.74689	120	520	-
+Both	792100	All	Uses	15	2	h	59.63435	63.14146	-3.50711	192	620	-
+Both	792100	All	Spellings	15	1	q	16.50133	12.37905	4.12228	164	566	-
+Both	792100	All	Spellings	15	15	h	64.33464	64.63812	-0.30348	574	630	-
+Both	792100	Less	Uses	15	1	q	18.13982	12.8615	5.27832	116	458	qotol dy shy daiin chor cthy dam
+Both	792100	Less	Uses	15	5	h	62.9192	65.00403	-2.08483	306	630	qotol dy shy daiin chor cthy dam
+Both	792100	Less	Spellings	15	1	q	16.53788	12.36965	4.16823	164	568	qotol dy shy daiin chor cthy dam
+Both	792100	Less	Spellings	15	15	h	64.62908	65.06454	-0.43546	558	630	qotol dy shy daiin chor cthy dam
+Usual	792200	All	Uses	15	1	t	20.49669	27.15639	-6.6597	140	446	-
+Usual	792200	All	Uses	15	8	h	57.93364	59.53668	-1.60304	334	630	-
+Usual	792200	All	Spellings	15	1	t	24.14587	29.81351	-5.66764	190	500	-
+Usual	792200	All	Spellings	15	12	h	63.60274	63.07364	0.52911	494	630	-
+Usual	792200	Less	Uses	15	1	t	21.69589	27.56245	-5.86657	172	504	qoty s dol daiin qotchy aiin qokchy
+Usual	792200	Less	Uses	15	10	h	62.86636	63.28985	-0.42349	528	630	qoty s dol daiin qotchy aiin qokchy
+Usual	792200	Less	Spellings	15	1	t	24.07359	29.71009	-5.6365	196	510	qoty s dol daiin qotchy aiin qokchy
+Usual	792200	Less	Spellings	15	15	h	64.09103	63.86943	0.2216	556	630	qoty s dol daiin qotchy aiin qokchy
+Both	792200	All	Uses	15	1	e	23.1529	30.67862	-7.52572	346	390	-
+Both	792200	All	Uses	15	10	h	60.88137	59.12615	1.75522	404	628	-
+Both	792200	All	Spellings	15	1	n	17.59299	13.05113	4.54186	16	548	-
+Both	792200	All	Spellings	15	5	h	65.05354	61.87611	3.17742	258	610	-
+Both	792200	Less	Uses	15	1	e	24.65871	31.83702	-7.17831	360	412	chaiin cthy qoty qody shy chor dain
+Both	792200	Less	Uses	15	10	h	60.14971	58.93088	1.21883	470	630	chaiin cthy qoty qody shy chor dain
+Both	792200	Less	Spellings	15	1	n	17.446	12.64368	4.80232	8	530	chaiin cthy qoty qody shy chor dain
+Both	792200	Less	Spellings	15	5	h	65.16012	61.86887	3.29126	256	608	chaiin cthy qoty qody shy chor dain
+Usual	792300	All	Uses	15	1	o	63.73836	59.67746	4.0609	118	520	-
+Usual	792300	All	Uses	15	11	h	59.50661	60.39794	-0.89133	516	630	-
+Usual	792300	All	Spellings	15	1	o	70.76576	65.71388	5.05188	60	340	-
+Usual	792300	All	Spellings	15	13	h	63.5558	64.23156	-0.67576	536	630	-
+Usual	792300	Less	Uses	15	1	o	65.29666	61.70932	3.58734	148	570	cthol chodaiin shey chaiin chy dam dy
+Usual	792300	Less	Uses	15	6	h	58.85488	60.68934	-1.83446	404	630	cthol chodaiin shey chaiin chy dam dy
+Usual	792300	Less	Spellings	15	1	o	71.32754	66.54511	4.78242	72	380	cthol chodaiin shey chaiin chy dam dy
+Usual	792300	Less	Spellings	15	13	h	63.44718	64.10114	-0.65395	534	630	cthol chodaiin shey chaiin chy dam dy
+Both	792300	All	Uses	15	1	t	23.61235	28.80093	-5.18858	20	514	-
+Both	792300	All	Uses	15	7	h	60.83419	62.2479	-1.41371	350	630	-
+Both	792300	All	Spellings	15	1	t	26.92246	33.9785	-7.05604	10	358	-
+Both	792300	All	Spellings	15	12	h	63.10465	64.00175	-0.8971	394	630	-
+Both	792300	Less	Uses	15	1	t	24.34266	29.18567	-4.84301	44	540	ol dy oty dain chy shey cho
+Both	792300	Less	Uses	15	5	h	61.47148	63.51154	-2.04006	250	628	ol dy oty dain chy shey cho
+Both	792300	Less	Spellings	15	1	t	27.09795	34.37216	-7.27421	10	364	ol dy oty dain chy shey cho
+Both	792300	Less	Spellings	15	10	h	63.38747	64.64142	-1.25395	324	630	ol dy oty dain chy shey cho
+Usual	792400	All	Uses	15	1	e	26.41247	21.16225	5.25022	220	510	-
+Usual	792400	All	Uses	15	8	h	60.96067	58.64173	2.31894	306	630	-
+Usual	792400	All	Spellings	15	1	e	32.55859	26.73265	5.82594	136	456	-
+Usual	792400	All	Spellings	15	8	h	64.58199	62.48402	2.09797	340	630	-
+Usual	792400	Less	Uses	15	1	e	26.9522	21.69159	5.26061	222	516	chaiin dam dy cheey cthor chody cthol
+Usual	792400	Less	Uses	15	8	h	61.00151	58.50466	2.49685	290	630	chaiin dam dy cheey cthor chody cthol
+Usual	792400	Less	Spellings	15	1	e	32.78564	26.96607	5.81957	140	466	chaiin dam dy cheey cthor chody cthol
+Usual	792400	Less	Spellings	15	8	h	64.50611	62.39347	2.11265	348	630	chaiin dam dy cheey cthor chody cthol
+Both	792400	All	Uses	15	1	e	23.49899	31.319	-7.82001	290	318	-
+Both	792400	All	Uses	15	4	h	60.2132	57.78851	2.42469	232	630	-
+Both	792400	All	Spellings	15	1	e	30.92287	36.4386	-5.51573	400	542	-
+Both	792400	All	Spellings	15	5	h	64.68994	61.5432	3.14674	106	628	-
+Both	792400	Less	Uses	15	1	e	24.3564	32.10221	-7.74581	290	322	shol cthy qokol cheol cthor dam dar
+Both	792400	Less	Uses	15	6	h	60.32843	58.62443	1.704	330	630	shol cthy qokol cheol cthor dam dar
+Both	792400	Less	Spellings	15	1	e	31.15089	36.77322	-5.62234	392	534	shol cthy qokol cheol cthor dam dar
+Both	792400	Less	Spellings	15	4	h	64.78283	61.67033	3.1125	116	628	shol cthy qokol cheol cthor dam dar
+Usual	792500	All	Uses	15	1	e	28.13616	17.0927	11.04346	8	8	-
+Usual	792500	All	Uses	15	8	h	61.95861	59.42508	2.53353	192	620	-
+Usual	792500	All	Spellings	15	1	e	33.44131	22.27776	11.16354	4	4	-
+Usual	792500	All	Spellings	15	5	h	65.93387	62.37488	3.55899	114	522	-
+Usual	792500	Less	Uses	15	1	e	31.19175	19.96817	11.22358	10	10	chor dy kchy daiin chol chy chaiin
+Usual	792500	Less	Uses	15	9	h	63.4002	60.82051	2.57969	220	622	chor dy kchy daiin chol chy chaiin
+Usual	792500	Less	Spellings	15	1	e	33.88031	22.87859	11.00172	4	4	chor dy kchy daiin chol chy chaiin
+Usual	792500	Less	Spellings	15	5	h	65.86349	62.14391	3.71958	106	502	chor dy kchy daiin chol chy chaiin
+Both	792500	All	Uses	15	1	h	60.90232	57.39707	3.50525	214	584	-
+Both	792500	All	Spellings	15	1	h	64.51443	59.55042	4.96401	122	484	-
+Both	792500	Less	Uses	15	1	h	60.22863	57.12487	3.10376	250	618	qokeey ody chor chaiin shol cheol dain
+Both	792500	Less	Spellings	15	1	h	64.60193	59.66217	4.93976	130	494	qokeey ody chor chaiin shol cheol dain
+Usual	792600	All	Uses	15	1	o	65.45467	60.54325	4.91142	26	458	-
+Usual	792600	All	Uses	15	3	h	59.98333	55.70661	4.27672	50	522	-
+Usual	792600	All	Spellings	15	1	o	71.7182	67.38134	4.33686	26	480	-
+Usual	792600	All	Spellings	15	5	h	63.43224	60.37546	3.05678	40	588	-
+Usual	792600	Less	Uses	15	1	o	65.55363	61.28048	4.27314	50	528	dor chody s chol dain cheey cthol
+Usual	792600	Less	Uses	15	3	h	59.84635	55.93369	3.91266	84	576	dor chody s chol dain cheey cthol
+Usual	792600	Less	Spellings	15	1	o	71.86176	67.79843	4.06333	30	498	dor chody s chol dain cheey cthol
+Usual	792600	Less	Spellings	15	5	h	63.53233	60.65095	2.88137	56	600	dor chody s chol dain cheey cthol
+Both	792600	All	Uses	15	1	h	59.79409	64.2998	-4.50572	196	430	-
+Both	792600	All	Spellings	15	1	c	48.32189	51.73372	-3.41184	218	576	-
+Both	792600	All	Spellings	15	2	h	63.74245	66.99812	-3.25567	190	590	-
+Both	792600	Less	Uses	15	1	c	46.87097	50.73486	-3.86389	270	536	shol dal dy oty char chey s
+Both	792600	Less	Uses	15	2	h	60.49819	64.1227	-3.62451	268	562	shol dal dy oty char chey s
+Both	792600	Less	Spellings	15	1	c	48.58397	52.11076	-3.52679	222	564	shol dal dy oty char chey s
+Both	792600	Less	Spellings	15	2	h	64.02857	67.27516	-3.24659	198	586	shol dal dy oty char chey s
+Usual	792700	All	Uses	15	1	e	24.39567	34.59921	-10.20354	166	180	-
+Usual	792700	All	Uses	15	3	h	61.16822	57.36357	3.80465	158	572	-
+Usual	792700	All	Spellings	15	1	q	11.37654	19.73257	-8.35603	48	222	-
+Usual	792700	All	Spellings	15	3	h	65.56245	60.25649	5.30596	62	440	-
+Usual	792700	Less	Uses	15	1	e	25.07525	34.90271	-9.82746	186	204	dain otchy shol qoty shy sho cheey
+Usual	792700	Less	Uses	15	3	h	60.92974	56.95172	3.97801	148	562	dain otchy shol qoty shy sho cheey
+Usual	792700	Less	Spellings	15	1	q	11.3339	19.76594	-8.43204	50	220	dain otchy shol qoty shy sho cheey
+Usual	792700	Less	Spellings	15	3	h	65.48198	60.06143	5.42054	64	430	dain otchy shol qoty shy sho cheey
+Both	792700	All	Uses	15	1	d	28.92416	24.24688	4.67728	48	530	-
+Both	792700	All	Uses	15	4	h	62.68037	60.80376	1.87662	360	630	-
+Both	792700	All	Spellings	15	1	d	28.92556	22.72885	6.19671	10	314	-
+Both	792700	All	Spellings	15	3	h	66.62815	63.77657	2.85158	156	618	-
+Both	792700	Less	Uses	15	1	d	29.48418	24.6668	4.81738	38	516	cthol dol chor shol kchy shor dar
+Both	792700	Less	Uses	15	4	h	61.69578	59.6907	2.00507	338	630	cthol dol chor shol kchy shor dar
+Both	792700	Less	Spellings	15	1	d	28.97293	22.83516	6.13777	10	330	cthol dol chor shol kchy shor dar
+Both	792700	Less	Spellings	15	2	h	66.53537	63.42516	3.11021	152	610	cthol dol chor shol kchy shor dar
+Usual	792800	All	Uses	15	1	t	25.42098	20.55841	4.86257	34	432	-
+Usual	792800	All	Uses	15	9	h	62.33521	64.25733	-1.92212	338	630	-
+Usual	792800	All	Spellings	15	1	o	72.32736	66.17992	6.14743	10	298	-
+Usual	792800	All	Spellings	15	14	h	65.58788	65.69528	-0.10741	616	630	-
+Usual	792800	Less	Uses	15	1	y	39.49231	45.29129	-5.79899	30	338	shor daiin s chaiin sho cthor qoky
+Usual	792800	Less	Uses	15	8	h	64.82312	67.24485	-2.42173	244	630	shor daiin s chaiin sho cthor qoky
+Usual	792800	Less	Spellings	15	1	o	72.52158	66.46655	6.05502	14	318	shor daiin s chaiin sho cthor qoky
+Usual	792800	Less	Spellings	15	14	h	65.69402	65.99072	-0.29671	570	630	shor daiin s chaiin sho cthor qoky
+Both	792800	All	Uses	15	1	e	27.81151	19.84659	7.96493	150	150	-
+Both	792800	All	Uses	15	3	h	61.02724	56.85127	4.17597	76	506	-
+Both	792800	All	Spellings	15	1	e	33.9251	24.56696	9.35814	112	112	-
+Both	792800	All	Spellings	15	2	h	65.10517	60.72819	4.37698	86	548	-
+Both	792800	Less	Uses	15	1	e	28.6543	21.25486	7.39944	164	188	dal dam chor dy kchy cho cheey
+Both	792800	Less	Uses	15	3	h	60.49052	56.37876	4.11176	116	556	dal dam chor dy kchy cho cheey
+Both	792800	Less	Spellings	15	1	e	34.17225	24.97282	9.19943	114	114	dal dam chor dy kchy cho cheey
+Both	792800	Less	Spellings	15	2	h	65.21234	60.91225	4.30009	92	560	dal dam chor dy kchy cho cheey
+Usual	792900	All	Uses	15	1	t	27.76405	18.00785	9.7562	12	22	-
+Usual	792900	All	Uses	15	14	h	61.94238	61.70417	0.23821	592	630	-
+Usual	792900	All	Spellings	15	1	t	31.21964	21.763	9.45664	8	24	-
+Usual	792900	All	Spellings	15	7	h	66.76147	64.9473	1.81417	324	630	-
+Usual	792900	Less	Uses	15	1	t	28.65066	18.88896	9.76171	14	34	cheor daiin qody oty cthy dor dain
+Usual	792900	Less	Uses	15	13	h	65.34119	66.12667	-0.78548	532	630	cheor daiin qody oty cthy dor dain
+Usual	792900	Less	Spellings	15	1	t	31.27539	21.65204	9.62335	8	24	cheor daiin qody oty cthy dor dain
+Usual	792900	Less	Spellings	15	9	h	67.20481	65.82902	1.37579	392	630	cheor daiin qody oty cthy dor dain
+Both	792900	All	Uses	15	1	h	61.06458	57.73101	3.33358	40	568	-
+Both	792900	All	Spellings	15	1	s	27.61918	23.79081	3.82837	184	534	-
+Both	792900	All	Spellings	15	2	h	65.83462	62.0231	3.81152	24	534	-
+Both	792900	Less	Uses	15	1	h	61.60267	57.68104	3.92163	30	504	cthol okaiin dor s cheol kchy shy
+Both	792900	Less	Spellings	15	1	s	27.57819	23.55814	4.02005	174	518	cthol okaiin dor s cheol kchy shy
+Both	792900	Less	Spellings	15	2	h	65.97749	62.0483	3.9292	18	534	cthol okaiin dor s cheol kchy shy
+Usual	793000	All	Uses	15	1	s	19.27605	25.34496	-6.06891	42	230	-
+Usual	793000	All	Uses	15	2	h	59.41182	63.38652	-3.9747	160	530	-
+Usual	793000	All	Spellings	15	1	e	27.34147	22.45136	4.89012	238	376	-
+Usual	793000	All	Spellings	15	14	h	64.71723	64.9248	-0.20757	594	630	-
+Usual	793000	Less	Uses	15	1	s	20.73295	26.23109	-5.49814	60	320	chodaiin daiin sho chey otchy qoky cthey
+Usual	793000	Less	Uses	15	3	h	62.42407	65.12956	-2.70549	230	624	chodaiin daiin sho chey otchy qoky cthey
+Usual	793000	Less	Spellings	15	1	e	27.31821	22.42949	4.88872	232	378	chodaiin daiin sho chey otchy qoky cthey
+Usual	793000	Less	Spellings	15	13	h	64.62468	64.76878	-0.1441	612	630	chodaiin daiin sho chey otchy qoky cthey
+Both	793000	All	Uses	15	1	q	17.11717	10.42563	6.69154	40	260	-
+Both	793000	All	Uses	15	7	h	59.62435	57.59561	2.02874	234	630	-
+Both	793000	All	Spellings	15	1	e	25.05218	31.80075	-6.74857	176	220	-
+Both	793000	All	Spellings	15	4	h	63.8408	58.93813	4.90268	42	510	-
+Both	793000	Less	Uses	15	1	e	20.63132	27.96396	-7.33263	194	224	qotol qoty qokaiin cthol daiin chy dain
+Both	793000	Less	Uses	15	8	h	63.78411	62.01194	1.77217	274	630	qotol qoty qokaiin cthol daiin chy dain
+Both	793000	Less	Spellings	15	1	e	25.38913	32.52812	-7.13899	170	184	qotol qoty qokaiin cthol daiin chy dain
+Both	793000	Less	Spellings	15	4	h	64.28368	59.64904	4.63464	52	532	qotol qoty qokaiin cthol daiin chy dain
+Usual	793100	All	Uses	15	1	e	29.01827	22.5633	6.45497	98	264	-
+Usual	793100	All	Uses	15	13	h	59.85107	58.97724	0.87383	512	630	-
+Usual	793100	All	Spellings	15	1	e	33.31066	26.6217	6.68896	56	138	-
+Usual	793100	All	Spellings	15	11	h	62.85563	61.8561	0.99953	490	630	-
+Usual	793100	Less	Uses	15	1	q	9.70011	15.97806	-6.27795	92	264	cheey dar cheor dal chy s chey
+Usual	793100	Less	Uses	15	14	h	59.88546	59.04665	0.83881	536	630	cheey dar cheor dal chy s chey
+Usual	793100	Less	Spellings	15	1	e	33.23019	26.44206	6.78813	54	144	cheey dar cheor dal chy s chey
+Usual	793100	Less	Spellings	15	11	h	62.9462	61.90448	1.04171	492	630	cheey dar cheor dal chy s chey
+Both	793100	All	Uses	15	1	e	18.31775	34.89524	-16.57749	12	12	-
+Both	793100	All	Uses	15	11	h	61.12351	59.75365	1.36986	346	630	-
+Both	793100	All	Spellings	15	1	e	23.64208	38.74769	-15.10561	10	10	-
+Both	793100	All	Spellings	15	3	h	65.95618	61.76316	4.19302	24	520	-
+Both	793100	Less	Uses	15	1	e	19.17326	35.79168	-16.61842	12	12	dal okaiin chaiin qoty dol chor cheey
+Both	793100	Less	Uses	15	8	h	60.91362	59.09122	1.8224	314	630	dal okaiin chaiin qoty dol chor cheey
+Both	793100	Less	Spellings	15	1	e	23.75841	39.18461	-15.4262	10	10	dal okaiin chaiin qoty dol chor cheey
+Both	793100	Less	Spellings	15	2	h	66.26854	61.8914	4.37714	24	500	dal okaiin chaiin qoty dol chor cheey

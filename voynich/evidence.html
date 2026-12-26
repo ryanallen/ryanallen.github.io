@@ -5284,6 +5284,20 @@
   <div class="data" data-src="data/tests/plant-bundle-order.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-bundle-order.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-order.py" download>Get plant-bundle-order.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
 
+  <h2 id="plant-line-rates">Can I predict the drop from the lines?</h2>
+  <p>I tried to guess how often <i>chor</i> and <i>chol</i> would turn up in one bundle from the other eight. Length counts <a href="#plant-sheet-length">joined letters</a>. Place also uses where a word falls on the line and whether the line starts or ends a paragraph.</p>
+  <p>I wanted at least ten places to learn from. If I ran short I dropped the paragraph rule, then the place on the line, then the length. I gave each bundle the same weight and counted uses per thousand words.</p>
+  <p>Drop compares the first four bundles with the last four. Leaders takes the second and third most frequent words in each book. In all three typed copies those are <i>chol</i> and <i>chor</i>.</p>
+  <div class="data" data-src="data/tests/plant-line-rates.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-line-rates.tsv" download>Download the scores</a> <a href="data/tests/code/plant-line-rates.py" download>Get plant-line-rates.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
+  <h2 id="plant-bundle-letters">Do the same letters fall out of favor?</h2>
+  <p>All seven words that changed most in <a href="#plant-bundle-order">one count</a> have an <i>h</i> in the typed copy. It can take two or more letters to type one sign. I counted the letters as typed.</p>
+  <p>I took letters that turn up in 5% to 95% of the words. I counted how many words in each bundle have each letter, as a percentage. Spellings counts each different word once per bundle. Less leaves out the seven words. I picked seven afresh in each fake.</p>
+  <p>I gave each bundle equal weight. There are 630 ways to put four on each side and leave one out. One letter counts how often the same letter changed at least as much either way. Any letter lets each split pick its best. The words left out stay fixed.</p>
+  <div class="data" data-src="data/tests/plant-bundle-letters.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-bundle-letters.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-letters.py" download>Get plant-bundle-letters.py</a> <a href="data/tests/code/plant-bundle-order.py" download>plant-bundle-order.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
