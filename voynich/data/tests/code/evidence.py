@@ -5312,6 +5312,16 @@ SAVED = {
         ("ratio", "Right ÷ left", str),
         ("hit", "Pass", str),
     ], None),
+    "osuna-split": ("osuna-split", "osuna-split.py", [
+        ("cut", "Ink cutoff %", str),
+        ("split", "Split at", str),
+        ("picked", "Found tl", str),
+        ("false", "Other pairs picked", str),
+        ("empty", "Couldn’t measure", str),
+        ("sticks", "Right tall picked", str),
+        ("other", "Other drawings picked", str),
+        ("blank", "Drawings unclear", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
