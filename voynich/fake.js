@@ -188,6 +188,7 @@ export class Writer {
       const w = this.drawWord(tab, A, style);
       let v = Math.exp(this.mood * ((-Math.log((T.words[w] || 0) + 1) - T.rare[0]) / T.rare[1]));
       if (p.ff_beta > 0 && A[0] === '<' && A.length > 1) v *= Math.exp(p.ff_beta * (this.top.has(w) ? 1 : -p.ff_gamma) * (T.pull[A.slice(1) + ' ' + letters(w)[0]] ?? -3));
+      if (this.starEndings && /[ktpf]e+d?y$/.test(w)) v *= 1.5;
       c.push(w);
       wt.push(v);
     }
@@ -451,6 +452,7 @@ export class Writer {
   /** One page of the book's layout, by its place in T.pages. Pages written before it are remembered. */
   page(at) {
     const p = this.p, T = this.T, [page, sheet, lang, hand, section] = T.pages[at], info = { page, sheet, lang, hand, section };
+    this.starEndings = p.starEndings && hand === '3' && section === 'stars';
     if (!this.sheets.has(sheet)) {
       const s = { mood: this.normal(p.sigma_tau), e: p.sheet_k * this.normal(p.sigma_e), tall: this.normal(p.sigma_g0_pg) };
       for (const d of STYLE) s[d] = p.sheet_k * this.normal(p.sigma_style);
