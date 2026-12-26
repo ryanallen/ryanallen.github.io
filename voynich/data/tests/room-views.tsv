@@ -1,0 +1,39 @@
+View	Which view	Page	Word	Left picture	Right picture	Which ends a line	Which looked wider	Left less right in pixels	Word at line end
+1	Drawn	Drawn	-	-	-	-	t	0	-
+2	First	f111r	keedy	f111r.16 word 10	f111r.6 word 11	l	l	11	Wider
+3	First	f79v	qokain	f79v.3 word 3	f79v.15 word 7	r	t	9	Tie
+4	First	f76r	chedy	f76r.9 word 11	f76r.15 word 10	r	t	1	Tie
+5	First	f24r	cthal	f24r.3 word 2	f24r.14 word 5	r	l	9	Narrower
+6	First	f76v	qoteedy	f76v.14 word 7	f76v.21 word 10	r	l	74	Narrower
+7	First	f75v	daiin	f75v.62 word 3	f75v.48 word 12	r	r	-19	Wider
+8	Again	f75v	daiin	f75v.62 word 3	f75v.48 word 12	r	r	-19	Wider
+9	First	f58r	chal	f58r.14 word 9	f58r.19 word 9	l	t	0	Tie
+10	First	f84r	qokaiin	f84r.24 word 10	f84r.20 word 7	l	l	11	Wider
+11	First	f83v	oteey	f83v.7 word 2	f83v.3 word 9	r	x	10	Unclear
+12	First	f103v	qokain	f103v.3 word 12	f103v.14 word 9	l	x	-71	Unclear
+13	First	f116r	shdy	f116r.10 word 6	f116r.15 word 12	r	r	-21	Wider
+14	First	f80v	qol	f80v.3 word 7	f80v.4 word 6	l	t	-10	Tie
+15	First	f80r	chcthy	f80r.21 word 11	f80r.14 word 4	l	l	20	Wider
+16	Drawn	Drawn	-	-	-	-	t	0	-
+17	First	f43v	dary	f43v.3 word 12	f43v.15 word 8	l	r	-11	Narrower
+18	First	f115r	qotchedy	f115r.1 word 10	f115r.19 word 8	l	l	21	Wider
+19	First	f17v	chol	f17v.5 word 2	f17v.11 word 4	r	r	-11	Wider
+20	First	f107r	okchedy	f107r.4 word 10	f107r.5 word 4	l	r	-11	Narrower
+21	First	f79r	qokar	f79r.9 word 4	f79r.7 word 10	r	r	-20	Wider
+22	First	f58v	okal	f58v.5 word 7	f58v.4 word 9	r	l	-10	Narrower
+23	First	f81v	ytedy	f81v.12 word 9	f81v.12 word 6	l	r	-28	Narrower
+24	Drawn	Drawn	-	-	-	-	r	-10	-
+25	Again	f58r	chal	f58r.14 word 9	f58r.19 word 9	l	t	0	Tie
+26	First	f108r	okain	f108r.17 word 5	f108r.15 word 10	r	r	-21	Wider
+27	First	f104v	qokeedy	f104v.3 word 8	f104v.4 word 11	r	x	89	Unclear
+28	Again	f80v	qol	f80v.4 word 6	f80v.3 word 7	r	t	10	Tie
+29	First	f111v	dain	f111v.18 word 13	f111v.3 word 8	l	r	-21	Narrower
+30	First	f83r	qoky	f83r.7 word 4	f83r.6 word 9	r	l	21	Narrower
+31	Drawn	Drawn	-	-	-	-	l	10	-
+32	Again	f111r	keedy	f111r.6 word 11	f111r.16 word 10	r	r	-11	Wider
+33	Drawn	Drawn	-	-	-	-	l	10	-
+34	Drawn	Drawn	-	-	-	-	l	10	-
+35	First	f103r	chedy	f103r.19 word 6	f103r.2 word 15	r	l	21	Narrower
+36	First	f78v	dal	f78v.5 word 10	f78v.14 word 7	r	l	9	Narrower
+37	Again	f115r	qotchedy	f115r.1 word 10	f115r.19 word 8	l	l	21	Wider
+38	Again	f104v	qokeedy	f104v.4 word 11	f104v.3 word 8	l	x	-89	Unclear

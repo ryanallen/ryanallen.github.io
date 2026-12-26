@@ -2686,6 +2686,18 @@ SAVED = {
         ("high", "As high", str),
         ("clipped", "With ten pixels cut", str),
     ], None),
+    "room-views": ("room-views", "room-views.py", [
+        ("card", "View", str),
+        ("kind", "Which view", str),
+        ("page", "Page", str),
+        ("word", "Word", str),
+        ("left", "Left picture", str),
+        ("right", "Right picture", str),
+        ("last", "Which ends a line", str),
+        ("grade", "Which looked wider", str),
+        ("boxes", "Left less right in pixels", str),
+        ("final", "Word at line end", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
