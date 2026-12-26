@@ -4236,6 +4236,33 @@
   <div class="data" data-src="data/tests/plant-clear-lines.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-clear-lines.tsv" download>Download the scores</a> <a href="data/tests/code/plant-clear-lines.py" download>Get plant-clear-lines.py</a> <a href="data/tests/code/plant-units.py" download>plant-units.py</a> <a href="data/tests/code/plant-distinct.py" download>plant-distinct.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a></p>
 
+  <h2 id="plant-shuffled">What if I give the fake all the right words?</h2>
+  <p>I took the <a href="#plant-clear-lines">568 lines</a> without a drawing in the way. I mixed up the words on each page and left all the other lines alone. I tried that 199 times.</p>
+  <p>Then I only let two words trade places if they started and ended with the same sign. I tried that again with one more rule. The words also had to be the same length.</p>
+  <p>I checked the new neighbors against the other sheets after I mixed those up too. I counted a pair as kept if the same two words still sat in the same two places.</p>
+  <div class="data" data-src="data/tests/plant-shuffled.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-shuffled.tsv" download>Download the scores</a> <a href="data/tests/code/plant-shuffled.py" download>Get plant-shuffled.py</a> <a href="data/tests/code/plant-clear-lines.py" download>plant-clear-lines.py</a> <a href="data/tests/code/plant-units.py" download>plant-units.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a></p>
+
+  <h2 id="plant-repeat-size">Which pairs repeat too often?</h2>
+  <p>I gave the <a href="#plant-both-short">two lengths</a> sixteen new tries each. I counted every copy of a pair after the first one on a page. A short word has one or two signs.</p>
+  <p>Either counts all the repeats with a short word in them. First and Last count just the ones with a single short word. In the book I found one with the short word first and two with it last. I found none with two.</p>
+  <p>With the other options off, giving short words a better chance raised the average from three repeats with a short word to about five.</p>
+  <div class="data" data-src="data/tests/plant-repeat-size.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-repeat-size.tsv" download>Download the scores</a> <a href="data/tests/code/plant-repeat-size.py" download>Get plant-repeat-size.py</a> <a href="data/tests/code/plant-both-short.py" download>plant-both-short.py</a> <a href="data/tests/code/plant-inner.py" download>plant-inner.py</a></p>
+
+  <h2 id="plant-memory">What if I let one fake writer do the whole job?</h2>
+  <p>My <a href="#plant-clear-lines">first 22 fakes</a> started each page with two practice pages. They threw those away. They couldn’t borrow anything from the pages I kept.</p>
+  <p>I tried that again in Restart. In the other three I kept the same writer going for all 78 pages. In Forget I turned off its habit of remembering what came next. In Keep I left it on. In Past it could only borrow pairs from earlier pages.</p>
+  <p>I counted repeated pairs on each page. I also counted short words just before a plant and elsewhere inside a line. The lead comes from the same switches on lines without drawings.</p>
+  <div class="data" data-src="data/tests/plant-memory.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-memory.tsv" download>Download the scores</a> <a href="data/tests/code/plant-memory.py" download>Get plant-memory.py</a> <a href="data/tests/code/plant-shuffled.py" download>plant-shuffled.py</a> <a href="data/tests/code/plant-clear-lines.py" download>plant-clear-lines.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a></p>
+
+  <h2 id="plant-moved">Did the words I moved make a difference?</h2>
+  <p>I went back to the <a href="#plant-shuffled">shuffles</a>. I only counted a switch if at least one of the four words changed and I could still try the same switch in both copies.</p>
+  <p>I compared the lead per hundred before and after moving the words. In Ends I kept the first and last sign. In Length I also kept the length. In Mixed I did the same thing to a copy I’d already mixed up.</p>
+  <div class="data" data-src="data/tests/plant-moved.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-moved.tsv" download>Download the scores</a> <a href="data/tests/code/plant-moved.py" download>Get plant-moved.py</a> <a href="data/tests/code/plant-shuffled.py" download>plant-shuffled.py</a> <a href="data/tests/code/plant-clear-lines.py" download>plant-clear-lines.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
