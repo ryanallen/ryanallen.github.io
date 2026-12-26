@@ -2606,6 +2606,16 @@
   <div class="data" data-src="data/tests/room-paragraph-stop.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-paragraph-stop.tsv" download>Download the scores</a> <a href="data/tests/code/room-paragraph-stop.py" download>Get room-paragraph-stop.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
 
+  <h2 id="room-last-space">Which space changes the answer?</h2>
+  <p>I kept <a href="#room-paragraph-stop">the same 86 paragraph endings</a>. I compared each with other lines on that page that reached the margin if it did or stopped short if it did. I had 514 other lines.</p>
+  <p>I took the number of signs in the last word minus the average inside the line. I wanted to know how much that number went up at the end of a paragraph.</p>
+  <p>I closed the doubtful spaces in Zandbergen and Landini’s copy. I got a difference of 0.05 signs. I opened just the doubtful spaces in the last word. I got 0.49. I opened just the ones before it instead. I got 0.12. With them all open I got 0.56.</p>
+  <p>I got much the same story with the reference copy, which uses Zandbergen and Landini’s. In Takahashi’s copy none of the words on these lines changed.</p>
+  <p>I took the same number of doubtful spaces on each line and put them at random between the words. In 46 of 2,000 tries I got as big a change as in the first copy. In the reference copy I got there 157 times.</p>
+  <p>Position trades which lines finish paragraphs on the same page, keeping full and short lines apart. Doubt last and Doubt other give the share of lines where the word at the end or one before it had a doubtful space.</p>
+  <div class="data" data-src="data/tests/room-last-space.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-last-space.tsv" download>Download the scores</a> <a href="data/tests/code/room-last-space.py" download>Get room-last-space.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
