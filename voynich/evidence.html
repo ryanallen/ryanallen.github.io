@@ -3844,6 +3844,23 @@
   <div class="data" data-src="data/tests/plant-tail.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-tail.tsv" download>Download the scores</a> <a href="data/tests/code/plant-tail.py" download>Get plant-tail.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a></p>
 
+  <h2 id="plant-sides">What if a word sits between two pictures?</h2>
+  <p>I left out the words with a picture break on both sides when I counted words just before a break. I kept them in a column of their own. I counted <i>s</i> and <i>sy</i> together. I did the same for <i>r</i> and <i>d</i> with and without a final <i>y</i>.</p>
+  <p>The first four counts give all the places inside lines. The next four count the spellings I picked. Run 0 is the book. I also tried twelve made-up books with the same breaks. Early and late are the first and second groups of 39 pages in the order I have them.</p>
+  <p>I moved the breaks around each line 999 times. A break after a readable middle word had to stay after a readable middle word. I left all other breaks still. The last column counts how often I got at least as many hits just before a break.</p>
+  <p>“Single” keeps only lines with one break. I found 15 cases of <i>s</i> or <i>sy</i> just before it on 14 pages. The average after moving the break was 4.6. These are <a href="#plant-breaks">spellings other people noticed</a> and I picked them after looking at the numbers.</p>
+  <div class="data" data-src="data/tests/plant-sides.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sides.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sides.py" download>Get plant-sides.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a></p>
+
+  <h2 id="plant-trades">Can I put another word of the same size there?</h2>
+  <p>I took the <a href="#plant-sides">same lines</a> and left out every word just after a picture break. That takes out the ones with breaks on both sides too. I kept the length of every word in place and let words of the same length trade places.</p>
+  <p>I counted each sign alone or with <i>y</i> after it. “Can trade” counts words before a break that can trade with one away from a break. “Can lose place” means the other word can come from outside that group of spellings.</p>
+  <p>I worked out the chance of getting at least as many before the break over all possible trades. I tried trades on the same line and then anywhere on the same page. Run 0 is the book. The other runs are my twelve inventions.</p>
+  <p>For <i>s</i> or <i>sy</i>, I got 21 before a break. Trading inside a line gave me 19 on average. Only four could lose their place to something else. Trading across the whole page gave me about 15. That gives the words more room to move and costs me the comparison on the same line.</p>
+  <p>The table shows lots of spellings and I’d already picked out the ones that caught my eye. A small chance in one row can’t settle this.</p>
+  <div class="data" data-src="data/tests/plant-trades.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-trades.tsv" download>Download the scores</a> <a href="data/tests/code/plant-trades.py" download>Get plant-trades.py</a> <a href="data/tests/code/plant-sides.py" download>plant-sides.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
