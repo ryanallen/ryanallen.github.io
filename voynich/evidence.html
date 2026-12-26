@@ -2250,6 +2250,21 @@
   <div class="data" data-src="data/tests/room-wins.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-wins.tsv" download>Download the scores</a> <a href="data/tests/code/room-wins.py" download>Get room-wins.py</a> <a href="data/tests/code/room-down.py" download>room-down.py</a></p>
 
+  <h2 id="room-dots">Which is wider, the word or its box?</h2>
+  <p>I took Yale’s scans of <a href="#room-down">the two groups of pages</a>. I used <a href="#room-rail">Rozanova and Temerev’s boxes fitted to those scans</a> to find the words. I kept matching spellings inside the line. Halfway is between the 10th and 90th percentiles of their vertical centers. I compared words on different lines across that mark.</p>
+  <p>I read a strip 43 pixels high through the center of each box at least 56 pixels wide. I looked 23 pixels either way from each end for five columns in a row with at most one dark pixel apiece. I cut at the middle of the nearest such strip. I needed 60 dark pixels and at least 40 pixels from the first to the last.</p>
+  <p>Dark means below the midpoint of the 5th and 80th percentiles of gray. I required a difference of 35 out of 255 between the two shades. This can still pick the wrong gap.</p>
+  <p>I measured the spread of the middle half of the dark pixels across the strip and the middle 96%. I also scattered as many dots at random across the width of the box. Fixed gives every copy of the same word on a page its usual width, the middle one. Each set of dots uses the same draws for both widths.</p>
+  <p>I scored <a href="#room-wins">how often the lower word won</a> and traded positions within each spelling on each page. Low and high cover the middle 95% of trades. Together gives each sheet one vote, even when it has pages in both groups.</p>
+  <div class="data" data-src="data/tests/room-dots.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-dots.tsv" download>Download the scores</a> <a href="data/tests/code/room-dots.py" download>Get room-dots.py</a> <a href="data/tests/code/room-down.py" download>room-down.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
+  <h2 id="labels-auto">Can I find the tilt without picking the spot myself?</h2>
+  <p>I tried the <a href="#labels-slope">same tilt</a> in a wider window, 39 pixels across. I took the middle answer at five heights, two pixels apart, and needed at least three usable heights. Center uses the original 33 pixels at one height.</p>
+  <p>Marked uses the spots I picked. For Automatic I started at the middle of each word box and moved ten pixels right and seven down, a rough guess from the spots I picked. Fresh uses the same guess for ten pairs in other hands. I followed the <a href="#labels-before-l">same rules for making pairs</a>. I traded labels inside the pairs 20,000 times.</p>
+  <div class="data" data-src="data/tests/labels-auto.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-auto.tsv" download>Download the scores</a> <a href="data/tests/code/labels-auto.py" download>Get labels-auto.py</a> <a href="data/tests/code/labels-slope.py" download>labels-slope.py</a> <a href="data/tests/code/labels-before-l.py" download>labels-before-l.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
