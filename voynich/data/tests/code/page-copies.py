@@ -26,7 +26,7 @@ BY_HAND["https://digital.slub-dresden.de/werkansicht/dlf/6439/28"] = ("Sachsensp
 BY_HAND["https://diglib.hab.de/mss/3-1-aug-2f/00062.jpg"] = ("Sachsenspiegel, Cod. Guelf. 3.1 Aug. 2°, 16v", "Herzog August Bibliothek, Wolfenbüttel", [("wolfenbuettel-16v", "wolf-16v.jpg", 0)])
 BY_HAND["https://commons.wikimedia.org/wiki/File:CIM_I_410_(Oldenburg_Sachsenspiegel).pdf"] = ("Sachsenspiegel, CIM I 410", "Landesbibliothek Oldenburg", [(f"oldenburg-{leaf}", f"work/m/o{page}.jpg", 0) for leaf, page in (("16v", 34), ("18r", 37), ("73r", 147))])
 BY_HAND["https://dl.ub.uni-freiburg.de/diglit/hs180/0308"] = ("Konrad von Megenberg, Buch der Natur, Hs. 180, 152v", "Freiburg University Library", [("freiburg-hs180-152v", "work/hs180-152v-3.jpg", 0)])
-BY_HAND["https://digmanclass.universiteitleiden.nl/manuscripts/bpl-3103/"] = ("Herbal, BPL 3103, 14r, lower paragraph", "Leiden University Libraries", [("leiden-3103-14r", "leiden-3103-14r.jpg", 0)])
+BY_HAND["https://digmanclass.universiteitleiden.nl/manuscripts/bpl-3103/"] = ("Herbal, BPL 3103, lower paragraphs", "Leiden University Libraries", [(f"leiden-3103-{leaf}", f"leiden-3103-{leaf}.jpg", 0) for leaf in ("14r", "40r")])
 BY_HAND["https://upload.wikimedia.org/wikipedia/commons/5/5f/BLV_004_Fratris_Felicis_Fabri_Evagatorium_in_Terrae_Sanctae_Band_3.pdf"] = ("Felix Fabri, Evagatorium, vol. 3, p. 17", "Google Books via Wikimedia Commons", [("fabri-3-17", "work/fabri3.pdf", 20)])
 
 
