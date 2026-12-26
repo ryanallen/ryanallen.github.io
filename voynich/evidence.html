@@ -5560,6 +5560,26 @@
   <div class="data" data-src="data/tests/recipe-word-plant.tsv">Loading…</div>
   <p class="get"><a href="data/tests/recipe-word-plant.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-plant.py" download>Get recipe-word-plant.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/plant-word-after.py" download>plant-word-after.py</a></p>
 
+  <h2 id="recipe-word-spaces">Could missing spaces explain the low score?</h2>
+  <p>I tried joining two words at a time in the <a href="#recipe-word-languages">Bible translations</a>. I chose how often to do that on one stretch, then tried it on another. I counted <a href="#recipe-word-eight">matches eight at a time</a>.</p>
+  <p>I tried every fifth percent from zero to a hundred. I took the rate that got me closest to 1,123 spellings in 2,400 pieces, taking the lower rate in a tie. Before gives that count.</p>
+  <p>I started fresh at word 4,801. Plain keeps the words apart. Joined uses the rate I chose. Mixed puts the same pieces in random order. I marked Close for a count within five percent of the Voynich and 20 to 31 words I could test.</p>
+  <div class="data" data-src="data/tests/recipe-word-spaces.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-spaces.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-spaces.py" download>Get recipe-word-spaces.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="recipe-word-sections">Are the bath and star pages like the plant pages?</h2>
+  <p>I tried the <a href="#recipe-word-eight">eight chances</a> on the first and last 160 words of 15 star pages. I used the first 15 bath pages for Bath A and the last 15 for Bath B. Some of the same words are in both cuts.</p>
+  <p>I cut each page into four blocks of forty. Here a group is one page. On the plant pages it’s one folded sheet. I had too few sheets in the other sections to do that. Mixed puts the words in each block in random order.</p>
+  <div class="data" data-src="data/tests/recipe-word-sections.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-sections.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-sections.py" download>Get recipe-word-sections.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="recipe-word-doubles">How many matches came from doubles?</h2>
+  <p>If I see “the the” on two pages, that gives me one match under Doubles. If I see “the man” twice, it goes under Other. I used the <a href="#recipe-word-sections">same blocks</a>, plus German columns and recipes. Each count has an average from 499 mixes and how often they reached it.</p>
+  <p>Across trades whole lists between blocks. Within mixes the list of following words in each block. That can put a word right after itself even when it only occurs once.</p>
+  <p>For Step I moved ahead by one to 39 places, wrapping around to the start of the block. I picked the distance over again for each block. That way a word can only follow itself if there’s another one there.</p>
+  <div class="data" data-src="data/tests/recipe-word-doubles.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-doubles.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-doubles.py" download>Get recipe-word-doubles.py</a> <a href="data/tests/code/recipe-word-sections.py" download>recipe-word-sections.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/recipe-wide.py" download>recipe-wide.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
