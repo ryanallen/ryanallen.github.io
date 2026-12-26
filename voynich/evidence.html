@@ -4760,6 +4760,20 @@
   <div class="data" data-src="data/tests/star-lone.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-lone.tsv" download>Download the scores</a> <a href="data/tests/code/star-lone.py" download>Get star-lone.py</a> <a href="data/tests/code/star-double-paragraphs.py" download>star-double-paragraphs.py</a> <a href="data/tests/code/star-groups.py" download>star-groups.py</a></p>
 
+  <h2 id="star-breaks">Where do the paragraphs end on 108v?</h2>
+  <p>Look at <a href="https://collections.library.yale.edu/iiif/2/1006265/340,1790,535,1510/full/0/default.jpg">the seven lower stars at Yale</a>. <a href="https://www.voynich.ninja/printthread.php?tid=90">Anton</a> pointed out the lines that link stars to the writing. <a href="https://www.voynich.ninja/archive/index.php/thread-96.html">Emma May Smith</a> noticed the missing tall letters in this part of the page.</p>
+  <p>My layout follows one copy and takes lines 30 through 53 together. Takahashi marks starts at 34 and 53 too. The reference file has no paragraph tags here. I also tried the long stretch from 34 through 53 that <a href="https://voynich.nu/q20/index.html">René Zandbergen describes</a>.</p>
+  <p>I tried treating each star as a new start. I tried the first of those at 33 and 34 and the short last line both ways. After the slash I give the number of hits in each group on this page.</p>
+  <p>I kept every other page the same and <a href="#star-lone">moved just the singles</a> again. The last two columns give the percentages that matched or beat the whole count and the busiest sheet.</p>
+  <div class="data" data-src="data/tests/star-breaks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-breaks.tsv" download>Download the scores</a> <a href="data/tests/code/star-breaks.py" download>Get star-breaks.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a> <a href="data/tests/code/star-double-paragraphs.py" download>star-double-paragraphs.py</a></p>
+
+  <h2 id="star-length-order">Could I put the stars in other places?</h2>
+  <p>I kept the same seven group sizes on <a href="#star-breaks">108v</a>. I tried putting them in every possible order, including the one I see on the page. I counted the groups that got at least one hit.</p>
+  <p>I also checked how often mixing the singles within those groups gave me a sheet with as many hits as mine. As low counts the orders that gave me as small a percentage or smaller.</p>
+  <div class="data" data-src="data/tests/star-length-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-length-order.tsv" download>Download the scores</a> <a href="data/tests/code/star-length-order.py" download>Get star-length-order.py</a> <a href="data/tests/code/star-breaks.py" download>star-breaks.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
