@@ -4979,6 +4979,25 @@
   <div class="data" data-src="data/tests/star-okee-best.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-best.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-best.py" download>Get star-okee-best.py</a> <a href="data/tests/code/star-okee-equal.py" download>star-okee-equal.py</a></p>
 
+  <h2 id="star-okee-predict">Do the other three sheets tell me when to expect a d?</h2>
+  <p>I hid one <a href="#star-okee-best">sheet</a> and used the three others in its section. I counted how often the longer ending came up. I added half a vote for each ending so neither got a chance of zero.</p>
+  <p>I tried again using only the same beginning on those three sheets. I gave the section five votes split in the proportions I’d found. I repeated this for every sheet.</p>
+  <p>I scored the change in bits per word. Positive means the second guess did better. Equal sheets gives each sheet one vote. Mixed keeps every beginning in place and mixes the endings on each sheet 999 times.</p>
+  <div class="data" data-src="data/tests/star-okee-predict.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-predict.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-predict.py" download>Get star-okee-predict.py</a> <a href="data/tests/code/star-okee-best.py" download>star-okee-best.py</a></p>
+
+  <h2 id="star-okee-minimum">Was I asking too much of rare beginnings?</h2>
+  <p>I tried the <a href="#star-okee-predict">same test</a> with five different minimum counts on the other sheets. Below the minimum I stuck with the section guess. I also tried four ways to split the vote between the beginning and the section.</p>
+  <p>I scored all words, including the ones where I stayed with the section. Two zeros mean I used the section alone. I show every choice for the book and the best one for each fake and each mix.</p>
+  <div class="data" data-src="data/tests/star-okee-minimum.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-minimum.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-minimum.py" download>Get star-okee-minimum.py</a> <a href="data/tests/code/star-okee-predict.py" download>star-okee-predict.py</a></p>
+
+  <h2 id="star-okee-hold">Can I pick the rule before I see the answer?</h2>
+  <p>I hid a sheet. On the three left in its section I used two to guess the third, trying each in turn. I picked the <a href="#star-okee-minimum">setting</a> that did best on those three. Only then did I try it on the hidden sheet.</p>
+  <p>I did this for each of the eight sheets. The numbers at the end show which setting I used. For example, 10/5 means I needed ten examples of the beginning and gave the section five votes. Section means I stayed with the section alone.</p>
+  <div class="data" data-src="data/tests/star-okee-hold.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-hold.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-hold.py" download>Get star-okee-hold.py</a> <a href="data/tests/code/star-okee-minimum.py" download>star-okee-minimum.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
