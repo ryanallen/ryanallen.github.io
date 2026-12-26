@@ -3485,6 +3485,16 @@
   <div class="data" data-src="data/tests/first-strength.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-strength.tsv" download>Download the scores</a> <a href="data/tests/code/first-strength.py" download>Get first-strength.py</a> <a href="data/tests/code/first-together.py" download>first-together.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="pair-order">Does the fake put the same words together too often?</h2>
+  <p>Sravana Reddy and Kevin Knight wrote about how rarely the same pair comes up again in <a href="https://aclanthology.org/W11-1511.pdf">section 5.1 of their paper</a>. I wanted to know how often I’d get a match just from the words on each page.</p>
+  <p>I mixed up the words on each of the <a href="#first-together">78 plant pages</a> a thousand times. I kept line breaks and unreadable spots in place. I tried the same thing with eight ordinary fakes and eight with both switches on.</p>
+  <p>Take “red hat” three times on one page. That’s two repeats. I can also match the first “red hat” with the second, the first with the third and the second with the third. That’s three matches.</p>
+  <p>I worked out the chance of a match two ways. Two pairs that share the middle word need three copies of the same word. Two separate pairs need four places. I checked the math on short strings where I could try every order.</p>
+  <p>The plant pages gave me 19 matches. I’d expect about 13 by chance. I got at least 19 in 107 of the thousand mixes. Leave out the page with the most matches and it comes to 15 against about 13.</p>
+  <p>The gap came to about six in the book. Both kinds of fake averaged about 14 more matches than I’d expect from their own words. All sixteen had a bigger gap than the book.</p>
+  <div class="data" data-src="data/tests/pair-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pair-order.tsv" download>Download the scores</a> <a href="data/tests/code/pair-order.py" download>Get pair-order.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
