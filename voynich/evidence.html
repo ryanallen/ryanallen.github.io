@@ -3237,6 +3237,8 @@
 
   <p>Sherri Mastrangelo pointed out that I can put a name to the work. The <a href="https://handschriftencensus.de/11956">Berlin entry</a> gives Hieronymus Posser’s explanation of the Ten Commandments. The <a href="https://handschriftencensus.de/werke/4874">catalog lists twelve copies</a>. I don’t know which others have the same curse.</p>
 
+  <p>The <a href="https://handschriftenportal.de/search?hspobjectid=HSP-ddf8ca17-1a27-34d1-b549-f5d2951c1748">Berlin catalog</a> gives me a description and no photos. I found seven Austrian copies on microfilm, including <a href="https://www.vhmml.org/readingRoom/view/512186">one in Güssing</a>. The library says I can see them there or order scans. I haven’t seen the passage in any of the twelve.</p>
+
   <h2 id="pox-space">Is there a space in the curse?</h2>
   <p><a href="https://www.voynich.ninja/thread-6086-page-3.html">JustAnotherTheory</a> pointed in post 26 to this <a href="https://www.digitale-sammlungen.de/en/view/bsb11226021?page=13">dialogue by Georg Motschiedler</a>. The Bavarian State Library puts it in Nuremberg in 1525. Count down eight lines on the page marked B ij.</p>
   <p>Look at <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11226021_00013/pct:7,21,80,11/1160,/0/default.jpg">the space between the two words</a> in <i>Ach daß euch pox leber schend</i>. The man has been riding in the wind and rain for days. He’s swearing.</p>
@@ -5032,6 +5034,27 @@
   <p>Without means I tried the whole test again leaving out that word or every word with its first letter. RF numbers lets <a href="#end-shapes">numbered shapes</a> into the words on either side. I still needed plain letters in the middle.</p>
   <div class="data" data-src="data/tests/star-okee-which.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-which.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-which.py" download>Get star-okee-which.py</a> <a href="data/tests/code/star-okee-readers.py" download>star-okee-readers.py</a></p>
+
+  <h2 id="star-okee-spans">What if I line up the same places in all three copies?</h2>
+  <p>I started with the 727 places <a href="#star-okee-readers">without repeats</a>. I kept lines with the same number of signs in all three readings. Both the word I was guessing and the next one had to start and stop at the same places.</p>
+  <p>I let the first copy decide whether the word on the left was clear. Numbered also lets <a href="#end-shapes">numbered signs</a> into the next word. I compared the beginnings, endings and following words with the first copy, hiding the choice of ending in a neighbor I could test.</p>
+  <p>As good counts 999 mixes keeping the next initial, the beginning and the sheet. I also drew 999 samples from the original 727 places using the same number per sheet. As low counts those that got as little help or less from the next word.</p>
+  <div class="data" data-src="data/tests/star-okee-spans.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-spans.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-spans.py" download>Get star-okee-spans.py</a> <a href="data/tests/code/star-okee-readers.py" download>star-okee-readers.py</a> <a href="data/tests/code/star-okee-places.py" download>star-okee-places.py</a></p>
+
+  <h2 id="star-okee-echo">Do the two words end alike?</h2>
+  <p>I took the <a href="#star-okee-which">same places</a> where the next word starts with <i>qo</i> and also ends in <i>y</i> or <i>dy</i> right after the first <i>ee</i>. I counted how often both words took the same ending.</p>
+  <p>Torsten Timm and Andreas Schinner <a href="https://doi.org/10.1080/01611194.2019.1596999">made writing by copying and changing words</a>. Different drops pairs like <i>okeedy qokeedy</i>. I took out all pairs with the same beginning once I set aside the <i>q</i>.</p>
+  <p>I mixed the first word’s endings 999 times within each beginning on each sheet. I counted all matches and then just those before <i>qokeey</i> or <i>qokeedy</i>. Any choice lets any beginning on the right beat its own average by as much as <i>qokee</i> did.</p>
+  <div class="data" data-src="data/tests/star-okee-echo.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-echo.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-echo.py" download>Get star-okee-echo.py</a> <a href="data/tests/code/star-okee-which.py" download>star-okee-which.py</a></p>
+
+  <h2 id="star-okee-initial">Does a word starting with q tell me the previous ending?</h2>
+  <p>I took the <a href="#star-okee-readers">places without repeats</a> and the <a href="#star-okee-spans">places I could line up</a>. I dropped pairs with the same beginning once I took away <i>q</i>, even if only one had the <i>d</i>.</p>
+  <p>I counted how often the word before <i>q</i> had the longer ending. I mixed up the endings 999 times keeping the same beginning on the same sheet. As far counts gaps as big either way. Any letter lets every first typed letter try to beat that gap.</p>
+  <p>Leader gives the first typed letter that got farthest from its expected count. That can be part of a sign like <i>ch</i>. I checked the leader against the best letter in each mix.</p>
+  <div class="data" data-src="data/tests/star-okee-initial.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-initial.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-initial.py" download>Get star-okee-initial.py</a> <a href="data/tests/code/star-okee-echo.py" download>star-okee-echo.py</a> <a href="data/tests/code/star-okee-spans.py" download>star-okee-spans.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
