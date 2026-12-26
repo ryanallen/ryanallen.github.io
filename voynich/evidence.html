@@ -3395,6 +3395,14 @@
   <div class="data" data-src="data/tests/first-memory.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-memory.tsv" download>Download the scores</a> <a href="data/tests/code/first-memory.py" download>Get first-memory.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-rare">Can the fake learn which words are rare?</h2>
+  <p>I made a list of how often each word turns up in four fake books. I took four other fakes for extra choices. I tried it on the eight fakes from <a href="#first-memory">the memory test</a>. Then I traded the two groups of four and tried the same eight again.</p>
+  <p>The new word still had to start with the same sign and be the same length. “Rare” picks the word with the lowest count on my list. A word missing from the list gets a zero. “Scrambled” mixes up those counts among words with the same first sign and length. “Random” ignores the list.</p>
+  <p>The real counts on the fake list beat the scrambled ones in all eight books on words seen just once. That held up when I traded the two groups. The fakes averaged about 216 of those words, up from 204. In the book I counted 301.</p>
+  <p>Only three of the eight beat the usual fake on both counts in each test. The number of different words in the fake got closer to the book. Repeats on the same page slipped a little farther away.</p>
+  <div class="data" data-src="data/tests/first-rare.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-rare.tsv" download>Download the scores</a> <a href="data/tests/code/first-rare.py" download>Get first-rare.py</a> <a href="data/tests/code/first-memory.py" download>first-memory.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -5463,6 +5463,18 @@ SAVED = {
         ("types", "Spellings", str),
         ("local", "Repeats %", str),
     ], None),
+    "first-rare": ("first-rare", "first-rare.py", [
+        ("book", "Book", str),
+        ("set", "Set", str),
+        ("rule", "Rule", str),
+        ("choice", "Choices", str),
+        ("changed", "Changed", str),
+        ("once", "Once", str),
+        ("again", "Several pages", str),
+        ("ordinary", "Other starts %", str),
+        ("types", "Spellings", str),
+        ("local", "Repeats %", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
