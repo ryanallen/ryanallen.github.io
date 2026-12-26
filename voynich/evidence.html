@@ -2389,6 +2389,13 @@
   <div class="data" data-src="data/tests/stack-gaps.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-gaps.tsv" download>Download the scores</a> <a href="data/tests/code/stack-gaps.py" download>Get stack-gaps.py</a> <a href="data/tests/code/stack-light-boxes.py" download>stack-light-boxes.py</a> <a href="data/tests/stack-aim.tsv" download>stack-aim.tsv</a></p>
 
+  <h2 id="room-clearance">Is there more room for the word farther down?</h2>
+  <p>I kept the <a href="#room-thirds">top and bottom thirds</a> and measured at the height I got from the neighbors. Same count keeps the same number of words on the two lines. One word lets them differ by one. Position allows a tenth of the scan width between the right ends of the two words. Both means position and a count within one.</p>
+  <p>Room is the distance from the end of the previous word to the start of the next. I allowed a difference of 15%. Exact and room means the same count, similar position and similar room. Both gaps lets each of the two spaces beside the word differ by up to ten pixels. All three asks for those gaps, position and a count within one.</p>
+  <p>I traded widths within each spelling on its page. For the fake I took those mixed widths and multiplied by the room there divided by the usual room for that spelling, using the geometric mean. Low and high cover the middle 95% of tries. These ten comparisons use many of the same words.</p>
+  <div class="data" data-src="data/tests/room-clearance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-clearance.tsv" download>Download the scores</a> <a href="data/tests/code/room-clearance.py" download>Get room-clearance.py</a> <a href="data/tests/code/room-thirds.py" download>room-thirds.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
