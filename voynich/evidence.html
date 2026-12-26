@@ -2446,6 +2446,17 @@
   <div class="data" data-src="data/tests/room-gap-eyes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-gap-eyes.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-eyes.py" download>Get room-gap-eyes.py</a> <a href="data/tests/code/room-gap-ends.py" download>room-gap-ends.py</a> <a href="data/tests/code/room-ink-ends.py" download>room-ink-ends.py</a></p>
 
+  <h2 id="room-expect">How much room would I expect on this line?</h2>
+  <p>If a word gets wider it can push the next word along. That makes <a href="#room-clearance">measuring the room for it</a> tricky. I tried leaving out both lines where I’d found the same word, one near the top and one near the bottom of a page.</p>
+  <p>I kept the starting point of each line. I guessed where it would end from the other lines on the page. I used the spot nine out of ten reached or stopped short of. I needed at least five other endings.</p>
+  <p>I looked up the usual width of each word on those other lines. Where I couldn’t find it, I used words with the same number of signs. If that failed I used the usual width per sign. I allowed the usual space between words. I divided the space I had by the space I thought the words would take.</p>
+  <p>I could compare 1,009 pairs on 30 pages. I counted how often the lower word was wider. I averaged the scores for each spelling on a page, then for each page on a sheet. Each sheet got one vote.</p>
+  <p>I traded the widths of copies of the same word on the same page. I tried making the lower copy 10% wider. I also tried fitting each line to the room I’d guessed it had, up to 20% wider or narrower.</p>
+  <p>When I thought there was less room below, the lower word still won about 58% of the time. Fitting the line gave me about 28%. Just trading the widths got up to my score in 185 of 2,000 tries.</p>
+  <p>A drawing can take up some of the space I’ve counted. A line can stop short for all sorts of reasons. I need to know how good my guesses are.</p>
+  <div class="data" data-src="data/tests/room-expect.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-expect.tsv" download>Download the scores</a> <a href="data/tests/code/room-expect.py" download>Get room-expect.py</a> <a href="data/tests/code/room-clearance.py" download>room-clearance.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
