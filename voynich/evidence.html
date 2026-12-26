@@ -5072,6 +5072,20 @@
   <div class="data" data-src="data/tests/plant-chol-size.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-chol-size.tsv" download>Download the scores</a> <a href="data/tests/code/plant-chol-size.py" download>Get plant-chol-size.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
 
+  <h2 id="plant-italian-leaf">Does a big leaf get a mention?</h2>
+  <p>I found three drawings with “large” in my leaf descriptions and a note I could read in <a href="https://openn.library.upenn.edu/Data/0001/html/ljs419.html">Penn’s LJS 419</a>. Two have a large leaf. On 84v.a it’s the colored shapes among the leaves that are large. None fit my narrower rule for <a href="#plant-chol-size">very large leaves</a>.</p>
+  <p>I used numbered lines I could tie to one drawing, joined words broken across lines and left out letters in brackets. I counted whole words spelled <i>foia, foie, foglia, foglie, folium, folia, folii, folio, foliorum, foliis</i> or <i>folijs</i>.</p>
+  <p>I checked the hits against the English. I included <i>folia</i> in the herb’s name in the note on 64r.b and a word in a broken line on 91v.a. I could have missed other spellings.</p>
+  <div class="data" data-src="data/tests/plant-italian-leaf.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-italian-leaf.tsv" download>Download the scores</a> <a href="data/tests/code/plant-italian-leaf.py" download>Get plant-italian-leaf.py</a> </p>
+
+  <h2 id="plant-chol-power">How often would I miss a difference?</h2>
+  <p>I filled the <a href="#plant-chol-size">same 76 pages</a> with made-up writing. Each space for a word had 121 chances in 5,224 of getting a mark. On the eight pages with big leaves I tried up to four times that chance.</p>
+  <p>First I marked words one at a time. Then I gave four words in a row the same answer, stopping at the end of each page. Average hits counts marks on the eight pages.</p>
+  <p>I moved the big leaf tags around on each sheet in all 16,384 ways. I counted a catch if at most 5% of the arrangements gave as big a rise or bigger. As low counts tries where the gap fell as low as I saw for <i>chol</i> or lower.</p>
+  <div class="data" data-src="data/tests/plant-chol-power.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-chol-power.tsv" download>Download the scores</a> <a href="data/tests/code/plant-chol-power.py" download>Get plant-chol-power.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
