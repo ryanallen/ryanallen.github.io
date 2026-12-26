@@ -1967,6 +1967,19 @@
   <div class="data" data-src="data/tests/room-step.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-step.tsv" download>Download the scores</a> <a href="data/tests/code/room-step.py" download>Get room-step.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a> <a href="data/tests/room-eleven.tsv" download>room-eleven.tsv</a></p>
 
+  <h2 id="room-tilt">Can the spare word get the lines in the right order?</h2>
+  <p>I kept the <a href="#room-away">short spare and the words from other sheets</a>. I slid the mark I was aiming at up to three letters sideways from the top of the writing to the bottom. I picked left or right at random for each page. The middle stayed put.</p>
+  <p>Five counts sets that came close enough on the earlier checks. Both counts sets that reached or beat both <a href="#room-step">scores for the order of the lines</a>. Seven counts sets that did both jobs in the same try. The last five columns show the middle answers for the 500 sets.</p>
+  <div class="data" data-src="data/tests/room-tilt.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-tilt.tsv" download>Download the scores</a> <a href="data/tests/code/room-tilt.py" download>Get room-tilt.py</a> <a href="data/tests/code/room-option.py" download>room-option.py</a> <a href="data/tests/code/room-away.py" download>room-away.py</a> <a href="data/tests/code/room-step.py" download>room-step.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a></p>
+
+  <h2 id="room-lean">Would leveling the writing take the step out?</h2>
+  <p>I estimated how far each line goes up or down by fitting a straight line through the centers of the word boxes between the first and last. I took the middle slope on the page. I also tried all the centers and the opposite correction. I moved only the numbers in the calculation.</p>
+  <p>Move gives the change in the average end in letter widths, keeping the breaks by the <a href="#room-step">pool and the hole</a>. On other pages it uses the best split. I shuffled the adjusted ends 20,000 times, looking for the best split again each time. Tilt measures how closely the ends follow the height on the page.</p>
+  <p>I drew twelve sloping rows and checked that I could take the lean out, with and without a step of three letters halfway down. On the real pages a line can run uphill even when the page is level.</p>
+  <div class="data" data-src="data/tests/room-lean.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-lean.tsv" download>Download the scores</a> <a href="data/tests/code/room-lean.py" download>Get room-lean.py</a> <a href="data/tests/code/room-step.py" download>room-step.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

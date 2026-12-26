@@ -12,7 +12,7 @@ near=borrow.near
 N=borrow.N
 
 
-def draw(rng,spare,pairs,starts,target,rule,pool,joins):
+def draw(rng,spare,pairs,starts,target,rule,pool,joins,offset=None,ends=None):
     widths,spaces=pairs.T
     possible=pairs if pool=="Any" else pairs[widths<=np.median(widths)]
     pending=rng.choice(widths,N)
@@ -22,6 +22,8 @@ def draw(rng,spare,pairs,starts,target,rule,pool,joins):
     for i,x in enumerate(starts):
         first=pending.copy()
         aim=target+rng.uniform(-.5,.5,N)
+        if offset is not None:
+            aim+=offset[i]
         used=x+pending
         assert np.all(used<aim)
         ink=pending.copy()
@@ -61,6 +63,8 @@ def draw(rng,spare,pairs,starts,target,rule,pool,joins):
         change=np.minimum(np.maximum(used-aim,0),np.minimum(.125,gap))
         used-=change
         gap-=change
+        if ends is not None:
+            ends.append(used+ink*np.clip((aim-used)/ink,-.02,.02))
         if i in joins:
             nexts.append(first*(1+np.clip((aim-used)/ink,-.02,.02)))
         selected.append(chosen)
