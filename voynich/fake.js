@@ -57,6 +57,7 @@ export class Writer {
     this.sums = new Map();
     this.marked = new Map();
     this.sheets = new Map();
+    this.plantPages = new Map();
     this.after = new Map();
     this.pageNo = 0;
     this.dims = T.letters.length + (p.longer ? 1 : 0);
@@ -174,8 +175,12 @@ export class Writer {
     const c = [];
     for (let i = 0; i < 5; i++) c.push(this.moodWord(tab, A, style));
     return this.pick(c, c.map((w) => {
-      const second = this.once && w !== this.previous && this.once.get(w) === 1;
-      return this.like(w) * (second ? 4 : 1);
+      let weight = 1;
+      if (this.once && w !== this.previous) {
+        if (this.once.get(w) === 1) weight = this.p.sheetWords ? 2 : 4;
+        if (this.previousPlant?.get(w) === 1) weight = 4;
+      }
+      return this.like(w) * weight;
     }));
   }
 
@@ -408,6 +413,9 @@ export class Writer {
     const S = this.sheets.get(sheet), seen = [], out = [];
     this.mood = S.mood;
     this.once = p.secondTurn && hand === '1' && section === 'herbal' ? new Map() : null;
+    // Use a prior page only where both this sheet and another have been seen.
+    this.previousPlant = p.sheetWords && this.once && this.plantPages.size > 1
+      ? this.plantPages.get(sheet) : null;
     this.above = null;
     this.freshPage(info, T.lines[at].length);
     let dev = { t: 0, sh: 0, q: 0, dy: 0, e: 0 };
@@ -461,6 +469,11 @@ export class Writer {
       }
       out.push({ ws, gaps: l.gap, start: firstLine, end: pe === 1, locus });
     });
+    if (p.sheetWords && this.once) {
+      const counts = new Map();
+      for (const { w } of seen) counts.set(w, (counts.get(w) || 0) + 1);
+      this.plantPages.set(sheet, counts);
+    }
     return out;
   }
 }

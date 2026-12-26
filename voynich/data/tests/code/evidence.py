@@ -5916,6 +5916,18 @@ SAVED = {
         ("all", "All", int),
         ("place", "In place", int),
     ], None),
+    "plant-button": ("plant-button", "plant-button.py", [
+        ("part", "Group", str),
+        ("rule", "Writer", str),
+        ("seed", "Seed", str),
+        ("pages", "Pages", int),
+        ("total", "Per forty", float),
+        ("local", "Page %", float),
+        ("pairs", "Pairs", int),
+        ("once", "Once", int),
+        ("length", "Length", float),
+        ("common", "Common %", float),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
