@@ -2142,6 +2142,19 @@
   <div class="data" data-src="data/tests/room-inside.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-inside.tsv" download>Download the scores</a> <a href="data/tests/code/room-inside.py" download>Get room-inside.py</a> <a href="data/tests/code/room-across.py" download>room-across.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
 
+  <h2 id="room-scale">Would a ruler from any line do?</h2>
+  <p>I kept the <a href="#room-inside">line ends and the size of the middle words</a>. Each page has one ruler. Each line has another. I also traded the line rulers at random among the lines I could use on that page. The table gives the middle result and the middle 95% for each kind of ruler. Mixed as close counts results as close to zero as the line ruler got.</p>
+  <p>For the made-up words I started with the average width of that word on the page and let it vary at random with a standard deviation of 5%. No rule stops there. Whole line follows the size of the words in the middle. Last only makes the last word 5% narrower for each letter farther right than the average end for that word, and wider in the other direction.</p>
+  <div class="data" data-src="data/tests/room-scale.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-scale.tsv" download>Download the scores</a> <a href="data/tests/code/room-scale.py" download>Get room-scale.py</a> <a href="data/tests/code/room-inside.py" download>room-inside.py</a> <a href="data/tests/room-inside.tsv" download>room-inside.tsv</a> <a href="data/tests/code/room-across.py" download>room-across.py</a></p>
+
+  <h2 id="stack-copies">Do the other copies keep the whole pair?</h2>
+  <p>I looked for the <a href="#stack-rest">same four signs and qo</a> in two other typed copies. For each pair of lines I took any occurrence of those six signs on each line. Full hits require the whole next word to match as well. Once counts each pair of lines just once. The other rows give a pair as many votes as there were matches in the first copy.</p>
+  <p>I traded second words starting with <i>qo</i> among places on the same page following the same first word, 2,000 times. Low and high mark the middle 95% of full hits. The last rows list each pair once per copy.</p>
+  <p>The reference draws on earlier readings and uses <a href="#end-shapes">numbers for some shapes</a>. I compared spellings literally. On f111v.3 it gives <i>che@152y qokeey</i>. On f111v.5 it gives <i>chedy qokeey</i>.</p>
+  <div class="data" data-src="data/tests/stack-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-copies.tsv" download>Download the scores</a> <a href="data/tests/code/stack-copies.py" download>Get stack-copies.py</a> <a href="data/tests/code/stack-rest.py" download>stack-rest.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a> <a href="data/tests/code/stack-readers.py" download>stack-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

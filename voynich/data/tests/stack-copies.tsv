@@ -1,0 +1,160 @@
+Copy	Distance	Selected	Line missing	Kept	Several choices	Full hits	Mixed mean	Low	High	As high	As low	Above	Below	First word	Choices	Full match	Next above	Next below
+ZL	Near	15	0	15	4	0	0.6755	0.0	2.0	2000	873	-	-	-	-	-	-	-
+ZL	Far	42	0	42	10	1	1.818	0.0	4.0	1840	832	-	-	-	-	-	-	-
+ZL	Near once	13	0	13	2	0	0.6755	0.0	2.0	2000	873	-	-	-	-	-	-	-
+ZL	Far once	36	0	36	4	1	1.818	0.0	4.0	1840	832	-	-	-	-	-	-	-
+Takahashi	Near	15	0	13	4	0	0.6595	0.0	2.0	2000	908	-	-	-	-	-	-	-
+Takahashi	Far	42	0	38	10	1	1.7145	0.0	4.0	1798	874	-	-	-	-	-	-	-
+Takahashi	Near once	13	0	11	2	0	0.6595	0.0	2.0	2000	908	-	-	-	-	-	-	-
+Takahashi	Far once	36	0	32	4	1	1.7145	0.0	4.0	1798	874	-	-	-	-	-	-	-
+Reference	Near	15	0	9	0	0	0.0	0.0	0.0	2000	2000	-	-	-	-	-	-	-
+Reference	Far	42	0	21	2	0	0.0	0.0	0.0	2000	2000	-	-	-	-	-	-	-
+Reference	Near once	13	0	8	0	0	0.0	0.0	0.0	2000	2000	-	-	-	-	-	-	-
+Reference	Far once	36	0	16	1	0	0.0	0.0	0.0	2000	2000	-	-	-	-	-	-	-
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.4	chedy	1	0	qotaiin	qoeeey
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f104v.8	f104v.9	chedy	1	0	qoeky	qoty
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f107v.11	f107v.12	shedy	1	0	qokchey	qokaly
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f112v.15	f112v.16	sheey	1	0	qokedar	qoteedy
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f80r.44	f80r.45	chedy	1	0	qokain	qotain
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f80v.6	f80v.7	shedy	1	0	qokaiin	qotshey
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.17	shedy	1	0	qoeedy	qolchedy
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f81v.17	f81v.18	shedy	1	0	qolchedy	qokedy
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f81v.20	f81v.21	chedy	1	0	qokedy	qolky
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.3	shedy	2	0	qokedy / qotedar	qotaldy
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f83v.5	f83v.6	shedy	2	0	qotain / qokeedy	qokolchedy
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f83v.26	f83v.27	shedy	1	0	qokain	qokaiin
+ZL	Near once	-	-	-	-	-	-	-	-	-	-	f84v.27	f84v.28	shedy	1	0	qolkeedy	qokedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f103r.14	f103r.19	chedy	1	0	qokeechy	qokain
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f103r.22	f103r.24	shedy	1	0	qotar	qokal
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f103v.2	f103v.7	shedy	1	0	qokeedy	qokaiin
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f103v.14	f103v.17	shedy	1	0	qokey	qokal
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f103v.17	f103v.20	shedy	1	0	qokal	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.8	chedy	1	0	qotaiin	qoeky
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.8	chedy	1	0	qoeeey	qoeky
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.9	chedy	1	0	qoeeey	qoty
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111r.6	f111r.10	shedy	1	0	qoky	qokear
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.28	chedy	1	0	qokeedy	qotain
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.30	chedy	1	0	qokeedy	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111r.28	f111r.30	chedy	1	0	qotain	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111v.3	f111v.5	chedy	1	1	qokeey	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.22	chedy	1	0	qotain	qokain
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.24	chedy	1	0	qotain	qokar
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f111v.22	f111v.24	chedy	1	0	qokain	qokar
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f112v.13	f112v.16	chedy	1	0	qokaiin	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f76r.17	f76r.21	shedy	1	0	qokeedy	qotaly
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f76v.32	f76v.34	chedy	1	0	qokaiin	qotain
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f78v.11	f78v.13	chedy	2	0	qol	qokedy / qokeedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f79v.16	f79v.18	sheey	1	0	qol	qokeey
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f80r.16	f80r.18	shecthy	1	0	qokeedy	qokain
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.21	sheol	1	0	qokain	qotal
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.22	shecthy	1	0	qokain	qokalkeol
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f81r.20	f81r.22	chedy	1	0	qokeey	qol
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f81r.25	f81r.30	shedy	1	0	qolotain	qokedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.16	shedy	1	0	qokedy	qoeedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.17	shedy	1	0	qokedy	qolchedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.18	shedy	1	0	qoeedy	qokedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83r.4	f83r.6	chedy	1	0	qokedy	qokeedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83r.11	f83r.14	shedy	1	0	qokaiin	qokshedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.5	shedy	4	0	qokedy / qotedar	qotain / qokeedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.5	shedy	2	0	qotaldy	qotain / qokeedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.6	shedy	2	0	qokedy / qotedar	qokolchedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.6	shedy	1	0	qotaldy	qokolchedy
+ZL	Far once	-	-	-	-	-	-	-	-	-	-	f86v5.26	f86v5.29	shody	1	0	qopchy	qokal
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.4	chedy	1	0	qotaiin	qoeeey
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f104v.8	f104v.9	chedy	0	0	qoeky	-
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f107v.11	f107v.12	shedy	1	0	qokchey	qokaly
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f112v.15	f112v.16	sheey	1	0	qokedar	qoteedy
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f80r.44	f80r.45	chedy	1	0	qokain	qotain
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f80v.6	f80v.7	shedy	1	0	qokaiin	qotshey
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.17	shedy	1	0	qoeedy	qolchedy
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f81v.17	f81v.18	shedy	1	0	qolchedy	qokedy
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f81v.20	f81v.21	chedy	0	0	-	qolky
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.3	shedy	2	0	qokedy / qotedar	qotaldy
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f83v.5	f83v.6	shedy	2	0	qotain / qokeedy	qokol
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f83v.26	f83v.27	shedy	1	0	qokain	qokaiin
+Takahashi	Near once	-	-	-	-	-	-	-	-	-	-	f84v.27	f84v.28	shedy	1	0	qolkeedy	qokedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f103r.14	f103r.19	chedy	1	0	qokeechy	qokain
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f103r.22	f103r.24	shedy	1	0	qotar	qokal
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f103v.2	f103v.7	shedy	1	0	qokeedy	qokaiin
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f103v.14	f103v.17	shedy	1	0	qokey	qokal
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f103v.17	f103v.20	shedy	1	0	qokal	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.8	chedy	1	0	qotaiin	qoeky
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.8	chedy	1	0	qoeeey	qoeky
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.9	chedy	0	0	qoeeey	-
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111r.6	f111r.10	shedy	1	0	qoky	qokear
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.28	chedy	0	0	-	qotain
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.30	chedy	0	0	-	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111r.28	f111r.30	chedy	1	0	qotain	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111v.3	f111v.5	chedy	1	1	qokeey	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.22	chedy	1	0	qotain	qokain
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.24	chedy	1	0	qotain	qokar
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f111v.22	f111v.24	chedy	1	0	qokain	qokar
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f112v.13	f112v.16	chedy	1	0	qokaiin	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f76r.17	f76r.21	shedy	0	0	qokeedy	-
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f76v.32	f76v.34	chedy	1	0	qokaiin	qotain
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f78v.11	f78v.13	chedy	2	0	qol	qokedy / qokeedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f79v.16	f79v.18	sheey	1	0	qol	qokeey
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f80r.16	f80r.18	shecthy	1	0	qokeedy	qokain
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.21	sheol	1	0	qokain	qotal
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.22	shecthy	1	0	qokain	qokal
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f81r.20	f81r.22	chedy	1	0	qokeey	qol
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f81r.25	f81r.30	shedy	1	0	qol	qokedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.16	shedy	1	0	qokedy	qoeedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.17	shedy	1	0	qokedy	qolchedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.18	shedy	1	0	qoeedy	qokedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83r.4	f83r.6	chedy	1	0	qokedy	qokeedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83r.11	f83r.14	shedy	1	0	qokaiin	qokshedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.5	shedy	4	0	qokedy / qotedar	qotain / qokeedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.5	shedy	2	0	qotaldy	qotain / qokeedy
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.6	shedy	2	0	qokedy / qotedar	qokol
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.6	shedy	1	0	qotaldy	qokol
+Takahashi	Far once	-	-	-	-	-	-	-	-	-	-	f86v5.26	f86v5.29	shody	1	0	qopchy	qokal
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.4	chedy	1	0	qotaiin	qoeeey
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f104v.8	f104v.9	chedy	1	0	qoeky	qoty
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f107v.11	f107v.12	shedy	0	0	-	-
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f112v.15	f112v.16	sheey	0	0	-	qoteedy
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f80r.44	f80r.45	chedy	1	0	qokain	qotain
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f80v.6	f80v.7	shedy	1	0	qokaiin	qotshey
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.17	shedy	1	0	qoee@152y	qolchedy
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f81v.17	f81v.18	shedy	1	0	qolchedy	qoke@152y
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f81v.20	f81v.21	chedy	1	0	qoke@152y	qolky
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.3	shedy	0	0	qokedy	-
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f83v.5	f83v.6	shedy	1	0	qokeedy	qokolchedy
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f83v.26	f83v.27	shedy	0	0	-	-
+Reference	Near once	-	-	-	-	-	-	-	-	-	-	f84v.27	f84v.28	shedy	0	0	-	qoke@152y
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f103r.14	f103r.19	chedy	0	0	-	qokain
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f103r.22	f103r.24	shedy	0	0	-	qokal
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f103v.2	f103v.7	shedy	0	0	-	qokaiin
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f103v.14	f103v.17	shedy	1	0	qokey	qokal
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f103v.17	f103v.20	shedy	0	0	qokal	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f104v.3	f104v.8	chedy	1	0	qotaiin	qoeky
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.8	chedy	1	0	qoeeey	qoeky
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f104v.4	f104v.9	chedy	1	0	qoeeey	qoty
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111r.6	f111r.10	shedy	0	0	-	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.28	chedy	0	0	-	qotain
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111r.26	f111r.30	chedy	0	0	-	qokeey
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111r.28	f111r.30	chedy	1	0	qotain	qokeey
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111v.3	f111v.5	chedy	0	0	-	qokeey
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.22	chedy	0	0	-	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111v.20	f111v.24	chedy	0	0	-	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f111v.22	f111v.24	chedy	0	0	-	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f112v.13	f112v.16	chedy	1	0	qokaiin	qokeey
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f76r.17	f76r.21	shedy	0	0	qokeedy	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f76v.32	f76v.34	chedy	1	0	qokaiin	qotain
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f78v.11	f78v.13	chedy	2	0	qol	qokedy / qokee@152@222
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f79v.16	f79v.18	sheey	1	0	qol	qokeey
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f80r.16	f80r.18	shecthy	1	0	qokee@152y	qokain
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.21	sheol	0	0	qokain	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f80r.18	f80r.22	shecthy	1	0	qokain	qokalkeol
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f81r.20	f81r.22	chedy	1	0	qokeey	qol
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f81r.25	f81r.30	shedy	0	0	qol	-
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.16	shedy	0	0	-	qoee@152y
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f81v.12	f81v.17	shedy	0	0	-	qolchedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f81v.16	f81v.18	shedy	1	0	qoee@152y	qoke@152y
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83r.4	f83r.6	chedy	0	0	-	qokeedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83r.11	f83r.14	shedy	1	0	qokaiin	qokch'edy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.5	shedy	1	0	qokedy	qokeedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.5	shedy	0	0	-	qokeedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83v.2	f83v.6	shedy	1	0	qokedy	qokolchedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f83v.3	f83v.6	shedy	0	0	-	qokolchedy
+Reference	Far once	-	-	-	-	-	-	-	-	-	-	f86v5.26	f86v5.29	shody	0	0	-	-
