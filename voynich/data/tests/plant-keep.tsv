@@ -1,0 +1,28 @@
+Book	Keep	Types	Spellings	Places	Change	Mean	Low	High	As high
+Latin	Gain	2	accipe, herba	218	0.85966	0.30992	0.04776	0.59471	0
+Latin	Gain	5	accipe, herba, item, istius, herbe	384	0.85966	0.61695	0.37789	0.86479	28
+Latin	Loss	2	dolorem, feritam	27	0.85966	-0.06092	-0.35138	0.23673	0
+Latin	Loss	5	dolorem, feritam, os, debes, vel	63	0.85966	-0.14079	-0.4303	0.12258	0
+Latin	Common	2	et, herba	379	0.85966	0.17637	-0.1007	0.44565	0
+Latin	Common	5	et, herba, de, accipe, ad	640	0.85966	0.45909	0.21391	0.70504	0
+German	Gain	2	latine, grece	43	0.00685	0.40768	-0.06348	0.86569	953
+German	Gain	5	latine, grece, sey, arabice, meister	105	0.00685	0.73315	0.29012	1.16789	1000
+German	Loss	2	vel, die	47	0.00685	-0.27566	-0.77823	0.16427	105
+German	Loss	5	vel, die, ist, aaron, anetum	66	0.00685	-0.41998	-0.85696	0.01601	28
+German	Common	2	dem, in	90	0.00685	0.01272	-0.44619	0.49499	508
+German	Common	5	dem, in, und, das, die	193	0.00685	0.1162	-0.28705	0.5352	708
+Body	Gain	2	latine, grece	43	-0.20923	0.40189	-0.08731	0.86439	998
+Body	Gain	5	latine, grece, sey, und, das	150	-0.20923	0.73083	0.29451	1.1796	1000
+Body	Loss	2	vel, ist	35	-0.20923	-0.31862	-0.79238	0.13771	339
+Body	Loss	5	vel, ist, die, gut, dises	80	-0.20923	-0.46753	-0.87738	-0.06652	123
+Body	Common	2	dem, und	98	-0.20923	0.10221	-0.3804	0.58468	899
+Body	Common	5	dem, und, in, das, der	209	-0.20923	0.20536	-0.23176	0.63721	971
+Voynich	Gain	2	qotchy, shor	60	-0.75397	0.0498	-0.18987	0.26648	1000
+Voynich	Gain	5	qotchy, shor, qotor, dam, dy	111	-0.75397	0.08584	-0.12552	0.2968	1000
+Voynich	Loss	2	shol, shy	63	-0.75397	-0.11592	-0.34613	0.09684	1000
+Voynich	Loss	5	shol, shy, cthy, daiin, cthol	284	-0.75397	-0.23142	-0.43462	-0.02366	1000
+Voynich	Common	2	daiin, chol	227	-0.75397	-0.06414	-0.27125	0.14481	1000
+Voynich	Common	5	daiin, chol, chor, shol, chy	361	-0.75397	-0.17099	-0.35791	0.02186	1000
+Invented	Once	2	-	152	0.62482	-	-	-	-
+Invented	Once	4	-	304	1.24963	-	-	-	-
+Invented	Once	5	-	380	1.56204	-	-	-	-
