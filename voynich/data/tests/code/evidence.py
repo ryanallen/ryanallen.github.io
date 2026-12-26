@@ -4117,6 +4117,18 @@ SAVED = {
         ("first", "Double area", str),
         ("last", "Last area", str),
     ], None),
+    "stack-gaps": ("stack-gaps", "stack-gaps.py", [
+        ("id", "Picture", str),
+        ("line", "Line", str),
+        ("j", "Word number", str),
+        ("reading", "Reading", str),
+        ("x", "Center x", str),
+        ("y", "Center y", str),
+        ("bottom", "Foot", str),
+        ("top", "Top", str),
+        ("last", "Last letter", str),
+        ("repeat", "Repeat", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
