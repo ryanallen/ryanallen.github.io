@@ -5688,6 +5688,17 @@ SAVED = {
         ("fewer", "Page count as low", int),
         ("average", "Average pages", float),
     ], None),
+    "pair-close": ("pair-close", "pair-close.py", [
+        ("name", "Text", str),
+        ("seed", "Starting number", int),
+        ("cutoff", "Score needed", int),
+        ("rule", "Where I mixed", str),
+        ("count", "Pages", int),
+        ("draws", "Mixes", int),
+        ("average", "Average after mixing", float),
+        ("extra", "Difference", float),
+        ("high", "At least as many", int),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

@@ -3242,6 +3242,12 @@
   <p>To check my count, use the linked detail at its full width of 1,160 pixels. Start at row zero. From row 103 through 154 count columns with no ink darker than 100 on a scale from black to white. Black is zero.</p>
   <p>I tried calling only the darkest ink a letter. At 75 I still get ten pixels in the middle. Count lighter marks too and the gap breaks up. This tells me about the spaces in this one print. The handwriting on the <a href="known-languages.html#goat">last page</a> is another question.</p>
 
+  <h2 id="collecting-balsam">What’s the pot for?</h2>
+  <p>Malcolm Letts <a href="https://www.caminet.org/files/original/77abfd1674be859860fff8ba355b7d5a7f1eae91.pdf#page=166">compared two travelers</a> in a note on page 127 of his translation of Arnold von Harff. Arnold says the third is best. Felix Fabri says the first. I went looking for what they counted.</p>
+  <p>Arnold says the garden was ruined. He describes what he was shown about collecting the sap. In May they cut the tips. Then the balsam <a href="https://www.digitale-sammlungen.de/en/view/bsb10466975?page=167">drips into a pot or glass</a>. They do it three times and <a href="https://www.digitale-sammlungen.de/en/view/bsb10466975?page=168">the third is best</a>. No milk in that passage.</p>
+  <p>Fabri also describes cutting three times. Look at <a href="https://www.digitale-sammlungen.de/en/view/bsb11418175?page=24">page 16</a>. He puts all three cuts in December. He calls the sap collected in little glasses the first and best balsam. The next month they use heat and a press. I don’t think I can line up the two sets of three.</p>
+  <p>On <a href="#fabri">page 17</a> Fabri gets to the two milk tests. Oladabas pointed to the one with goat’s milk. By <a href="https://www.digitale-sammlungen.de/en/view/bsb11418175?page=26">page 18</a> the pilgrims have bought balsam and shown some of the tests to other people. Fabri mentions Sigismund in Innsbruck. He doesn’t say which tests they showed him.</p>
+
   <h2 id="wool-test">Why look for a stain?</h2>
   <p>I looked up the balsam tree in <a href="https://digi.vatlib.it/view/MSS_Pal.lat.1066/0313">a copy of Thomas of Cantimpré in the Vatican</a>, Pal. lat. 1066, leaf 153r. Start at the last big red B on the left. Read on into the right column.</p>
   <p>I see <i>caprino lacti</i>, goat’s milk, and <i>gutta fundum petit</i>, the drop goes to the bottom. Then there’s a test with water and one with woolen clothes. At the end I see <i>vestem maculat</i>. It stains the cloth. That’s what he says the phony stuff does.</p>
@@ -3552,6 +3558,14 @@
   <p>One thing I want to check. Across the working pages, 15 reached four. The most I got in a fake was 14. The mixes averaged a little over eight. What happens if I keep the words on their own lines?</p>
   <div class="data" data-src="data/tests/pair-low.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pair-low.tsv" download>Download the scores</a> <a href="data/tests/code/pair-low.py" download>Get pair-low.py</a> <a href="data/tests/code/pair-alternate.py" download>pair-alternate.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/pair-order.py" download>pair-order.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
+  <h2 id="pair-close">What happens if I leave the words on their lines?</h2>
+  <p>I found <a href="#pair-low">15 pages that scored four</a>. I’d already seen the score before I picked four. I checked three and five too.</p>
+  <p>I mixed up the words on each page a thousand times. Just eight mixes gave me 15 pages or more at four. Then I mixed the words only with others on the same line. This time 150 mixes did it.</p>
+  <p>I tried keeping each word even closer to home. Starting at the top of each page I mixed the first four places, then the next four, and so on. I left gaps alone. I got 163 mixes with at least that many pages.</p>
+  <p>All 21 fakes had a smaller gap between the original and mixed counts at four. That didn’t hold at three or five. Having copies of a word near one another looks like enough to give me results like these.</p>
+  <div class="data" data-src="data/tests/pair-close.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pair-close.tsv" download>Download the scores</a> <a href="data/tests/code/pair-close.py" download>Get pair-close.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
