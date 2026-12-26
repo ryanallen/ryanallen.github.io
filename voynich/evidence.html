@@ -5312,6 +5312,19 @@
   <div class="data" data-src="data/tests/plant-letter-folds.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-folds.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-folds.py" download>Get plant-letter-folds.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
 
+  <h2 id="plant-letter-spread">How much can a letter vary from page to page?</h2>
+  <p>I took the <a href="#plant-book-reach">same 60 entries</a> in each book and counted how many of the first 40 words in each have a given letter. I tried again with the last 40. The two sets can overlap.</p>
+  <p>I kept letters present in 5% to 95% of the words. Spread is the standard deviation of those 60 counts. I sorted the scores and took the middle one. When two scores shared the middle I averaged them.</p>
+  <p>I mixed up all the words 999 times and gave each entry 40 again. Mixed gives the average spread for that letter. Best mixed takes the biggest spread each time before averaging. The last two columns count mixes that did as well or better.</p>
+  <div class="data" data-src="data/tests/plant-letter-spread.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-spread.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-spread.py" download>Get plant-letter-spread.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
+  <h2 id="plant-letter-trades">What if I leave every repeat where it is?</h2>
+  <p>Suppose two words each turn up ten times. I can trade all ten copies of one for all ten of the other. That leaves every repeat in place. Length also requires the two words to have the same number of typed letters.</p>
+  <p>I made 499 mixes of the <a href="#plant-letter-spread">same extracts</a> that way. Free counts how many of the 2,400 words had a possible trade. Top takes the widest spread in each mix. Middle takes the middle score as before. I subtracted the average for the mixes from each book’s score.</p>
+  <div class="data" data-src="data/tests/plant-letter-trades.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-trades.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-trades.py" download>Get plant-letter-trades.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
