@@ -5451,6 +5451,18 @@ SAVED = {
         ("above", "As many or more", str),
         ("below", "As few or fewer", str),
     ], None),
+    "first-memory": ("first-memory", "first-memory.py", [
+        ("book", "Book", str),
+        ("rule", "Memory", str),
+        ("extra", "Extra tries", str),
+        ("choice", "Choices", str),
+        ("changed", "Changed", str),
+        ("once", "Once", str),
+        ("again", "Several pages", str),
+        ("ordinary", "Other starts %", str),
+        ("types", "Spellings", str),
+        ("local", "Repeats %", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),

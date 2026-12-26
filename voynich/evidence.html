@@ -3386,6 +3386,15 @@
   <div class="data" data-src="data/tests/first-again.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-again.tsv" download>Download the scores</a> <a href="data/tests/code/first-again.py" download>Get first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="first-memory">How much does the fake need to remember?</h2>
+  <p>The <a href="fake.html">button</a> writes two pages before it shows you one. The trick of <a href="#first-again">picking an unused first word</a> let the fake look back at every page it had written. I tried cutting that down.</p>
+  <p>I gave eight fakes extra choices from eight other fakes at the same spot. The word had to start with the same sign and have the same number of signs. I gave each two, four or eight extra tries. With eight tries there were about 177 places per book where the writer had a choice.</p>
+  <p>“Random” picks from those words and the original at random. “Whole” favors a word it hasn’t used so far. “Two” looks at this page so far and the last two pages by that writer in that section with at least six lines.</p>
+  <p>I used the working pages in book order. I changed only the openings and left every word after them in place. The button writes the rest of the page as it goes. This lets me test the memory on its own.</p>
+  <p>With eight tries I checked two counts. How many opening words show up only once? How many open paragraphs on more than one page? With the whole book to look back at the fake got closer on both seven times out of eight. With two pages it never did.</p>
+  <div class="data" data-src="data/tests/first-memory.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/first-memory.tsv" download>Download the scores</a> <a href="data/tests/code/first-memory.py" download>Get first-memory.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
