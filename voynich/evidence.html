@@ -5200,6 +5200,21 @@
   <div class="data" data-src="data/tests/plant-book-reach.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-book-reach.tsv" download>Download the scores</a> <a href="data/tests/code/plant-book-reach.py" download>Get plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a></p>
 
+  <h2 id="plant-favorites-test">Did the two weights help on fresh tries?</h2>
+  <p>I tried <a href="#plant-favorites-here">the same two weights</a> on 16 new starts. Both gives a favorite a quarter more weight the first time and double after that. All gives it half again as much either way. Neither helps the word just written.</p>
+  <p>Random uses the two weights on eleven places picked at random from second through twenty-third on each page. The last two columns compare the shares of the five groups of common words with two other typed copies.</p>
+  <p>Both came closer on those shares in 15 runs against Usual and ten against Random. Against All it won seven. I got too many repeated pairs on average, about 21 to the book’s 17. The other misses taken together improved in just seven runs against Usual.</p>
+  <div class="data" data-src="data/tests/plant-favorites-test.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorites-test.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorites-test.py" download>Get plant-favorites-test.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a></p>
+
+  <h2 id="plant-favorites-order">Does the writer pick up a habit as it goes?</h2>
+  <p>I took the 20 sheets in the order I first met them on my 76 plant pages. I don’t know the order the writer used. A sheet can have as few as two pages in this sample or as many as five.</p>
+  <p>On each sheet I counted the percent of words taken up by the spellings in second through twelfth place on that sheet. I also counted what percent of the words had turned up earlier on the same page.</p>
+  <p>I averaged the first five sheets and the last five separately. Step is how far the score moves from one sheet to the next on average, either way. I tried 1,999 random orders to see how often I got as big a change or as small a step.</p>
+  <p>Both uses the <a href="#plant-favorites-test">two weights</a>. I tried twelve starts with and without them. All three readings of the plant pages show a drop. Different amounts of writing on the sheets could matter.</p>
+  <div class="data" data-src="data/tests/plant-favorites-order.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorites-order.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorites-order.py" download>Get plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

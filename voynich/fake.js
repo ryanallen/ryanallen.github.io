@@ -82,6 +82,7 @@ export class Writer {
     this.marked = new Map();
     this.sheets = new Map();
     this.plantPages = new Map();
+    this.plantCounts = new Map();
     this.after = new Map();
     this.pageNo = 0;
     this.dims = T.letters.length + (p.longer ? 1 : 0);
@@ -202,8 +203,12 @@ export class Writer {
     return this.pick(c, c.map((w) => {
       let weight = 1;
       if (this.once && w !== this.previous) {
-        if (this.once.get(w) === 1) weight = this.p.sheetWords ? 2 : 4;
-        if (this.previousPlant?.get(w) === 1) weight = 4;
+        if (this.plantPicks) {
+          if (this.plantPicks.has(w)) weight = this.once.has(w) ? 2 : 1.25;
+        } else {
+          if (this.once.get(w) === 1) weight = this.p.sheetWords ? 2 : 4;
+          if (this.previousPlant?.get(w) === 1) weight = 4;
+        }
       }
       return this.like(w) * weight;
     }));
@@ -460,7 +465,14 @@ export class Writer {
     }
     const S = this.sheets.get(sheet), seen = [], out = [];
     this.mood = S.mood;
-    this.once = p.secondTurn && hand === '1' && section === 'herbal' ? new Map() : null;
+    const plant = hand === '1' && section === 'herbal';
+    this.plantPicks = null;
+    if (plant && p.plantFavorites && !p.secondTurn && !p.sheetWords) {
+      const ranked = [...this.plantCounts.keys()].filter(w => this.plantCounts.get(w) >= 2);
+      ranked.sort((a, b) => this.plantCounts.get(b) - this.plantCounts.get(a) || (a < b ? -1 : a > b ? 1 : 0));
+      this.plantPicks = new Set(ranked.slice(1, 12));
+    }
+    this.once = (p.secondTurn || this.plantPicks) && plant ? new Map() : null;
     // Use a prior page only where both this sheet and another have been seen.
     this.previousPlant = p.sheetWords && this.once && this.plantPages.size > 1
       ? this.plantPages.get(sheet) : null;
@@ -518,6 +530,9 @@ export class Writer {
       }
       out.push({ ws, gaps: l.gap, start: firstLine, end: pe === 1, locus });
     });
+    if (this.plantPicks) {
+      for (const { w } of seen) this.plantCounts.set(w, (this.plantCounts.get(w) || 0) + 1);
+    }
     if (p.sheetWords && this.once) {
       const counts = new Map();
       for (const { w } of seen) counts.set(w, (counts.get(w) || 0) + 1);
