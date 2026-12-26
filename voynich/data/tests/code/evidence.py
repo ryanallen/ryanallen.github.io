@@ -5084,6 +5084,17 @@ SAVED = {
         ("left", "Lower", str),
         ("right", "Upper", str),
     ], None),
+    "pages-writer": ("pages-writer", "pages-writer.py", [
+        ("group", "Pages", str),
+        ("method", "Method", str),
+        ("number", "Book number", str),
+        ("sheets", "Sheets", str),
+        ("runs", "Tries", str),
+        ("repeats", "Repeats", str),
+        ("shared", "Shared", str),
+        ("lead", "Inside lead", str),
+        ("types", "Different words", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
