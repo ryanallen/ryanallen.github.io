@@ -2209,6 +2209,19 @@
   <div class="data" data-src="data/tests/labels-before-l.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-before-l.tsv" download>Download the scores</a> <a href="data/tests/code/labels-before-l.py" download>Get labels-before-l.py</a> <a href="data/tests/code/labels-loop.py" download>labels-loop.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
 
+  <h2 id="room-balance">Did the pages with the most pairs decide the result?</h2>
+  <p>I took the <a href="#room-distance">same differences</a> and gave each page the same say. Then I averaged the pages on each sheet and gave each sheet the same say. I also left each sheet out once. Low and high mark the middle 95% of 2,000 tries trading word widths on each page among identical spellings.</p>
+  <p>For Top to bottom I used the two groups of words together. I drew a straight line through their average log widths against the line number, taking off each spelling’s average as before. I measured how much that straight line rises or falls across the lines I could use. Positive means wider farther down. The counts in those rows are lines.</p>
+  <div class="data" data-src="data/tests/room-balance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-balance.tsv" download>Download the scores</a> <a href="data/tests/code/room-balance.py" download>Get room-balance.py</a> <a href="data/tests/code/room-distance.py" download>room-distance.py</a> <a href="data/tests/code/room-unscaled.py" download>room-unscaled.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a></p>
+
+  <h2 id="stack-page-forms">Is the reference copy more consistent on a single page?</h2>
+  <p>I took the <a href="#stack-hands">two sets of spellings</a> from the reference copy. I paired places on different lines of one page, then on different pages of the same sheet in the same hand. A pair agrees when both places have the numbered shape or both have the ordinary one.</p>
+  <p>Same keeps <i>ch</i> with <i>ch</i> and <i>sh</i> with <i>sh</i>. Different compares one with the other. I subtracted the agreement on different pages from the agreement on one page and gave each sheet one vote.</p>
+  <p>Low and high cover the middle 95% of tries moving the two readings around on the sheet within each spelling and hand. I also give the smallest and largest differences when I dropped one sheet at a time.</p>
+  <div class="data" data-src="data/tests/stack-page-forms.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-page-forms.tsv" download>Download the scores</a> <a href="data/tests/code/stack-page-forms.py" download>Get stack-page-forms.py</a> <a href="data/tests/code/stack-hands.py" download>stack-hands.py</a> <a href="data/tests/code/stack-forms.py" download>stack-forms.py</a> <a href="data/tests/stack-forms.tsv" download>stack-forms.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
