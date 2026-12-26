@@ -5322,6 +5322,17 @@ SAVED = {
         ("other", "Other drawings picked", str),
         ("blank", "Drawings unclear", str),
     ], None),
+    "labels-open": ("labels-open", "labels-open.py", [
+        ("card", "Picture", str),
+        ("line", "Line", str),
+        ("position", "Word number", str),
+        ("word", "Word or gap", str),
+        ("call", "By eye", str),
+        ("earlier", "First view", str),
+        ("search", "Hole search", str),
+        ("dx", "Across", str),
+        ("dy", "Down", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
