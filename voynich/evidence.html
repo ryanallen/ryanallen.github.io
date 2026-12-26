@@ -3579,6 +3579,27 @@
   <div class="data" data-src="data/tests/pair-close.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pair-close.tsv" download>Download the scores</a> <a href="data/tests/code/pair-close.py" download>Get pair-close.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="plant-other">What did the three switches make worse?</h2>
+  <p>I tried the <a href="fake.html#earlier-pairs">three switches</a> together and all off. I made twelve new sets each way on the <a href="#first-warm">same plant pages</a>. I took only pages in Currier’s group A in Lisa Fagin Davis’s hand 1. I split them into two piles of 39 in the order they’re bound today.</p>
+  <p>Each time a word turns up again on its page, I count one repeat. In the first half I got 18.3% in the book. The usual fake averaged 13.9%. Turning the switches on took it to 17.7%.</p>
+  <p>In the second half I got 14.8% in the book. The usual fake averaged 13.8%. Turning the switches on took it to 17.9%. That was worse all twelve times.</p>
+  <p>I also picked seven other things to check. I wanted to see the same change at least nine times in twelve on each half. Only one passed. Away from the first word of a paragraph, the average length of a word got a little closer.</p>
+  <p>The next two columns after length count one sign and seven or more. I counted those away from the openings too. “Used once” is the share of different spellings I saw just once. “Top ten” is the share of all words taken up by the ten most common.</p>
+  <p>Twins are two identical words side by side on one line. I also counted paragraphs where I could read the first two words on the first line. How often did one have at least three more signs than the other?</p>
+  <p>“Opens once” counts paragraphs starting with a word I saw just once in the set. A pair repeats if I saw it earlier on that page. I counted pairs <a href="#first-together">as before</a>.</p>
+  <div class="data" data-src="data/tests/plant-other.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-other.tsv" download>Download the scores</a> <a href="data/tests/code/plant-other.py" download>Get plant-other.py</a> <a href="data/tests/code/first-together.py" download>first-together.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
+  <h2 id="plant-forty">Give every plant page forty words</h2>
+  <p>I can read at least forty words on each of <a href="#plant-other">these pages</a>. On each one I worked out the average number of repeats I’d get if I picked forty at random.</p>
+  <p>Here’s how. Say I can read fifty words and one spelling comes up twice. Count all the ways I could pick forty words. Then count the ways I could pick forty from the other forty-eight. The difference tells me how often I’d get that spelling at least once.</p>
+  <p>Do that for every spelling, add up the counts and divide by the number of ways to pick forty. That gives me the average number of different words. The rest are repeats.</p>
+  <p>The first pile averaged 11.86% repeats and the second 9.47%. That’s a gap of 2.39 percentage points. None of the 24 sets of fakes got that far apart. I also tried the first forty words on each page and the last forty. Those gaps are under “Start” and “End.”</p>
+  <p>I left out one sheet at a time. The gap ran from 1.63 to 3.10 points. One sheet fell in both piles. I set it aside, leaving ten whole sheets in one pile and nine in the other.</p>
+  <p>I shuffled those sheets 9,999 times, keeping the pages on each sheet together. I counted gaps at least as big as the one between the two piles of whole sheets, either way. I got 1,448. The rate in the table includes the original split too.</p>
+  <div class="data" data-src="data/tests/plant-forty.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-forty.tsv" download>Download the scores</a> <a href="data/tests/code/plant-forty.py" download>Get plant-forty.py</a> <a href="data/tests/code/plant-other.py" download>plant-other.py</a> <a href="data/tests/code/first-together.py" download>first-together.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/first-long.py" download>first-long.py</a> <a href="data/tests/code/first-again.py" download>first-again.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
