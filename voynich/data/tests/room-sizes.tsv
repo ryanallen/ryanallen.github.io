@@ -1,0 +1,738 @@
+Page or group	Single scan or group size	Word widths	Gaps	Positive	Overlap	Missing starts	Direction check failed	Actual spread	Move edge	Gap rule	Start rule	Last word	Tries	Passed	Middle spread	As straight	Real pages compared
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Middle	Fixed	Carry	500	43.0	1.71974	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Middle	Fixed	Carry	500	30.0	1.76085	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Middle	Fixed	One more	500	44.0	1.21802	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Middle	Fixed	One more	500	31.0	1.26015	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Middle	Measured	Carry	500	43.0	1.72174	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Middle	Measured	Carry	500	30.0	1.75862	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Middle	Measured	One more	500	44.0	1.21991	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Middle	Measured	One more	500	31.0	1.26139	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Sample	Fixed	Carry	500	43.0	1.74394	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Sample	Fixed	Carry	500	30.0	1.77809	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Sample	Fixed	One more	500	44.0	1.24427	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Sample	Fixed	One more	500	31.0	1.2794	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Sample	Measured	Carry	500	43.0	1.74331	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Sample	Measured	Carry	500	30.0	1.77923	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	0	Sample	Measured	One more	500	44.0	1.24319	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	0	Sample	Measured	One more	500	31.0	1.28198	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Middle	Fixed	Carry	500	43.0	1.7252	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Middle	Fixed	Carry	500	30.0	1.75753	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Middle	Fixed	One more	500	44.0	1.22037	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Middle	Fixed	One more	500	31.0	1.26277	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Middle	Measured	Carry	500	43.0	1.72278	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Middle	Measured	Carry	500	30.0	1.75841	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Middle	Measured	One more	500	44.0	1.21831	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Middle	Measured	One more	500	31.0	1.26007	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Sample	Fixed	Carry	500	43.0	1.73808	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Sample	Fixed	Carry	500	30.0	1.77126	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Sample	Fixed	One more	500	44.0	1.23967	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Sample	Fixed	One more	500	31.0	1.28223	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Sample	Measured	Carry	500	43.0	1.74047	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Sample	Measured	Carry	500	30.0	1.77692	0	31
+Apply cutoff	44	-	-	-	-	-	-	0.79699	1	Sample	Measured	One more	500	44.0	1.24323	0	33
+Same scans	31	-	-	-	-	-	-	0.78186	1	Sample	Measured	One more	500	31.0	1.28244	0	31
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Middle	Fixed	Carry	500	489	1.6887	0	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Middle	Fixed	One more	500	500	1.25104	10	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Middle	Measured	Carry	500	494	1.71404	1	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Middle	Measured	One more	500	500	1.2746	14	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Sample	Fixed	Carry	500	493	1.61883	3	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Sample	Fixed	One more	500	500	1.25501	15	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Sample	Measured	Carry	500	497	1.66667	1	-
+f103r	Yes	107	86	74	4	1	-	0.79699	0	Sample	Measured	One more	500	500	1.24481	8	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Middle	Fixed	Carry	500	496	1.68089	1	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Middle	Fixed	One more	500	500	1.2802	6	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Middle	Measured	Carry	500	492	1.67377	0	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Middle	Measured	One more	500	500	1.27039	5	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Sample	Fixed	Carry	500	495	1.67119	1	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Sample	Fixed	One more	500	500	1.25976	18	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Sample	Measured	Carry	500	492	1.66878	2	-
+f103r	Yes	107	86	74	4	1	-	0.79699	1	Sample	Measured	One more	500	500	1.26889	11	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Middle	Fixed	Carry	500	495	1.74923	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Middle	Fixed	One more	500	500	1.29345	2	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Middle	Measured	Carry	500	494	1.74506	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Middle	Measured	One more	500	500	1.27412	3	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Sample	Fixed	Carry	500	494	1.75456	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Sample	Fixed	One more	500	500	1.30911	8	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Sample	Measured	Carry	500	488	1.75995	1	-
+f103v	Yes	96	78	74	0	3	-	0.60608	0	Sample	Measured	One more	500	500	1.27398	4	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Middle	Fixed	Carry	500	498	1.74145	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Middle	Fixed	One more	500	500	1.28525	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Middle	Measured	Carry	500	495	1.75349	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Middle	Measured	One more	500	500	1.28323	1	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Sample	Fixed	Carry	500	494	1.72426	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Sample	Fixed	One more	500	500	1.29832	1	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Sample	Measured	Carry	500	494	1.76099	0	-
+f103v	Yes	96	78	74	0	3	-	0.60608	1	Sample	Measured	One more	500	500	1.29305	3	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Middle	Fixed	Carry	500	489	1.80251	6	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Middle	Fixed	One more	500	500	1.17587	214	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Middle	Measured	Carry	500	490	1.79469	10	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Middle	Measured	One more	500	500	1.13892	236	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Sample	Fixed	Carry	500	491	1.83742	8	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Sample	Fixed	One more	500	500	1.14779	218	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Sample	Measured	Carry	500	488	1.793	8	-
+f104r	Yes	91	68	57	5	3	-	1.11267	0	Sample	Measured	One more	500	500	1.1508	224	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Middle	Fixed	Carry	500	489	1.79476	5	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Middle	Fixed	One more	500	500	1.18552	200	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Middle	Measured	Carry	500	491	1.79077	11	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Middle	Measured	One more	500	500	1.18444	190	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Sample	Fixed	Carry	500	487	1.81685	11	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Sample	Fixed	One more	500	500	1.12804	232	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Sample	Measured	Carry	500	489	1.78699	11	-
+f104r	Yes	91	68	57	5	3	-	1.11267	1	Sample	Measured	One more	500	500	1.14791	221	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Middle	Fixed	Carry	500	484	1.86146	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Middle	Fixed	One more	500	500	1.263	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Middle	Measured	Carry	500	488	1.87495	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Middle	Measured	One more	500	500	1.25671	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Sample	Fixed	Carry	500	481	1.87349	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Sample	Fixed	One more	500	500	1.28264	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Sample	Measured	Carry	500	474	1.87996	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	0	Sample	Measured	One more	500	500	1.27293	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Middle	Fixed	Carry	500	488	1.8618	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Middle	Fixed	One more	500	500	1.23473	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Middle	Measured	Carry	500	478	1.86489	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Middle	Measured	One more	500	500	1.24646	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Sample	Fixed	Carry	500	466	1.87726	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Sample	Fixed	One more	500	500	1.29227	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Sample	Measured	Carry	500	472	1.89115	0	-
+f104v	Yes	112	96	87	4	0	-	0.30611	1	Sample	Measured	One more	500	500	1.29612	0	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Middle	Fixed	Carry	500	469	1.96585	20	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Middle	Fixed	One more	500	500	1.40129	173	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Middle	Measured	Carry	500	463	1.93409	18	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Middle	Measured	One more	500	500	1.41838	158	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Sample	Fixed	Carry	500	463	1.92036	15	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Sample	Fixed	One more	500	500	1.3969	170	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Sample	Measured	Carry	500	457	1.92559	12	-
+f107r	Yes	81	61	54	3	2	-	1.28389	0	Sample	Measured	One more	500	500	1.43227	154	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Middle	Fixed	Carry	500	461	1.94384	10	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Middle	Fixed	One more	500	500	1.39275	170	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Middle	Measured	Carry	500	465	1.9396	11	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Middle	Measured	One more	500	500	1.40694	174	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Sample	Fixed	Carry	500	450	1.93382	12	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Sample	Fixed	One more	500	500	1.43018	166	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Sample	Measured	Carry	500	468	1.91855	17	-
+f107r	Yes	81	61	54	3	2	-	1.28389	1	Sample	Measured	One more	500	500	1.39346	164	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Middle	Fixed	Carry	500	486	1.83433	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Middle	Fixed	One more	500	500	1.41543	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Middle	Measured	Carry	500	489	1.82836	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Middle	Measured	One more	500	500	1.38226	1	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Sample	Fixed	Carry	500	485	1.86595	1	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Sample	Fixed	One more	500	500	1.40127	1	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Sample	Measured	Carry	500	483	1.83256	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	0	Sample	Measured	One more	500	500	1.39796	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Middle	Fixed	Carry	500	493	1.82772	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Middle	Fixed	One more	500	500	1.40592	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Middle	Measured	Carry	500	490	1.823	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Middle	Measured	One more	500	500	1.39103	2	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Sample	Fixed	Carry	500	485	1.84047	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Sample	Fixed	One more	500	500	1.40743	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Sample	Measured	Carry	500	490	1.83322	0	-
+f107v	Yes	95	77	72	0	0	-	0.60415	1	Sample	Measured	One more	500	500	1.39778	2	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Middle	Fixed	Carry	500	486	1.83283	7	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Middle	Fixed	One more	500	500	1.39173	75	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Middle	Measured	Carry	500	489	1.80257	4	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Middle	Measured	One more	500	500	1.38005	79	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Sample	Fixed	Carry	500	484	1.84838	4	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Sample	Fixed	One more	500	500	1.39517	74	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Sample	Measured	Carry	500	489	1.79616	7	-
+f108r	Yes	89	70	64	2	1	-	1.09516	0	Sample	Measured	One more	500	500	1.38252	78	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Middle	Fixed	Carry	500	493	1.81756	8	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Middle	Fixed	One more	500	500	1.35884	73	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Middle	Measured	Carry	500	491	1.81523	4	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Middle	Measured	One more	500	500	1.37269	70	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Sample	Fixed	Carry	500	481	1.81834	3	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Sample	Fixed	One more	500	500	1.38074	74	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Sample	Measured	Carry	500	481	1.82279	6	-
+f108r	Yes	89	70	64	2	1	-	1.09516	1	Sample	Measured	One more	500	500	1.39326	69	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Middle	Fixed	Carry	500	457	1.90308	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Middle	Fixed	One more	500	500	1.30376	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Middle	Measured	Carry	500	461	1.91091	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Middle	Measured	One more	500	500	1.31057	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Sample	Fixed	Carry	500	451	1.97993	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Sample	Fixed	One more	500	500	1.32537	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Sample	Measured	Carry	500	448	1.9746	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	0	Sample	Measured	One more	500	500	1.3199	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Middle	Fixed	Carry	500	468	1.90681	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Middle	Fixed	One more	500	500	1.32089	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Middle	Measured	Carry	500	457	1.89659	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Middle	Measured	One more	500	500	1.28984	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Sample	Fixed	Carry	500	445	1.92738	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Sample	Fixed	One more	500	500	1.3326	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Sample	Measured	Carry	500	462	1.94061	0	-
+f108v	Yes	91	72	68	2	1	-	0.37259	1	Sample	Measured	One more	500	500	1.35893	1	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Middle	Fixed	Carry	500	499	1.64606	217	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Middle	Fixed	One more	500	500	1.23664	480	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Middle	Measured	Carry	500	500	1.6259	227	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Middle	Measured	One more	500	500	1.24781	480	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Sample	Fixed	Carry	500	499	1.66449	205	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Sample	Fixed	One more	500	500	1.28992	459	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Sample	Measured	Carry	500	500	1.67336	190	-
+f111r	Yes	108	91	76	1	2	-	1.59327	0	Sample	Measured	One more	500	500	1.29957	460	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Middle	Fixed	Carry	500	500	1.63103	227	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Middle	Fixed	One more	500	500	1.2504	479	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Middle	Measured	Carry	500	498	1.61638	234	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Middle	Measured	One more	500	500	1.2319	477	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Sample	Fixed	Carry	500	499	1.68809	186	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Sample	Fixed	One more	500	500	1.28659	454	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Sample	Measured	Carry	500	499	1.71345	173	-
+f111r	Yes	108	91	76	1	2	-	1.59327	1	Sample	Measured	One more	500	500	1.29731	455	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Middle	Fixed	Carry	500	495	1.6474	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Middle	Fixed	One more	500	500	1.08183	13	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Middle	Measured	Carry	500	499	1.67176	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Middle	Measured	One more	500	500	1.10306	10	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Sample	Fixed	Carry	500	496	1.68078	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Sample	Fixed	One more	500	500	1.15778	14	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Sample	Measured	Carry	500	493	1.7059	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	0	Sample	Measured	One more	500	500	1.14621	10	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Middle	Fixed	Carry	500	497	1.65794	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Middle	Fixed	One more	500	500	1.10344	15	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Middle	Measured	Carry	500	499	1.63089	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Middle	Measured	One more	500	500	1.0796	13	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Sample	Fixed	Carry	500	493	1.71183	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Sample	Fixed	One more	500	500	1.12557	14	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Sample	Measured	Carry	500	496	1.67606	0	-
+f111v	Yes	108	88	73	2	1	-	0.61055	1	Sample	Measured	One more	500	500	1.16742	7	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Middle	Fixed	Carry	500	491	1.72028	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Middle	Fixed	One more	500	500	1.23675	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Middle	Measured	Carry	500	494	1.73633	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Middle	Measured	One more	500	500	1.25044	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Sample	Fixed	Carry	500	488	1.79022	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Sample	Fixed	One more	500	500	1.24285	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Sample	Measured	Carry	500	489	1.74147	500	-
+f112r	No	74	60	55	1	2	-	5.88739	0	Sample	Measured	One more	500	500	1.25406	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Middle	Fixed	Carry	500	491	1.76206	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Middle	Fixed	One more	500	500	1.23178	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Middle	Measured	Carry	500	491	1.72599	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Middle	Measured	One more	500	500	1.25558	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Sample	Fixed	Carry	500	491	1.73536	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Sample	Fixed	One more	500	500	1.24906	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Sample	Measured	Carry	500	491	1.75186	500	-
+f112r	No	74	60	55	1	2	-	5.88739	1	Sample	Measured	One more	500	500	1.26886	500	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Middle	Fixed	Carry	500	488	1.79183	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Middle	Fixed	One more	500	500	1.31285	1	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Middle	Measured	Carry	500	492	1.79213	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Middle	Measured	One more	500	500	1.30483	3	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Sample	Fixed	Carry	500	485	1.83838	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Sample	Fixed	One more	500	500	1.39045	1	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Sample	Measured	Carry	500	483	1.86497	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	0	Sample	Measured	One more	500	500	1.3336	1	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Middle	Fixed	Carry	500	492	1.81772	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Middle	Fixed	One more	500	500	1.29	6	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Middle	Measured	Carry	500	494	1.80008	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Middle	Measured	One more	500	500	1.3212	3	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Sample	Fixed	Carry	500	489	1.80675	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Sample	Fixed	One more	500	500	1.36107	3	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Sample	Measured	Carry	500	482	1.86058	0	-
+f112v	Yes	73	58	54	2	1	-	0.61939	1	Sample	Measured	One more	500	500	1.38946	3	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Middle	Fixed	Carry	500	453	1.97698	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Middle	Fixed	One more	500	500	1.33459	2	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Middle	Measured	Carry	500	445	1.95173	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Middle	Measured	One more	500	500	1.29741	1	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Sample	Fixed	Carry	500	465	1.94465	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Sample	Fixed	One more	500	500	1.29997	2	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Sample	Measured	Carry	500	460	1.98925	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	0	Sample	Measured	One more	500	500	1.29185	2	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Middle	Fixed	Carry	500	452	1.95664	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Middle	Fixed	One more	500	500	1.30485	1	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Middle	Measured	Carry	500	453	1.98795	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Middle	Measured	One more	500	500	1.26741	4	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Sample	Fixed	Carry	500	443	1.96738	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Sample	Fixed	One more	500	500	1.2938	2	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Sample	Measured	Carry	500	455	1.98796	0	-
+f115r	Yes	98	81	72	1	3	-	0.58396	1	Sample	Measured	One more	500	500	1.3113	3	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Middle	Fixed	Carry	500	468	1.94	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Middle	Fixed	One more	500	500	1.46423	6	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Middle	Measured	Carry	500	459	1.98595	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Middle	Measured	One more	500	500	1.45503	6	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Sample	Fixed	Carry	500	452	1.94298	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Sample	Fixed	One more	500	500	1.43136	13	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Sample	Measured	Carry	500	459	1.98367	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	0	Sample	Measured	One more	500	500	1.48133	5	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Middle	Fixed	Carry	500	468	1.94307	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Middle	Fixed	One more	500	500	1.45888	7	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Middle	Measured	Carry	500	461	1.96628	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Middle	Measured	One more	500	500	1.43524	7	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Sample	Fixed	Carry	500	462	1.9776	1	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Sample	Fixed	One more	500	500	1.49203	5	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Sample	Measured	Carry	500	474	1.92576	0	-
+f115v	Yes	86	71	67	2	0	-	0.81484	1	Sample	Measured	One more	500	500	1.45398	4	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Middle	Fixed	Carry	500	492	1.64165	307	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Middle	Fixed	One more	500	500	1.09736	499	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Middle	Measured	Carry	500	499	1.64607	314	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Middle	Measured	One more	500	500	1.0782	500	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Sample	Fixed	Carry	500	498	1.68807	284	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Sample	Fixed	One more	500	500	1.14363	494	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Sample	Measured	Carry	500	495	1.6884	276	-
+f116r	Yes	104	88	76	1	5	-	1.73658	0	Sample	Measured	One more	500	500	1.12927	499	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Middle	Fixed	Carry	500	498	1.61509	320	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Middle	Fixed	One more	500	500	1.05177	499	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Middle	Measured	Carry	500	498	1.62154	316	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Middle	Measured	One more	500	500	1.08502	500	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Sample	Fixed	Carry	500	495	1.6843	288	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Sample	Fixed	One more	500	500	1.13701	496	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Sample	Measured	Carry	500	493	1.67134	300	-
+f116r	Yes	104	88	76	1	5	-	1.73658	1	Sample	Measured	One more	500	500	1.16203	497	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Middle	Fixed	Carry	500	499	1.61835	496	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Middle	Fixed	One more	500	500	1.01582	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Middle	Measured	Carry	500	498	1.54926	494	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Middle	Measured	One more	500	500	1.01681	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Sample	Fixed	Carry	500	499	1.57226	498	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Sample	Fixed	One more	500	500	1.00664	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Sample	Measured	Carry	500	500	1.57523	493	-
+f17v	Yes	43	29	26	1	1	-	2.33633	0	Sample	Measured	One more	500	500	1.0172	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Middle	Fixed	Carry	500	491	1.59988	489	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Middle	Fixed	One more	500	500	0.99624	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Middle	Measured	Carry	500	499	1.56174	485	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Middle	Measured	One more	500	500	1.01756	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Sample	Fixed	Carry	500	499	1.56386	494	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Sample	Fixed	One more	500	500	1.03953	500	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Sample	Measured	Carry	500	498	1.56619	493	-
+f17v	Yes	43	29	26	1	1	-	2.33633	1	Sample	Measured	One more	500	500	1.01855	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Middle	Fixed	Carry	500	498	1.61176	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Middle	Fixed	One more	500	500	1.05461	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Middle	Measured	Carry	500	495	1.55789	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Middle	Measured	One more	500	500	1.04389	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Sample	Fixed	Carry	500	492	1.59814	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Sample	Fixed	One more	500	500	1.07357	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Sample	Measured	Carry	500	490	1.60931	500	-
+f1r	No	60	42	40	1	2	-	9.29404	0	Sample	Measured	One more	500	500	1.07213	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Middle	Fixed	Carry	500	498	1.58115	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Middle	Fixed	One more	500	500	1.01997	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Middle	Measured	Carry	500	500	1.58672	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Middle	Measured	One more	500	500	1.01364	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Sample	Fixed	Carry	500	490	1.57195	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Sample	Fixed	One more	500	500	1.06435	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Sample	Measured	Carry	500	489	1.62617	500	-
+f1r	No	60	42	40	1	2	-	9.29404	1	Sample	Measured	One more	500	500	1.0671	500	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Middle	Fixed	Carry	500	500	1.50894	181	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Middle	Fixed	One more	500	500	0.90703	499	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Middle	Measured	Carry	500	500	1.51498	189	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Middle	Measured	One more	500	500	0.9209	500	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Sample	Fixed	Carry	500	500	1.54487	177	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Sample	Fixed	One more	500	500	0.90033	499	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Sample	Measured	Carry	500	500	1.53603	187	-
+f24r	Yes	40	26	23	0	4	-	1.40789	0	Sample	Measured	One more	500	500	0.90958	497	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Middle	Fixed	Carry	500	500	1.50935	194	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Middle	Fixed	One more	500	500	0.92142	498	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Middle	Measured	Carry	500	499	1.52244	173	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Middle	Measured	One more	500	500	0.90045	499	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Sample	Fixed	Carry	500	500	1.50482	191	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Sample	Fixed	One more	500	500	0.91611	496	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Sample	Measured	Carry	500	500	1.52105	191	-
+f24r	Yes	40	26	23	0	4	-	1.40789	1	Sample	Measured	One more	500	500	0.90997	491	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Middle	Fixed	Carry	500	494	1.74082	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Middle	Fixed	One more	500	500	1.30308	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Middle	Measured	Carry	500	492	1.76297	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Middle	Measured	One more	500	500	1.27973	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Sample	Fixed	Carry	500	481	1.82811	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Sample	Fixed	One more	500	500	1.32782	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Sample	Measured	Carry	500	489	1.79505	500	-
+f31r	No	42	26	23	0	2	-	7.63084	0	Sample	Measured	One more	500	500	1.36531	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Middle	Fixed	Carry	500	496	1.80176	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Middle	Fixed	One more	500	500	1.28622	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Middle	Measured	Carry	500	494	1.77004	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Middle	Measured	One more	500	500	1.29052	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Sample	Fixed	Carry	500	483	1.80336	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Sample	Fixed	One more	500	500	1.3533	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Sample	Measured	Carry	500	480	1.82434	500	-
+f31r	No	42	26	23	0	2	-	7.63084	1	Sample	Measured	One more	500	500	1.36976	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Middle	Fixed	Carry	500	500	1.48815	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Middle	Fixed	One more	500	500	1.07731	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Middle	Measured	Carry	500	500	1.5257	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Middle	Measured	One more	500	500	1.08724	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Sample	Fixed	Carry	500	500	1.50737	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Sample	Fixed	One more	500	500	1.07785	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Sample	Measured	Carry	500	500	1.51142	500	-
+f37v	No	25	13	12	0	1	-	3.02211	0	Sample	Measured	One more	500	500	1.08052	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Middle	Fixed	Carry	500	500	1.49011	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Middle	Fixed	One more	500	500	1.09084	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Middle	Measured	Carry	500	500	1.50568	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Middle	Measured	One more	500	500	1.09731	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Sample	Fixed	Carry	500	500	1.48205	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Sample	Fixed	One more	500	500	1.08776	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Sample	Measured	Carry	500	500	1.51302	500	-
+f37v	No	25	13	12	0	1	-	3.02211	1	Sample	Measured	One more	500	500	1.09071	500	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Middle	Fixed	Carry	500	500	1.53438	3	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Middle	Fixed	One more	500	500	1.17259	45	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Middle	Measured	Carry	500	500	1.54191	6	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Middle	Measured	One more	500	500	1.17845	40	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Sample	Fixed	Carry	500	500	1.53789	10	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Sample	Fixed	One more	500	500	1.18077	53	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Sample	Measured	Carry	500	500	1.54238	3	-
+f43v	Yes	82	64	55	1	4	-	0.89343	0	Sample	Measured	One more	500	500	1.17024	46	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Middle	Fixed	Carry	500	500	1.54599	5	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Middle	Fixed	One more	500	500	1.18101	43	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Middle	Measured	Carry	500	500	1.54458	7	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Middle	Measured	One more	500	500	1.20773	34	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Sample	Fixed	Carry	500	500	1.53589	1	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Sample	Fixed	One more	500	500	1.19083	47	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Sample	Measured	Carry	500	500	1.52479	6	-
+f43v	Yes	82	64	55	1	4	-	0.89343	1	Sample	Measured	One more	500	500	1.17599	51	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Middle	Fixed	Carry	500	499	1.47939	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Middle	Fixed	One more	500	500	1.00165	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Middle	Measured	Carry	500	500	1.49826	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Middle	Measured	One more	500	500	0.99591	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Sample	Fixed	Carry	500	500	1.52335	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Sample	Fixed	One more	500	500	1.00635	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Sample	Measured	Carry	500	500	1.4993	500	-
+f49r	No	33	20	19	1	6	-	4.68612	0	Sample	Measured	One more	500	500	1.02161	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Middle	Fixed	Carry	500	500	1.47785	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Middle	Fixed	One more	500	500	0.96164	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Middle	Measured	Carry	500	499	1.50769	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Middle	Measured	One more	500	500	0.9859	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Sample	Fixed	Carry	500	500	1.53409	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Sample	Fixed	One more	500	500	0.99884	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Sample	Measured	Carry	500	499	1.47501	500	-
+f49r	No	33	20	19	1	6	-	4.68612	1	Sample	Measured	One more	500	500	1.01181	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Middle	Fixed	Carry	500	499	1.56327	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Middle	Fixed	One more	500	500	0.92002	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Middle	Measured	Carry	500	498	1.54438	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Middle	Measured	One more	500	500	0.94357	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Sample	Fixed	Carry	500	499	1.58014	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Sample	Fixed	One more	500	500	0.93019	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Sample	Measured	Carry	500	498	1.53334	500	-
+f56r	No	29	16	14	0	5	-	7.29469	0	Sample	Measured	One more	500	500	0.92154	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Middle	Fixed	Carry	500	499	1.57789	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Middle	Fixed	One more	500	500	0.94275	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Middle	Measured	Carry	500	500	1.57017	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Middle	Measured	One more	500	500	0.93501	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Sample	Fixed	Carry	500	500	1.57057	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Sample	Fixed	One more	500	500	0.93886	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Sample	Measured	Carry	500	499	1.54237	500	-
+f56r	No	29	16	14	0	5	-	7.29469	1	Sample	Measured	One more	500	500	0.95131	500	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Middle	Fixed	Carry	500	488	1.82946	130	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Middle	Fixed	One more	500	500	1.2307	476	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Middle	Measured	Carry	500	479	1.83972	117	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Middle	Measured	One more	500	500	1.24413	459	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Sample	Fixed	Carry	500	484	1.79094	127	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Sample	Fixed	One more	500	500	1.26968	446	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Sample	Measured	Carry	500	483	1.8631	108	-
+f58r	Yes	77	60	53	0	1	-	1.59562	0	Sample	Measured	One more	500	500	1.25761	451	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Middle	Fixed	Carry	500	488	1.79321	139	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Middle	Fixed	One more	500	500	1.24349	464	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Middle	Measured	Carry	500	486	1.80042	142	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Middle	Measured	One more	500	500	1.24478	467	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Sample	Fixed	Carry	500	478	1.81779	122	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Sample	Fixed	One more	500	500	1.23946	459	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Sample	Measured	Carry	500	484	1.8359	131	-
+f58r	Yes	77	60	53	0	1	-	1.59562	1	Sample	Measured	One more	500	500	1.27009	452	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Middle	Fixed	Carry	500	456	1.9361	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Middle	Fixed	One more	500	500	1.34392	13	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Middle	Measured	Carry	500	452	1.96929	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Middle	Measured	One more	500	500	1.38491	8	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Sample	Fixed	Carry	500	456	1.95168	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Sample	Fixed	One more	500	500	1.33707	14	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Sample	Measured	Carry	500	463	1.96255	1	-
+f58v	Yes	81	63	58	0	2	-	0.76896	0	Sample	Measured	One more	500	500	1.31899	19	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Middle	Fixed	Carry	500	451	1.97003	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Middle	Fixed	One more	500	500	1.35108	19	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Middle	Measured	Carry	500	439	1.95479	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Middle	Measured	One more	500	500	1.3127	9	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Sample	Fixed	Carry	500	464	1.90977	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Sample	Fixed	One more	500	500	1.31144	10	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Sample	Measured	Carry	500	466	1.92418	0	-
+f58v	Yes	81	63	58	0	2	-	0.76896	1	Sample	Measured	One more	500	500	1.3183	13	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Middle	Fixed	Carry	500	500	1.21075	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Middle	Fixed	One more	500	500	0.82868	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Middle	Measured	Carry	500	500	1.20974	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Middle	Measured	One more	500	500	0.81984	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Sample	Fixed	Carry	500	500	1.26584	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Sample	Fixed	One more	500	500	0.87374	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Sample	Measured	Carry	500	500	1.26817	500	-
+f6v	No	28	16	15	0	4	-	5.37798	0	Sample	Measured	One more	500	500	0.85	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Middle	Fixed	Carry	500	500	1.23147	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Middle	Fixed	One more	500	500	0.81632	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Middle	Measured	Carry	500	500	1.20331	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Middle	Measured	One more	500	500	0.80466	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Sample	Fixed	Carry	500	500	1.25008	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Sample	Fixed	One more	500	500	0.86182	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Sample	Measured	Carry	500	500	1.25623	500	-
+f6v	No	28	16	15	0	4	-	5.37798	1	Sample	Measured	One more	500	500	0.87262	500	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Middle	Fixed	Carry	500	498	1.67325	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Middle	Fixed	One more	500	500	1.12493	47	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Middle	Measured	Carry	500	499	1.68943	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Middle	Measured	One more	500	500	1.13073	50	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Sample	Fixed	Carry	500	496	1.75519	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Sample	Fixed	One more	500	500	1.13777	38	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Sample	Measured	Carry	500	499	1.71819	1	-
+f75v	Yes	84	65	58	2	3	-	0.76294	0	Sample	Measured	One more	500	500	1.09683	49	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Middle	Fixed	Carry	500	496	1.70344	1	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Middle	Fixed	One more	500	500	1.10304	39	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Middle	Measured	Carry	500	498	1.65185	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Middle	Measured	One more	500	500	1.11233	41	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Sample	Fixed	Carry	500	494	1.69705	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Sample	Fixed	One more	500	500	1.13184	35	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Sample	Measured	Carry	500	499	1.69975	0	-
+f75v	Yes	84	65	58	2	3	-	0.76294	1	Sample	Measured	One more	500	500	1.13552	26	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Middle	Fixed	Carry	500	500	1.66744	1	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Middle	Fixed	One more	500	500	1.25573	24	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Middle	Measured	Carry	500	498	1.67225	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Middle	Measured	One more	500	500	1.24234	15	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Sample	Fixed	Carry	500	499	1.63262	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Sample	Fixed	One more	500	500	1.24455	22	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Sample	Measured	Carry	500	500	1.67963	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	0	Sample	Measured	One more	500	500	1.24042	21	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Middle	Fixed	Carry	500	500	1.66719	1	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Middle	Fixed	One more	500	500	1.24454	22	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Middle	Measured	Carry	500	498	1.64893	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Middle	Measured	One more	500	500	1.23464	19	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Sample	Fixed	Carry	500	498	1.67764	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Sample	Fixed	One more	500	500	1.245	12	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Sample	Measured	Carry	500	499	1.69179	0	-
+f76r	Yes	98	80	70	2	1	-	0.78186	1	Sample	Measured	One more	500	500	1.24046	19	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Middle	Fixed	Carry	500	474	1.87323	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Middle	Fixed	One more	500	500	1.51902	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Middle	Measured	Carry	500	472	1.90769	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Middle	Measured	One more	500	500	1.50176	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Sample	Fixed	Carry	500	465	1.90917	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Sample	Fixed	One more	500	500	1.54522	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Sample	Measured	Carry	500	468	1.89249	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	0	Sample	Measured	One more	500	500	1.55653	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Middle	Fixed	Carry	500	469	1.88633	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Middle	Fixed	One more	500	500	1.512	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Middle	Measured	Carry	500	467	1.9274	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Middle	Measured	One more	500	500	1.52218	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Sample	Fixed	Carry	500	467	1.93722	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Sample	Fixed	One more	500	500	1.5122	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Sample	Measured	Carry	500	470	1.91244	0	-
+f76v	Yes	92	78	71	2	3	-	0.29823	1	Sample	Measured	One more	500	499	1.51355	0	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Middle	Fixed	Carry	500	488	1.80554	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Middle	Fixed	One more	500	500	1.35411	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Middle	Measured	Carry	500	492	1.80612	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Middle	Measured	One more	500	500	1.3586	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Sample	Fixed	Carry	500	492	1.84362	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Sample	Fixed	One more	500	500	1.38524	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Sample	Measured	Carry	500	490	1.83218	500	-
+f78r	No	61	46	45	0	0	-	5.10845	0	Sample	Measured	One more	500	500	1.38944	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Middle	Fixed	Carry	500	486	1.80423	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Middle	Fixed	One more	500	500	1.37073	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Middle	Measured	Carry	500	491	1.81067	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Middle	Measured	One more	500	500	1.35633	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Sample	Fixed	Carry	500	486	1.85294	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Sample	Fixed	One more	500	500	1.40036	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Sample	Measured	Carry	500	483	1.80573	500	-
+f78r	No	61	46	45	0	0	-	5.10845	1	Sample	Measured	One more	500	500	1.3939	500	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Middle	Fixed	Carry	500	498	1.69385	1	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Middle	Fixed	One more	500	500	1.199	23	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Middle	Measured	Carry	500	499	1.69892	1	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Middle	Measured	One more	500	500	1.20179	23	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Sample	Fixed	Carry	500	497	1.73495	0	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Sample	Fixed	One more	500	500	1.24875	18	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Sample	Measured	Carry	500	499	1.74074	0	-
+f78v	Yes	70	52	50	1	1	-	0.80097	0	Sample	Measured	One more	500	500	1.23838	23	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Middle	Fixed	Carry	500	500	1.70383	1	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Middle	Fixed	One more	500	500	1.2017	24	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Middle	Measured	Carry	500	499	1.7099	0	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Middle	Measured	One more	500	500	1.22895	24	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Sample	Fixed	Carry	500	499	1.73821	0	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Sample	Fixed	One more	500	500	1.25576	19	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Sample	Measured	Carry	500	497	1.7551	1	-
+f78v	Yes	70	52	50	1	1	-	0.80097	1	Sample	Measured	One more	500	500	1.23669	25	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Middle	Fixed	Carry	500	500	1.53964	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Middle	Fixed	One more	500	500	1.23712	2	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Middle	Measured	Carry	500	500	1.55258	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Middle	Measured	One more	500	500	1.21206	1	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Sample	Fixed	Carry	500	499	1.60675	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Sample	Fixed	One more	500	500	1.26821	6	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Sample	Measured	Carry	500	500	1.57534	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	0	Sample	Measured	One more	500	500	1.25628	4	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Middle	Fixed	Carry	500	500	1.56635	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Middle	Fixed	One more	500	500	1.20601	2	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Middle	Measured	Carry	500	500	1.55222	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Middle	Measured	One more	500	500	1.21352	1	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Sample	Fixed	Carry	500	500	1.59157	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Sample	Fixed	One more	500	500	1.27369	4	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Sample	Measured	Carry	500	499	1.62022	0	-
+f79r	Yes	76	57	53	1	0	-	0.62432	1	Sample	Measured	One more	500	500	1.26132	2	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Middle	Fixed	Carry	500	468	1.95343	2	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Middle	Fixed	One more	500	500	1.52587	35	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Middle	Measured	Carry	500	466	1.92539	3	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Middle	Measured	One more	500	500	1.52263	32	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Sample	Fixed	Carry	500	468	1.95377	3	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Sample	Fixed	One more	500	500	1.55018	31	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Sample	Measured	Carry	500	455	1.99887	3	-
+f79v	Yes	60	45	45	0	1	-	1.05599	0	Sample	Measured	One more	500	500	1.54598	23	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Middle	Fixed	Carry	500	460	1.99915	2	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Middle	Fixed	One more	500	500	1.53801	29	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Middle	Measured	Carry	500	471	1.94362	2	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Middle	Measured	One more	500	500	1.55083	28	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Sample	Fixed	Carry	500	466	1.97196	1	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Sample	Fixed	One more	500	500	1.54201	31	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Sample	Measured	Carry	500	462	1.96032	2	-
+f79v	Yes	60	45	45	0	1	-	1.05599	1	Sample	Measured	One more	500	500	1.50506	31	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Middle	Fixed	Carry	500	493	1.75408	1	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Middle	Fixed	One more	500	500	1.3485	9	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Middle	Measured	Carry	500	491	1.75903	0	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Middle	Measured	One more	500	500	1.3672	10	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Sample	Fixed	Carry	500	490	1.7567	0	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Sample	Fixed	One more	500	500	1.35013	6	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Sample	Measured	Carry	500	485	1.78331	1	-
+f80r	Yes	105	89	84	0	1	-	0.77399	0	Sample	Measured	One more	500	500	1.35627	10	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Middle	Fixed	Carry	500	491	1.74897	0	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Middle	Fixed	One more	500	500	1.35393	3	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Middle	Measured	Carry	500	488	1.74728	0	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Middle	Measured	One more	500	500	1.35183	6	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Sample	Fixed	Carry	500	488	1.73895	0	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Sample	Fixed	One more	500	500	1.35536	9	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Sample	Measured	Carry	500	481	1.7697	1	-
+f80r	Yes	105	89	84	0	1	-	0.77399	1	Sample	Measured	One more	500	500	1.34045	7	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Middle	Fixed	Carry	500	490	1.80992	346	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Middle	Fixed	One more	500	500	1.23772	499	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Middle	Measured	Carry	500	495	1.76402	367	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Middle	Measured	One more	500	500	1.26437	500	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Sample	Fixed	Carry	500	485	1.80508	351	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Sample	Fixed	One more	500	500	1.23205	500	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Sample	Measured	Carry	500	491	1.76525	369	-
+f80v	Yes	66	51	48	0	4	-	1.97135	0	Sample	Measured	One more	500	500	1.25041	498	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Middle	Fixed	Carry	500	490	1.79237	353	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Middle	Fixed	One more	500	500	1.2565	498	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Middle	Measured	Carry	500	492	1.78893	355	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Middle	Measured	One more	500	500	1.23718	499	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Sample	Fixed	Carry	500	493	1.77775	370	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Sample	Fixed	One more	500	500	1.26279	498	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Sample	Measured	Carry	500	488	1.79416	338	-
+f80v	Yes	66	51	48	0	4	-	1.97135	1	Sample	Measured	One more	500	500	1.26079	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Middle	Fixed	Carry	500	493	1.75074	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Middle	Fixed	One more	500	500	1.29194	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Middle	Measured	Carry	500	487	1.78953	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Middle	Measured	One more	500	500	1.30063	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Sample	Fixed	Carry	500	488	1.84169	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Sample	Fixed	One more	500	500	1.32656	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Sample	Measured	Carry	500	490	1.79755	500	-
+f81r	No	37	23	23	0	2	-	4.1499	0	Sample	Measured	One more	500	500	1.29911	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Middle	Fixed	Carry	500	492	1.78749	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Middle	Fixed	One more	500	500	1.29217	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Middle	Measured	Carry	500	496	1.75848	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Middle	Measured	One more	500	500	1.30748	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Sample	Fixed	Carry	500	492	1.79071	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Sample	Fixed	One more	500	500	1.31992	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Sample	Measured	Carry	500	488	1.81446	500	-
+f81r	No	37	23	23	0	2	-	4.1499	1	Sample	Measured	One more	500	500	1.31982	500	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Middle	Fixed	Carry	500	482	1.71911	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Middle	Fixed	One more	500	500	1.22655	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Middle	Measured	Carry	500	476	1.72454	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Middle	Measured	One more	500	500	1.20375	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Sample	Fixed	Carry	500	473	1.78139	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Sample	Fixed	One more	500	500	1.25284	2	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Sample	Measured	Carry	500	474	1.77153	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	0	Sample	Measured	One more	500	500	1.26739	2	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Middle	Fixed	Carry	500	481	1.75188	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Middle	Fixed	One more	500	500	1.23551	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Middle	Measured	Carry	500	477	1.73178	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Middle	Measured	One more	500	500	1.2207	1	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Sample	Fixed	Carry	500	474	1.7729	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Sample	Fixed	One more	500	500	1.26625	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Sample	Measured	Carry	500	470	1.79268	0	-
+f81v	Yes	74	56	56	0	3	-	0.4951	1	Sample	Measured	One more	500	500	1.26737	1	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Middle	Fixed	Carry	500	498	1.76666	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Middle	Fixed	One more	500	500	1.37399	2	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Middle	Measured	Carry	500	497	1.75473	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Middle	Measured	One more	500	500	1.36936	3	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Sample	Fixed	Carry	500	493	1.78097	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Sample	Fixed	One more	500	500	1.41558	2	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Sample	Measured	Carry	500	494	1.77165	1	-
+f83r	Yes	78	59	57	1	2	-	0.72094	0	Sample	Measured	One more	500	500	1.39541	2	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Middle	Fixed	Carry	500	498	1.74851	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Middle	Fixed	One more	500	500	1.36278	3	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Middle	Measured	Carry	500	494	1.7887	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Middle	Measured	One more	500	500	1.37072	2	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Sample	Fixed	Carry	500	496	1.76806	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Sample	Fixed	One more	500	500	1.39838	2	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Sample	Measured	Carry	500	497	1.80762	0	-
+f83r	Yes	78	59	57	1	2	-	0.72094	1	Sample	Measured	One more	500	500	1.41421	4	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Middle	Fixed	Carry	500	482	1.85533	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Middle	Fixed	One more	500	500	1.3225	3	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Middle	Measured	Carry	500	484	1.8235	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Middle	Measured	One more	500	500	1.33354	5	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Sample	Fixed	Carry	500	467	1.91567	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Sample	Fixed	One more	500	500	1.40354	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Sample	Measured	Carry	500	474	1.88465	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	0	Sample	Measured	One more	500	500	1.38581	3	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Middle	Fixed	Carry	500	488	1.81305	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Middle	Fixed	One more	500	500	1.32958	2	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Middle	Measured	Carry	500	491	1.8754	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Middle	Measured	One more	500	500	1.32272	6	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Sample	Fixed	Carry	500	476	1.88705	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Sample	Fixed	One more	500	500	1.38152	1	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Sample	Measured	Carry	500	480	1.8689	0	-
+f83v	Yes	84	67	64	1	3	-	0.6806	1	Sample	Measured	One more	500	500	1.41008	2	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Middle	Fixed	Carry	500	481	1.76127	276	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Middle	Fixed	One more	500	500	1.28432	495	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Middle	Measured	Carry	500	487	1.73739	283	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Middle	Measured	One more	500	500	1.26423	495	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Sample	Fixed	Carry	500	487	1.78586	254	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Sample	Fixed	One more	500	500	1.31689	493	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Sample	Measured	Carry	500	478	1.74858	276	-
+f84r	Yes	89	66	62	0	3	-	1.7915	0	Sample	Measured	One more	500	500	1.28911	495	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Middle	Fixed	Carry	500	490	1.76928	263	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Middle	Fixed	One more	500	500	1.28818	496	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Middle	Measured	Carry	500	481	1.74088	278	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Middle	Measured	One more	500	500	1.27942	493	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Sample	Fixed	Carry	500	477	1.80755	242	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Sample	Fixed	One more	500	500	1.28106	492	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Sample	Measured	Carry	500	480	1.74941	274	-
+f84r	Yes	89	66	62	0	3	-	1.7915	1	Sample	Measured	One more	500	500	1.27982	491	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Middle	Fixed	Carry	500	483	1.8424	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Middle	Fixed	One more	500	500	1.24847	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Middle	Measured	Carry	500	490	1.8323	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Middle	Measured	One more	500	500	1.24402	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Sample	Fixed	Carry	500	477	1.85976	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Sample	Fixed	One more	500	500	1.30987	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Sample	Measured	Carry	500	484	1.84763	500	-
+f84v	No	69	53	51	2	2	-	10.44548	0	Sample	Measured	One more	500	500	1.32951	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Middle	Fixed	Carry	500	490	1.80444	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Middle	Fixed	One more	500	500	1.26977	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Middle	Measured	Carry	500	495	1.77236	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Middle	Measured	One more	500	500	1.27788	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Sample	Fixed	Carry	500	482	1.8701	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Sample	Fixed	One more	500	500	1.3056	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Sample	Measured	Carry	500	480	1.87614	500	-
+f84v	No	69	53	51	2	2	-	10.44548	1	Sample	Measured	One more	500	500	1.31036	500	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Middle	Fixed	Carry	500	476	1.9403	0	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Middle	Fixed	One more	500	500	1.3333	28	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Middle	Measured	Carry	500	475	1.96087	1	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Middle	Measured	One more	500	500	1.31948	33	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Sample	Fixed	Carry	500	449	2.004	0	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Sample	Fixed	One more	500	496	1.38164	18	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Sample	Measured	Carry	500	442	1.98286	0	-
+f85r1	No	92	72	69	1	2	-	0.88113	0	Sample	Measured	One more	500	496	1.36802	27	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Middle	Fixed	Carry	500	468	1.9465	1	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Middle	Fixed	One more	500	500	1.29485	40	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Middle	Measured	Carry	500	469	1.91605	1	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Middle	Measured	One more	500	500	1.31014	34	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Sample	Fixed	Carry	500	440	1.9887	0	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Sample	Fixed	One more	500	497	1.37542	28	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Sample	Measured	Carry	500	460	1.9504	1	-
+f85r1	No	92	72	69	1	2	-	0.88113	1	Sample	Measured	One more	500	496	1.38903	21	-
+f86v3	No	58	43	14	29	2	f86v3.23 f86v3.24 f86v3.26 f86v3.27 f86v3.29 f86v3.31 f86v3.32 f86v3.34	22.52433	-	-	-	-	-	-	-	-	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Middle	Fixed	Carry	500	496	1.63465	6	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Middle	Fixed	One more	500	500	1.08042	130	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Middle	Measured	Carry	500	492	1.66614	6	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Middle	Measured	One more	500	500	1.05828	139	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Sample	Fixed	Carry	500	491	1.71377	3	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Sample	Fixed	One more	500	500	1.12796	92	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Sample	Measured	Carry	500	490	1.72754	2	-
+f86v5	No	86	67	65	1	2	-	0.92904	0	Sample	Measured	One more	500	500	1.12317	101	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Middle	Fixed	Carry	500	497	1.67553	5	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Middle	Fixed	One more	500	500	1.07681	123	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Middle	Measured	Carry	500	489	1.69434	3	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Middle	Measured	One more	500	500	1.07704	116	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Sample	Fixed	Carry	500	490	1.71916	0	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Sample	Fixed	One more	500	500	1.13866	102	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Sample	Measured	Carry	500	487	1.70654	1	-
+f86v5	No	86	67	65	1	2	-	0.92904	1	Sample	Measured	One more	500	500	1.11707	124	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Middle	Fixed	Carry	500	432	2.05629	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Middle	Fixed	One more	500	500	0.96863	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Middle	Measured	Carry	500	406	2.03426	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Middle	Measured	One more	500	500	0.94105	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Sample	Fixed	Carry	500	401	2.10099	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Sample	Fixed	One more	500	500	1.02154	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Sample	Measured	Carry	500	430	2.02625	500	-
+f93r	No	25	12	12	0	2	-	9.70474	0	Sample	Measured	One more	500	500	0.9976	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Middle	Fixed	Carry	500	415	2.03961	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Middle	Fixed	One more	500	500	0.99263	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Middle	Measured	Carry	500	429	2.02244	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Middle	Measured	One more	500	500	0.99389	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Sample	Fixed	Carry	500	415	1.97842	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Sample	Fixed	One more	500	500	1.04082	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Sample	Measured	Carry	500	418	2.07247	500	-
+f93r	No	25	12	12	0	2	-	9.70474	1	Sample	Measured	One more	500	500	1.05515	500	-

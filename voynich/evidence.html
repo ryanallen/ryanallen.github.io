@@ -1781,6 +1781,15 @@
   <div class="data" data-src="data/tests/room-fill.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-fill.tsv" download>Download the scores</a> <a href="data/tests/code/room-fill.py" download>Get room-fill.py</a> <a href="data/tests/code/room-edge.py" download>room-edge.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-steady.tsv" download>room-steady.tsv</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a> <a href="data/tests/room-ruler.tsv" download>room-ruler.tsv</a> <a href="data/tests/room-agree.tsv" download>room-agree.tsv</a> <a href="data/tests/room-hard.tsv" download>room-hard.tsv</a></p>
 
+  <h2 id="room-sizes">What if I give the writer the right size words?</h2>
+  <p>I borrowed 3,299 word widths from the insides of lines on 44 pages. I took the gaps between those words too, leaving out 48 places where boxes overlapped. I left out f86v3 because some lines turn and my ruler only goes left to right.</p>
+  <p>I drew widths at random from the same page. For each space I either drew a gap or used the middle gap. I tried starting every line in the same place and starting where the first word sat. Where I couldn’t place that word, I used the page’s middle start.</p>
+  <p>I put the edge at the farthest end I measured, then a letter farther out. I tried <a href="#room-fill">saving the next word for the next line</a> with and without a choice of four extra words.</p>
+  <p>I picked pages by the same cutoff on both sides. Then I tried keeping just the same 31 pages on both sides regardless of how straight the made-up pages came out. I made 500 sets at each setting. The last two columns count how many sets came out at least as straight and how many real pages I compared.</p>
+  <p>For a single page I counted how often it passed and how often it came out at least as straight as the original. For a set I used the middle spread and the middle number passing. I used letter widths for the spread.</p>
+  <div class="data" data-src="data/tests/room-sizes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-sizes.tsv" download>Download the scores</a> <a href="data/tests/code/room-sizes.py" download>Get room-sizes.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/room-fill.tsv" download>room-fill.tsv</a> <a href="data/tests/room-steady.tsv" download>room-steady.tsv</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
