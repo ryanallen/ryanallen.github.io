@@ -5247,6 +5247,28 @@
   <div class="data" data-src="data/tests/plant-sheet-length.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-sheet-length.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-length.py" download>Get plant-sheet-length.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
 
+  <h2 id="plant-sheet-words">Which words account for the drop?</h2>
+  <p>I got <i>chor</i> again. It also came first in my <a href="#plant-ten">forty-word test</a>. Prescott Currier pointed out how often <i>chor</i> and <i>chol</i> turn up in A compared with B. <a href="https://doi.org/10.1080/01611194.2019.1596999">Torsten Timm and Andreas Schinner</a> describe the two words tapering off as the mix of words changes.</p>
+  <p>I stayed with A. I kept the commonest word out and counted how much each other spelling contributed to the <a href="#plant-sheet-pairs">drop in matches per 10,000</a>. A positive number here means more matches on the early sheets.</p>
+  <p>I picked five spellings on the fronts of the leaves and checked their total on the backs. I swapped fronts and backs and averaged the two answers. I mixed the sheets 1,999 times and let each mix pick its own five again.</p>
+  <p>None of the 24 made-up books got as high an average as the first typed copy. The fronts and backs belong to the same leaves. I wanted to try this on separate bundles too.</p>
+  <div class="data" data-src="data/tests/plant-sheet-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-words.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-words.py" download>Get plant-sheet-words.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a></p>
+
+  <h2 id="plant-sheet-parts">Does chor still come first after allowing for short words?</h2>
+  <p>I let the words trade places with others of the <a href="#plant-sheet-length">same length</a>, counting groups like <i>ch</i> as one. For each spelling I subtracted the drop in matches I’d expect from the lengths.</p>
+  <p>I listed every spelling that could make a pair in the three copies, apart from <i>daiin</i>. The table gives the top five in each made-up book. The unit is matches per 10,000 pairs of places.</p>
+  <p>The five biggest contributions in the first copy add up to about 21. The rest take away about six. None of the 24 made-up books got to 21 with its best five.</p>
+  <div class="data" data-src="data/tests/plant-sheet-parts.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-sheet-parts.tsv" download>Download the scores</a> <a href="data/tests/code/plant-sheet-parts.py" download>Get plant-sheet-parts.py</a> <a href="data/tests/code/plant-sheet-length.py" download>plant-sheet-length.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
+
+  <h2 id="plant-bundle-test">Does it work on another bundle of sheets?</h2>
+  <p>I took the first four bundles and the last four in my sample. I left out the middle one. I kept one early and one late bundle aside each time. That gives 16 comparisons. Those comparisons share pages.</p>
+  <p>I picked <a href="#plant-sheet-words">five words</a> using just the other six bundles and checked them on the two I’d set aside. I gave each sheet the same weight within a bundle and each bundle the same weight.</p>
+  <p>A win means more matches on the early bundle. A tie counts half. I tried all 70 ways to split eight bundles into two groups of four. As high counts groups that did at least as well on extra matches per 10,000. Picks shows the five words I chose most often.</p>
+  <div class="data" data-src="data/tests/plant-bundle-test.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-bundle-test.tsv" download>Download the scores</a> <a href="data/tests/code/plant-bundle-test.py" download>Get plant-bundle-test.py</a> <a href="data/tests/code/plant-sheet-words.py" download>plant-sheet-words.py</a> <a href="data/tests/code/plant-sheet-pairs.py" download>plant-sheet-pairs.py</a> <a href="data/tests/code/plant-favorites-order.py" download>plant-favorites-order.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
