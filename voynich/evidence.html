@@ -2006,6 +2006,20 @@
   <div class="data" data-src="data/tests/stack-once.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-once.tsv" download>Download the scores</a> <a href="data/tests/code/stack-once.py" download>Get stack-once.py</a> <a href="data/tests/code/stack-span.py" download>stack-span.py</a> <a href="data/tests/code/stack-width.py" download>stack-width.py</a></p>
 
+  <h2 id="room-drift">What if the right edge moves as I write?</h2>
+  <p>I kept the <a href="#room-tilt">same seven checks</a> and the same two supplies of words. Each row covers 500 sets of eleven fake pages. Fixed and Slope repeat the earlier checks. Break moves the mark once, left or right, after a random line from the third to the ninth of the twelve I measured.</p>
+  <p>Drift makes eleven little moves. Each goes left or right by the size in the table divided by the square root of eleven. That gives the same average squared distance from the first mark to the last as a single jump of that size. I centered each set of marks on the usual target for that page.</p>
+  <p>Both high counts sets that reached both scores for the order of the lines. Five counts sets that came close on the earlier checks. Seven counts sets that did both at once. The last five columns give the middle results.</p>
+  <div class="data" data-src="data/tests/room-drift.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-drift.tsv" download>Download the scores</a> <a href="data/tests/code/room-drift.py" download>Get room-drift.py</a> <a href="data/tests/code/room-tilt.py" download>room-tilt.py</a> <a href="data/tests/room-tilt.tsv" download>room-tilt.tsv</a> <a href="data/tests/code/room-option.py" download>room-option.py</a> <a href="data/tests/code/room-away.py" download>room-away.py</a> <a href="data/tests/code/room-step.py" download>room-step.py</a></p>
+
+  <h2 id="stack-readers">Do the other copies have the same six signs?</h2>
+  <p>I took the <a href="#stack-once">six neighboring pairs in A</a> that had a repeat. I looked for those same six signs at every word start after the first. I stopped before the last word. I could use starts without a position on the picture this time. Upper and lower give word numbers, counting from one.</p>
+  <p>ZL stands for Zandbergen and Landini. The <a href="#labels-readers">reference copy</a> draws on their work. The three copies can divide a line into words differently. A one at the end means I found at least as many matches as before.</p>
+  <p>I left the first and last word alone and mixed up the others on each line 2,000 times. I counted how often I kept the six signs on both lines and how often I kept as many pairs of starts as before. I picked these six pairs because they matched in the first place.</p>
+  <div class="data" data-src="data/tests/stack-readers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-readers.tsv" download>Download the scores</a> <a href="data/tests/code/stack-readers.py" download>Get stack-readers.py</a> <a href="data/tests/stack-once.tsv" download>stack-once.tsv</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

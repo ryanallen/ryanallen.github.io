@@ -1,0 +1,19 @@
+Upper line	Lower line	Six signs	Earlier hits	Copy	Upper words	Lower words	Hits	Lines within one word	Shuffles	Any hit	As many	As many in copy
+f21v.3	f21v.4	ch o t y ch o	1	ZL	5	3	1	0	2000	194	194	1
+f21v.3	f21v.4	ch o t y ch o	1	Takahashi	5	3	1	0	2000	206	206	1
+f21v.3	f21v.4	ch o t y ch o	1	Reference	5	3	1	0	2000	219	219	1
+f32v.2	f32v.3	d a i i n ch	1	ZL	4	2	1	0	2000	158	158	1
+f32v.2	f32v.3	d a i i n ch	1	Takahashi	4	2	1	0	2000	166	166	1
+f32v.2	f32v.3	d a i i n ch	1	Reference	4	2	1	0	2000	175	175	1
+f58r.18	f58r.19	ch a l y d a	1	ZL	6	3	1	0	2000	38	38	1
+f58r.18	f58r.19	ch a l y d a	1	Takahashi	6	3	1	0	2000	36	36	1
+f58r.18	f58r.19	ch a l y d a	1	Reference	6	3	1	0	2000	34	34	1
+f58v.9	f58v.10	q o k a i i	2	ZL	5, 6	7	2	2	2000	2000	2000	1
+f58v.9	f58v.10	q o k a i i	2	Takahashi	5, 6	7	2	2	2000	2000	2000	1
+f58v.9	f58v.10	q o k a i i	2	Reference	5, 6	7	2	2	2000	2000	2000	1
+f89r2.23	f89r2.24	q o k e e y	2	ZL	5	3, 10	2	2	2000	2000	2000	1
+f89r2.23	f89r2.24	q o k e e y	2	Takahashi	7	3, 12	2	2	2000	2000	2000	1
+f89r2.23	f89r2.24	q o k e e y	2	Reference	7	3, 12	2	2	2000	2000	2000	1
+f89v1.10	f89v1.11	ch e k a l d	1	ZL	7	7	1	0	2000	81	81	1
+f89v1.10	f89v1.11	ch e k a l d	1	Takahashi	7	7	1	0	2000	61	61	1
+f89v1.10	f89v1.11	ch e k a l d	1	Reference	7	None	0	0	2000	0	0	0
