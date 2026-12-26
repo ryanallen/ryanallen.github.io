@@ -5124,6 +5124,16 @@ SAVED = {
         ("length", "Length", str),
         ("error", "Total miss", str),
     ], None),
+    "bath-inside": ("bath-inside", "bath-inside.py", [
+        ("version", "Writer", str),
+        ("number", "Try", str),
+        ("first", "M1", str),
+        ("second", "M2", str),
+        ("third", "M4", str),
+        ("fourth", "M5", str),
+        ("lead", "Inside lead", str),
+        ("flips", "Ties or more", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
