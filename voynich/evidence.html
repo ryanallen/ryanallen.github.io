@@ -5598,6 +5598,26 @@
   <div class="data" data-src="data/tests/recipe-word-writer.tsv">Loading…</div>
   <p class="get"><a href="data/tests/recipe-word-writer.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-writer.py" download>Get recipe-word-writer.py</a> <a href="data/tests/code/recipe-word-lines.py" download>recipe-word-lines.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/star-made-up.py" download>star-made-up.py</a></p>
 
+  <h2 id="recipe-word-switch">Does favoring two endings help?</h2>
+  <p>I made the <a href="#recipe-word-writer">same fourteen pages</a> twice from each of 48 starts. For Favor I turned on the <a href="fake.html#star-words">star setting</a> for endings like <i>keey</i> and <i>keedy</i>.</p>
+  <p>I counted all doubles and how many different words doubled. Pages counts how many pages doubled the word that won on the most pages. Spellings counts every different word in the sample.</p>
+  <p>I took the distance from each count in the book and divided by that count. Average miss gives the average of those four distances as a percent. I compared each fake with each of three readings.</p>
+  <div class="data" data-src="data/tests/recipe-word-switch.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-switch.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-switch.py" download>Get recipe-word-switch.py</a> <a href="data/tests/code/recipe-word-writer.py" download>recipe-word-writer.py</a> <a href="data/tests/code/star-made-up.py" download>star-made-up.py</a></p>
+
+  <h2 id="recipe-word-first">Did I see the word before it doubled?</h2>
+  <p>I looked at <a href="#recipe-word-writer">fourteen star pages</a>. Here means the first use of a word on a page when I can’t find it on any of the other thirteen. Shared means a first use I can find elsewhere. Later means I’ve seen the word on this page already.</p>
+  <p>I needed room on the line for the next word. I mixed words on that line, keeping the first word in place. I let words trade places only when they agreed on ending in <i>y</i> and on whether the word before ended in <i>y</i>.</p>
+  <p>I counted first uses again after each mix. Expected gives the average number of doubles. Reached counts mixes with at least as many. I tried the <a href="#recipe-word-switch">same two settings</a> from 24 new starts.</p>
+  <div class="data" data-src="data/tests/recipe-word-first.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-first.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-first.py" download>Get recipe-word-first.py</a> <a href="data/tests/code/recipe-word-switch.py" download>recipe-word-switch.py</a> <a href="data/tests/code/recipe-word-writer.py" download>recipe-word-writer.py</a></p>
+
+  <h2 id="recipe-word-alone">Which word doubled on just that page?</h2>
+  <p>I kept spellings that occurred twice or more and only on one of the fourteen pages. I checked how often the first two uses were on the same line. Mixes counts how often they sat together in 999 tries with the <a href="#recipe-word-first">same rules for trading places</a>.</p>
+  <p>Agree keeps only lines identical in all three copies with plain letters throughout. I also needed agreement on the page and line of first use. None of the four spellings left gave me two chances on the same line.</p>
+  <div class="data" data-src="data/tests/recipe-word-alone.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-alone.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-alone.py" download>Get recipe-word-alone.py</a> <a href="data/tests/code/recipe-word-first.py" download>recipe-word-first.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
