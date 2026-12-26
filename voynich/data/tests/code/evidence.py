@@ -6383,6 +6383,18 @@ SAVED = {
         ("short", "Short total", float),
         ("both", "dy and sy", float),
     ], None),
+    "plant-bits": ("plant-bits", "plant-bits.py", [
+        ("rule", "Piece", str),
+        ("seed", "Run", int),
+        ("edits", "Replaced", int),
+        ("all", "Changes needed", int),
+        ("rest", "Others", int),
+        ("tiny", "Short", int),
+        ("dy", "dy", int),
+        ("sy", "sy", int),
+        ("unseen", "Unfamiliar", int),
+        ("length", "Mean length", float),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
