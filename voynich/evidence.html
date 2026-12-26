@@ -5432,6 +5432,39 @@
   <div class="data" data-src="data/tests/plant-letter-last.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-last.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-last.py" download>Get plant-letter-last.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-y-download.py" download>plant-y-download.py</a></p>
 
+  <h2 id="plant-letter-pictures">Can the letters pick the right plant?</h2>
+  <p>I took two plant pages on the same sheet. One drawing had <a href="#plant-leaf-search">smooth leaves</a>. The other didn’t. Which was which? I counted how often the <a href="#plant-letter-sides">15 letters</a> turned up in words among the last 36 on each page.</p>
+  <p>I gave a letter more say where its rate differed more between the two kinds of plant on the other sheets. I multiplied those differences by the differences in the pair and added them up. I gave ties half a point and every sheet the same weight.</p>
+  <p>I tried again with words used more than once in the sample. I also tried word count and average length on their own. I did the same for large and very large leaves. I mixed the drawings within sheets 4,999 times, counting ties and wins on the same test and on any test. I kept the actual drawings fixed for the fakes.</p>
+  <div class="data" data-src="data/tests/plant-letter-pictures.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-pictures.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-pictures.py" download>Get plant-letter-pictures.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
+  <h2 id="plant-letter-distance">Keep the number of clues the same</h2>
+  <p>I used the <a href="#plant-letter-apart">groups of 15 words</a> from the last 36. Far leaves six words between the groups. For Near I put the two groups together and left six words off the front or the back. I averaged those two scores.</p>
+  <p>I also mixed up the 36 words on each page 199 times. I kept a sheet only if I could score both directions every time. The last two columns count mixes that scored as low as Far or Near. Both averages the two directions.</p>
+  <div class="data" data-src="data/tests/plant-letter-distance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-distance.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-distance.py" download>Get plant-letter-distance.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a></p>
+
+  <h2 id="plant-letter-ranks">Give the bigger and smaller tests a fair chance</h2>
+  <p>I ranked each <a href="#plant-letter-pictures">drawing score</a> against the 4,999 mixes for that same guess. Rank counts scores at least that high, including the book’s own. Any lets each mix take the best rank it got in twelve tries.</p>
+  <p>Together takes the worst rank and lowest score from the three typed copies for each guess. I kept the same pictures together for all three. Low and High are for the smooth leaf guess with all the words, leaving one sheet out at a time.</p>
+  <div class="data" data-src="data/tests/plant-letter-ranks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-ranks.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-ranks.py" download>Get plant-letter-ranks.py</a> <a href="data/tests/code/plant-letter-pictures.py" download>plant-letter-pictures.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a></p>
+
+  <h2 id="plant-letter-agree">Keep only the words all three copies put on the same line</h2>
+  <p>I compared the last 36 clear words on each page. If I found a spelling twice on a line in one copy and once in the others, I kept one. That tells me the line, though I might still have the wrong word on it.</p>
+  <p>I counted which words turned up just once among the ones I kept. I tried <a href="#plant-letter-exchange">putting them back</a> across the fold and trading them between leaves, giving each sheet one vote.</p>
+  <p>I also kept just as many words per page chosen at random in the first copy, ZL. I made 199 tries. In the fakes I kept the same places as in ZL, choosing the earliest where a word repeats.</p>
+  <div class="data" data-src="data/tests/plant-letter-agree.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-agree.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-agree.py" download>Get plant-letter-agree.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-letter-exchange.py" download>plant-letter-exchange.py</a></p>
+
+  <h2 id="plant-letter-near">Keep the same pair of words and move the clues</h2>
+  <p>I split the <a href="#plant-letter-apart">last 36 words</a> into three groups of twelve. To place words from the first group I took clues from the middle group, then tried the last group. I tried the other direction too.</p>
+  <p>For clues I took up to six words from each group, starting at the end closest to the words I was placing. I used only words I’d seen more than once. I took the same number of clues for Near and Far on each page.</p>
+  <p>I kept sheets with pairs I could try both ways. Both averages the two directions. Low and High leave one sheet out. Wins counts sheets where Near did better. I traded the two scores on each sheet every way I could and counted ties and bigger gains.</p>
+  <div class="data" data-src="data/tests/plant-letter-near.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-near.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-near.py" download>Get plant-letter-near.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
