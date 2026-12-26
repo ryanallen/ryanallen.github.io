@@ -4774,6 +4774,27 @@
   <div class="data" data-src="data/tests/star-length-order.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-length-order.tsv" download>Download the scores</a> <a href="data/tests/code/star-length-order.py" download>Get star-length-order.py</a> <a href="data/tests/code/star-breaks.py" download>star-breaks.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a></p>
 
+  <h2 id="star-pair-search">Can a fake match the busiest sheet if it picks its own words?</h2>
+  <p>I tried <a href="#star-groups">the same count</a> on 32 sets of made-up pages. I also tried mixing the words on each page of the book 999 times.</p>
+  <p>Fixed uses <i>qokeey</i> and <i>qokeedy</i>. Leaders takes the two words that double most in each set. Best tries every pair among the twenty commonest words and takes the highest count on any one sheet.</p>
+  <p>Doubles counts identical neighbors for the two spellings together. Runs counts stretches of at least two marks touching, even if the spellings differ. A hit needs a run and another mark apart from it.</p>
+  <div class="data" data-src="data/tests/star-pair-search.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-pair-search.tsv" download>Download the scores</a> <a href="data/tests/code/star-pair-search.py" download>Get star-pair-search.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a> <a href="data/tests/code/star-all-doubles.py" download>star-all-doubles.py</a></p>
+
+  <h2 id="star-marked">Which lines went missing in the reference copy?</h2>
+  <p>I checked where <a href="#star-groups">a pair and a separate mark</a> showed up together. Plain stops at numbered signs. Two lets clear numbered words stay on the line. I still marked just <i>qokeey</i> and <i>qokeedy</i>.</p>
+  <p>Three also marks <a href="#star-d-forms"><i>qokee@152y</i></a>. I left every spelling as I found it. For Two I tried trading the marks between the two kinds of <i>qokeedy</i> on each page.</p>
+  <p>As few counts mixes that gave me a total as small or smaller. As low does the same for the busiest sheet. Zero tries means I didn’t mix that row.</p>
+  <div class="data" data-src="data/tests/star-marked.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-marked.tsv" download>Download the scores</a> <a href="data/tests/code/star-marked.py" download>Get star-marked.py</a> <a href="data/tests/code/star-d-forms.py" download>star-d-forms.py</a> <a href="data/tests/code/star-groups.py" download>star-groups.py</a></p>
+
+  <h2 id="star-shared-lines">Which hits have the same gaps in every copy?</h2>
+  <p>In <a href="https://collections.library.yale.edu/iiif/2/1006265/790,892,675,192/full/0/default.jpg">line 13 of 108v at Yale</a> look at the three words in the middle row. All three have a tail at the end. The first two look straighter to me. The reference copy gives both the number 222.</p>
+  <p>I marked <a href="#star-marked">the same spellings as before</a> with an x. A dash stands for a word between marks. A dot means no hit. I tried both choices for uncertain spaces in each copy.</p>
+  <p>I mixed the reference lines on their page 4,999 times. No mix matched as many lines or got as many of the gaps right. The copies share earlier readings.</p>
+  <div class="data" data-src="data/tests/star-shared-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-shared-lines.tsv" download>Download the scores</a> <a href="data/tests/code/star-shared-lines.py" download>Get star-shared-lines.py</a> <a href="data/tests/code/star-marked.py" download>star-marked.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
