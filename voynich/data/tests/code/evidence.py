@@ -5333,6 +5333,18 @@ SAVED = {
         ("dx", "Across", str),
         ("dy", "Down", str),
     ], None),
+    "labels-bridge": ("labels-bridge", "labels-bridge.py", [
+        ("source", "Picture", str),
+        ("kind", "By eye or gap", str),
+        ("radius", "Radius", str),
+        ("total", "Pictures", str),
+        ("base", "Close before", str),
+        ("now", "Close after", str),
+        ("gained", "Gained", str),
+        ("lost", "Lost", str),
+        ("missing", "No hole", str),
+        ("off", "Too far", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
