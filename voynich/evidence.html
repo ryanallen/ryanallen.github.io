@@ -2715,6 +2715,18 @@
   <div class="data" data-src="data/tests/star-flips.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-flips.tsv" download>Download the scores</a> <a href="data/tests/code/star-flips.py" download>Get star-flips.py</a> <a href="data/tests/code/star-backs.py" download>star-backs.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
 
+  <h2 id="pages-faces">Do the words go together on one face of the sheet?</h2>
+  <p>Fold a sheet once. The front of the first leaf goes with the back of the second on the outside. The two pages left go together on the inside, even if more sheets sit between them.</p>
+  <p>I checked <a href="https://www.voynich.nu/hist/reeds/quires.html">Jim Reeds’s diagram</a> against my list of sheets based on the Beinecke’s description. I kept 27 plain sheets with the same hand, subject group and spelling group on all four pages. I left out foldouts.</p>
+  <p>The diagram says 6 twice where I have leaves 6 and 7. I tried leaving out the sheet with 7 on it too.</p>
+  <p><a href="https://www.voynich.nu/hist/list/a1999G.txt">Jorge Stolfi</a> counted words by whole leaf in the bath pages. I checked the first six entries for leaves 79 and 80 in his July 14 letter. I matched both numbers twice. He used a different typed copy.</p>
+  <p>I took <a href="#pages-fold">50 words per page</a> and worked out how many different words I’d expect the two pages to share. I averaged the inside and outside, then turned the second leaf over and tried again.</p>
+  <p>The right way up won by 0.14 words. I picked which leaves to turn over at random. I got at least that much 7,600 times out of 50,000. Leaving out the doubtful sheet I got 0.16 words.</p>
+  <p>I made up pages by picking from a pile of words for each sheet. I got almost no difference. With a separate pile per face I got nearly one extra word. Both ways my pages shared too many words overall.</p>
+  <p>H is plants, B is baths and S is stars. Low to High covers the middle 95% of tries. I compared each try with the real difference.</p>
+  <div class="data" data-src="data/tests/pages-faces.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-faces.tsv" download>Download the scores</a> <a href="data/tests/code/pages-faces.py" download>Get pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-fold.py" download>pages-fold.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
