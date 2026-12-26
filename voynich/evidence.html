@@ -2305,6 +2305,18 @@
   <div class="data" data-src="data/tests/labels-edges.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-edges.tsv" download>Download the scores</a> <a href="data/tests/code/labels-edges.py" download>Get labels-edges.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a> <a href="data/tests/code/labels-auto.py" download>labels-auto.py</a></p>
 
+  <h2 id="labels-rings">What if the next letter has a hole too?</h2>
+  <p>I used <a href="#labels-holes">the plain rings</a> and put an identical one on either side, 34 pixels away. I tried cutting a gap five pixels across at the top of the middle ring, then at the right instead. I counted how often I landed more than halfway to the next ring. In the handwriting I only know how far I was from my mark.</p>
+  <p>I took the same list of holes each time. I picked the one nearest the original guess, then tried the guess I got <a href="#labels-edges">from the right edge</a>. Partner borrows the other word’s distance from the middle of the box. I measured the tilt at the hole I picked. The tilt columns count complete pairs only.</p>
+  <div class="data" data-src="data/tests/labels-rings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-rings.tsv" download>Download the scores</a> <a href="data/tests/code/labels-rings.py" download>Get labels-rings.py</a> <a href="data/tests/code/labels-holes.py" download>labels-holes.py</a> <a href="data/tests/code/labels-edges.py" download>labels-edges.py</a></p>
+
+  <h2 id="room-level">Can the words on either side tell me where the line is?</h2>
+  <p>I drew an imaginary straight line from the center of the word box on the left to the center of the one on the right. I took the height where it passed through the middle of the word I wanted. I needed the boxes in order, with the right spellings. The program prints the measurements for <a href="#room-strips">the five pairs in the picture</a>.</p>
+  <p>I kept only the words I could measure both ways. I used <a href="#room-dots">the same gaps and the middle 96% of the ink</a>. Ink is the share of wins at the original height. Neighbors uses the height I got from the words either side. Change subtracts the first from the second. I traded the widths together. Low and high cover the middle 95% of trades. I also took out every line marked as the end of a paragraph.</p>
+  <div class="data" data-src="data/tests/room-level.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-level.tsv" download>Download the scores</a> <a href="data/tests/code/room-level.py" download>Get room-level.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

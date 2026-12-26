@@ -1,0 +1,61 @@
+Group	Picture	Guide	Words	Missing	Close	Far	Neighbor	Tilt	Pairs	a higher	Equal	a minus o	Trades	As high	Either way
+Earlier	One	Original	26	1	25	0	0	Center	12	0	12	0.0	4096	4096	4096
+Earlier	One	Original	26	1	25	0	0	Five heights	12	0	12	0.0	4096	4096	4096
+Earlier	One	Right	26	1	25	0	0	Center	12	0	12	0.0	4096	4096	4096
+Earlier	One	Right	26	1	25	0	0	Five heights	12	0	12	0.0	4096	4096	4096
+Earlier	One	Partner	26	1	25	0	0	Center	12	0	12	0.0	4096	4096	4096
+Earlier	One	Partner	26	1	25	0	0	Five heights	12	0	12	0.0	4096	4096	4096
+Earlier	Three	Original	26	0	23	0	3	Center	13	0	13	0.0	8192	8192	8192
+Earlier	Three	Original	26	0	23	0	3	Five heights	13	0	13	0.0	8192	8192	8192
+Earlier	Three	Right	26	0	24	0	2	Center	13	0	13	0.0	8192	8192	8192
+Earlier	Three	Right	26	0	24	0	2	Five heights	13	0	13	0.0	8192	8192	8192
+Earlier	Three	Partner	26	0	21	0	5	Center	13	0	13	0.0	8192	8192	8192
+Earlier	Three	Partner	26	0	21	0	5	Five heights	13	0	13	0.0	8192	8192	8192
+Earlier	Open top	Original	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open top	Original	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Open top	Right	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open top	Right	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Open top	Partner	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open top	Partner	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Open right	Original	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open right	Original	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Open right	Right	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open right	Right	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Open right	Partner	26	6	0	0	20	Center	8	0	8	0.0	256	256	256
+Earlier	Open right	Partner	26	6	0	0	20	Five heights	8	0	8	0.0	256	256	256
+Earlier	Ink	Original	26	6	14	6	-	Center	7	4	0	0.432496	128	15	30
+Earlier	Ink	Original	26	6	14	6	-	Five heights	7	3	0	0.061224	128	51	102
+Earlier	Ink	Right	26	6	14	6	-	Center	7	5	0	0.531397	128	7	14
+Earlier	Ink	Right	26	6	14	6	-	Five heights	7	4	0	0.244898	128	24	48
+Earlier	Ink	Partner	26	6	12	8	-	Center	7	4	0	0.449765	128	12	24
+Earlier	Ink	Partner	26	6	12	8	-	Five heights	7	3	0	0.181842	128	35	70
+Fresh	One	Original	20	1	19	0	0	Center	9	0	9	0.0	512	512	512
+Fresh	One	Original	20	1	19	0	0	Five heights	9	0	9	0.0	512	512	512
+Fresh	One	Right	20	1	19	0	0	Center	9	0	9	0.0	512	512	512
+Fresh	One	Right	20	1	19	0	0	Five heights	9	0	9	0.0	512	512	512
+Fresh	One	Partner	20	1	19	0	0	Center	9	0	9	0.0	512	512	512
+Fresh	One	Partner	20	1	19	0	0	Five heights	9	0	9	0.0	512	512	512
+Fresh	Three	Original	20	0	16	0	4	Center	10	0	10	0.0	1024	1024	1024
+Fresh	Three	Original	20	0	16	0	4	Five heights	10	0	10	0.0	1024	1024	1024
+Fresh	Three	Right	20	0	17	0	3	Center	10	0	10	0.0	1024	1024	1024
+Fresh	Three	Right	20	0	17	0	3	Five heights	10	0	10	0.0	1024	1024	1024
+Fresh	Three	Partner	20	0	16	0	4	Center	10	0	10	0.0	1024	1024	1024
+Fresh	Three	Partner	20	0	16	0	4	Five heights	10	0	10	0.0	1024	1024	1024
+Fresh	Open top	Original	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open top	Original	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Open top	Right	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open top	Right	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Open top	Partner	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open top	Partner	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Open right	Original	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open right	Original	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Open right	Right	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open right	Right	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Open right	Partner	20	3	0	0	17	Center	7	0	7	0.0	128	128	128
+Fresh	Open right	Partner	20	3	0	0	17	Five heights	7	0	7	0.0	128	128	128
+Fresh	Ink	Original	20	4	11	5	-	Center	6	5	0	0.739011	64	2	4
+Fresh	Ink	Original	20	4	11	5	-	Five heights	6	5	0	0.977106	64	2	4
+Fresh	Ink	Right	20	4	10	6	-	Center	6	5	0	0.450549	64	2	4
+Fresh	Ink	Right	20	4	10	6	-	Five heights	6	4	0	0.832418	64	4	8
+Fresh	Ink	Partner	20	4	10	6	-	Center	6	5	0	0.672161	64	4	8
+Fresh	Ink	Partner	20	4	10	6	-	Five heights	6	6	0	1.012821	64	1	2
