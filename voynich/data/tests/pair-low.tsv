@@ -1,0 +1,93 @@
+Text	Layout	Starting number	Words	Pages	Stretches	Biggest difference	Pages reaching four	Mixes	Maximum as low	Page count as low	Average pages
+Book	Working	553000	25209	165	17164	4	15	1000	416	998	8.39
+Book	Plants	553100	5935	76	3110	4	3	1000	577	564	3.305
+Writer 1	Working	553001	25209	165	17164	5	12	100	88	97	7.51
+Writer 1	Plants	553101	5935	76	3110	4	5	100	63	96	2.8
+Writer 2	Working	553002	25209	165	17164	5	6	100	95	44	6.83
+Writer 2	Plants	553102	5935	76	3110	3	0	100	16	16	1.63
+Writer 3	Working	553003	25209	165	17164	4	11	100	23	94	8.06
+Writer 3	Plants	553103	5935	76	3110	4	3	100	86	90	1.84
+Writer 4	Working	553004	25209	165	17164	4	10	100	45	84	7.66
+Writer 4	Plants	553104	5935	76	3110	4	2	100	64	34	3.09
+Writer 5	Working	553005	25209	165	17164	5	5	100	89	23	7.06
+Writer 5	Plants	553105	5935	76	3110	4	1	100	63	20	2.85
+Writer 6	Working	553006	25209	165	17164	4	6	100	34	41	7.15
+Writer 6	Plants	553106	5935	76	3110	4	3	100	70	85	2.36
+Writer 7	Working	553007	25209	165	17164	5	9	100	95	91	6.14
+Writer 7	Plants	553107	5935	76	3110	5	2	100	100	68	2.14
+Writer 8	Working	553008	25209	165	17164	5	14	100	93	88	10.78
+Writer 8	Plants	553108	5935	76	3110	5	5	100	96	91	3.04
+Writer 9	Working	553009	25209	165	17164	5	10	100	87	58	10.03
+Writer 9	Plants	553109	5935	76	3110	5	5	100	95	97	2.54
+Writer 10	Working	553010	25209	165	17164	4	6	100	68	69	5.49
+Writer 10	Plants	553110	5935	76	3110	4	3	100	74	84	2.21
+Writer 11	Working	553011	25209	165	17164	5	10	100	80	59	9.74
+Writer 11	Plants	553111	5935	76	3110	5	2	100	97	74	1.69
+Writer 12	Working	553012	25209	165	17164	4	9	100	34	65	8.46
+Writer 12	Plants	553112	5935	76	3110	4	1	100	51	7	3.5
+Writer 13	Working	553013	25209	165	17164	5	7	100	95	63	6.77
+Writer 13	Plants	553113	5935	76	3110	5	4	100	97	96	1.91
+Writer 14	Working	553014	25209	165	17164	5	11	100	88	75	9.9
+Writer 14	Plants	553114	5935	76	3110	3	0	100	25	25	1.47
+Writer 15	Working	553015	25209	165	17164	5	14	100	85	82	11.49
+Writer 15	Plants	553115	5935	76	3110	4	2	100	67	36	2.97
+Writer 16	Working	553016	25209	165	17164	4	9	100	30	52	9.69
+Writer 16	Plants	553116	5935	76	3110	4	1	100	69	26	2.65
+Quadrada 1	Working	553017	25209	165	17164	6	9	100	100	68	8.32
+Quadrada 1	Plants	553117	5935	76	3110	4	3	100	79	82	2.32
+Quadrada 2	Working	553018	25209	165	17164	4	11	100	51	98	7.15
+Quadrada 2	Plants	553118	5935	76	3110	4	2	100	80	44	2.9
+Quadrada 3	Working	553019	25209	165	17164	4	4	100	46	22	5.98
+Quadrada 3	Plants	553119	5935	76	3110	4	1	100	87	48	1.72
+Quadrada 4	Working	553020	25209	165	17164	4	9	100	62	93	6.08
+Quadrada 4	Plants	553120	5935	76	3110	3	0	100	7	7	2.21
+Quadrada 5	Working	553021	25209	165	17164	6	10	100	100	90	7.24
+Quadrada 5	Plants	553121	5935	76	3110	3	0	100	21	21	1.57
+Admonter Benediktinerregel (M508-N0)	German	553200	5935	76	3110	6	2	100	100	50	2.59
+Augsburger Stadtbuch (M411-G1)	German	553201	5935	76	3110	4	8	100	51	96	5.24
+Bartholomäus (M1) (M302-G1)	German	553202	5935	76	3110	6	13	100	99	100	6.02
+Baumgarten geistlicher Herzen (L) (M401-G1)	German	553203	5935	76	3110	5	6	100	94	83	4.68
+Berliner Evangelistar (M402y-N1)	German	553204	5935	76	3110	4	5	100	62	55	5.55
+Deutschordensregeln und -statuten (M527-N0)	German	553206	5935	76	3110	5	10	100	95	100	4.55
+Hermann von Fritzlar: Heiligenleben (M407-G1)	German	553210	5935	76	3110	4	5	100	65	83	3.83
+Hoffmannsche Predigtsammlung (M165-G1)	German	553211	5935	76	3110	5	7	100	99	99	2.7
+Jenaer Martyrologium (M408-G1)	German	553212	5935	76	3110	5	7	100	87	61	6.71
+Johannes Tauler: Predigten (W2) (M340-G1)	German	553213	5935	76	3110	8	6	100	100	100	2.73
+Kölner Klosterpredigten (M547-N)	German	553214	5935	76	3110	5	7	100	95	94	4.49
+Leysersche Predigten (M/G T 15) (M168-N1)	German	553215	5935	76	3110	5	6	100	97	95	3.16
+Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers (M193-N1)	German	553216	5935	76	3110	5	11	100	98	100	4.2
+Mitteldeutsche Predigten (K) (M330-G1)	German	553217	5935	76	3110	4	6	100	76	93	3.57
+Mühlhäuser Rechtsbuch (N) (M320-G1)	German	553218	5935	76	3110	4	2	100	76	27	3.5
+Nikolaus von Straßburg: Predigten (C) (M322-G1)	German	553219	5935	76	3110	4	6	100	73	97	3.42
+Rede von den 15 Graden (P) (M404-G1)	German	553220	5935	76	3110	4	7	100	83	100	2.52
+Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162) (M337-G1)	German	553221	5935	76	3110	4	4	100	71	67	4.17
+Schwarzwälder Predigten (Gr) (M332-G1)	German	553222	5935	76	3110	5	6	100	96	87	4.1
+Trierer Interlinearversion zum Psalter (M188-G1)	German	553223	5935	76	3110	4	3	100	70	48	3.92
+Wien-Münchner Evangelienübersetzung (M067-G1)	German	553225	5935	76	3110	7	10	100	98	86	7.58
+Wiener Notker (M242-G1)	German	553226	5935	76	3110	4	1	100	82	43	1.79
+Windberger Psalter (M195-G1)	German	553228	5935	76	3110	4	5	100	73	95	2.88
+Das Buch von guter Speise (A) (M539-N0)	German	553229	5935	76	3110	5	19	100	81	100	11.47
+Albert von Augsburg: Leben des heiligen Ulrich (M503-N1)	German	553230	5935	76	3110	4	5	100	80	98	2.5
+Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M) (M357-G1)	German	553232	5935	76	3110	5	5	100	97	95	2.51
+Der Wilde Mann: Dichtungen (M243-N1)	German	553233	5935	76	3110	4	1	100	83	43	1.83
+Der arme Hartmann: Rede vom Glauben (M103-G1)	German	553234	5935	76	3110	6	6	100	100	91	3.81
+Die Jüngere Judith (M119-N1)	German	553236	5935	76	3110	4	7	100	52	92	4.67
+Gottfried von Straßburg: Tristan (M342-G1)	German	553238	5935	76	3110	5	5	100	97	98	2.56
+Graf Rudolf (M100-G1)	German	553239	5935	76	3110	4	1	100	85	33	2.31
+Hartmann von Aue: Iwein (B) (M312-G1)	German	553240	5935	76	3110	7	4	100	100	93	2.57
+Hugo von Langenstein: Martina (M317-G1)	German	553243	5935	76	3110	4	4	100	98	100	1.12
+Kaiserchronik A (V) (M121y2-N)	German	553245	5935	76	3110	4	2	100	88	66	1.85
+Kaiserchronik A (V) [Ausschnitt] (M121V-G1)	German	553246	5935	76	3110	4	3	100	84	87	1.94
+König Rother (H) (M206-N1)	German	553247	5935	76	3110	3	0	100	34	34	0.98
+Landgraf Ludwigs Kreuzfahrt (M315-G1)	German	553248	5935	76	3110	4	2	100	86	69	1.92
+Leben der heiligen Elisabeth (A) (M305-G1)	German	553249	5935	76	3110	4	5	100	71	97	2.56
+Marien Himmelfahrt (M310-G1)	German	553251	5935	76	3110	4	5	100	93	99	1.96
+Pfaffe Konrad: 'Rolandslied' (A) (M205A-N1)	German	553253	5935	76	3110	4	2	100	80	70	1.86
+Rheinisches Marienlob (M335-G1)	German	553254	5935	76	3110	4	4	100	86	89	2.29
+St. Galler (mittelrheinisches) Passionsspiel (M532-N0)	German	553255	5935	76	3110	4	1	100	98	85	0.65
+Straßburger Alexander (M008-G1)	German	553256	5935	76	3110	4	5	100	80	94	2.75
+Vorauer Joseph (Bücher Mosis 2) (M116-N1)	German	553257	5935	76	3110	4	6	100	76	97	3.06
+Vorauer Moses (Bücher Mosis 3) (M149-N1)	German	553258	5935	76	3110	4	9	100	42	98	5.0
+Wiener Genesis (M088-N1)	German	553261	5935	76	3110	5	3	100	94	35	4.68
+Winsbeke und Winsbekin (I[J]) (M355-G1)	German	553262	5935	76	3110	4	2	100	93	92	1.11
+Wolfram von Eschenbach: Parzival (D) (M325-G1)	German	553263	5935	76	3110	4	1	100	88	61	1.3
