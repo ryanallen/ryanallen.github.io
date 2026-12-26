@@ -2616,6 +2616,16 @@
   <div class="data" data-src="data/tests/room-last-space.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-last-space.tsv" download>Download the scores</a> <a href="data/tests/code/room-last-space.py" download>Get room-last-space.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
 
+  <h2 id="room-gap-twins">How wide is that space?</h2>
+  <p>I found 69 lines where <a href="#room-last-space">the last word</a> and an earlier word each had a doubtful space. On 48 I could use a single doubtful space between letters in each word. I took the nearest such word going back.</p>
+  <p>I mixed up pictures of those words. I had AI read the ruler at the edges of the two letters, skipping the tails. I showed the spelling. Sometimes you could see the margin.</p>
+  <p>I slipped in six made-up gaps. It got all six down to the pixel. I also put ten pictures in twice. On cards 69 and 83 it picked two different gaps. Both readings were marked doubtful. Even on clear ones the widths could be nine pixels apart.</p>
+  <p>On the 37 lines with two clear readings the earlier gap averaged 17.7 pixels and the last one 19.2. I tossed a coin for each line to see which gap to call last. In 971 of 5,000 tries I got at least that much difference either way.</p>
+  <p>With all the readings the last gap came out 1.75 pixels wider. Where the word boxes also split both words the difference was just 0.58. I can’t tell these gaps apart reliably.</p>
+  <p>Zero is the picture position where the ruler starts counting. Height is the middle of the strip. Change compares the width with the first reading or the known width. Both means both word boxes split at the comma.</p>
+  <div class="data" data-src="data/tests/room-gap-twins.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-gap-twins.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-twins.py" download>Get room-gap-twins.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
