@@ -2427,6 +2427,15 @@
   <div class="data" data-src="data/tests/room-gap-ends.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-gap-ends.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-ends.py" download>Get room-gap-ends.py</a> <a href="data/tests/code/room-ink-ends.py" download>room-ink-ends.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
 
+  <h2 id="room-gap-pairs">Which words did the wider ruler leave out?</h2>
+  <p>I kept the same words in exactly the same places for <a href="#room-gap-ends">both rulers</a>. Both had to find the edges of the word at the end of a full line and of the copy I was comparing it with. I kept the strip 43 pixels high and looked up to 23 pixels either side.</p>
+  <p>On the same 21 Voynich endings, I got 2.52% less width with the little gap and 2.54% less with the big one. In English I got 7.41% and 7.30% less on the same 137 endings.</p>
+  <p>The rows marked Lost are the endings I could only compare with the little gap. The 18 I lost in the Voynich were the ones that looked most squeezed. I got about 21% less width. I lost nine endings in English. I got about 6% less there.</p>
+  <p>I kept the stripes five pixels wide and moved them farther apart. With eleven pixels between stripes, the ruler looking for nine pixels of space fell for the same trick. It told me I’d squeezed the stripes about 15% in the Voynich boxes when I’d kept them the same width.</p>
+  <p>The table gives the change in width as a percent. I traded widths between copies of the same word on each page 2,000 times, separately for each row. I left out short line endings.</p>
+  <div class="data" data-src="data/tests/room-gap-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-gap-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-pairs.py" download>Get room-gap-pairs.py</a> <a href="data/tests/code/room-gap-ends.py" download>room-gap-ends.py</a> <a href="data/tests/code/room-ink-ends.py" download>room-ink-ends.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
