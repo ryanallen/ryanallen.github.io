@@ -2645,6 +2645,15 @@
   <div class="data" data-src="data/tests/room-gap-sort.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-gap-sort.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-sort.py" download>Get room-gap-sort.py</a> <a href="data/tests/code/room-gap-before.py" download>room-gap-before.py</a> <a href="data/tests/code/room-gap-twins.py" download>room-gap-twins.py</a></p>
 
+  <h2 id="room-gap-reader">What did Takahashi do with the small spaces?</h2>
+  <p>I took the <a href="#room-gap-twins">96 doubtful spaces</a> in Zandbergen and Landini’s copy. I ignored spaces and looked for the letters of the whole word in Takeshi Takahashi’s copy. I needed exactly one match on the same line in each copy.</p>
+  <p>I could use 84. Takahashi put a space in 64 and ran the letters together in 20.</p>
+  <p>On just eight lines I had two clear ruler readings and he split one word and joined the other. The gap he split was 1.6 pixels wider on average.</p>
+  <p>I traded which one he split at random. In 3,015 of 5,000 tries I got a difference at least that big either way.</p>
+  <p>Earlier and Last compare each split with every join at that place. Paired compares them on the same line. Wider gives the share where the split was wider. A tie gets half.</p>
+  <div class="data" data-src="data/tests/room-gap-reader.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-gap-reader.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-reader.py" download>Get room-gap-reader.py</a> <a href="data/tests/code/room-gap-twins.py" download>room-gap-twins.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

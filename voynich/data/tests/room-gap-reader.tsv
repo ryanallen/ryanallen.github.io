@@ -1,0 +1,103 @@
+Card	Line	Width	Takahashi	Reading	Place	Splits	Joins	Split width	Joined width	Difference	Wider	Tries	As high	Either way
+1	6	23	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+2	40	12	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+3	5	23	No match	Clear	Last	-	-	-	-	-	-	-	-	-
+4	63	16	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+5	54	17	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+6	2	13	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+7	15	17	Split	Unsure	Earlier	-	-	-	-	-	-	-	-	-
+9	27	17	Split	Unsure	Earlier	-	-	-	-	-	-	-	-	-
+10	13	12	No match	Clear	Last	-	-	-	-	-	-	-	-	-
+11	57	19	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+12	5	25	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+13	41	22	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+14	28	21	Split	Unsure	Earlier	-	-	-	-	-	-	-	-	-
+15	4	18	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+16	51	11	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+18	36	24	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+20	23	22	Split	Unsure	Last	-	-	-	-	-	-	-	-	-
+21	30	24	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+22	1	18	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+24	64	22	Joined	Unsure	Last	-	-	-	-	-	-	-	-	-
+25	59	17	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+26	1	16	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+27	46	14	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+28	43	22	No match	Clear	Earlier	-	-	-	-	-	-	-	-	-
+29	49	16	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+31	39	21	Split	Unsure	Last	-	-	-	-	-	-	-	-	-
+33	4	27	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+34	55	25	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+35	60	15	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+36	8	15	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+37	62	23	No match	Clear	Earlier	-	-	-	-	-	-	-	-	-
+38	15	16	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+39	60	23	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+40	27	17	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+41	39	18	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+42	40	23	No match	Unsure	Last	-	-	-	-	-	-	-	-	-
+43	36	15	Split	Unsure	Last	-	-	-	-	-	-	-	-	-
+44	42	17	Split	Unsure	Last	-	-	-	-	-	-	-	-	-
+45	16	14	Split	Unsure	Last	-	-	-	-	-	-	-	-	-
+46	30	20	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+47	38	13	Split	Unsure	Earlier	-	-	-	-	-	-	-	-	-
+48	28	23	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+50	68	15	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+51	58	21	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+52	59	18	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+53	31	23	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+54	32	20	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+55	53	18	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+56	11	24	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+57	44	22	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+58	57	27	No match	Clear	Earlier	-	-	-	-	-	-	-	-	-
+59	62	23	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+60	58	28	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+61	14	12	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+62	53	26	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+63	23	17	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+64	63	21	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+65	49	16	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+66	26	24	Joined	Clear	Last	-	-	-	-	-	-	-	-	-
+67	32	25	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+68	55	12	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+70	22	21	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+71	24	16	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+72	64	19	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+73	25	14	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+74	19	14	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+75	46	24	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+77	14	11	No match	Clear	Earlier	-	-	-	-	-	-	-	-	-
+78	2	25	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+79	3	12	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+81	51	12	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+83	16	5	No match	Unsure	Earlier	-	-	-	-	-	-	-	-	-
+84	52	22	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+85	6	16	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+86	54	31	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+87	48	18	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+88	44	13	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+89	42	17	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+90	24	16	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+91	22	13	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+92	19	12	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+93	68	19	No match	Clear	Last	-	-	-	-	-	-	-	-	-
+94	3	18	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+95	13	16	No match	Clear	Earlier	-	-	-	-	-	-	-	-	-
+96	48	13	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+97	52	16	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+98	10	16	No match	Clear	Last	-	-	-	-	-	-	-	-	-
+100	8	14	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+102	26	16	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+104	25	15	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+105	10	18	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+107	41	18	Split	Clear	Earlier	-	-	-	-	-	-	-	-	-
+108	43	15	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+109	38	21	No match	Unsure	Last	-	-	-	-	-	-	-	-	-
+110	11	14	Joined	Clear	Earlier	-	-	-	-	-	-	-	-	-
+111	31	18	Split	Clear	Last	-	-	-	-	-	-	-	-	-
+-	-	-	-	Clear	Earlier	25	13	18.24	16.0	2.24	0.632308	5000	316	654
+-	-	-	-	Clear	Last	30	6	19.766667	17.0	2.766667	0.658333	5000	520	1025
+-	-	-	-	Clear	Paired	8	8	19.625	18.0	1.625	0.625	5000	1534	3015
+-	-	-	-	All	Earlier	29	13	18.068966	16.0	2.068966	0.624668	5000	379	740
+-	-	-	-	All	Last	35	7	19.485714	17.714286	1.771429	0.597959	5000	924	1782
+-	-	-	-	All	Paired	12	12	19.166667	17.583333	1.583333	0.666667	5000	1112	2300
