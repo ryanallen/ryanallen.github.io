@@ -2585,6 +2585,27 @@
   <div class="data" data-src="data/tests/room-lost-words.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-lost-words.tsv" download>Download the scores</a> <a href="data/tests/code/room-lost-words.py" download>Get room-lost-words.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a></p>
 
+  <h2 id="room-edge-back">Where do those 283 lines end?</h2>
+  <p>There was a position on the scan for <a href="#room-lost-words">every one of the endings I’d lost</a>. I checked that the last word number matched and that the edges were inside the scan. A box can still be in the wrong place.</p>
+  <p>I kept <a href="#room-washington">the same mark for a full line</a> on each page. I got 245 full lines back. That gave me 984 full lines and 244 that stopped short.</p>
+  <p>On the full lines I got 0.20 fewer signs in the last word in Zandbergen and Landini’s copy with doubtful spaces closed. I got 0.54 fewer with them open. In Takahashi’s I got 0.69 fewer. In the reference copy I got about half a sign less.</p>
+  <p>I kept just the lines where the boxes were in order. I also tried keeping only the endings where the letters matched after joining boxes. I got about a fifth of a sign less both ways with the doubtful spaces closed in the first copy.</p>
+  <p>On 324 full lines all the readings gave the same word count and the same last word. I got about 0.8 fewer signs there. Picking lines where people agree can change the answer too.</p>
+  <p>I traded the last place among all the words after the first on each line. None of 2,000 trades came out as low on all the full lines in any reading. I still have a problem comparing full lines with short ones. Of the lines that stopped short, 175 ended a paragraph.</p>
+  <div class="data" data-src="data/tests/room-edge-back.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-edge-back.tsv" download>Download the scores</a> <a href="data/tests/code/room-edge-back.py" download>Get room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="room-paragraph-stop">Does the line stop short because the paragraph ends?</h2>
+  <p>I used <a href="#room-edge-back">the same lines</a>. On each I took the length of the last word and subtracted the average length of the words inside the line. I compared that difference two ways.</p>
+  <p>First I compared a short line with full lines on the same page. If one finished a paragraph the others had to finish one too. I averaged the full lines and gave each short line one vote.</p>
+  <p>Only 159 of the 244 short lines had a match. Across the different readings I got less than a tenth of a sign either way between short and full lines.</p>
+  <p>Then I compared lines at the ends of paragraphs with other lines on the same page. If one ran up to the margin the others had to as well. This time I could use 86 of the 193 paragraph endings.</p>
+  <p>In Takahashi’s copy the last word gained about 0.7 signs at a paragraph end. In Zandbergen and Landini’s I got almost no difference with doubtful spaces closed and about half a sign with them open.</p>
+  <p>I also tried requiring the same number of words, or allowing one word more or less. With an exact count I could compare only 33 paragraph endings in Takahashi’s copy. The answers depended even more on the reading.</p>
+  <p>I mixed up the differences on each page within the groups I’d kept the same. For exact matches I also mixed only within each word count. These are different ways of looking at the same writing.</p>
+  <div class="data" data-src="data/tests/room-paragraph-stop.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-paragraph-stop.tsv" download>Download the scores</a> <a href="data/tests/code/room-paragraph-stop.py" download>Get room-paragraph-stop.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
