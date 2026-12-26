@@ -43,6 +43,10 @@
     <label>Copying<input id="copy" type="range" min="0" max="3" step="1" value="1"><small>How often the writer copies a word from higher up the page.</small></label>
     <label>Memory<input id="memory" type="range" min="0" max="3" step="1" value="1"><small>How often the writer repeats a pair of words in the same order.</small></label>
     <label>Look-alikes<input id="alike" type="range" min="0" max="3" step="1" value="1"><small>How much a word looks like the ones around it.</small></label>
+    <div class="room" id="long-opening">
+      <label><input id="long-start" type="checkbox" aria-describedby="long-note">Start paragraphs with a longer word</label>
+      <small id="long-note">Try two words with the same first sign and pick the longer one. Later words can change too. This is off for jars and roots. <a href="meaning.html#first-warm">See how it did</a>.</small>
+    </div>
     <div class="room" id="second-turn">
       <label><input id="second" type="checkbox" aria-describedby="second-note">Give a word a second turn</label>
       <small id="second-note">On plant pages, favor a word used once so far. The word just written gets no extra chance. <a href="meaning.html#writer-once">See how it did</a>.</small>
@@ -100,6 +104,7 @@
     <li>Some kinds of words are written twice in a row more than others. Words like <i>chol</i> often are, and words that end in <i>aiin</i> rarely are.</li>
   </ul>
   <h3>At the start and end of lines and paragraphs</h3>
+  <p>If you check <a href="#long-opening">Start paragraphs with a longer word</a>, the writer tries up to eight times to find a second word with the same first sign. If it’s longer, it wins. The writer leaves one-word lines alone.</p>
   <ul>
     <li>If the first word of a line starts with the same letter as the line above, the program throws the word away and writes another. It does that every time for <i>ch</i>, two times in three for <i>o</i> or <i>q</i>, half the time for a tall letter and never for <i>s</i>. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>.</li>
     <li>On the first line of a paragraph, about 4 words in 10 have their <i>k</i> or <i>t</i> turned into <i>p</i> or <i>f</i>. An <i>e</i> right after it becomes <i>ch</i>. <a href="https://github.com/quimqu/voynich-scribe/blob/main/scribe/SCRIBE.md">His notes give the numbers</a>, and <a href="evidence.html#fakes">here are the fakes beside the real book</a>.</li>

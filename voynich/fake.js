@@ -341,6 +341,24 @@ export class Writer {
     return w;
   }
 
+  openingWord(l, i, tab, A, style, firstLine, lean) {
+    const word = this.inventWord(l, i, tab, A, style, firstLine, lean);
+    const signs = letters(word), state = this.state, spare = this.spare;
+    // Draw the alternative separately so a failed search leaves the next draw alone.
+    this.state = (state ^ 0x94d049bb) >>> 0;
+    try {
+      for (let j = 0; j < 8; j++) {
+        const other = this.inventWord(l, i, tab, A, style, firstLine, lean);
+        const parts = letters(other);
+        if (parts[0] === signs[0]) return parts.length > signs.length ? other : word;
+      }
+      return word;
+    } finally {
+      this.state = state;
+      this.spare = spare;
+    }
+  }
+
   inventWord(l, i, tab, A, style, firstLine, lean) {
     const p = this.p, T = this.T, end = i === l.n - 1, tb = end && l.n > 1 ? this.table(l, true) : tab, by = T.lengths[i === 0 ? 'first' : end ? 'last' : 'mid'] || {};
     const c = [], wt = [];
@@ -417,7 +435,11 @@ export class Writer {
         }
         let w = this.remember(ws);
         if (w === null && i > 0 && seen.length && this.random() < p.r_copy * (firstLine ? p.first_copy : 1)) w = this.copyWord(l, i, ws, seen, li, tab, A, style, firstLine);
-        if (w === null) w = this.inventWord(l, i, tab, A, style, firstLine, lean);
+        if (w === null) {
+          const choose = p.longStart && firstLine && i === 0 && n > 1 && section !== 'pharmaceutical';
+          w = choose ? this.openingWord(l, i, tab, A, style, firstLine, lean)
+                     : this.inventWord(l, i, tab, A, style, firstLine, lean);
+        }
         if (firstLine && i > 0 && this.random() < p.p_pf) w = this.flourish(w);
         ws.push(w);
         this.used.push(this.marks(w));

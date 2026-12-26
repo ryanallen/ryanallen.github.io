@@ -56,12 +56,14 @@ let now = null;
 
 function settings() {
   const s = T.settings, v = (id) => Number($(id).value);
-  return { secondTurn: $('second').checked && !$('second').disabled, room: $('room').checked ? .24 : 0, r_copy: [0, s.r_copy, .15, .35][v('copy')], recall: [0, s.recall, .12, .3][v('memory')], patch: [0, s.patch, .7, 1][v('alike')], wide: [0, s.wide, .35, .5][v('alike')] };
+  return { longStart: $('long-start').checked && !$('long-start').disabled,
+    secondTurn: $('second').checked && !$('second').disabled, room: $('room').checked ? .24 : 0, r_copy: [0, s.r_copy, .15, .35][v('copy')], recall: [0, s.recall, .12, .3][v('memory')], patch: [0, s.patch, .7, 1][v('alike')], wide: [0, s.wide, .35, .5][v('alike')] };
 }
 
 function write(seed) {
   const [hand, section] = $('kind').value.split(' ');
   $('second').disabled = $('kind').value !== '1 herbal';
+  $('long-start').disabled = section === 'pharmaceutical';
   const pages = T.pages.map((p, i) => i).filter((i) => T.pages[i][3] === hand && T.pages[i][4] === section && T.lines[i].length >= 6);
   const w = new Writer(T, seed, settings()), at = 2 + w.below(pages.length - 2);
   w.page(pages[at - 2]);
@@ -123,7 +125,7 @@ function guess(i) {
   $('write').disabled = $('deal').disabled = false;
   $('write').onclick = () => write(anySeed());
   $('controls').onchange = () => write(now.seed);
-  $('usual').onclick = () => { for (const id of ['copy', 'memory', 'alike']) $(id).value = 1; $('room').checked = $('second').checked = false; write(now.seed); };
+  $('usual').onclick = () => { for (const id of ['copy', 'memory', 'alike']) $(id).value = 1; $('room').checked = $('second').checked = $('long-start').checked = false; write(now.seed); };
   $('deal').onclick = deal;
   document.querySelectorAll('.pick').forEach((b, i) => { b.onclick = () => guess(i); });
   let wide = innerWidth;
