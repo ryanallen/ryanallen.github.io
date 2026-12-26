@@ -5373,6 +5373,16 @@ SAVED = {
         ("dark", "Dark out of 5", str),
         ("error", "Miss by", str),
     ], None),
+    "stack-tiny": ("stack-tiny", "stack-tiny.py", [
+        ("card", "Picture", str),
+        ("old", "Earlier picture", str),
+        ("line", "Line or shade", str),
+        ("hole", "Hole across", str),
+        ("first", "First look", str),
+        ("next", "Second look", str),
+        ("value", "Darkness", str),
+        ("count", "Dark out of 5", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
