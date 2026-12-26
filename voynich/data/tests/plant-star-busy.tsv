@@ -1,0 +1,7 @@
+Group	Omitted	Pairs removed	Pairs left	Lines	Expected	Reached	Tries
+All	0	-	38	104	82.6868	39	1999
+All	1	okeey qokeey	37	97	76.1736	47	1999
+All	5	okeey qokeey daiin chckhy daiin chey s aiin daiin shol	33	78	60.2721	76	1999
+Same	0	-	38	104	92.4272	1	103
+Same	1	okeey qokeey	37	97	86.233	1	103
+Same	5	okeey qokeey daiin chckhy daiin chey s aiin daiin shol	33	78	70.165	2	103

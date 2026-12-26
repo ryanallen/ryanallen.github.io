@@ -1,0 +1,5 @@
+Group	Section	Lines	Can move	Letters	Uses	Pairs	Expected pairs	Reached pairs	Lines hit	Expected lines	Reached lines
+All	Plants	1028	890	4.8118	53.2041	71	62.2766	46	97	78.4228	6
+All	Stars	684	666	5.2666	41.5971	71	62.2766	46	93	73.3667	2
+Agree	Plants	962	727	4.8911	56.0883	38	33.1643	90	50	40.1303	17
+Agree	Stars	665	590	5.2864	43.4112	38	33.1643	90	54	42.3246	9

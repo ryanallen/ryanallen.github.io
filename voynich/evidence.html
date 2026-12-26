@@ -5636,6 +5636,37 @@
   <div class="data" data-src="data/tests/plant-star-copies.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-copies.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-copies.py" download>Get plant-star-copies.py</a> <a href="data/tests/code/plant-star-next.py" download>plant-star-next.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
 
+  <h2 id="plant-star-agree">How many lines have one of the shared pairs?</h2>
+  <p>I marked where <a href="#plant-star-copies">each pair</a> sat in Takahashi’s copy. For Agree I only marked pairs the other two readers also had together on that line. I left out doubles.</p>
+  <p>I mixed the words in those places 499 times. I kept the first word fixed and used the <a href="#recipe-word-first">same rules for endings</a>. I counted each different pair once on a line. I also gave the line one point if any of its pairs appeared in the other section.</p>
+  <p>Can move counts lines with at least one possible trade of different words. Letters and Uses give average length and how often I saw the words in those pairs in the two sections together. Reached counts mixes as high as the book.</p>
+  <div class="data" data-src="data/tests/plant-star-agree.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-agree.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-agree.py" download>Get plant-star-agree.py</a> <a href="data/tests/code/plant-star-copies.py" download>plant-star-copies.py</a></p>
+
+  <h2 id="plant-star-busy">Are a few pairs doing most of it?</h2>
+  <p>I took the <a href="#plant-star-agree">pairs the three copies agreed on</a>. I counted how many lines each pair reached across both sections. I left out the busiest pair, then the busiest five. I broke ties in letter order.</p>
+  <p>I picked the busiest pairs all over again in each mix. Same keeps only mixes with as many different shared pairs as the book before I took any out. I counted each line just once.</p>
+  <div class="data" data-src="data/tests/plant-star-busy.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-busy.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-busy.py" download>Get plant-star-busy.py</a> <a href="data/tests/code/plant-star-agree.py" download>plant-star-agree.py</a></p>
+
+  <h2 id="plant-star-way">Which side makes the difference?</h2>
+  <p>I kept the <a href="#plant-star-agree">pairs in one section</a> and mixed the words in the other. Sheets says how many different folded sheets I wanted to see the pair on in the first section.</p>
+  <p>I gave the line in the other section a point for any match. For the lines that scored I checked whether they scored every time I mixed, sometimes or never. Reached counts how often I got at least as many lines in 999 mixes.</p>
+  <div class="data" data-src="data/tests/plant-star-way.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-way.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-way.py" download>Get plant-star-way.py</a> <a href="data/tests/code/plant-star-agree.py" download>plant-star-agree.py</a></p>
+
+  <h2 id="plant-star-fake-lines">Do made-up books pass too?</h2>
+  <p>I tried the <a href="#plant-star-way">two directions</a> in each reading separately and in the <a href="#plant-star-writer">24 fakes</a>. Each time I started with all different words sitting side by side in one section.</p>
+  <p>I counted lines with a match in the other. Extra gives the difference from the average in 199 mixes per hundred lines. Reached counts mixes that did at least as well.</p>
+  <div class="data" data-src="data/tests/plant-star-fake-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-fake-lines.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-fake-lines.py" download>Get plant-star-fake-lines.py</a> <a href="data/tests/code/plant-star-writer.py" download>plant-star-writer.py</a> <a href="data/tests/code/plant-star-way.py" download>plant-star-way.py</a> <a href="data/tests/code/plant-star-agree.py" download>plant-star-agree.py</a></p>
+
+  <h2 id="plant-star-edges">Can I still mix the lines if I keep the first and last letters?</h2>
+  <p>I tried the <a href="#plant-star-way">same test</a> on all the pairs in Takahashi’s copy and on those the three copies agreed on. This time I also left the last word in place. I did that for every mix including Usual.</p>
+  <p>Start and End keep the first or last typed letter in each place. Both keeps the two. Can move counts lines where different words can trade places. I marked which lines ever changed score over 499 tries. Hits changed counts only those that started with a match.</p>
+  <div class="data" data-src="data/tests/plant-star-edges.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-edges.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-edges.py" download>Get plant-star-edges.py</a> <a href="data/tests/code/plant-star-fake-lines.py" download>plant-star-fake-lines.py</a> <a href="data/tests/code/plant-star-way.py" download>plant-star-way.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

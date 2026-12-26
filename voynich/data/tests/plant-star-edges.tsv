@@ -1,0 +1,17 @@
+Copy	Start	Keep	Lines	Can move	Score changed	Hits	Hits changed	Expected	Reached
+Agree	Plants	Usual	665	572	99	54	41	47.1443	44
+Agree	Plants	Start	665	323	37	54	19	49.7916	53
+Agree	Plants	End	665	515	63	54	30	48.505	46
+Agree	Plants	Both	665	237	18	54	11	51.1723	68
+Agree	Stars	Usual	962	630	72	50	35	42.2786	16
+Agree	Stars	Start	962	312	26	50	11	50.9279	357
+Agree	Stars	End	962	446	40	50	21	46.7936	85
+Agree	Stars	Both	962	170	13	50	6	50.3106	336
+IT	Plants	Usual	684	651	187	93	81	75.8858	1
+IT	Plants	Start	684	492	69	93	40	83.0	5
+IT	Plants	End	684	632	128	93	67	77.5852	1
+IT	Plants	Both	684	379	39	93	25	86.1663	16
+IT	Stars	Usual	1028	777	180	97	77	89.503	59
+IT	Stars	Start	1028	445	59	97	23	99.9499	411
+IT	Stars	End	1028	596	94	97	42	96.8136	264
+IT	Stars	Both	1028	243	30	97	12	99.3727	430
