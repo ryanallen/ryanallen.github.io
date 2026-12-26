@@ -1,0 +1,226 @@
+Copy	Reading	Places	Found	Mixed mean	Low	High	Tries	As many	As few	Line	First word	Six signs
+ZL	Exact	70	70	9.9335	5.0	15.0	2000	0	2000	-	-	-
+ZL	Numbered	70	0	0.0	0.0	0.0	2000	2000	2000	-	-	-
+ZL	Spacing	70	0	3.9575	1.0	8.0	2000	2000	19	-	-	-
+ZL	Both	70	0	0.0	0.0	0.0	2000	2000	2000	-	-	-
+ZL	Other	70	0	56.109	50.0	62.0	2000	2000	0	-	-	-
+Takahashi	Exact	70	66	10.263	5.0	15.0	2000	0	2000	-	-	-
+Takahashi	Numbered	70	0	0.0	0.0	0.0	2000	2000	2000	-	-	-
+Takahashi	Spacing	70	2	3.532	1.0	7.0	2000	1792	566	-	-	-
+Takahashi	Both	70	0	0.0	0.0	0.0	2000	2000	2000	-	-	-
+Takahashi	Other	70	2	56.205	51.0	62.0	2000	2000	0	-	-	-
+Reference	Exact	70	45	6.7165	3.0	11.0	2000	0	2000	-	-	-
+Reference	Numbered	70	15	2.491	0.0	5.0	2000	0	2000	-	-	-
+Reference	Spacing	70	0	2.274	0.0	5.0	2000	2000	169	-	-	-
+Reference	Both	70	0	1.147	0.0	3.0	2000	2000	513	-	-	-
+Reference	Other	70	10	57.3715	51.975	63.0	2000	2000	0	-	-	-
+ZL	Exact	-	-	-	-	-	-	-	-	f103r.14	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103r.19	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103r.22	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103r.24	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103v.14	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103v.17	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103v.2	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103v.20	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f103v.7	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f104v.3	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f104v.4	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f104v.8	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f104v.9	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f107v.11	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f107v.12	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111r.10	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111r.26	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111r.28	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111r.30	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111r.6	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111v.20	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111v.22	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111v.24	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111v.3	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f111v.5	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f112v.13	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f112v.15	sheey	sheey qo
+ZL	Exact	-	-	-	-	-	-	-	-	f112v.16	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f112v.16	sheey	sheey qo
+ZL	Exact	-	-	-	-	-	-	-	-	f76r.17	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f76r.21	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f76v.32	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f76v.34	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f78v.11	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f78v.13	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f79v.16	sheey	sheey qo
+ZL	Exact	-	-	-	-	-	-	-	-	f79v.18	sheey	sheey qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.16	shecthy	shecthy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.18	shecthy	shecthy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.18	sheol	sheol qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.21	sheol	sheol qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.22	shecthy	shecthy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.44	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80r.45	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80v.6	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f80v.7	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81r.20	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81r.22	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81r.25	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81r.30	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.12	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.16	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.17	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.18	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.20	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f81v.21	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83r.11	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83r.14	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83r.4	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83r.6	chedy	chedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.2	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.26	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.27	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.3	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.5	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f83v.6	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f84v.27	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f84v.28	shedy	shedy qo
+ZL	Exact	-	-	-	-	-	-	-	-	f86v5.26	shody	shody qo
+ZL	Exact	-	-	-	-	-	-	-	-	f86v5.29	shody	shody qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103r.14	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103r.19	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103r.22	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103r.24	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103v.14	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103v.17	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103v.2	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103v.20	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f103v.7	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f104v.3	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f104v.4	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f104v.8	chedy	chedy qo
+Takahashi	Other	-	-	-	-	-	-	-	-	f104v.9	chedy	-
+Takahashi	Exact	-	-	-	-	-	-	-	-	f107v.11	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f107v.12	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111r.10	shedy	shedy qo
+Takahashi	Spacing	-	-	-	-	-	-	-	-	f111r.26	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111r.28	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111r.30	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111r.6	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111v.20	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111v.22	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111v.24	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111v.3	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f111v.5	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f112v.13	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f112v.15	sheey	sheey qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f112v.16	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f112v.16	sheey	sheey qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f76r.17	shedy	shedy qo
+Takahashi	Spacing	-	-	-	-	-	-	-	-	f76r.21	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f76v.32	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f76v.34	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f78v.11	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f78v.13	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f79v.16	sheey	sheey qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f79v.18	sheey	sheey qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.16	shecthy	shecthy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.18	shecthy	shecthy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.18	sheol	sheol qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.21	sheol	sheol qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.22	shecthy	shecthy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.44	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80r.45	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80v.6	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f80v.7	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81r.20	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81r.22	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81r.25	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81r.30	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81v.12	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81v.16	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81v.17	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81v.18	shedy	shedy qo
+Takahashi	Other	-	-	-	-	-	-	-	-	f81v.20	chedy	-
+Takahashi	Exact	-	-	-	-	-	-	-	-	f81v.21	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83r.11	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83r.14	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83r.4	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83r.6	chedy	chedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.2	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.26	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.27	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.3	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.5	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f83v.6	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f84v.27	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f84v.28	shedy	shedy qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f86v5.26	shody	shody qo
+Takahashi	Exact	-	-	-	-	-	-	-	-	f86v5.29	shody	shody qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f103r.14	chedy	che@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f103r.19	chedy	chedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f103r.22	shedy	she@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f103r.24	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f103v.14	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f103v.17	shedy	shedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f103v.2	shedy	she@152y qo
+Reference	Other	-	-	-	-	-	-	-	-	f103v.20	shedy	-
+Reference	Exact	-	-	-	-	-	-	-	-	f103v.7	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f104v.3	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f104v.4	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f104v.8	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f104v.9	chedy	chedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f107v.11	shedy	she@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f107v.12	shedy	she@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111r.10	shedy	she@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111r.26	chedy	che@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f111r.28	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f111r.30	chedy	chedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111r.6	shedy	she@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111v.20	chedy	che@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111v.22	chedy	che@152y qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111v.24	chedy	che@152@222 qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f111v.3	chedy	che@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f111v.5	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f112v.13	chedy	chedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f112v.15	sheey	shee@222 qo
+Reference	Exact	-	-	-	-	-	-	-	-	f112v.16	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f112v.16	sheey	sheey qo
+Reference	Exact	-	-	-	-	-	-	-	-	f76r.17	shedy	shedy qo
+Reference	Other	-	-	-	-	-	-	-	-	f76r.21	shedy	-
+Reference	Exact	-	-	-	-	-	-	-	-	f76v.32	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f76v.34	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f78v.11	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f78v.13	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f79v.16	sheey	sheey qo
+Reference	Exact	-	-	-	-	-	-	-	-	f79v.18	sheey	sheey qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.16	shecthy	shecthy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.18	shecthy	shecthy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.18	sheol	sheol qo
+Reference	Other	-	-	-	-	-	-	-	-	f80r.21	sheol	-
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.22	shecthy	shecthy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.44	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80r.45	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80v.6	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f80v.7	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81r.20	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81r.22	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81r.25	shedy	shedy qo
+Reference	Other	-	-	-	-	-	-	-	-	f81r.30	shedy	-
+Reference	Other	-	-	-	-	-	-	-	-	f81v.12	shedy	-
+Reference	Exact	-	-	-	-	-	-	-	-	f81v.16	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81v.17	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81v.18	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81v.20	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f81v.21	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f83r.11	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f83r.14	shedy	shedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f83r.4	chedy	che@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f83r.6	chedy	chedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f83v.2	shedy	shedy qo
+Reference	Other	-	-	-	-	-	-	-	-	f83v.26	shedy	-
+Reference	Other	-	-	-	-	-	-	-	-	f83v.27	shedy	-
+Reference	Other	-	-	-	-	-	-	-	-	f83v.3	shedy	-
+Reference	Exact	-	-	-	-	-	-	-	-	f83v.5	shedy	shedy qo
+Reference	Exact	-	-	-	-	-	-	-	-	f83v.6	shedy	shedy qo
+Reference	Numbered	-	-	-	-	-	-	-	-	f84v.27	shedy	she@152y qo
+Reference	Exact	-	-	-	-	-	-	-	-	f84v.28	shedy	shedy qo
+Reference	Other	-	-	-	-	-	-	-	-	f86v5.26	shody	-
+Reference	Other	-	-	-	-	-	-	-	-	f86v5.29	shody	-

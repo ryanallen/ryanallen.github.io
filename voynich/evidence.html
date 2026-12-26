@@ -2155,6 +2155,25 @@
   <div class="data" data-src="data/tests/stack-copies.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-copies.tsv" download>Download the scores</a> <a href="data/tests/code/stack-copies.py" download>Get stack-copies.py</a> <a href="data/tests/code/stack-rest.py" download>stack-rest.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a> <a href="data/tests/code/stack-readers.py" download>stack-readers.py</a></p>
 
+  <h2 id="room-halves">Can I tell how wide one part of the line is from another?</h2>
+  <p>I left out both ends and kept lines with at least six measured words inside. I put the odd places on one side and the even places on the other. I also split the line down the middle by word count. I needed two usable words each way and two lines on the page.</p>
+  <p>I used the average of the logs of each word’s width per sign. For Spelling I kept words found on two or more lines of that page and took off the average for that spelling. I compared the two sides after taking off the page average on each side.</p>
+  <p>Mixed trades widths among identical spellings on the page. Shared does that too, then gives both sides of each line the same random change with a standard deviation of .05 in log width. Apart pairs one side with a random side from the other column on the same page. Each column of middle results sits between the ends of the middle 95%.</p>
+  <div class="data" data-src="data/tests/room-halves.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-halves.tsv" download>Download the scores</a> <a href="data/tests/code/room-halves.py" download>Get room-halves.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
+  <h2 id="stack-numbers">How often is a numbered shape the only difference?</h2>
+  <p>The <a href="#stack-copies">49 pairs</a> asked me to look for a particular first word and <i>qo</i> in 70 different combinations of word and line. I checked each combination once. I looked first for an exact match and then for a reading that differed only where the other copy has <a href="#end-shapes">numbered signs</a>. I kept the numbers in the table.</p>
+  <p>Spacing means I could find the signs if I ignored spaces inside the line. Both also needed a numbered sign. Other covers everything left over. I repeated the check on different lines of the same page 2,000 times. Low and high cover the middle 95%. The copies describe the same ink, so I’d expect a much closer match on the right line.</p>
+  <div class="data" data-src="data/tests/stack-numbers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-numbers.tsv" download>Download the scores</a> <a href="data/tests/code/stack-numbers.py" download>Get stack-numbers.py</a> <a href="data/tests/code/stack-copies.py" download>stack-copies.py</a> <a href="data/tests/code/stack-readers.py" download>stack-readers.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a></p>
+
+  <h2 id="room-unscaled">Can I see it before fitting the boxes to the scan?</h2>
+  <p>I matched the words in <a href="#room-original">Rozanova and Temerev’s original boxes</a> to the same spellings in the same order on the page. Fitted uses the boxes as they sit on the scan. Rounded multiplies each original width by the usual scale for the page and rounds to the nearest pixel.</p>
+  <p>I repeated the <a href="#room-halves">two ways of splitting a line</a> with the same three checks each time. The original widths let me check what our fitting does. I still need a separate way to check the original boxes themselves.</p>
+  <div class="data" data-src="data/tests/room-unscaled.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-unscaled.tsv" download>Download the scores</a> <a href="data/tests/code/room-unscaled.py" download>Get room-unscaled.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
