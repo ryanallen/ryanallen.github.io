@@ -2654,6 +2654,19 @@
   <div class="data" data-src="data/tests/room-gap-reader.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-gap-reader.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-reader.py" download>Get room-gap-reader.py</a> <a href="data/tests/code/room-gap-twins.py" download>room-gap-twins.py</a> <a href="data/tests/code/room-edge-back.py" download>room-edge-back.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
 
+  <h2 id="plant-ending">Do the plant pages fall into two groups?</h2>
+  <p>Prescott Currier saw two ways of writing. René Zandbergen <a href="https://www.voynich.nu/hist/list/a1997F.txt">asked about gradual changes</a> in 1997. He <a href="https://www.voynich.nu/extra/curabcd.html">found two groups on the plant pages</a> with other parts of the book filling in the gap.</p>
+  <p>I tried one of the <a href="https://www.voynich.nu/extra/lang.html">endings he wrote about</a>. People type it as <i>dy</i>. I counted words in paragraphs, keeping doubtful spaces closed. I used <a href="https://repository.upenn.edu/entities/publication/5db6a3b2-e18d-4cf7-bfd4-ba8c0c347597">Lisa Fagin Davis’s handwriting groups</a>.</p>
+  <p>First I made up pages where the ending came up 4 times in a hundred or 24. Then I let the rate climb in even steps instead. I picked 50 words per page and counted how many pages fell in the middle third between the two rates.</p>
+  <p>I got about 5% in the middle with two groups and 28% with the slow climb. The shorter the sample the harder it was to tell them apart.</p>
+  <p>On the plant pages I could use 75 pages by the first hand and 20 by the second. The ending turned up about 6 times in a hundred words in the first hand and 27 in the second.</p>
+  <p>I picked 20 pages from each hand and 50 words per page. I got 15% in the middle. With those rates the two made-up groups gave me 10% and the slow climb gave me 35%.</p>
+  <p>I used the two hands to pick the rates in the first place. That gives the two groups a head start. By the distance score the real pages were farther apart than either of my made-up books.</p>
+  <p>Each row covers 5,000 tries. Low to High covers the middle 95% of tries. Distance is the average squared distance from halfway, calling the whole gap one. Near and Far give the same range for that score.</p>
+  <p>The letter at the start of a short row name gives the section. H is plants, B is baths and S is stars. The next two marks give the hand and Currier’s group. A question mark means the group is missing.</p>
+  <div class="data" data-src="data/tests/plant-ending.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-ending.tsv" download>Download the scores</a> <a href="data/tests/code/plant-ending.py" download>Get plant-ending.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
