@@ -2544,6 +2544,16 @@
   <div class="data" data-src="data/tests/room-drawing.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-drawing.tsv" download>Download the scores</a> <a href="data/tests/code/room-drawing.py" download>Get room-drawing.py</a> <a href="data/tests/code/room-all-eyes.py" download>room-all-eyes.py</a></p>
 
+  <h2 id="room-last-count">Does starting a new line give me a shorter last word?</h2>
+  <p>I went back to <a href="#room-washington">the 280 full lines</a> on 31 pages. I counted the signs in the last word and took away the average for the words inside the line. I got 0.85 fewer signs. One word back I got almost no difference. <a href="#room-lengths">Jorge Stolfi and Elmar Vogt</a> looked into line endings before me.</p>
+  <p>I gave my pretend writer a bag of words for each page. Each word kept its width and the number of signs in the typed copy. I filled the bag with words from inside the lines. I also tried using every word on the page. I took words at random and put them back in the bag.</p>
+  <p>I used the same starting places as the book. I used the middle gap on each page, counting overlaps as zero. I set the right margin where nine out of ten lines stop or fall short. I kept lines of five or more words. I worked out which lines were full again each time.</p>
+  <p>Count keeps the number of words on each line. Wrap puts the first word that won’t fit on the next line. In the other two I also tried four extra words to fill the space left. Wide takes the widest one that fits. Short takes the one with the fewest signs that fits.</p>
+  <p>I tried each way 1,000 times. Just starting a new line never gave me as big a drop as the book. Picking the shortest word from the inside bag usually gave me about 0.6 fewer signs. Six tries went as far as the book.</p>
+  <p>The short words came at a price. I had about 97% full lines where the book had 74%. Even just starting a new line gave me about 86%. The widths come from <a href="#room-all-eyes">boxes that can miss some of the writing</a>.</p>
+  <div class="data" data-src="data/tests/room-last-count.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-last-count.tsv" download>Download the scores</a> <a href="data/tests/code/room-last-count.py" download>Get room-last-count.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
