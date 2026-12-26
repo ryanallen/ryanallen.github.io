@@ -2128,6 +2128,20 @@
   <div class="data" data-src="data/tests/room-across.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-across.tsv" download>Download the scores</a> <a href="data/tests/code/room-across.py" download>Get room-across.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a> <a href="data/tests/code/room-length.py" download>room-length.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a></p>
 
+  <h2 id="stack-rest">Does the rest of the word repeat?</h2>
+  <p>I took the <a href="#stack-sixth">same four signs followed by qo</a> in B and asked for the first three signs of the second word, the first four or the whole word. Fewer pairs are long enough for the longer test. In A I had no pairs to try.</p>
+  <p>I traded whole second words after the same first word, keeping <i>qo</i> in place. I did this within the same group of pages and within each page on its own. Cannot change counts pairs where no possible trade can change a hit to a miss or the other way around. Low and high give the middle 95% of the shuffled counts.</p>
+  <p>I kept the <a href="#stack-fixed">separate and planted starts</a>. I also made pages with <i>shedy</i> followed by <i>qo</i> and three random signs. In Copies, every second line repeats the whole word above.</p>
+  <div class="data" data-src="data/tests/stack-rest.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-rest.tsv" download>Download the scores</a> <a href="data/tests/code/stack-rest.py" download>Get stack-rest.py</a> <a href="data/tests/code/stack-shedy.py" download>stack-shedy.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a> <a href="data/tests/stack-sixth.tsv" download>stack-sixth.tsv</a></p>
+
+  <h2 id="room-inside">What if the writing gets bigger all along the line?</h2>
+  <p>I took the <a href="#room-across">same 49 pairs</a>. In each word inside a line I divided its width by its number of signs. I used the middle of those answers as my ruler for that line. Word uses the old ruler for the page. Middle gives the size of the line’s ruler in those units. Adjusted measures the last word with the line’s own ruler.</p>
+  <p>I used the same sum as before. I traded measurements among the same final words on one page 5,000 times. I repeated the check requiring at least three and then five inner words on each line. Lines counts distinct lines, since one can appear in several pairs.</p>
+  <p>Same inside lists the few pairs with another word in common inside the line. If I found more than one match I averaged the changes. Width change in those rows uses the page ruler for the last word.</p>
+  <div class="data" data-src="data/tests/room-inside.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-inside.tsv" download>Download the scores</a> <a href="data/tests/code/room-inside.py" download>Get room-inside.py</a> <a href="data/tests/code/room-across.py" download>room-across.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
