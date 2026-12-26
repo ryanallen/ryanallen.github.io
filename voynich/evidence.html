@@ -4938,6 +4938,26 @@
   <div class="data" data-src="data/tests/star-okee-neighbors.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-neighbors.py" download>Get star-okee-neighbors.py</a> <a href="data/tests/code/star-okee.py" download>star-okee.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a></p>
 
+  <h2 id="star-okee-places">Where did the other 34 words go?</h2>
+  <p>I took the <a href="#star-okee-neighbors">31 lines in dispute</a>. From each end I counted signs up to the word. I counted a <a href="#end-shapes">numbered shape</a> as one sign. I wanted the same word at that spot in IT and a word of the same length in RF.</p>
+  <p>Both means I found the same place from both ends. Zero for the RF place means I left it open. Before and After mark where the three signs on that side also match between ZL and RF.</p>
+  <p>The last two counts are for the whole RF line. I looked for the letters of either word across spaces or inside a longer word. I counted neither as a word on its own.</p>
+  <div class="data" data-src="data/tests/star-okee-places.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-places.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-places.py" download>Get star-okee-places.py</a> <a href="data/tests/code/star-okee-neighbors.py" download>star-okee-neighbors.py</a></p>
+
+  <h2 id="star-okee-shapes">Do those numbers line up with the same letters elsewhere?</h2>
+  <p>I left out the <a href="#star-okee-places">31 lines</a>. I kept lines where all three copies gave the same number of signs. I counted each number as one sign. For single signs I left <i>okeey</i> and <i>okeedy</i> out of the letters I looked for.</p>
+  <p>I took a letter or a whole word from the other two copies only where both agreed at the same place. A dash means no such match. Next moves the other copies one line ahead on the same page, wrapping around at the bottom.</p>
+  <p>I also tried the full spellings with the numbers still in. For <i>okee@152y</i> I had just two other places and no match in both copies.</p>
+  <div class="data" data-src="data/tests/star-okee-shapes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-shapes.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-shapes.py" download>Get star-okee-shapes.py</a> <a href="data/tests/code/star-okee-places.py" download>star-okee-places.py</a></p>
+
+  <h2 id="star-okee-options">How much depends on those three signs?</h2>
+  <p>I counted whole words on the same lines as <a href="#star-okee-neighbors">Alone</a>. A one means I also counted a spelling with @221 for the first <i>o</i>, @152 for <i>d</i> or @222 for the last <i>y</i>. I tried all eight choices.</p>
+  <p>Bath wins gives the <a href="#star-okee">score across the eight sheets</a>. On the smallest sheet I tried changing just one <i>y</i> ending to <i>dy</i> or the other way around. Low and High give the scores I could get. A minus one means I left that sheet alone.</p>
+  <div class="data" data-src="data/tests/star-okee-options.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-options.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-options.py" download>Get star-okee-options.py</a> <a href="data/tests/code/star-okee-neighbors.py" download>star-okee-neighbors.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
