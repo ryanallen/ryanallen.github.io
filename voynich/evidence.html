@@ -4199,6 +4199,35 @@
   <div class="data" data-src="data/tests/plant-hands-way.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-hands-way.tsv" download>Download the scores</a> <a href="data/tests/code/plant-hands-way.py" download>Get plant-hands-way.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
 
+  <h2 id="plant-both-short">What happens with both changes on?</h2>
+  <p>I left the <a href="#plant-choice">favorites before plants</a> on. In the Short rows I also gave little words <a href="#plant-inner">a better chance away from the plant</a>. I used the same sixteen starting numbers with and without the other options.</p>
+  <p>The first counts are for ordinary spaces. Unfamiliar is the percentage of little words I couldn’t find on these pages. Before counts the places just before a plant. I counted <i>dy</i> and <i>sy</i> there too.</p>
+  <p>With the other options off I got about 376 little words away from the plant. With them on I got about 411. The book has 409. The change got the count closer in every run.</p>
+  <div class="data" data-src="data/tests/plant-both-short.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-both-short.tsv" download>Download the scores</a> <a href="data/tests/code/plant-both-short.py" download>Get plant-both-short.py</a> <a href="data/tests/code/plant-inner.py" download>plant-inner.py</a> <a href="data/tests/code/plant-bank.py" download>plant-bank.py</a> <a href="data/tests/code/plant-ends.py" download>plant-ends.py</a></p>
+
+  <h2 id="plant-boundary">Could the letters alone pick the right order?</h2>
+  <p>I’ve <a href="#pairs-left">tried keeping the same letters together</a> across whole lines. This time I used two <a href="#plant-spaces">ordinary spaces on lines with a plant</a>. I switched the ends of the lines.</p>
+  <p>If both words on the left end in the same letter, I can do it. If both on the right begin with the same letter, that works too. I skipped switches where both words on one side were identical.</p>
+  <p>Kept gives those comparisons. Changed gives the rest. Unequal counts the choices where switching the ends gave a different number of matches. I averaged the score for each pair of lines and worked out the lead per hundred joins.</p>
+  <p>The book gained about four in a hundred either way. The best of six fakes gained about two with the letters kept. These choices overlap. A single word can turn up in several of them.</p>
+  <div class="data" data-src="data/tests/plant-boundary.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-boundary.tsv" download>Download the scores</a> <a href="data/tests/code/plant-boundary.py" download>Get plant-boundary.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-spaces.py" download>plant-spaces.py</a></p>
+
+  <h2 id="plant-distinct">Is one pair of words doing all the work?</h2>
+  <p>I kept the <a href="#plant-boundary">same letters at the spaces</a>. In Distinct I required four different words. Inside drops the first and last words of the lines too. Side requires both spaces to be on the same side of the plant. Both does all that.</p>
+  <p>I tried ignoring one word pair at a time. Wherever I found that pair I gave it no credit, even after switching the ends. Lowest shows how far I could get the lead down.</p>
+  <p>I got about four extra matches per hundred with four different words. No single pair took that below three. With all the restrictions together one of sixteen fresh fakes reached the book’s lead.</p>
+  <div class="data" data-src="data/tests/plant-distinct.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-distinct.tsv" download>Download the scores</a> <a href="data/tests/code/plant-distinct.py" download>Get plant-distinct.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-boundary.py" download>plant-boundary.py</a></p>
+
+  <h2 id="plant-units">Do I get the same answer if I count ch as one sign?</h2>
+  <p>I used <a href="#plant-distinct">four different words</a> at two ordinary spaces. This time I tried counting <i>ch</i>, <i>sh</i> and the four tall signs written through a bench as one sign each. I also counted each typed letter by itself.</p>
+  <p>I tried keeping the last two signs of both left words the same or the first two of both right words the same. I needed two signs on the side I checked.</p>
+  <p>With the joined signs I had 189 choices. Only 42 gave a different number of matches when I switched the ends of the lines. Ten sheets favored keeping them in order and five favored switching. Two were even.</p>
+  <div class="data" data-src="data/tests/plant-units.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-units.tsv" download>Download the scores</a> <a href="data/tests/code/plant-units.py" download>Get plant-units.py</a> <a href="data/tests/code/plant-distinct.py" download>plant-distinct.py</a> <a href="data/tests/code/plant-direction.py" download>plant-direction.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
