@@ -1,0 +1,43 @@
+Name or drawing	Pair	Ink cutoff %	Left height	Right height	Right ÷ left	Pass
+Left	el	35	23	47	2.043	1
+Left	el	50	24	50	2.083	1
+Left	el	65	27	51	1.889	1
+Left	First ch	35	20	44	2.2	1
+Left	First ch	50	55	57	1.036	0
+Left	First ch	65	56	60	1.071	0
+Left	Next ch	35	22	48	2.182	1
+Left	Next ch	50	23	50	2.174	1
+Left	Next ch	65	26	51	1.962	1
+Left	tl	35	53	52	0.981	0
+Left	tl	50	54	53	0.981	0
+Left	tl	65	56	54	0.964	0
+Right	el	35	24	48	2.0	1
+Right	el	50	25	48	1.92	1
+Right	el	65	28	50	1.786	1
+Right	First ch	35	17	55	3.235	1
+Right	First ch	50	19	57	3.0	1
+Right	First ch	65	49	58	1.184	0
+Right	Next ch	35	22	47	2.136	1
+Right	Next ch	50	24	48	2.0	1
+Right	Next ch	65	24	48	2.0	1
+Right	tl	35	40	23	0.575	0
+Right	tl	50	42	33	0.786	0
+Right	tl	65	43	34	0.791	0
+Sticks	Even	35	35	35	1.0	0
+Sticks	Even	50	35	35	1.0	0
+Sticks	Even	65	35	35	1.0	0
+Loops	Even	35	35	35	1.0	0
+Loops	Even	50	35	35	1.0	0
+Loops	Even	65	35	35	1.0	0
+Sticks	Left tall	35	46	26	0.565	0
+Sticks	Left tall	50	46	26	0.565	0
+Sticks	Left tall	65	46	26	0.565	0
+Loops	Left tall	35	46	26	0.565	0
+Loops	Left tall	50	46	26	0.565	0
+Loops	Left tall	65	46	26	0.565	0
+Sticks	Right tall	35	26	46	1.769	1
+Sticks	Right tall	50	26	46	1.769	1
+Sticks	Right tall	65	26	46	1.769	1
+Loops	Right tall	35	26	46	1.769	1
+Loops	Right tall	50	26	46	1.769	1
+Loops	Right tall	65	26	46	1.769	1

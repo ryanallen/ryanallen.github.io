@@ -3248,6 +3248,16 @@
   <div class="data" data-src="data/tests/first-later.tsv">Loading…</div>
   <p class="get"><a href="data/tests/first-later.tsv" download>Download the scores</a> <a href="data/tests/code/first-later.py" download>Get first-later.py</a> <a href="data/tests/code/first-unused.py" download>first-unused.py</a> <a href="data/tests/code/first-once.py" download>first-once.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="osuna-pairs">Can I pick out the <i>tl</i> by height?</h2>
+  <p>I can see a short stroke next to a tall one at the end of <a href="#joined-letters">Chichimecatl</a>. How often would that description pick out the wrong letters?</p>
+  <p>For each copy of the name I took the <i>el</i> in Miguel, both <i>ch</i> pairs and the last <i>tl</i>. I put each pair in a square 60 pixels across and cut it down the middle.</p>
+  <p>I measured from the top of the ink to the bottom on each side. A row needed two dark pixels to count. I gave a pair a 1 if the right half was at least a fifth taller.</p>
+  <p>I drew six pairs of sticks and loops. The rule picked out just the two with a taller stick on the right. On the real page it missed both examples of <i>tl</i> and picked five of the six other pairs.</p>
+  <p>That’s counting ink halfway between dark and light. I tried counting less ink and then more. I still missed both. When I looked up close, the tall stroke was near the middle of the picture. I’d cut right through it or past it.</p>
+  <p>To try it, give the program the original PDF from <a href="#joined-letters">the book</a>. The eight boxes are in the program. I’d seen the letters when I chose them.</p>
+  <div class="data" data-src="data/tests/osuna-pairs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/osuna-pairs.tsv" download>Download the scores</a> <a href="data/tests/code/osuna-pairs.py" download>Get osuna-pairs.py</a> </p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

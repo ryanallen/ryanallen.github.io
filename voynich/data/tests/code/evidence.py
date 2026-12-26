@@ -5303,6 +5303,15 @@ SAVED = {
         ("high", "High", str),
         ("asmany", "As high", str),
     ], None),
+    "osuna-pairs": ("osuna-pairs", "osuna-pairs.py", [
+        ("which", "Name or drawing", str),
+        ("pair", "Pair", str),
+        ("shade", "Ink cutoff %", str),
+        ("left", "Left height", str),
+        ("right", "Right height", str),
+        ("ratio", "Right ÷ left", str),
+        ("hit", "Pass", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
