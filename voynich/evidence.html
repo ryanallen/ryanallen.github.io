@@ -4795,6 +4795,26 @@
   <div class="data" data-src="data/tests/star-shared-lines.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-shared-lines.tsv" download>Download the scores</a> <a href="data/tests/code/star-shared-lines.py" download>Get star-shared-lines.py</a> <a href="data/tests/code/star-marked.py" download>star-marked.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a></p>
 
+  <h2 id="star-gaps-line">What if I keep all the marks on their own lines?</h2>
+  <p>I counted the places where I could get <a href="#star-groups">a pair and a separate mark</a> by moving the marks within a clear stretch of writing. I kept the number of marks in each stretch.</p>
+  <p>I counted every way to place them. I tried it again <a href="#star-shared-lines">without the four lines where the copies differed</a>. Those are lines I picked out after seeing the result.</p>
+  <p>Plain stops at numbered signs. Three includes <a href="#star-marked">the numbered spelling</a>. The percentages tell how often the mix tied or beat the whole count and the busiest sheet.</p>
+  <div class="data" data-src="data/tests/star-gaps-line.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-gaps-line.tsv" download>Download the scores</a> <a href="data/tests/code/star-gaps-line.py" download>Get star-gaps-line.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a> <a href="data/tests/code/star-marked.py" download>star-marked.py</a></p>
+
+  <h2 id="star-line-search">Can the mixed lines win by picking different words?</h2>
+  <p>I tried <a href="#star-gaps-line">the same mix</a> 4,999 times. I let each mix try every pair among the twenty commonest words. I scored the best sheet and the best total separately.</p>
+  <p>Fixed uses <i>qokeey</i> and <i>qokeedy</i>. Best shows the highest count for any pair and I give one pair that got there. In Three I marked the numbered form too whenever I picked <i>qokeedy</i>.</p>
+  <p>The last two columns count mixes where some pair reached the fixed score or the best one. I counted ties.</p>
+  <div class="data" data-src="data/tests/star-line-search.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-line-search.tsv" download>Download the scores</a> <a href="data/tests/code/star-line-search.py" download>Get star-line-search.py</a> <a href="data/tests/code/star-gaps-line.py" download>star-gaps-line.py</a> <a href="data/tests/code/star-groups.py" download>star-groups.py</a></p>
+
+  <h2 id="star-lines-fixed">What if words starting with <i>q</i> stay in their places?</h2>
+  <p>I counted <a href="#star-gaps-line">all the ways to move my marks</a> again. Edges keeps the first and last word of each stretch. Q keeps every place where a word starts with <i>q</i>.</p>
+  <p>Length lets me trade words of the same length. I counted typed letters and gave each numbered sign one place. Together keeps all three rules. Sure hits counts the ones I get every time.</p>
+  <div class="data" data-src="data/tests/star-lines-fixed.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-lines-fixed.tsv" download>Download the scores</a> <a href="data/tests/code/star-lines-fixed.py" download>Get star-lines-fixed.py</a> <a href="data/tests/code/star-gaps-line.py" download>star-gaps-line.py</a> <a href="data/tests/code/star-lone.py" download>star-lone.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

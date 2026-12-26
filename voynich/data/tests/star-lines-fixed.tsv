@@ -1,0 +1,97 @@
+Copy	Spaces	Marks	Lines	Keep	Possible	Can change	Sure hits	Total	Highest	Mean total	As many (%)	As high (%)
+ZL	Closed	Plain	All	Free	15	15	0	14	10	8.372944	0.13336245	1.55686833
+ZL	Closed	Plain	All	Edges	15	15	0	14	10	8.938889	0.3504532	2.78733145
+ZL	Closed	Plain	All	Q	15	7	8	14	10	12.066667	12.96	32.0
+ZL	Closed	Plain	All	Length	15	11	4	14	10	9.727778	0.576	5.24444444
+ZL	Closed	Plain	All	Q length	15	3	12	14	10	13.5	50.0	75.0
+ZL	Closed	Plain	All	Together	15	3	12	14	10	13.5	50.0	75.0
+ZL	Closed	Plain	Omit	Free	12	12	0	11	8	6.345671	0.40745632	2.51704949
+ZL	Closed	Plain	Omit	Edges	12	12	0	11	8	6.784127	0.88105031	4.20462828
+ZL	Closed	Plain	Omit	Q	12	7	5	11	8	9.066667	12.96	32.0
+ZL	Closed	Plain	Omit	Length	12	10	2	11	8	7.227778	1.06666667	5.24444444
+ZL	Closed	Plain	Omit	Q length	12	3	9	11	8	10.5	50.0	75.0
+ZL	Closed	Plain	Omit	Together	12	3	9	11	8	10.5	50.0	75.0
+ZL	Open	Plain	All	Free	16	16	0	14	10	8.669447	0.3779959	1.34545324
+ZL	Open	Plain	All	Edges	16	16	0	14	10	9.34697	1.00095516	2.51459829
+ZL	Open	Plain	All	Q	16	7	8	14	10	12.304762	16.50857143	39.82857143
+ZL	Open	Plain	All	Length	16	11	4	14	10	9.527778	0.37973333	5.24444444
+ZL	Open	Plain	All	Q length	16	3	12	14	10	13.5	50.0	75.0
+ZL	Open	Plain	All	Together	16	3	12	14	10	13.5	50.0	75.0
+ZL	Open	Plain	Omit	Free	13	13	0	11	8	6.705811	1.15655552	2.18067351
+ZL	Open	Plain	Omit	Edges	13	13	0	11	8	7.263636	2.5284898	3.8058859
+ZL	Open	Plain	Omit	Q	13	7	5	11	8	9.304762	16.50857143	39.82857143
+ZL	Open	Plain	Omit	Length	13	10	2	11	8	7.227778	1.06666667	5.24444444
+ZL	Open	Plain	Omit	Q length	13	3	9	11	8	10.5	50.0	75.0
+ZL	Open	Plain	Omit	Together	13	3	9	11	8	10.5	50.0	75.0
+IT	Closed	Plain	All	Free	16	16	0	15	10	8.733084	0.05393341	1.34545324
+IT	Closed	Plain	All	Edges	16	16	0	15	10	9.418398	0.16772403	2.51459829
+IT	Closed	Plain	All	Q	16	8	8	15	10	12.904762	10.99954286	39.82857143
+IT	Closed	Plain	All	Length	16	12	4	15	10	10.344444	0.32	5.72839506
+IT	Closed	Plain	All	Q length	16	4	12	15	10	14.0	31.25	75.0
+IT	Closed	Plain	All	Together	16	4	12	15	10	14.0	31.25	75.0
+IT	Closed	Plain	Omit	Free	12	12	0	11	8	6.269447	0.34950618	2.18067351
+IT	Closed	Plain	Omit	Edges	12	12	0	11	8	6.763636	0.78724652	3.8058859
+IT	Closed	Plain	Omit	Q	12	7	5	11	8	9.304762	16.50857143	39.82857143
+IT	Closed	Plain	Omit	Length	12	10	2	11	8	7.294444	1.16938272	5.72839506
+IT	Closed	Plain	Omit	Q length	12	3	9	11	8	10.5	50.0	75.0
+IT	Closed	Plain	Omit	Together	12	3	9	11	8	10.5	50.0	75.0
+IT	Open	Plain	All	Free	16	16	0	15	10	8.733084	0.05393341	1.34545324
+IT	Open	Plain	All	Edges	16	16	0	15	10	9.418398	0.16772403	2.51459829
+IT	Open	Plain	All	Q	16	8	8	15	10	12.904762	10.99954286	39.82857143
+IT	Open	Plain	All	Length	16	12	4	15	10	10.344444	0.32	5.72839506
+IT	Open	Plain	All	Q length	16	4	12	15	10	14.0	31.25	75.0
+IT	Open	Plain	All	Together	16	4	12	15	10	14.0	31.25	75.0
+IT	Open	Plain	Omit	Free	12	12	0	11	8	6.269447	0.34950618	2.18067351
+IT	Open	Plain	Omit	Edges	12	12	0	11	8	6.763636	0.78724652	3.8058859
+IT	Open	Plain	Omit	Q	12	7	5	11	8	9.304762	16.50857143	39.82857143
+IT	Open	Plain	Omit	Length	12	10	2	11	8	7.294444	1.16938272	5.72839506
+IT	Open	Plain	Omit	Q length	12	3	9	11	8	10.5	50.0	75.0
+IT	Open	Plain	Omit	Together	12	3	9	11	8	10.5	50.0	75.0
+RF	Closed	Plain	All	Free	10	10	0	7	4	5.263836	21.60045001	39.37790144
+RF	Closed	Plain	All	Edges	10	8	1	7	4	5.383983	21.38320346	38.12149248
+RF	Closed	Plain	All	Q	10	5	3	7	4	5.7	23.76	40.08
+RF	Closed	Plain	All	Length	10	5	4	7	4	6.5	50.0	65.43209877
+RF	Closed	Plain	All	Q length	10	2	6	7	4	7.0	75.0	75.0
+RF	Closed	Plain	All	Together	10	2	6	7	4	7.0	75.0	75.0
+RF	Closed	Plain	Omit	Free	8	8	0	5	3	4.156693	40.56266733	58.70949051
+RF	Closed	Plain	Omit	Edges	8	6	1	5	3	4.183983	40.11818869	58.78925307
+RF	Closed	Plain	Omit	Q	8	4	2	5	3	4.1	34.8	55.2
+RF	Closed	Plain	Omit	Length	8	3	4	5	3	5.333333	85.18518519	100.0
+RF	Closed	Plain	Omit	Q length	8	1	5	5	3	5.5	100.0	100.0
+RF	Closed	Plain	Omit	Together	8	1	5	5	3	5.5	100.0	100.0
+RF	Open	Plain	All	Free	10	10	0	7	4	5.172927	19.84207963	37.20728316
+RF	Open	Plain	All	Edges	10	8	1	7	4	5.263348	18.74778259	34.85963636
+RF	Open	Plain	All	Q	10	5	3	7	4	5.7	23.76	40.08
+RF	Open	Plain	All	Length	10	5	4	7	4	6.5	50.0	65.43209877
+RF	Open	Plain	All	Q length	10	2	6	7	4	7.0	75.0	75.0
+RF	Open	Plain	All	Together	10	2	6	7	4	7.0	75.0	75.0
+RF	Open	Plain	Omit	Free	8	8	0	5	3	4.065784	37.94381528	56.80857324
+RF	Open	Plain	Omit	Edges	8	6	1	5	3	4.063348	36.06400513	55.78699161
+RF	Open	Plain	Omit	Q	8	4	2	5	3	4.1	34.8	55.2
+RF	Open	Plain	Omit	Length	8	3	4	5	3	5.333333	85.18518519	100.0
+RF	Open	Plain	Omit	Q length	8	1	5	5	3	5.5	100.0	100.0
+RF	Open	Plain	Omit	Together	8	1	5	5	3	5.5	100.0	100.0
+RF	Closed	Three	All	Free	16	16	0	14	9	8.18027	0.20072018	1.06681683
+RF	Closed	Three	All	Edges	16	16	0	14	9	8.78824	0.49417242	1.72925268
+RF	Closed	Three	All	Q	16	9	6	14	9	11.404762	6.32057143	24.47428571
+RF	Closed	Three	All	Length	16	12	3	14	9	9.194444	0.26168889	5.24444444
+RF	Closed	Three	All	Q length	16	4	11	14	9	13.0	31.25	75.0
+RF	Closed	Three	All	Together	16	4	11	14	9	13.0	31.25	75.0
+RF	Closed	Three	Omit	Free	13	13	0	11	8	6.705811	1.15655552	2.18067351
+RF	Closed	Three	Omit	Edges	13	13	0	11	8	7.263636	2.5284898	3.8058859
+RF	Closed	Three	Omit	Q	13	7	5	11	8	9.304762	16.50857143	39.82857143
+RF	Closed	Three	Omit	Length	13	10	2	11	8	7.227778	1.06666667	5.24444444
+RF	Closed	Three	Omit	Q length	13	3	9	11	8	10.5	50.0	75.0
+RF	Closed	Three	Omit	Together	13	3	9	11	8	10.5	50.0	75.0
+RF	Open	Three	All	Free	16	16	0	14	9	8.070946	0.16553884	0.958786
+RF	Open	Three	All	Edges	16	16	0	14	9	8.655556	0.40288043	1.54452269
+RF	Open	Three	All	Q	16	9	6	14	9	11.404762	6.32057143	24.47428571
+RF	Open	Three	All	Length	16	12	3	14	9	9.416667	0.37333333	7.26666667
+RF	Open	Three	All	Q length	16	4	11	14	9	13.0	31.25	75.0
+RF	Open	Three	All	Together	16	4	11	14	9	13.0	31.25	75.0
+RF	Open	Three	Omit	Free	13	13	0	11	8	6.596487	0.96669124	1.96568848
+RF	Open	Three	Omit	Edges	13	13	0	11	8	7.130952	2.09516637	3.41345324
+RF	Open	Three	Omit	Q	13	7	5	11	8	9.304762	16.50857143	39.82857143
+RF	Open	Three	Omit	Length	13	10	2	11	8	7.45	1.504	7.26666667
+RF	Open	Three	Omit	Q length	13	3	9	11	8	10.5	50.0	75.0
+RF	Open	Three	Omit	Together	13	3	9	11	8	10.5	50.0	75.0
