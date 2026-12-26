@@ -3163,6 +3163,17 @@
   <div class="data" data-src="data/tests/round-height.tsv">Loading…</div>
   <p class="get"><a href="data/tests/round-height.tsv" download>Download the scores</a> <a href="data/tests/code/round-height.py" download>Get round-height.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="round-line">Do round letters stay in a narrow band?</h2>
+  <p>This gets closer to <a href="#round-height">the question HonesTro11 asked</a>. I took the first round <i>o</i> in each word where I could find a hole in the ink. I compared two different words on the same line.</p>
+  <p>My first try was way off. On page 29r a guide I was using ran more than 2,300 pixels below the writing it was supposed to follow. That gave two letters on the same line a big head start.</p>
+  <p>I drew a straight line through the centers of at least three words without an <i>o</i>. Both round letters had to fall between the ends. I measured how far above or below that line the center of each hole sat.</p>
+  <p>“Near” takes the closest pair. On lines with at least three choices, “Far” takes the farthest pair. “Across” gives the horizontal distance. “Gap” gives the difference in height after allowing for the slope. Both are in pixels.</p>
+  <p>I kept the first height and borrowed the second from another line on the page, in the same fifth of the stretch I measured. I tried that 1,000 times. I averaged the gaps on each page first.</p>
+  <p>Low and high mark the middle 95 percent of those tries. “As close” counts how often the mixed average was as small as the one I started with or smaller.</p>
+  <p>For “Independent” I scattered the heights around each page and let the line I measured from wobble too. One of those examples beat 999 of the mixes. If my line is too high, both letters look too low.</p>
+  <div class="data" data-src="data/tests/round-line.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/round-line.tsv" download>Download the scores</a> <a href="data/tests/code/round-line.py" download>Get round-line.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
