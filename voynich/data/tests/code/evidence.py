@@ -6363,6 +6363,14 @@ SAVED = {
         ("nearpair", "Page repeats (%)", float),
         ("farpair", "Pairs repeated", int),
     ], None),
+    "plant-halves": ("plant-halves", "plant-halves.py", [
+        ("rule", "Source", str),
+        ("seed", "Run", int),
+        ("all", "Four groups", float),
+        ("both", "dy and sy", float),
+        ("tiny", "All short", float),
+        ("other", "Other short", float),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
