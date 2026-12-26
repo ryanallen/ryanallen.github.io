@@ -2348,6 +2348,19 @@
   <div class="data" data-src="data/tests/stack-light-boxes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stack-light-boxes.tsv" download>Download the scores</a> <a href="data/tests/code/stack-light-boxes.py" download>Get stack-light-boxes.py</a> <a href="data/tests/code/stack-ink.py" download>stack-ink.py</a> <a href="data/tests/code/stack-light.py" download>stack-light.py</a> <a href="data/tests/code/stack-triples.py" download>stack-triples.py</a></p>
 
+  <h2 id="stack-back">What if I measure back from the right?</h2>
+  <p>I used <a href="#stack-light-boxes">the same examples and the same trades</a> on different lines. From right measures back from the right end of the box by the usual distance to <a href="#stack-ink">my marks</a> on other pages. Back 55 takes 55 pixels off the right end every time.</p>
+  <p>I also tried a quarter of the way across, nine tenths across and 45 pixels above and below the original guess. I divided the difference at each spot by its spread in the trades. Any of seven counts how often a mix did as well in either direction at any spot in that group. I split the other words by length in typed characters too.</p>
+  <div class="data" data-src="data/tests/stack-back.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-back.tsv" download>Download the scores</a> <a href="data/tests/code/stack-back.py" download>Get stack-back.py</a> <a href="data/tests/code/stack-light-boxes.py" download>stack-light-boxes.py</a> <a href="data/tests/stack-ink.tsv" download>stack-ink.tsv</a></p>
+
+  <h2 id="stack-heights">How much depends on the height of the window?</h2>
+  <p>I used only pages with both <a href="#stack-back">sets of words</a> and words I could place every way. I needed immediate neighbors on both sides. I tried both ways of counting back from the right. I took the height and center of the middle 96% of the dark pixels in a strip 35 pixels across and 81 high. I took the height of the middle dark pixel too.</p>
+  <p>Area uses the original height. At middle pixel uses that middle dark pixel. On line uses the <a href="#room-level">two neighbors</a>. Line shift measures how far that moved the window down. I used the same trades and counted how often any of the eight measures did as well for that placement.</p>
+  <p>Each group compares the numbered form with the ordinary one. Difference takes the answer for the other words away from the answer for the first two. The counts of examples show both groups on the same pages.</p>
+  <div class="data" data-src="data/tests/stack-heights.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-heights.tsv" download>Download the scores</a> <a href="data/tests/code/stack-heights.py" download>Get stack-heights.py</a> <a href="data/tests/code/stack-back.py" download>stack-back.py</a> <a href="data/tests/code/stack-light-boxes.py" download>stack-light-boxes.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
