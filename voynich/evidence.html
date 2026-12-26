@@ -3938,6 +3938,21 @@
   <div class="data" data-src="data/tests/plant-many.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-many.tsv" download>Download the scores</a> <a href="data/tests/code/plant-many.py" download>Get plant-many.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
 
+  <h2 id="plant-neighbor">Which side makes the join so rare?</h2>
+  <p>I kept one word beside a drawing and borrowed the other from an ordinary space on a different sheet. I matched both lengths. I kept looking for the combined spelling outside the sheet where the drawing is. That also goes for the two borrowed words, which changes the <a href="#plant-many">earlier comparison</a> a little.</p>
+  <p>I looked at lines that stop just once. I found an ordinary pair to compare in 253 places. The real pair gave me one join. Keeping the real word on the left gave me about six on average. Keeping the right gave me about six too.</p>
+  <p>“Keep neighbors” draws both words from the same ordinary pair. “Draw apart” picks each from a separate draw. “Possible” counts places where at least one choice works. “Edges” matches whether the pair touches the start or end of the line too. Run 0 is the book. The others are made up.</p>
+  <div class="data" data-src="data/tests/plant-neighbor.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-neighbor.tsv" download>Download the scores</a> <a href="data/tests/code/plant-neighbor.py" download>Get plant-neighbor.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
+  <h2 id="plant-swap">What if I trade only with other picture breaks?</h2>
+  <p>I took all 254 pairs on lines with one break and shuffled just the words on the right. Each word had to go where it fit in signs. I tried it with the words on the left too. I looked for the combined spelling on a different sheet from the break.</p>
+  <p>“Both” keeps both lengths the same in each group I shuffled. “Moved” only matches the size of the word that moves. I counted how often a word could change and how often the change could make or lose a join.</p>
+  <p>Matching both lengths, I could put a different word on the right in 231 places. In just ten of those could the choice change the answer. I’d expect a little over two joins. I got one. In 430 of 1,999 shuffles I got just as few.</p>
+  <p>Run 0 is the book. I repeated the test in twelve books of nonsense. One of those got a count as low as its own just 39 times when I moved the right word the same way.</p>
+  <div class="data" data-src="data/tests/plant-swap.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-swap.tsv" download>Download the scores</a> <a href="data/tests/code/plant-swap.py" download>Get plant-swap.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
