@@ -2417,6 +2417,16 @@
   <div class="data" data-src="data/tests/room-ink-ends.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-ink-ends.tsv" download>Download the scores</a> <a href="data/tests/code/room-ink-ends.py" download>Get room-ink-ends.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
 
+  <h2 id="room-gap-ends">Can the ruler make a word look smaller?</h2>
+  <p>I tried moving <a href="#room-ink-ends">the edges of the box</a> to the nearest gap on each side. I looked up to 23 pixels either way for five thin columns in a row with at most one dark spot in each. I tried a longer reach and strips of different heights too.</p>
+  <p>To try the ruler out I drew rows of stripes. Each word got its own width on that page. I put the same width of stripes in every box for that word, even if they stuck out. I varied the height of the stripes. Then I made another set where I squeezed the last word on full lines by 10%.</p>
+  <p>The stripes had gaps five pixels wide. That’s a trap. If the box cuts through a word, the ruler can stop at a gap inside it. With the Voynich boxes I got nearly 10% less ink across the page at the ends of full lines even when I’d kept the width the same.</p>
+  <p>I asked for nine pixels of clear space. I got the two sets of stripes about right. The first changed by less than 1%. The other came out about 10% narrower.</p>
+  <p>Through a strip 43 pixels high, the wider gap left me 21 Voynich endings on full lines. They came out about 2½% narrower. I got at least that much of a drop in 283 of 2,000 trades on the same page between copies of the same word.</p>
+  <p>In <a href="#room-original">the English sample</a> the 137 endings came out about 7% narrower. One trade went that low. The actual letters in either book can have bigger gaps inside them than my stripes.</p>
+  <div class="data" data-src="data/tests/room-gap-ends.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-gap-ends.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-ends.py" download>Get room-gap-ends.py</a> <a href="data/tests/code/room-ink-ends.py" download>room-ink-ends.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
