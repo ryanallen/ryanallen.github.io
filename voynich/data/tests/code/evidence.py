@@ -5152,6 +5152,16 @@ SAVED = {
         ("f87", "Skip 87", str),
         ("f90", "Skip 90", str),
     ], None),
+    "bath-gaps": ("bath-gaps", "bath-gaps.py", [
+        ("batch", "Starts", str),
+        ("seed", "Try", str),
+        ("rule", "Layout", str),
+        ("first", "M1", str),
+        ("second", "M2", str),
+        ("third", "M4", str),
+        ("fourth", "M5", str),
+        ("lead", "Inside lead", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
