@@ -1942,6 +1942,18 @@
   <div class="data" data-src="data/tests/room-option.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-option.tsv" download>Download the scores</a> <a href="data/tests/code/room-option.py" download>Get room-option.py</a> <a href="data/tests/code/room-borrow.py" download>room-borrow.py</a> <a href="data/tests/room-spare.tsv" download>room-spare.tsv</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-nearer.py" download>room-nearer.py</a></p>
 
+  <h2 id="room-away">Can I borrow from a different sheet?</h2>
+  <p>I used the <a href="#room-option">same five checks</a>. I gave each page its own measurements to pick from, then the other ten pages pooled together, then only pages from other sheets. The writer still knows where the lines start, where to aim and how wide a letter is on the page I’m trying to match.</p>
+  <p>I tried every supply with and without a short spare word. I checked each page on its own as well as the whole set. Most together is the most pages out of eleven to pass all five on one try. Set only counts the times the whole set passed and no single page did.</p>
+  <div class="data" data-src="data/tests/room-away.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-away.tsv" download>Download the scores</a> <a href="data/tests/code/room-away.py" download>Get room-away.py</a> <a href="data/tests/code/room-option.py" download>room-option.py</a> <a href="data/tests/code/room-borrow.py" download>room-borrow.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/room-option.tsv" download>room-option.tsv</a></p>
+
+  <h2 id="room-self">Would my writer pass its own test?</h2>
+  <p>I treated each of the <a href="#room-away">500 sets of made-up pages</a> as the book to match. I gave it the other 499 sets to match against. For the real pages I had all 500. I used the share that passed so I could compare the two.</p>
+  <p>Group checks all eleven together. Pages checks each one against its own copies. Variation gives the standard deviation of each measure across the eleven pages. Low and high mark the middle 95% of the 500 answers for the made-up sets. They share pages and I’d already seen the real answers when I picked this rule.</p>
+  <div class="data" data-src="data/tests/room-self.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-self.tsv" download>Download the scores</a> <a href="data/tests/code/room-self.py" download>Get room-self.py</a> <a href="data/tests/code/room-away.py" download>room-away.py</a> <a href="data/tests/room-away.tsv" download>room-away.tsv</a> <a href="data/tests/code/room-option.py" download>room-option.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
