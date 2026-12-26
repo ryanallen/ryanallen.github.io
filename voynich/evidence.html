@@ -2174,6 +2174,19 @@
   <div class="data" data-src="data/tests/room-unscaled.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-unscaled.tsv" download>Download the scores</a> <a href="data/tests/code/room-unscaled.py" download>Get room-unscaled.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a> <a href="data/tests/code/room-others.py" download>room-others.py</a></p>
 
+  <h2 id="stack-forms">Is the numbered shape more common before qo?</h2>
+  <p>I used the reference copy and counted <i>chedy</i> beside <i>che@152y</i> and <i>shedy</i> beside <i>she@152y</i>. Both words in the pair had to be inside the line. Other lines leaves out every line used for the <a href="#stack-numbers">earlier comparisons</a>. A had just one place I could use.</p>
+  <p>I compared the percentage with the numbered sign before <i>qo</i> with the percentage elsewhere. Then I traded the two readings within each spelling group on each page 5,000 times. Can change counts pages where a trade can make a difference. The middle 95% of mixed counts before <i>qo</i> falls between Low and High.</p>
+  <div class="data" data-src="data/tests/stack-forms.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-forms.tsv" download>Download the scores</a> <a href="data/tests/code/stack-forms.py" download>Get stack-forms.py</a> <a href="data/tests/stack-numbers.tsv" download>stack-numbers.tsv</a> <a href="data/tests/code/stack-copies.py" download>stack-copies.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="room-neighbors">Do both sides change size from one line to the next?</h2>
+  <p>I used <a href="#room-unscaled">the original boxes</a> and paired usable lines in order, using each line at most once. Consecutive requires the numbers to follow one another. I measured how much one group of words changed in width and compared that with the change in the other group.</p>
+  <p>I added up the products of those changes and divided by the square root of the product of their two sums of squares. Positive scores go with both sides changing in the same direction. Flipped swaps the order of the second group in each pair at random.</p>
+  <p>Mixed trades widths on the same page for the same spelling. To those mixed widths I added a gradual increase of .05 in log width down the page, or a random change with a standard deviation of .05 shared by both groups or drawn separately. Each high count tells how many of 5,000 tries got at least as high as the book.</p>
+  <div class="data" data-src="data/tests/room-neighbors.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/room-neighbors.py" download>Get room-neighbors.py</a> <a href="data/tests/code/room-unscaled.py" download>room-unscaled.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
