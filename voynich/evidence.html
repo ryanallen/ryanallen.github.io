@@ -4732,6 +4732,34 @@
   <div class="data" data-src="data/tests/star-join.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-join.tsv" download>Download the scores</a> <a href="data/tests/code/star-join.py" download>Get star-join.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a></p>
 
+  <h2 id="star-opportunities">How many chances did each sheet have?</h2>
+  <p>I marked the places where I found <a href="#star-omit">either word</a>. Possible counts the stretches where some choice of spellings would let the order make a difference. Actual counts the ones where the spellings I found let me do that.</p>
+  <p>I traded single words on each page. Then I traded whole runs of the same length instead. I let any sheet win. As high counts the times one sheet had at least as many chances as the best sheet in the book.</p>
+  <p>I also compared the share on the winning sheet. The last four columns give tries and ties or better, first with at least nine chances and then with the same total as that copy.</p>
+  <div class="data" data-src="data/tests/star-opportunities.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-opportunities.tsv" download>Download the scores</a> <a href="data/tests/code/star-opportunities.py" download>Get star-opportunities.py</a> <a href="data/tests/code/star-omit.py" download>star-omit.py</a> <a href="data/tests/code/star-winners.py" download>star-winners.py</a></p>
+
+  <h2 id="star-rings">Do the two little rings on 103v look alike?</h2>
+  <p>Look at <a href="https://collections.library.yale.edu/iiif/2/1006255/1750,1435,650,135/full/0/default.jpg">the last five words on line 23 at Yale</a>. The second and third are the pair I’m checking. One copy has <i>or ar</i>. The other two have <i>ar ar</i>. I counted back from the end because the copies split an earlier word differently.</p>
+  <p>I took the ten nearest endings of each kind I could locate where the copies agreed. I mixed in the pair and repeated three views. I’d seen the line. Each view is 130 pixels across and 93 high.</p>
+  <p>I read twenty of the 21 words where the copies agreed. I matched all twenty. The second picture cut off the bottom. I left it out even after I found the word in a bigger view.</p>
+  <div class="data" data-src="data/tests/star-rings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-rings.tsv" download>Download the scores</a> <a href="data/tests/code/star-rings.py" download>Get star-rings.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a> <a href="data/tests/code/round-height.py" download>round-height.py</a></p>
+
+  <h2 id="star-groups">Does the third word turn up on the same line?</h2>
+  <p>I marked <i>qokeey</i> and <i>qokeedy</i>. I counted a clear stretch of writing if two marks touched and I found another mark on the same stretch with a gap between them. I counted each stretch once.</p>
+  <p>I put the marks in random places on the same page. Then I left every run in place and moved only the singles. I kept those apart from each other and the runs.</p>
+  <p>Short leaves out of the score the original stretches with three or more marks touching. The last column counts how often any sheet did at least as well as the best one.</p>
+  <div class="data" data-src="data/tests/star-groups.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-groups.tsv" download>Download the scores</a> <a href="data/tests/code/star-groups.py" download>Get star-groups.py</a> <a href="data/tests/code/star-opportunities.py" download>star-opportunities.py</a> <a href="data/tests/code/star-double-sites.py" download>star-double-sites.py</a></p>
+
+  <h2 id="star-lone">How much does the paragraph matter?</h2>
+  <p>I kept <a href="#star-groups">the pairs</a> where they were. I counted every way to move the single marks without letting them touch. First I kept them on their page. Then I kept them in the same paragraph as I have it in the fake maker.</p>
+  <p>I counted the stretches with a pair and another mark apart from it. The last two columns show how often I matched or beat the book in all and on the busiest sheet.</p>
+  <p>I also dropped each paragraph that gave me a hit. Leave out gives the first line of the paragraph I dropped.</p>
+  <div class="data" data-src="data/tests/star-lone.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-lone.tsv" download>Download the scores</a> <a href="data/tests/code/star-lone.py" download>Get star-lone.py</a> <a href="data/tests/code/star-double-paragraphs.py" download>star-double-paragraphs.py</a> <a href="data/tests/code/star-groups.py" download>star-groups.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
