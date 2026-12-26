@@ -1,0 +1,17 @@
+Pages	Side	Match	Pretend stem	Used	No match	No inside word	No pretend stem	Page count	Wider pages	Extra points	Pretend points	Low	High	As wide
+53r	Before	Spelling	Clear	3	1	0	0	1	1	-2.8454	-7.3453	-19.2649	3.2259	1145
+53r	Before	Spelling	Same	3	1	0	0	1	0	-2.8454	7.5776	7.5123	7.6432	5000
+53r	After	Spelling	Clear	2	2	0	0	1	1	13.552	0.1512	-13.7349	13.7972	144
+53r	After	Spelling	Same	2	2	0	0	1	1	13.552	-7.6976	-14.9968	-2.285	0
+Others	Before	Spelling	Clear	54	27	3	0	23	14	1.1931	-0.4191	-3.9647	3.2354	913
+Others	Before	Spelling	Same	38	27	3	16	20	8	3.1759	0.5692	-0.8318	1.9547	0
+Others	After	Spelling	Clear	53	27	4	0	19	16	4.8762	0.1235	-3.7119	3.6875	16
+Others	After	Spelling	Same	37	27	4	16	17	11	3.9427	0.7368	-1.5576	2.9954	1
+53r	Before	Length	Clear	4	0	0	0	1	1	1.4525	-3.3292	-13.2262	6.9422	923
+53r	Before	Length	Same	4	0	0	0	1	0	1.4525	1.4868	-6.8532	9.62	2580
+53r	After	Length	Clear	4	0	0	0	1	0	-3.6012	0.0358	-10.9146	12.1634	3642
+53r	After	Length	Same	4	0	0	0	1	0	-3.6012	-2.8053	-13.44	8.5079	2752
+Others	Before	Length	Clear	70	11	3	0	23	15	3.8202	0.4279	-2.6861	3.7731	118
+Others	Before	Length	Same	61	11	3	9	22	13	4.0014	0.1033	-1.4209	1.5946	0
+Others	After	Length	Clear	69	11	4	0	21	16	3.5452	0.6933	-2.5567	4.1141	236
+Others	After	Length	Same	59	11	4	10	20	14	3.0271	0.3105	-1.3261	1.9453	2

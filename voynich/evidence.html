@@ -3322,6 +3322,16 @@
   <div class="data" data-src="data/tests/stem-words.tsv">Loading…</div>
   <p class="get"><a href="data/tests/stem-words.tsv" download>Download the scores</a> <a href="data/tests/code/stem-words.py" download>Get stem-words.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="stem-line">Was the whole line written larger?</h2>
+  <p><a href="#stem-words">The words by a stem ran a little wide</a>. Maybe the whole line did. I took each word’s extra width in percent and subtracted the average for words inside that same line. I skipped the ends and the words right beside the picture when taking the average.</p>
+  <p>Say the word after the stem runs ten percent wider than usual. If the rest run six percent wider, that leaves four points. I averaged those differences on each page so one plant with lots of writing wouldn’t count more than another.</p>
+  <p>I put pretend stems on clear lines of the same word count, in the same place. I also tried moving the break between two of the inside words on the original line. That second test has fewer choices. The words I pick are themselves part of the average.</p>
+  <p>Low and high show the middle 95 percent of 5,000 tries. The last column counts tries at least as wide. Those tries keep using the same words. The page count gives a better idea of how much I had to go on.</p>
+  <p>I set 53r aside. I could compare 53 words right after a stem with their usual spelling elsewhere. On 16 of the 19 pages they came in wider than the average for pretend stems on clear lines. I got about five extra points overall.</p>
+  <p>Before the stem I got about one extra point. On 53r I had just two matches after the stem. I even got the opposite answer there when I went by word length.</p>
+  <div class="data" data-src="data/tests/stem-line.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stem-line.tsv" download>Download the scores</a> <a href="data/tests/code/stem-line.py" download>Get stem-line.py</a> <a href="data/tests/code/stem-words.py" download>stem-words.py</a> <a href="data/tests/code/room-lost-words.py" download>room-lost-words.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
