@@ -1,0 +1,21 @@
+Line	Break	Place	Left	Right	Readings agreeing	Lines elsewhere	Lines agreeing	Example	Sign changes
+f13v.9	1	Break	ytal	y	6	1	1	f6r.5	No
+f13v.9	1	Other	y	chotal	1	0	0	-	No
+f14v.8	2	Break	daiin	dol	6	1	0	f49v.16	No
+f14v.8	2	Other	dol	dair	6	0	0	-	No
+f22v.10	1	Break	s	or	5	12	9	f10r.4	No
+f22v.10	1	Other	or	ytal	5	0	0	-	No
+f28v.8	2	Break	yk	chy	6	13	10	f13r.2	No
+f28v.8	2	Other	daiin	cthol	6	0	0	-	No
+f2r.3	2	Break	y	chor	6	10	8	f17v.15	No
+f2r.3	2	Other	chor	chy	6	2	1	f10r.1	No
+f30r.12	1	Break	dar	chor	6	1	1	f5v.3	No
+f36r.5	1	Break	s	o	4	2	2	f2r.9	No
+f36r.5	1	Other	chy	sy	6	0	0	-	No
+f36r.5	2	Break	o	r	4	32	28	f10r.3	No
+f36r.5	2	Other	chy	sy	6	0	0	-	No
+f87v.15	2	Break	or	al	6	2	2	f36r.2	No
+f87v.15	2	Other	al	daraiing	2	0	0	-	No
+f96r.11	2	Break	s	aiin	4	16	13	f15r.6	No
+f96r.11	2	Other	aiin	chokey	4	0	0	-	No
+f96r.12	1	Break	ol	dy	4	1	1	f13r.9	No
