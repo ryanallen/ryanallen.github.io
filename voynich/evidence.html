@@ -5325,6 +5325,20 @@
   <div class="data" data-src="data/tests/plant-letter-trades.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-trades.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-trades.py" download>Get plant-letter-trades.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
 
+  <h2 id="plant-letter-settings">What if I let e vary less?</h2>
+  <p>I turned on <a href="fake.html#plant-favorites">plant favorites</a>. For each letter I counted the percentage of words containing it on each of 76 pages. Book and Fake give the spread of those percentages. The rates give their averages.</p>
+  <p>Base sets the strength of the change from sheet to sheet at 0.45 for <i>e</i> and 0.30 for four other choices. Less cuts the first to 0.30. More raises the second to 0.40. Together does both.</p>
+  <p>The two misses average the size of the errors over 15 letters common in all three typed copies. Shares adds up the misses for <a href="#plant-favorites-here">five groups of words</a>. Other words gives the combined error in six other counts, each divided by the count in that copy. Smaller is closer.</p>
+  <div class="data" data-src="data/tests/plant-letter-settings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-settings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-settings.py" download>Get plant-letter-settings.py</a> <a href="data/tests/code/plant-favorites-here.py" download>plant-favorites-here.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a></p>
+
+  <h2 id="plant-letter-once">Trade the same number of words in every book</h2>
+  <p>I took the <a href="#plant-letter-trades">same samples</a> and 16 fresh fakes. Half had <a href="fake.html#plant-favorites">plant favorites</a> on. I marked words I found only once among the 2,400 in that sample.</p>
+  <p>I picked 30 of those words with four letters and swapped them in pairs. I did the same at each length through eight letters. Two words on the same page could trade places.</p>
+  <p>I tried that 499 times. I took the spread for each common letter and looked at both the middle score and the average. Extra is how much that score fell on average when I moved the words. As good counts mixes that tied or beat the book.</p>
+  <div class="data" data-src="data/tests/plant-letter-once.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-once.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-once.py" download>Get plant-letter-once.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
