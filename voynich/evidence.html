@@ -3905,6 +3905,11 @@
   <div class="data" data-src="data/tests/plant-little.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-little.tsv" download>Download the scores</a> <a href="data/tests/code/plant-little.py" download>Get plant-little.py</a> <a href="data/tests/code/plant-second.py" download>plant-second.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
 
+  <h2 id="cotton-breaks">Does the English herb book give me a comparison?</h2>
+  <p>I looked through twenty page sides in <a href="#labels-cotton">the Old English herb book</a>, British Library Cotton Vitellius C III, from 41r to 50v. I needed a line where the writing stops for a plant and picks up again on the other side.</p>
+  <p>I couldn’t find a clear one. Look at <a href="https://bl.digirati.io/images/ark:/81055/vdc_100059906237.0x00005c/full/804,1024/0/default.jpg">42r</a>. A hole cuts through the writing on the right. Over on <a href="https://bl.digirati.io/images/ark:/81055/vdc_100059906237.0x00006a/full/804,1024/0/default.jpg">49r</a> the writing goes on below the picture.</p>
+  <p>The writing is in two columns. Reading straight across from one to the next would join parts of different lines. I left this book out of the count.</p>
+
   <h2 id="plant-away">Does the second chance work for other hands?</h2>
   <p>I kept the <a href="#plant-little">same second chance for tiny words</a> and ran the writer through the working pages with a known hand. I used two practice pages. I counted readable words inside lines just before breaks for pictures.</p>
   <p>“First” and “Second” are plant pages in the first and second hands. “Other” collects the remaining hands on the plants. “Rest” covers everything outside the plant section. I wanted at least 40 breaks in a group. All four groups had enough.</p>
@@ -3952,6 +3957,21 @@
   <p>Run 0 is the book. I repeated the test in twelve books of nonsense. One of those got a count as low as its own just 39 times when I moved the right word the same way.</p>
   <div class="data" data-src="data/tests/plant-swap.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-swap.tsv" download>Download the scores</a> <a href="data/tests/code/plant-swap.py" download>Get plant-swap.py</a> <a href="data/tests/code/plant-join.py" download>plant-join.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
+  <h2 id="plant-visitor">Does this help when I make one page at a time?</h2>
+  <p>I tried <a href="#plant-little">giving a new word a second chance</a> only on the page you get to see. I made two practice pages first. I switched on longer paragraph openings, a second turn for words used once and the memory for pairs from earlier pages.</p>
+  <p>I tried each of my 78 plant layouts once per run. “Same” keeps those settings. “Little” gives the extra chance to new words inside lines right before picture breaks. “Moved” gives the same number of chances at random places inside the same lines. The picture breaks themselves stay put.</p>
+  <p>The first two scores count words of one or two signs and average all lengths before breaks. “Elsewhere” covers the other words inside lines. Then I checked last words, page repeats, pairs and two spellings with and without <i>y</i> before breaks.</p>
+  <p>I wanted to get closer on each of the first two scores at least twelve times in sixteen against each comparison. I got closer every time except for one try on length against “Moved.” Moving the extra chances did better at getting tiny words elsewhere.</p>
+  <div class="data" data-src="data/tests/plant-visitor.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-visitor.tsv" download>Download the scores</a> <a href="data/tests/code/plant-visitor.py" download>Get plant-visitor.py</a> <a href="data/tests/code/plant-little.py" download>plant-little.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
+  <h2 id="plant-usual">What if I leave the other switches alone?</h2>
+  <p>I repeated the <a href="#plant-visitor">single page test</a> with the other switches off. I used sixteen fresh runs. The same pages and the same places for pictures went into every try.</p>
+  <p>I got closer on the number of tiny words before a picture and on the average length there in all sixteen runs against both comparisons. The little <i>s</i> words still fell short. I got about seven where the book has 25.</p>
+  <p>For pairs repeated on a page I missed by 5.2 on average against 4.9 without the new rule. That’s one cost. It only passed the earlier test on <a href="#plant-away">one hand’s plants</a>.</p>
+  <div class="data" data-src="data/tests/plant-usual.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-usual.tsv" download>Download the scores</a> <a href="data/tests/code/plant-usual.py" download>Get plant-usual.py</a> <a href="data/tests/code/plant-visitor.py" download>plant-visitor.py</a> <a href="data/tests/code/plant-little.py" download>plant-little.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>

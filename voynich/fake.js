@@ -383,6 +383,20 @@ export class Writer {
     return w;
   }
 
+  pictureWord(l, i, tab, A, style, firstLine, lean) {
+    const first = this.inventWord(l, i, tab, A, style, firstLine, lean);
+    if (letters(first).length <= 2) return first;
+    const state = this.state, spare = this.spare;
+    this.state = (state ^ 0x415a63bf) >>> 0;
+    try {
+      const second = this.inventWord(l, i, tab, A, style, firstLine, lean);
+      return letters(second).length <= 2 ? second : first;
+    } finally {
+      this.state = state;
+      this.spare = spare;
+    }
+  }
+
   /** Letters p and f, which the first line of a paragraph likes. */
   flourish(w) {
     if (w.includes('ckh') || w.includes('cth')) return w.replaceAll('ckh', 'cph').replaceAll('cth', 'cfh');
@@ -446,8 +460,9 @@ export class Writer {
         if (w === null && i > 0 && seen.length && this.random() < p.r_copy * (firstLine ? p.first_copy : 1)) w = this.copyWord(l, i, ws, seen, li, tab, A, style, firstLine);
         if (w === null) {
           const choose = p.longStart && firstLine && i === 0 && n > 1 && section !== 'pharmaceutical';
-          w = choose ? this.openingWord(l, i, tab, A, style, firstLine, lean)
-                     : this.inventWord(l, i, tab, A, style, firstLine, lean);
+          const picture = p.tinyGap && hand === '1' && section === 'herbal' && i > 0 && l.gap.has(i + 1);
+          const make = choose ? this.openingWord : picture ? this.pictureWord : this.inventWord;
+          w = make.call(this, l, i, tab, A, style, firstLine, lean);
         }
         if (firstLine && i > 0 && this.random() < p.p_pf) w = this.flourish(w);
         ws.push(w);
