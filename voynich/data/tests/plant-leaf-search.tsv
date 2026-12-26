@@ -1,0 +1,90 @@
+Search	Copy	Try or sheet left out	Words tried	Clue	Best word	Pages with word	Matches	Expected	Score	One choice	All choices
+All	Book	0	35	Smooth	cheor	16	14	10.5167	2.555439998	56	1771
+All	Fake	776000	44	Smooth	qody	17	13	9.4667	2.665454462	-	-
+All	Fake	776100	39	Large	sho	26	5	2.5	2.672612419	-	-
+All	Fake	776200	39	Smooth	cheor	21	16	10.6833	3.432092198	-	-
+All	Fake	776300	41	Very large	cheey	18	4	1.75	2.323790008	-	-
+All	Fake	776400	38	Smooth	cthor	16	10	5.9667	2.939873661	-	-
+All	Fake	776500	41	Very large	dor	22	4	1.75	2.323790008	-	-
+All	Fake	776600	42	Large	aiin	19	4	1.5	2.672612419	-	-
+All	Fake	776700	40	Large	chy	30	6	3.25	2.667891875	-	-
+All	Fake	776800	39	Large	s	28	6	2.25	3.127716211	-	-
+All	Fake	776900	39	Smooth	qoky	21	14	10.5	2.424871131	-	-
+All	Fake	777000	42	Smooth	qokchy	16	11	7.6333	2.45394413	-	-
+All	Fake	777100	36	Smooth	chor	54	32	28.5167	2.19224069	-	-
+All	Fake	777200	42	Very large	keey	16	4	2.0	2.529822128	-	-
+All	Fake	777300	37	Smooth	sho	28	17	13.6667	1.961161351	-	-
+All	Fake	777400	35	Very large	qokchy	19	4	1.25	3.050851079	-	-
+All	Fake	777500	39	Smooth	s	36	23	18.9833	2.411326595	-	-
+All	Fake	777600	43	Smooth	cthy	24	20	17.3667	1.803389779	-	-
+All	Fake	777700	37	Smooth	otchy	22	18	12.3333	3.46110887	-	-
+All	Fake	777800	42	Large	dol	23	5	2.5	2.236067977	-	-
+All	Fake	777900	37	Smooth	cthy	30	18	14.2667	2.110579412	-	-
+All	Fake	778000	45	Large	shy	20	5	2.75	1.963961012	-	-
+All	Fake	778100	36	Large	shy	18	3	1.25	2.110579412	-	-
+All	Fake	778200	37	Smooth	shor	22	14	10.7167	2.099907747	-	-
+All	Fake	778300	39	Smooth	otchy	22	16	10.7167	3.379039369	-	-
+All	Fake	778400	40	Large	aiin	20	4	1.5	2.672612419	-	-
+All	Fake	778500	41	Very large	dar	23	3	1.5	2.449489743	-	-
+All	Fake	778600	44	Large	cthor	20	4	1.5	2.886751346	-	-
+All	Fake	778700	37	Smooth	shaiin	19	14	10.55	2.271983319	-	-
+All	Fake	778800	37	Smooth	dy	21	15	10.9667	2.56866057	-	-
+All	Fake	778900	36	Large	kchy	31	5	2.25	2.400396793	-	-
+All	Fake	779000	40	Smooth	chaiin	34	21	16.8833	2.5680449	-	-
+All	Fake	779100	41	Large	keey	22	5	2.75	2.182820625	-	-
+Equal	Book	0	35	Smooth	cheor	16	14	10.5167	2.555439998	56	1771
+Equal	Fake	776000	35	Smooth	chody	32	22	17.8167	2.530452802	-	-
+Equal	Fake	776100	35	Large	sho	26	5	2.5	2.672612419	-	-
+Equal	Fake	776200	35	Smooth	cheor	21	16	10.6833	3.432092198	-	-
+Equal	Fake	776300	35	Very large	cheey	18	4	1.75	2.323790008	-	-
+Equal	Fake	776400	35	Large	chor	56	8	5.25	2.523573073	-	-
+Equal	Fake	776500	35	Very large	dor	22	4	1.75	2.323790008	-	-
+Equal	Fake	776600	35	Large	aiin	19	4	1.5	2.672612419	-	-
+Equal	Fake	776700	35	Large	chy	30	6	3.25	2.667891875	-	-
+Equal	Fake	776800	35	Large	s	28	6	2.25	3.127716211	-	-
+Equal	Fake	776900	35	Smooth	qoky	21	14	10.5	2.424871131	-	-
+Equal	Fake	777000	35	Large	cthor	21	4	1.75	2.323790008	-	-
+Equal	Fake	777100	35	Smooth	chor	54	32	28.5167	2.19224069	-	-
+Equal	Fake	777200	35	Large	s	36	6	3.75	2.182820625	-	-
+Equal	Fake	777300	35	Smooth	sho	28	17	13.6667	1.961161351	-	-
+Equal	Fake	777400	35	Very large	qokchy	19	4	1.25	3.050851079	-	-
+Equal	Fake	777500	35	Smooth	s	36	23	18.9833	2.411326595	-	-
+Equal	Fake	777600	35	Smooth	cthy	24	20	17.3667	1.803389779	-	-
+Equal	Fake	777700	35	Smooth	otchy	22	18	12.3333	3.46110887	-	-
+Equal	Fake	777800	35	Large	dol	23	5	2.5	2.236067977	-	-
+Equal	Fake	777900	35	Smooth	cthy	30	18	14.2667	2.110579412	-	-
+Equal	Fake	778000	35	Large	shy	20	5	2.75	1.963961012	-	-
+Equal	Fake	778100	35	Large	shy	18	3	1.25	2.110579412	-	-
+Equal	Fake	778200	35	Smooth	shor	22	14	10.7167	2.099907747	-	-
+Equal	Fake	778300	35	Smooth	otchy	22	16	10.7167	3.379039369	-	-
+Equal	Fake	778400	35	Large	aiin	20	4	1.5	2.672612419	-	-
+Equal	Fake	778500	35	Very large	dar	23	3	1.5	2.449489743	-	-
+Equal	Fake	778600	35	Large	cthor	20	4	1.5	2.886751346	-	-
+Equal	Fake	778700	35	Smooth	shaiin	19	14	10.55	2.271983319	-	-
+Equal	Fake	778800	35	Smooth	dy	21	15	10.9667	2.56866057	-	-
+Equal	Fake	778900	35	Large	kchy	31	5	2.25	2.400396793	-	-
+Equal	Fake	779000	35	Smooth	chaiin	34	21	16.8833	2.5680449	-	-
+Equal	Fake	779100	35	Large	keey	22	5	2.75	2.182820625	-	-
+Check	ZL	None	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	A2	1	Smooth	cheor	15	13	9.7667	2.501612383	-	-
+Check	ZL	A3	1	Smooth	cheor	15	14	10.5167	2.555439998	-	-
+Check	ZL	A4	1	Smooth	cheor	14	12	9.0167	2.352617137	-	-
+Check	ZL	A1	1	Smooth	cheor	15	13	10.0167	2.352617137	-	-
+Check	ZL	B2	1	Smooth	cheor	15	13	10.2667	2.114765108	-	-
+Check	ZL	B3	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	B4	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	C1	1	Smooth	cheor	14	12	8.5167	2.555439998	-	-
+Check	ZL	C2	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	C3	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	C4	1	Smooth	cheor	15	13	9.5167	2.555439998	-	-
+Check	ZL	D1	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	D3	1	Smooth	cheor	15	13	9.85	2.462867382	-	-
+Check	ZL	D4	1	Smooth	cheor	14	12	9.5167	2.011127724	-	-
+Check	ZL	E4	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	F4	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	G1	1	Smooth	cheor	15	14	10.2667	2.888459659	-	-
+Check	ZL	G4	1	Smooth	cheor	16	14	10.5167	2.555439998	-	-
+Check	ZL	O1	1	Smooth	cheor	14	12	8.9167	2.423950594	-	-
+Check	ZL	Q1	1	Smooth	cheor	15	13	9.5167	2.555439998	-	-
+Check	IT	None	1	Smooth	cheor	20	16	12.5167	2.399131261	-	-
+Check	RF	None	1	Smooth	cheor	17	13	9.9667	2.163602506	-	-
