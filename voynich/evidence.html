@@ -2727,6 +2727,25 @@
   <div class="data" data-src="data/tests/pages-faces.tsv">Loading…</div>
   <p class="get"><a href="data/tests/pages-faces.tsv" download>Download the scores</a> <a href="data/tests/code/pages-faces.py" download>Get pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-fold.py" download>pages-fold.py</a></p>
 
+  <h2 id="pages-inside">What if there are pages in between?</h2>
+  <p>I noticed <a href="#pages-faces">the inside pages shared more words</a> after I’d already looked at the numbers. On seven sheets those pages face each other. On the other twenty there’s something in between.</p>
+  <p>I got more words in common on the inside on 17 of the 27 sheets. On average I got about 0.6 more in samples of 50. Even when I left out the seven centers I got about half a word more.</p>
+  <p>I turned whole sheets over at random. In 3,236 of 50,000 tries I got a difference at least that big either way. I wouldn’t make much of that by itself.</p>
+  <p>For twenty sheets I could check how many words the same pages shared with other pages in that bundle by the same hand. I kept to the same section and spelling group. The inside pages lost by a hair there.</p>
+  <p>Variety compares how many different words I’d get in 50 on an inside page and an outside page. Extra takes away the difference I got with the other pages. Each letter after No leaves one bundle out.</p>
+  <div class="data" data-src="data/tests/pages-inside.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-inside.tsv" download>Download the scores</a> <a href="data/tests/code/pages-inside.py" download>Get pages-inside.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
+  <h2 id="star-paragraphs">Is it just one paragraph?</h2>
+  <p>I took the <a href="#star-flips">six leaves with stars</a> and left out one paragraph at a time. I kept the one that made the difference between the two sides shrink the most.</p>
+  <p>On 108 I could almost wipe out the difference in <i>ed</i> by leaving out the sixth paragraph on the back. On 111 even the best I could do left a difference of nearly 11 words in a hundred.</p>
+  <p>I averaged the size of the differences in <i>ed</i>, <i>al</i> and the ending <i>dy</i>. The two sides of 111 were the farthest apart.</p>
+  <p>I mixed the paragraphs on each leaf, keeping the same number per side. In 688 of 5,000 tries I got at least one leaf with an average difference that big.</p>
+  <p>Then I made up each paragraph separately. I drew as many words as I needed at random from that leaf. I picked from those words again, allowing repeats both times. I only got there 34 times.</p>
+  <p>Front and Back count paragraphs. Gap uses all of them. Paragraph counts from the top of that side. Both tests compare with the full gap.</p>
+  <div class="data" data-src="data/tests/star-paragraphs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-paragraphs.tsv" download>Download the scores</a> <a href="data/tests/code/star-paragraphs.py" download>Get star-paragraphs.py</a> <a href="data/tests/code/star-backs.py" download>star-backs.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
