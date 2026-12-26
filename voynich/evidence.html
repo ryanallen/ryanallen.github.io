@@ -2408,6 +2408,15 @@
   <div class="data" data-src="data/tests/room-washington.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-washington.tsv" download>Download the scores</a> <a href="data/tests/code/room-washington.py" download>Get room-washington.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
 
+  <h2 id="room-ink-ends">What if the box cuts off part of the word?</h2>
+  <p>I went back to <a href="#room-washington">the same words</a>. I took a strip through the middle of each word, up to 43 pixels high. I measured how far across the page the dark marks spread, leaving out the outer 2% at each end. I tried it again after cutting four pixels off each side of the strip.</p>
+  <p>I sprinkled random dots in each box. In the Voynich the dots came out 11% narrower at the end of a full line. So did the ink. When I gave all the dots the same amount of room the difference all but disappeared.</p>
+  <p>I tried keeping just the boxes with hardly any ink touching either side. In each of the two columns of pixels at each edge I allowed at most two dark spots.</p>
+  <p>In English that left 122 endings. The ink spread about 7% less at the end of a full line. I got nothing that big in 5,000 trades of the widths between copies of the same word on the same page.</p>
+  <p>In the Voynich I went from 48 endings to six. The ink came out about 3% wider in those six. I can’t tell from so few words how much the writing changes.</p>
+  <div class="data" data-src="data/tests/room-ink-ends.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-ink-ends.tsv" download>Download the scores</a> <a href="data/tests/code/room-ink-ends.py" download>Get room-ink-ends.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
