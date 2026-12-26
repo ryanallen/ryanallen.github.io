@@ -4527,6 +4527,41 @@
   <div class="data" data-src="data/tests/star-full-lines.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-full-lines.tsv" download>Download the scores</a> <a href="data/tests/code/star-full-lines.py" download>Get star-full-lines.py</a> <a href="data/tests/star-names.tsv" download>star-names.tsv</a> <a href="data/tests/code/star-set-aside.py" download>star-set-aside.py</a></p>
 
+  <h2 id="star-clear">Does it matter which pages I let myself pick?</h2>
+  <p>I counted <a href="#star-full-lines">clear words even when they stood alone</a>. I wanted the same word on the same line in every reading on at least two of the three pages. If any reading had it on any of the other eleven pages, I left it out.</p>
+  <p>I tried the three pages on 104 and 115, the ten groups of three on one sheet and all 364 groups. Each pair of columns gives the best count and the best count that needs a match on two different leaves.</p>
+  <p>As many counts the groups that tied or beat the three pages on 104 and 115. Mixed trades whole lines among pages and keeps the readings together. Each page keeps its number of lines.</p>
+  <div class="data" data-src="data/tests/star-clear.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-clear.tsv" download>Download the scores</a> <a href="data/tests/code/star-clear.py" download>Get star-clear.py</a> <a href="data/tests/code/star-set-aside.py" download>star-set-aside.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a></p>
+
+  <h2 id="star-choices">How much difference did the change of fakes make?</h2>
+  <p>I ran <a href="#star-even">the free choice</a> and <a href="#star-whole">the folded sheet rule</a> on the same fakes. First and Second tell you which test I took the fakes from. I let each sheet keep its habits in both sets.</p>
+  <p>Any three gives the best score anywhere. One sheet gives the best three on a sheet. Best average compares the sheets by the average of their groups of three.</p>
+  <p>I also checked which sheet averaged the most different words in 200 per page. A 1 means the same sheet won both counts.</p>
+  <div class="data" data-src="data/tests/star-choices.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-choices.tsv" download>Download the scores</a> <a href="data/tests/code/star-choices.py" download>Get star-choices.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a> <a href="data/tests/code/star-whole.py" download>star-whole.py</a></p>
+
+  <h2 id="star-borrow">Would the trick from the plant pages work here?</h2>
+  <p>I gave my fake a choice. If a word it could write turned up just once on an earlier page, I gave it four times the weight. Same looks at the last page on this sheet. Other looks at the last page on a different sheet.</p>
+  <p>I waited until the fake had seen both kinds of page. I tried sixteen starts with each rule and with my usual fake. I used <a href="#star-choices">the same score for sharing words</a>.</p>
+  <p>The page counts give the number of different words in 200. Doubles counts how often the next word on a line is the same.</p>
+  <div class="data" data-src="data/tests/star-borrow.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-borrow.tsv" download>Download the scores</a> <a href="data/tests/code/star-borrow.py" download>Get star-borrow.py</a> <a href="data/tests/code/star-choices.py" download>star-choices.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
+  <h2 id="star-trades">Can I tell which sheet will win just from how often words repeat?</h2>
+  <p>Say one page uses a short word twice. I can trade both copies for a word of the same length used twice on another page. I skip the trade if either page already has the word it would get.</p>
+  <p>That keeps the number of different words on every page the same. I tried ten trades for each different word on each page. I also tried fifty. Changed tells you how much of each page’s list I managed to replace.</p>
+  <p>I checked <a href="#star-whole">the four sheet scores</a> in the book and in the first fake from <a href="#star-even">my earlier test</a>. Zero tries gives the starting scores.</p>
+  <div class="data" data-src="data/tests/star-trades.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-trades.tsv" download>Download the scores</a> <a href="data/tests/code/star-trades.py" download>Get star-trades.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
+  <h2 id="star-first">Can the first page tell me which sheet to pick?</h2>
+  <p>I took the first page I had for each sheet in page order. I picked the one with the most different words in 200. Then I set all four first pages aside.</p>
+  <p>I compared the pages I had left. How many different words did I get in 200? How many did a pair of pages share that I couldn’t find on the other eight? I used <a href="#star-even">the same way of taking an average</a>.</p>
+  <p>I took the average for each sheet. The two leads compare my pick with the average of the other sheets. I’d seen these pages before I thought to do this.</p>
+  <div class="data" data-src="data/tests/star-first.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-first.tsv" download>Download the scores</a> <a href="data/tests/code/star-first.py" download>Get star-first.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
