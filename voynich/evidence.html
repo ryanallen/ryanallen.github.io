@@ -1901,6 +1901,13 @@
   <div class="data" data-src="data/tests/room-lastink.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-lastink.tsv" download>Download the scores</a> <a href="data/tests/code/room-lastink.py" download>Get room-lastink.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a> <a href="data/tests/code/room-recheck.py" download>room-recheck.py</a> <a href="data/tests/code/room-nearer.py" download>room-nearer.py</a> <a href="data/tests/room-nearer.tsv" download>room-nearer.tsv</a></p>
 
+  <h2 id="room-sides">Do the same two words have the same space between them?</h2>
+  <p>I could compare both sides of the last space on 118 lines. The boxes touched on 27 and overlapped on seven. I left out the overlaps for the same comparison as <a href="#room-lastink">the writer</a>. Both positive also drops the 27 that touched. Within half keeps the lines where each side missed by at most half a letter.</p>
+  <p>The first six rows use letters. I averaged each page first. The rest use pixels. A plus means I found the ink farther right. I left out each page in turn and also tried swapping the two measurements for whole sheets. There are just five sheets here.</p>
+  <p>Under Shift I moved both boxes on a drawing seven pixels to the right. That leaves the gap alone. Under Padding I gave each word six extra pixels on both sides. That chops twelve pixels out of every gap. I don’t know what made the boxes miss on the page.</p>
+  <div class="data" data-src="data/tests/room-sides.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-sides.tsv" download>Download the scores</a> <a href="data/tests/code/room-sides.py" download>Get room-sides.py</a> <a href="data/tests/code/room-lastink.py" download>room-lastink.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a> <a href="data/tests/room-lastink.tsv" download>room-lastink.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
