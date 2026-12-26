@@ -2783,6 +2783,25 @@
   <div class="data" data-src="data/tests/star-widths.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-widths.tsv" download>Download the scores</a> <a href="data/tests/code/star-widths.py" download>Get star-widths.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
 
+  <h2 id="star-rank">Give the short samples a fair test</h2>
+  <p>I took <a href="#star-widths">each break and each sample size</a> and mixed up the words inside every paragraph. I tried 9,999 orders plus the real one. Then I tried it again moving whole lines.</p>
+  <p>I ranked each change against the changes at that same spot with the same number of words. Here counts how many orders did at least as well there, including the book.</p>
+  <p>For each order I took the best rank anywhere in the six leaves at any of the three sizes. Anywhere counts how many orders got a rank that good somewhere.</p>
+  <p>At the turn on 111 with 50 words on each side, just 151 orders did that well somewhere when I moved words in Zandbergen and Landini’s copy. When I moved lines I got 807.</p>
+  <p>With whole lines I got 383 in Takahashi’s copy and 362 in the reference copy. I got much less of a surprise with 25 or 100 words. These are the same pages in all three copies.</p>
+  <p>I picked the three counts after seeing earlier work on these pages. The ranks allow for looking at lots of breaks and sizes. They can’t allow for everything I’ve tried.</p>
+  <div class="data" data-src="data/tests/star-rank.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-rank.tsv" download>Download the scores</a> <a href="data/tests/code/star-rank.py" download>Get star-rank.py</a> <a href="data/tests/code/star-widths.py" download>star-widths.py</a> <a href="data/tests/code/star-chunks.py" download>star-chunks.py</a> <a href="data/tests/code/star-leaves.py" download>star-leaves.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="pages-limits">How many pages did I have to draw again?</h2>
+  <p>In <a href="#pages-piles">the test where I moved lines</a> I had to start a group over whenever a page got fewer than 50 words. Just two groups of plant pages accounted for 72,647 of the 88,103 redraws.</p>
+  <p>I kept the same pages and took 35 words per page instead. I had to start over only 101 times.</p>
+  <p>I checked how much the pages shared overall and how much more the inside pages shared. I counted it against my fake books if they went too far either way.</p>
+  <p>When I moved lines and took 35 words both numbers fell inside the middle 95% of what I got by mixing. They were near opposite ends. I got as little sharing 34 times in 500 and as big an inside advantage 18 times.</p>
+  <p>I still have to check how unusual it is to get both together. Group rows give the hand, spelling group, section and bundle in that order. They count pages and redraws for that group.</p>
+  <div class="data" data-src="data/tests/pages-limits.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/pages-limits.tsv" download>Download the scores</a> <a href="data/tests/code/pages-limits.py" download>Get pages-limits.py</a> <a href="data/tests/code/pages-piles.py" download>pages-piles.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

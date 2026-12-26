@@ -1,0 +1,67 @@
+Words	Moved	Group	Count	Sheets or pages	Redraws	Book	Low	Middle	High	Tries	As low	As high
+50	Words	All	Inside lead	27	0	0.606028	-0.551093	0.000289	0.550801	500	493	7
+50	Words	All	Shared	27	0	5.948563	6.118308	6.345524	6.577545	500	0	500
+50	Words	Facing	Inside lead	7	0	0.760935	-1.30498	-0.004921	1.393518	500	435	65
+50	Words	Facing	Shared	7	0	5.848026	5.606656	6.153143	6.660001	500	73	427
+50	Words	Apart	Inside lead	20	0	0.55181	-0.654751	-0.001296	0.605632	500	481	19
+50	Words	Apart	Shared	20	0	5.98375	6.14142	6.417065	6.694607	500	0	500
+50	Lines	1 A H A	Group	14	731	-	-	-	-	-	-	-
+50	Lines	1 A H B	Group	9	43396	-	-	-	-	-	-	-
+50	Lines	1 A H C	Group	16	614	-	-	-	-	-	-	-
+50	Lines	1 A H D	Group	11	7581	-	-	-	-	-	-	-
+50	Lines	1 A H E	Group	4	6292	-	-	-	-	-	-	-
+50	Lines	1 A H F	Group	4	0	-	-	-	-	-	-	-
+50	Lines	1 A H G	Group	8	29251	-	-	-	-	-	-	-
+50	Lines	1 A H Q	Group	4	191	-	-	-	-	-	-	-
+50	Lines	2 B B M	Group	16	0	-	-	-	-	-	-	-
+50	Lines	2 B H D	Group	4	2	-	-	-	-	-	-	-
+50	Lines	2 B H E	Group	8	45	-	-	-	-	-	-	-
+50	Lines	2 B H F	Group	4	0	-	-	-	-	-	-	-
+50	Lines	2 B H G	Group	4	0	-	-	-	-	-	-	-
+50	Lines	3 B S T	Group	14	0	-	-	-	-	-	-	-
+50	Lines	5 B H F	Group	4	0	-	-	-	-	-	-	-
+50	Lines	All	Inside lead	27	88103	0.606028	-0.639918	-0.017582	0.716912	500	480	20
+50	Lines	All	Shared	27	88103	5.948563	5.999014	6.260663	6.494381	500	4	496
+50	Lines	Facing	Inside lead	7	88103	0.760935	-1.309542	-0.02157	1.442352	500	441	59
+50	Lines	Facing	Shared	7	88103	5.848026	5.521249	6.064342	6.693126	500	124	376
+50	Lines	Apart	Inside lead	20	88103	0.55181	-0.652486	0.013688	0.738138	500	468	32
+50	Lines	Apart	Shared	20	88103	5.98375	6.028863	6.327389	6.596159	500	4	496
+50	Pages	All	Inside lead	27	0	0.606028	-0.646952	0.008748	0.662361	500	480	20
+50	Pages	All	Shared	27	0	5.948563	5.350654	5.584976	5.815403	500	498	2
+50	Pages	Facing	Inside lead	7	0	0.760935	-1.408471	0.101682	1.494395	500	415	85
+50	Pages	Facing	Shared	7	0	5.848026	4.892185	5.424768	6.016314	500	462	38
+50	Pages	Apart	Inside lead	20	0	0.55181	-0.773976	-0.001215	0.75146	500	465	35
+50	Pages	Apart	Shared	20	0	5.98375	5.347954	5.641172	5.957631	500	492	8
+35	Words	All	Inside lead	27	0	0.360729	-0.335084	0.007996	0.334332	500	490	10
+35	Words	All	Shared	27	0	3.610835	3.639262	3.765949	3.885964	500	4	496
+35	Words	Facing	Inside lead	7	0	0.647432	-0.736789	-0.004861	0.791566	500	477	23
+35	Words	Facing	Shared	7	0	3.54905	3.340164	3.659124	3.933116	500	126	374
+35	Words	Apart	Inside lead	20	0	0.260383	-0.384385	-0.003995	0.368356	500	461	39
+35	Words	Apart	Shared	20	0	3.63246	3.646263	3.80337	3.956075	500	9	491
+35	Lines	1 A H A	Group	14	1	-	-	-	-	-	-	-
+35	Lines	1 A H B	Group	9	11	-	-	-	-	-	-	-
+35	Lines	1 A H C	Group	16	1	-	-	-	-	-	-	-
+35	Lines	1 A H D	Group	11	30	-	-	-	-	-	-	-
+35	Lines	1 A H E	Group	4	26	-	-	-	-	-	-	-
+35	Lines	1 A H F	Group	4	0	-	-	-	-	-	-	-
+35	Lines	1 A H G	Group	8	31	-	-	-	-	-	-	-
+35	Lines	1 A H Q	Group	4	1	-	-	-	-	-	-	-
+35	Lines	2 B B M	Group	16	0	-	-	-	-	-	-	-
+35	Lines	2 B H D	Group	4	0	-	-	-	-	-	-	-
+35	Lines	2 B H E	Group	8	0	-	-	-	-	-	-	-
+35	Lines	2 B H F	Group	4	0	-	-	-	-	-	-	-
+35	Lines	2 B H G	Group	4	0	-	-	-	-	-	-	-
+35	Lines	3 B S T	Group	14	0	-	-	-	-	-	-	-
+35	Lines	5 B H F	Group	4	0	-	-	-	-	-	-	-
+35	Lines	All	Inside lead	27	101	0.360729	-0.329386	-0.012675	0.375289	500	482	18
+35	Lines	All	Shared	27	101	3.610835	3.566708	3.71172	3.873464	500	34	466
+35	Lines	Facing	Inside lead	7	101	0.647432	-0.820794	-0.018421	0.806256	500	475	25
+35	Lines	Facing	Shared	7	101	3.54905	3.264638	3.583383	3.973754	500	210	290
+35	Lines	Apart	Inside lead	20	101	0.260383	-0.396928	-0.001295	0.40639	500	439	61
+35	Lines	Apart	Shared	20	101	3.63246	3.607828	3.753297	3.927458	500	32	468
+35	Pages	All	Inside lead	27	0	0.360729	-0.489312	-0.000216	0.469353	500	473	27
+35	Pages	All	Shared	27	0	3.610835	3.238148	3.359633	3.489906	500	500	0
+35	Pages	Facing	Inside lead	7	0	0.647432	-0.899717	-0.010915	0.906236	500	456	44
+35	Pages	Facing	Shared	7	0	3.54905	2.925466	3.257022	3.591618	500	471	29
+35	Pages	Apart	Inside lead	20	0	0.260383	-0.539045	0.008461	0.511321	500	431	69
+35	Pages	Apart	Shared	20	0	3.63246	3.230463	3.399	3.552066	500	498	2
