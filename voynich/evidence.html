@@ -4375,6 +4375,27 @@
   <div class="data" data-src="data/tests/plant-shifts.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-shifts.tsv" download>Download the scores</a> <a href="data/tests/code/plant-shifts.py" download>Get plant-shifts.py</a> <a href="data/tests/code/plant-same-lines.py" download>plant-same-lines.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a></p>
 
+  <h2 id="plant-space">Where does the extra run end?</h2>
+  <p>Look at <a href="https://collections.library.yale.edu/iiif/2/1006094/405,673,953,130/full/0/default.jpg">10r, line four</a> and <a href="https://collections.library.yale.edu/iiif/2/1006161/1180,1214,890,125/full/0/default.jpg">44v, line twelve</a>. I see the same signs in <i>chaiin chcthy ctho</i> on both. On 10r I could read the end as one longer word, <i>cthockhy</i>.</p>
+  <p>I counted the widest strip of clear paper between the signs in each little window. I moved it up and down and tried three settings for how dark a mark had to be to count as ink. Width is in pixels.</p>
+  <p>Split counts how many of the six ways of reading the line gave me <i>ctho</i> on its own. All six did on 44v. On 10r Takahashi did both ways and Zandbergen and Landini did with doubtful spaces open.</p>
+  <div class="data" data-src="data/tests/plant-space.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-space.tsv" download>Download the scores</a> <a href="data/tests/code/plant-space.py" download>Get plant-space.py</a> <a href="data/tests/code/plant-readings.py" download>plant-readings.py</a> <a href="data/tests/code/plant-shifts.py" download>plant-shifts.py</a></p>
+
+  <h2 id="plant-ten-signs">How often do ten signs come back?</h2>
+  <p>I counted the signs in <a href="#plant-space"><i>chaiin chcthy ctho</i></a> even if the last word keeps going. I counted <i>ch</i> and <i>cth</i> as one sign each. That gave me ten.</p>
+  <p>I looked for any ten signs on two different sheets. I let the match start inside a word. Continue counts how many of those runs have at least one more matching sign on the right. I also looked for the longest match.</p>
+  <p>I used <a href="#plant-shifts">lines without picture breaks</a>. Zero gives the book. I mixed up the words within each stretch nineteen times. More is the <a href="#plant-long-memory">fake that can keep copying</a>.</p>
+  <div class="data" data-src="data/tests/plant-ten-signs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-ten-signs.tsv" download>Download the scores</a> <a href="data/tests/code/plant-ten-signs.py" download>Get plant-ten-signs.py</a> <a href="data/tests/code/plant-shifts.py" download>plant-shifts.py</a> <a href="data/tests/code/plant-long-memory.py" download>plant-long-memory.py</a></p>
+
+  <h2 id="plant-equal-signs">What if I give them the same room?</h2>
+  <p>I took the shorter of each line in the book and the same line in the fake. I cut the other one down to that many signs. I did it once keeping the start and once keeping the end.</p>
+  <p>I started with <a href="#plant-ten-signs">ten matching signs</a> and took the whole match as far as it went in either direction. If I found the same thing once on each of three sheets I counted one different run and three pairs.</p>
+  <p>Before I cut anything I had 98 different runs and 155 pairs. The ten signs on 10r and 44v make one whole match. The signs on either side differ.</p>
+  <div class="data" data-src="data/tests/plant-equal-signs.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-equal-signs.tsv" download>Download the scores</a> <a href="data/tests/code/plant-equal-signs.py" download>Get plant-equal-signs.py</a> <a href="data/tests/code/plant-ten-signs.py" download>plant-ten-signs.py</a> <a href="data/tests/plant-ten-signs.tsv" download>plant-ten-signs.tsv</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
