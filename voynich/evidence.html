@@ -4562,6 +4562,26 @@
   <div class="data" data-src="data/tests/star-first.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-first.tsv" download>Download the scores</a> <a href="data/tests/code/star-first.py" download>Get star-first.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
 
+  <h2 id="star-select">Would it help to borrow only after a page with lots of different words?</h2>
+  <p>I tried <a href="#star-borrow">the same trick</a> only if the earlier page on this sheet had at least 160 different words in its first 200. I picked that number after I’d seen the book.</p>
+  <p>I used the same sixteen starts. Same and Other tell you where I borrowed from. The ordinary fakes gave me the same scores as before.</p>
+  <div class="data" data-src="data/tests/star-select.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-select.tsv" download>Download the scores</a> <a href="data/tests/code/star-select.py" download>Get star-select.py</a> <a href="data/tests/code/star-borrow.py" download>star-borrow.py</a> <a href="data/tests/star-borrow.tsv" download>star-borrow.tsv</a></p>
+
+  <h2 id="star-books">Would I find the same thing in writing I can read?</h2>
+  <p>I took 6,338 words from <a href="https://it.wikisource.org/wiki/LVII_Ricette_d%27un_libro_di_cucina">an Italian recipe book</a> and the same number from <a href="https://archive.org/details/deviribusherbaru00mace">a Latin poem about plants</a>. I gave each page the same number of words as the corresponding page in the Voynich.</p>
+  <p>Pages follows page order. Sheets fills one whole folded sheet before starting the next. Mixed shuffles all the words first. I tried twenty overlapping pieces from each book and used <a href="#star-whole">the same scores</a>.</p>
+  <p>I copied the text from the printed editions. I found the editors’ notes mixed in. See <a href="#star-verse">the check without those notes</a>.</p>
+  <div class="data" data-src="data/tests/star-books.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-books.tsv" download>Download the scores</a> <a href="data/tests/code/star-books.py" download>Get star-books.py</a> <a href="data/tests/code/star-trades.py" download>star-trades.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
+  <h2 id="star-verse">What changed when I cut the printed notes?</h2>
+  <p>I cut the printer’s lines and notes from the <a href="#star-books">Italian recipes</a>. I kept the verse from Choulant’s edition of <i>Macer</i>. I checked the breaks between poem and notes against the printed line numbers.</p>
+  <p>Of 436 numbers I could read, 434 lined up. The text file gives 615 where I expected 515. It gives 715 where I expected 775. There are still mistakes in the text.</p>
+  <p>I took twenty overlapping pieces again. Cutting out the notes changes which passages I get, too.</p>
+  <div class="data" data-src="data/tests/star-verse.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-verse.tsv" download>Download the scores</a> <a href="data/tests/code/star-verse.py" download>Get star-verse.py</a> <a href="data/tests/code/star-books.py" download>star-books.py</a> <a href="data/tests/code/star-trades.py" download>star-trades.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
