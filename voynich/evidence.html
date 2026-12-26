@@ -5394,6 +5394,25 @@
   <div class="data" data-src="data/tests/plant-four-headings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-four-headings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-four-headings.py" download>Get plant-four-headings.py</a> <a href="data/tests/code/plant-four.py" download>plant-four.py</a> <a href="data/tests/code/plant-endings.py" download>plant-endings.py</a></p>
 
+  <h2 id="plant-latin-notes">What slipped into the Latin text?</h2>
+  <p>I found two ways I’d been reading <a href="#labels-herbal">the same Latin file</a>. One takes the first paragraph and includes words in the editor’s braces. The other takes both paragraphs where there are two and skips the notes in braces. Both leave the headings out here.</p>
+  <p>The same 73 entries had at least forty words either way. I repeated <a href="#plant-letter-latin">the six tests</a> on the first 60. The entry numbers count from the start of the original file. Fakes counts scores out of 16 that matched or beat the Latin.</p>
+  <div class="data" data-src="data/tests/plant-latin-notes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-latin-notes.tsv" download>Download the scores</a> <a href="data/tests/code/plant-latin-notes.py" download>Get plant-latin-notes.py</a> <a href="data/tests/code/plant-letter-latin.py" download>plant-letter-latin.py</a> <a href="data/tests/code/plant-four-headings.py" download>plant-four-headings.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
+  <h2 id="plant-y-balance">What if exactly half the pages favor y?</h2>
+  <p>I tried the <a href="#plant-y-check">four checks on final <i>y</i></a> with twelve fresh starts. Page tosses a coin for each page. Even gives 38 pages each choice. Blend gives most of the choice to the page and a little to the sheet.</p>
+  <p>For Blend I used powers of two. I took a quarter for the sheet and the square root of fifteen sixteenths for the page. Each toss picked a plus or minus sign. I added those numbers to get the power. Base leaves the weights alone.</p>
+  <p>To take a more complicated rule I wanted smaller misses than Page on the overall rate and on the four checks together in all three copies.</p>
+  <div class="data" data-src="data/tests/plant-y-balance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-y-balance.tsv" download>Download the scores</a> <a href="data/tests/code/plant-y-balance.py" download>Get plant-y-balance.py</a> <a href="data/tests/code/plant-y-choice.py" download>plant-y-choice.py</a> <a href="data/tests/code/plant-letter-settings.py" download>plant-letter-settings.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a></p>
+
+  <h2 id="plant-heading-words">Did the headings put herba in second place?</h2>
+  <p>I used the first forty words of <a href="#plant-four-headings">the same 72 entries</a> with the headings, without them and with the headings traded at random. I counted the change in repeats for each word <a href="#plant-stock">every way I could draw forty</a> from four neighboring entries.</p>
+  <p>Then I made 499 copies with the words mixed up. Place keeps first words first, second words second and so on. All mixes them freely. The last two columns count mixes where the same word or any word gained as much.</p>
+  <div class="data" data-src="data/tests/plant-heading-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-heading-words.tsv" download>Download the scores</a> <a href="data/tests/code/plant-heading-words.py" download>Get plant-heading-words.py</a> <a href="data/tests/code/plant-stock.py" download>plant-stock.py</a> <a href="data/tests/code/plant-four-headings.py" download>plant-four-headings.py</a> <a href="data/tests/code/plant-four.py" download>plant-four.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

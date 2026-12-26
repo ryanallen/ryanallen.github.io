@@ -1,0 +1,13 @@
+Headings	Mix	Word	Entries	Place	Total	Word gain	Mixed	This word	Any word
+With	Place	accipe	63	1	0.772144	0.160965	0.005185	0	0
+With	Place	herba	72	2	0.772144	0.136248	0.138424	320	320
+With	All	accipe	63	1	0.772144	0.160965	0.001382	0	0
+With	All	herba	72	2	0.772144	0.136248	0.002056	0	0
+Without	Place	accipe	63	1	0.548077	0.140948	0.008458	0	4
+Without	Place	herba	41	38	0.548077	0.003877	0.003241	254	499
+Without	All	accipe	63	1	0.548077	0.140948	-0.001295	0	0
+Without	All	herba	41	38	0.548077	0.003877	0.002492	257	499
+Mixed	Place	accipe	63	1	0.760861	0.159112	0.007923	0	0
+Mixed	Place	herba	72	2	0.760861	0.136248	0.138453	326	326
+Mixed	All	accipe	63	1	0.760861	0.159112	-0.001034	0	0
+Mixed	All	herba	72	2	0.760861	0.136248	-0.000318	0	1
