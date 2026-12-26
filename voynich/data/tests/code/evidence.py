@@ -4548,6 +4548,17 @@ SAVED = {
         ("below", "As low", str),
         ("either", "Either way", str),
     ], None),
+    "room-gap-sort": ("room-gap-sort", "room-gap-sort.py", [
+        ("noise", "Error", str),
+        ("score", "Measure", str),
+        ("real", "Book", str),
+        ("low", "Low", str),
+        ("middle", "Middle", str),
+        ("high", "High", str),
+        ("tries", "Tries", str),
+        ("below", "As low", str),
+        ("above", "As high", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
