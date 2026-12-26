@@ -1993,6 +1993,19 @@
   <div class="data" data-src="data/tests/room-break.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-break.tsv" download>Download the scores</a> <a href="data/tests/code/room-break.py" download>Get room-break.py</a> <a href="data/tests/code/room-step.py" download>room-step.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a></p>
 
+  <h2 id="stack-rare">What happens if I give both distances the same number of chances?</h2>
+  <p>I kept the <a href="#stack-side">six signs starting inside the line</a>. A match counts wherever it lands. Near means the next paragraph row on the page. Far means two to five rows away. The limit says how much the widths of the two lines can differ, in average letters.</p>
+  <p>I drew the same number of starts each way on each page, without putting any back. Available uses every page with a choice both ways. Same keeps the pages and the number of draws from the tighter test. Rates are averages per 10,000 chances. Low and high enclose the middle 95% of the 2,000 differences, near minus far. I drew from the same pages each time.</p>
+  <p>Sparse draws put a match at random once in 625 chances on average. I gave them the same number of tries as A. The last rows list the matches A lost. Starts apart tells you how far to the side the second start was.</p>
+  <div class="data" data-src="data/tests/stack-rare.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-rare.tsv" download>Download the scores</a> <a href="data/tests/code/stack-rare.py" download>Get stack-rare.py</a> <a href="data/tests/code/stack-side.py" download>stack-side.py</a> <a href="data/tests/stack-side.tsv" download>stack-side.tsv</a> <a href="data/tests/code/stack-span.py" download>stack-span.py</a></p>
+
+  <h2 id="stack-once">Which pages change the answer?</h2>
+  <p>I took every chance on every page, then did it again with just the pages where I could try both distances at the tightest limit. I counted once for each pair of starts and again allowing only one vote per pair of lines with at least one chance. Both differences take the farther rate off the near one. The first is per 10,000 chances. The second is in percentage points.</p>
+  <p>The last rows show all the pairs in A with a match. Rows apart counts paragraph rows, which can skip some of the line numbers. First far choice gives the smallest limit I tried that let me compare any two more distant rows on that page. The German and made-up pages use estimated widths.</p>
+  <div class="data" data-src="data/tests/stack-once.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-once.tsv" download>Download the scores</a> <a href="data/tests/code/stack-once.py" download>Get stack-once.py</a> <a href="data/tests/code/stack-span.py" download>stack-span.py</a> <a href="data/tests/code/stack-width.py" download>stack-width.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
