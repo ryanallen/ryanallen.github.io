@@ -1,0 +1,21 @@
+Section	Spaces	Spelling	Plain	Numbered	Neighbors	Different	Expected	As many	As few	Where
+Baths	Closed	qokeedy	73	20	5	0	1.815963	4999	419	-
+Baths	Closed	chedy	109	37	3	2	1.10062	1534	4746	f76r.23/3 f83v.13/7
+Baths	Closed	shedy	99	38	3	2	0.883977	1010	4895	f76r.19/7 f76v.23/5
+Baths	Closed	qokedy	86	29	7	1	2.582116	4831	942	f81v.18/7
+Baths	Closed	okedy	19	17	2	1	1.026005	3791	3661	f84r.46/5
+Baths	Open	qokeedy	73	20	5	0	1.815963	4999	419	-
+Baths	Open	chedy	114	41	3	2	1.042609	1401	4817	f76r.23/3 f83v.13/7
+Baths	Open	shedy	102	38	3	2	0.883977	1010	4895	f76r.19/7 f76v.23/5
+Baths	Open	qokedy	86	29	7	1	2.582116	4831	942	f81v.18/7
+Baths	Open	okedy	19	17	2	1	1.026005	3791	3661	f84r.46/5
+Stars	Closed	qokeedy	73	34	11	6	4.868574	1720	4222	f103r.45/1 f108r.48/10 f108r.49/3 f108v.38/2 f108v.40/3 f108v.52/3
+Stars	Closed	chedy	95	39	2	1	1.033807	3842	3673	f111r.42/6
+Stars	Closed	shedy	61	23	1	0	0.140828	4999	4295	-
+Stars	Closed	qokedy	26	18	2	1	0.910382	3574	4022	f108r.31/8
+Stars	Closed	okedy	22	6	0	0	0.0	-1	-1	-
+Stars	Open	qokeedy	73	34	11	6	4.868574	1720	4222	f103r.45/1 f108r.48/10 f108r.49/3 f108v.38/2 f108v.40/3 f108v.52/3
+Stars	Open	chedy	98	39	3	2	1.581516	2717	4258	f111r.42/7 f111r.9/9
+Stars	Open	shedy	61	23	1	0	0.140828	4999	4295	-
+Stars	Open	qokedy	26	18	2	1	0.910382	3574	4022	f108r.31/8
+Stars	Open	okedy	22	6	0	0	0.0	-1	-1	-
