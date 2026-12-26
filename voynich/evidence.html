@@ -5803,6 +5803,31 @@
   <div class="data" data-src="data/tests/plant-star-one-sheet.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-one-sheet.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-one-sheet.py" download>Get plant-star-one-sheet.py</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a></p>
 
+  <h2 id="plant-star-both">Do the endings help the writer keep its doubles?</h2>
+  <p>I took the <a href="#plant-star-one-sheet">same five counts</a> on fresh books. I tried the usual writer, more change from sheet to sheet, the choice to <a href="#star-offer">favor endings like keey and keedy</a> and the two together.</p>
+  <p>I made all four books from each starting number. I looked for the sheet that had the fewest words in common with the baths before counting pairs there.</p>
+  <div class="data" data-src="data/tests/plant-star-both.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-both.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-both.py" download>Get plant-star-both.py</a> <a href="data/tests/code/plant-star-one-sheet.py" download>plant-star-one-sheet.py</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a></p>
+
+  <h2 id="plant-star-home">Do those words turn up elsewhere on the same sheet?</h2>
+  <p>I took the first 320 words on a star page. For each word I looked through the first 190 places on another page and counted a hit if I found it there. A word with anything besides letters took up a place and never counted as a hit.</p>
+  <p>Home gives the percent I found on another page of the same sheet, averaged over all six ways to pick the two pages. I also tried the nine other star pages and the twelve bath pages, one at a time. The last two columns give the difference in points.</p>
+  <div class="data" data-src="data/tests/plant-star-home.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-home.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-home.py" download>Get plant-star-home.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
+
+  <h2 id="plant-star-home-groups">What if I let any three pages stand in for a sheet?</h2>
+  <p>I tried the <a href="#plant-star-home">same count</a> on every way to take three of the twelve star pages. Home means the other two pages I picked. I kept the words on each page in place.</p>
+  <p>The third column tells how many pages I took from the sheet with 104 and 115. Zero gives me a group with none of those pages.</p>
+  <div class="data" data-src="data/tests/plant-star-home-groups.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-home-groups.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-home-groups.py" download>Get plant-star-home-groups.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
+  <h2 id="plant-star-leaves">Is it just the front and back of one leaf?</h2>
+  <p>I left out the match between the two sides of 103. I tried each side against 116 and then went the other way. I did the same on each of the other sheets.</p>
+  <p>Other leaf gives the percent of words I found there. I subtracted the average I found on the other nine star pages. Mean gives each direction the same weight.</p>
+  <p>The two ranks use <a href="#plant-star-home-groups">all the matches</a>, including front against back. One ranks the score at home. The other ranks its lead over the other nine pages.</p>
+  <div class="data" data-src="data/tests/plant-star-leaves.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-leaves.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-leaves.py" download>Get plant-star-leaves.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a> <a href="data/tests/code/plant-star-home-groups.py" download>plant-star-home-groups.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
