@@ -2187,6 +2187,20 @@
   <div class="data" data-src="data/tests/room-neighbors.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-neighbors.tsv" download>Download the scores</a> <a href="data/tests/code/room-neighbors.py" download>Get room-neighbors.py</a> <a href="data/tests/code/room-unscaled.py" download>room-unscaled.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a> <a href="data/tests/code/room-original.py" download>room-original.py</a></p>
 
+  <h2 id="stack-hands">Does the numbered sign help tell the hands apart?</h2>
+  <p>I used the <a href="#stack-forms">same readings</a> in B. Only hands 2 and 3 had examples on more than one sheet each. I counted the fraction with the numbered shape on each page. For Hand means I averaged the pages of each sheet and gave each sheet one vote. First is hand 2, Second is hand 3, and I give the size of the difference.</p>
+  <p>For Page gaps I took the size of the difference between two pages on different sheets. I averaged these for each pair of sheets. First gives the average for the same hand, Second for different hands. A positive difference means pages in the same hand were more alike.</p>
+  <p>I mixed up which words have the numbered shape, keeping the two spellings apart. I also tried leaving the words alone and mixing the hand labels on whole sheets. Low and high cover the middle 95% of each set of 5,000 tries.</p>
+  <div class="data" data-src="data/tests/stack-hands.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-hands.tsv" download>Download the scores</a> <a href="data/tests/code/stack-hands.py" download>Get stack-hands.py</a> <a href="data/tests/code/stack-forms.py" download>stack-forms.py</a> <a href="data/tests/stack-forms.tsv" download>stack-forms.tsv</a> <a href="data/tests/code/stack-copies.py" download>stack-copies.py</a></p>
+
+  <h2 id="room-distance">How far apart do the lines have to be?</h2>
+  <p>I kept words I could compare with the same spelling on the page. For each pair of lines I matched the first group of words with the second on its own line and then on the other line. I used both lines both ways. The difference tells how much closer the match was on the same line. Lines can appear in more than one pair.</p>
+  <p>I took off the average for each spelling and then the page average for each group. I added the products of the two groups and divided by the square root of the product of their two sums of squares. Both comparisons have the same divisor.</p>
+  <p>I mixed widths inside each spelling on its page. I also gave the mixed lines a <a href="#room-neighbors">gradual increase or a shared random change</a> in log width of .05. Low and high mark the middle 95% of each set of 2,000 differences.</p>
+  <div class="data" data-src="data/tests/room-distance.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-distance.tsv" download>Download the scores</a> <a href="data/tests/code/room-distance.py" download>Get room-distance.py</a> <a href="data/tests/code/room-unscaled.py" download>room-unscaled.py</a> <a href="data/tests/code/room-neighbors.py" download>room-neighbors.py</a> <a href="data/tests/code/room-halves.py" download>room-halves.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
