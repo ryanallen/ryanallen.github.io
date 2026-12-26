@@ -6371,6 +6371,18 @@ SAVED = {
         ("tiny", "All short", float),
         ("other", "Other short", float),
     ], None),
+    "plant-sheets": ("plant-sheets", "plant-sheets.py", [
+        ("rule", "Choice", str),
+        ("seed", "Run", int),
+        ("tiny", "Short", int),
+        ("dy", "dy", int),
+        ("sy", "sy", int),
+        ("unseen", "Unfamiliar", int),
+        ("all", "All spellings", float),
+        ("rest", "Others", float),
+        ("short", "Short total", float),
+        ("both", "dy and sy", float),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
