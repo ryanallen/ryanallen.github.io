@@ -4484,6 +4484,21 @@
   <div class="data" data-src="data/tests/star-restore.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-restore.tsv" download>Download the scores</a> <a href="data/tests/code/star-restore.py" download>Get star-restore.py</a> <a href="data/tests/code/star-same-length.py" download>star-same-length.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
 
+  <h2 id="star-fair-draw">What if I give my fakes the same word lengths?</h2>
+  <p>I gave each page in the book and both fakes the same mix of word lengths. I used <a href="#star-same-length">the same lines as before</a>. I took the average over all the ways to pick those words on each page.</p>
+  <p>By length starts with one sign and ends with eleven or more. I could take 200 words every time except for three draws. There I could take 198, 194 and 189.</p>
+  <p>Shared lets the fake carry habits across a folded sheet. Separate gives each page fresh ones. Each book gets to pick the sheet with the most different words per page. Lead compares that sheet to the rest of its book.</p>
+  <p>A 1 means the fake did at least as well as the book. Both means it matched the count and the lead in the same try.</p>
+  <div class="data" data-src="data/tests/star-fair-draw.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-fair-draw.tsv" download>Download the scores</a> <a href="data/tests/code/star-fair-draw.py" download>Get star-fair-draw.py</a> <a href="data/tests/code/star-same-length.py" download>star-same-length.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
+  <h2 id="star-three">Do both halves of the sheet share words I can’t find on the other pages?</h2>
+  <p>I looked for words on at least two of 104r, 104v and 115v that I couldn’t find on the other eleven pages. Both halves counts how many I saw on 104 and 115. Omit leaves out <a href="#star-set-aside">the lines with <i>qokeey</i></a>.</p>
+  <p>I also tried <a href="#star-variety">Julian Bunn’s count</a>. Make a list of all the different words you see on either page. What share turn up on both? I averaged the three pairs. Across uses only the two pairs that go from 104 to 115.</p>
+  <p>I tried all 364 groups of three. Most and Highest give the best scores. As many and As high count groups that matched or beat mine, including mine. I did the same with the fake. Some pages have more writing than others.</p>
+  <div class="data" data-src="data/tests/star-three.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-three.tsv" download>Download the scores</a> <a href="data/tests/code/star-three.py" download>Get star-three.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
