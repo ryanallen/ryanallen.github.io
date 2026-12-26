@@ -1,0 +1,685 @@
+Copy	Run	From	Sheet	Omit	Left out	Comparisons	Familiar	Eligible	Possible	Together	Familiar percent	Pair percent
+ZL	0	Plants A	T1	0	-	392	824	236	38	5	21.4583	16.1017
+ZL	0	Plants A	T2	0	-	416	593	166	9	1	15.4427	5.4217
+ZL	0	Plants A	T5	0	-	452	812	243	22	4	21.1458	9.0535
+ZL	0	Plants A	T6	0	-	384	605	177	27	7	15.7552	15.2542
+ZL	0	Plants A	T1	1	daiin	392	776	224	17	3	20.2083	7.5893
+ZL	0	Plants A	T2	1	daiin	416	573	156	9	1	14.9219	5.7692
+ZL	0	Plants A	T5	1	daiin	452	792	236	18	4	20.625	7.6271
+ZL	0	Plants A	T6	1	daiin	384	537	151	13	5	13.9844	8.6093
+ZL	0	Plants A	T1	10	daiin chol chor cthy shol chy s sho dain dy	392	677	206	10	1	17.6302	4.8544
+ZL	0	Plants A	T2	10	daiin chol chor cthy shol chy s sho dain dy	416	501	130	4	0	13.0469	3.0769
+ZL	0	Plants A	T5	10	daiin chol chor cthy shol chy s sho dain dy	452	713	208	12	3	18.5677	5.7692
+ZL	0	Plants A	T6	10	daiin chol chor cthy shol chy s sho dain dy	384	489	138	10	5	12.7344	7.2464
+ZL	0	Plants B	T1	0	-	392	1544	341	117	27	40.2083	34.3109
+ZL	0	Plants B	T2	0	-	416	1039	291	40	9	27.0573	13.7457
+ZL	0	Plants B	T5	0	-	452	1350	344	77	18	35.1562	22.3837
+ZL	0	Plants B	T6	0	-	384	1436	329	112	25	37.3958	34.0426
+ZL	0	Plants B	T1	1	daiin	392	1496	334	98	24	38.9583	29.3413
+ZL	0	Plants B	T2	1	daiin	416	1019	287	37	9	26.5365	12.892
+ZL	0	Plants B	T5	1	daiin	452	1330	343	68	18	34.6354	19.8251
+ZL	0	Plants B	T6	1	daiin	384	1368	323	98	23	35.625	30.3406
+ZL	0	Plants B	T1	10	daiin chedy ar or dar qokedy aiin chdy shedy okaiin	392	1116	301	24	2	29.0625	7.9734
+ZL	0	Plants B	T2	10	daiin chedy ar or dar qokedy aiin chdy shedy okaiin	416	815	245	12	3	21.224	4.898
+ZL	0	Plants B	T5	10	daiin chedy ar or dar qokedy aiin chdy shedy okaiin	452	1027	296	19	4	26.7448	6.4189
+ZL	0	Plants B	T6	10	daiin chedy ar or dar qokedy aiin chdy shedy okaiin	384	1022	281	33	6	26.6146	11.7438
+ZL	0	Baths	T1	0	-	392	1841	369	193	70	47.9427	52.3035
+ZL	0	Baths	T2	0	-	416	953	253	51	17	24.8177	20.1581
+ZL	0	Baths	T5	0	-	452	1359	347	97	22	35.3906	27.9539
+ZL	0	Baths	T6	0	-	384	1467	343	134	51	38.2031	39.0671
+ZL	0	Baths	T1	1	qokain	392	1773	364	166	58	46.1719	45.6044
+ZL	0	Baths	T2	1	qokain	416	937	249	44	14	24.401	17.6707
+ZL	0	Baths	T5	1	qokain	452	1319	345	86	20	34.349	24.9275
+ZL	0	Baths	T6	1	qokain	384	1463	343	131	47	38.099	38.1924
+ZL	0	Baths	T1	10	qokain qokedy shedy chedy qokeedy ol qokal qoky daiin lchedy	392	1320	336	56	12	34.375	16.6667
+ZL	0	Baths	T2	10	qokain qokedy shedy chedy qokeedy ol qokal qoky daiin lchedy	416	722	206	9	3	18.8021	4.3689
+ZL	0	Baths	T5	10	qokain qokedy shedy chedy qokeedy ol qokal qoky daiin lchedy	452	1064	306	32	4	27.7083	10.4575
+ZL	0	Baths	T6	10	qokain qokedy shedy chedy qokeedy ol qokal qoky daiin lchedy	384	1018	283	31	7	26.5104	10.9541
+IT	0	Plants A	T1	0	-	368	906	248	44	4	23.5938	17.7419
+IT	0	Plants A	T2	0	-	400	683	201	17	3	17.7865	8.4577
+IT	0	Plants A	T5	0	-	428	912	253	28	3	23.75	11.0672
+IT	0	Plants A	T6	0	-	364	759	214	39	6	19.7656	18.2243
+IT	0	Plants A	T1	1	daiin	368	866	241	25	2	22.5521	10.3734
+IT	0	Plants A	T2	1	daiin	400	655	190	14	3	17.0573	7.3684
+IT	0	Plants A	T5	1	daiin	428	888	247	23	3	23.125	9.3117
+IT	0	Plants A	T6	1	daiin	364	683	191	21	4	17.7865	10.9948
+IT	0	Plants A	T1	10	daiin chol chor dy s chy cthy shol sho dain	368	754	224	11	1	19.6354	4.9107
+IT	0	Plants A	T2	10	daiin chol chor dy s chy cthy shol sho dain	400	571	161	7	1	14.8698	4.3478
+IT	0	Plants A	T5	10	daiin chol chor dy s chy cthy shol sho dain	428	804	214	13	3	20.9375	6.0748
+IT	0	Plants A	T6	10	daiin chol chor dy s chy cthy shol sho dain	364	623	178	15	4	16.224	8.427
+IT	0	Plants B	T1	0	-	368	1577	328	123	32	41.0677	37.5
+IT	0	Plants B	T2	0	-	400	1104	304	47	16	28.75	15.4605
+IT	0	Plants B	T5	0	-	428	1455	340	94	31	37.8906	27.6471
+IT	0	Plants B	T6	0	-	364	1535	326	127	29	39.974	38.9571
+IT	0	Plants B	T1	1	daiin	368	1537	326	114	29	40.026	34.9693
+IT	0	Plants B	T2	1	daiin	400	1076	299	40	16	28.0208	13.3779
+IT	0	Plants B	T5	1	daiin	428	1431	338	88	31	37.2656	26.0355
+IT	0	Plants B	T6	1	daiin	364	1459	325	113	26	37.9948	34.7692
+IT	0	Plants B	T1	10	daiin chedy or ar aiin qokedy dar chdy dy shedy	368	1138	292	32	3	29.6354	10.9589
+IT	0	Plants B	T2	10	daiin chedy or ar aiin qokedy dar chdy dy shedy	400	868	256	15	4	22.6042	5.8594
+IT	0	Plants B	T5	10	daiin chedy or ar aiin qokedy dar chdy dy shedy	428	1144	297	31	8	29.7917	10.4377
+IT	0	Plants B	T6	10	daiin chedy or ar aiin qokedy dar chdy dy shedy	364	1100	286	41	4	28.6458	14.3357
+IT	0	Baths	T1	0	-	368	1933	356	204	78	50.3385	57.3034
+IT	0	Baths	T2	0	-	400	1025	283	59	15	26.6927	20.8481
+IT	0	Baths	T5	0	-	428	1472	339	110	24	38.3333	32.4484
+IT	0	Baths	T6	0	-	364	1580	339	142	55	41.1458	41.8879
+IT	0	Baths	T1	1	qokain	368	1865	354	181	64	48.5677	51.1299
+IT	0	Baths	T2	1	qokain	400	1009	279	53	12	26.276	18.9964
+IT	0	Baths	T5	1	qokain	428	1432	337	100	20	37.2917	29.6736
+IT	0	Baths	T6	1	qokain	364	1576	339	138	51	41.0417	40.708
+IT	0	Baths	T1	10	qokain shedy qokedy ol chedy qokeedy qokal shey qol dal	368	1401	333	65	11	36.4844	19.5195
+IT	0	Baths	T2	10	qokain shedy qokedy ol chedy qokeedy qokal shey qol dal	400	829	245	10	2	21.5885	4.0816
+IT	0	Baths	T5	10	qokain shedy qokedy ol chedy qokeedy qokal shey qol dal	428	1192	306	34	6	31.0417	11.1111
+IT	0	Baths	T6	10	qokain shedy qokedy ol chedy qokeedy qokal shey qol dal	364	1164	302	42	13	30.3125	13.9073
+RF	0	Plants A	T1	0	-	368	811	230	36	2	21.1198	15.6522
+RF	0	Plants A	T2	0	-	396	644	177	13	3	16.7708	7.3446
+RF	0	Plants A	T5	0	-	436	844	236	23	5	21.9792	9.7458
+RF	0	Plants A	T6	0	-	360	682	188	30	8	17.7604	15.9574
+RF	0	Plants A	T1	1	daiin	368	775	222	20	0	20.1823	9.009
+RF	0	Plants A	T2	1	daiin	396	620	168	12	3	16.1458	7.1429
+RF	0	Plants A	T5	1	daiin	436	820	229	21	5	21.3542	9.1703
+RF	0	Plants A	T6	1	daiin	360	614	172	19	6	15.9896	11.0465
+RF	0	Plants A	T1	10	daiin chol chor chy cthy shol s dy sho dain	368	688	199	12	0	17.9167	6.0302
+RF	0	Plants A	T2	10	daiin chol chor chy cthy shol s dy sho dain	396	532	143	5	1	13.8542	3.4965
+RF	0	Plants A	T5	10	daiin chol chor chy cthy shol s dy sho dain	436	741	200	14	5	19.2969	7.0
+RF	0	Plants A	T6	10	daiin chol chor chy cthy shol s dy sho dain	360	566	156	14	6	14.7396	8.9744
+RF	0	Plants B	T1	0	-	368	1342	317	76	21	34.9479	23.9748
+RF	0	Plants B	T2	0	-	396	987	277	45	19	25.7031	16.2455
+RF	0	Plants B	T5	0	-	436	1216	310	58	22	31.6667	18.7097
+RF	0	Plants B	T6	0	-	360	1228	298	86	23	31.9792	28.8591
+RF	0	Plants B	T1	1	ar	368	1298	316	65	15	33.8021	20.5696
+RF	0	Plants B	T2	1	ar	396	939	269	38	14	24.4531	14.1264
+RF	0	Plants B	T5	1	ar	436	1184	305	52	21	30.8333	17.0492
+RF	0	Plants B	T6	1	ar	360	1188	295	77	17	30.9375	26.1017
+RF	0	Plants B	T1	10	ar or aiin daiin dar s chckhy chedy okaiin qokedy	368	1034	275	19	2	26.9271	6.9091
+RF	0	Plants B	T2	10	ar or aiin daiin dar s chckhy chedy okaiin qokedy	396	727	216	17	0	18.9323	7.8704
+RF	0	Plants B	T5	10	ar or aiin daiin dar s chckhy chedy okaiin qokedy	436	912	259	13	3	23.75	5.0193
+RF	0	Plants B	T6	10	ar or aiin daiin dar s chckhy chedy okaiin qokedy	360	896	247	28	5	23.3333	11.336
+RF	0	Baths	T1	0	-	368	1674	349	148	45	43.5938	42.4069
+RF	0	Baths	T2	0	-	396	954	259	43	14	24.8438	16.6023
+RF	0	Baths	T5	0	-	436	1241	318	64	11	32.3177	20.1258
+RF	0	Baths	T6	0	-	360	1292	317	89	21	33.6458	28.0757
+RF	0	Baths	T1	1	qokain	368	1610	345	119	36	41.9271	34.4928
+RF	0	Baths	T2	1	qokain	396	942	255	39	13	24.5312	15.2941
+RF	0	Baths	T5	1	qokain	436	1201	314	54	10	31.276	17.1975
+RF	0	Baths	T6	1	qokain	360	1288	317	86	19	33.5417	27.1293
+RF	0	Baths	T1	10	qokain ol qokedy shedy qokeedy chedy qokal qoky qol chey	368	1231	316	45	10	32.0573	14.2405
+RF	0	Baths	T2	10	qokain ol qokedy shedy qokeedy chedy qokal qoky qol chey	396	774	220	13	6	20.1562	5.9091
+RF	0	Baths	T5	10	qokain ol qokedy shedy qokeedy chedy qokal qoky qol chey	436	1006	285	22	5	26.1979	7.7193
+RF	0	Baths	T6	10	qokain ol qokedy shedy qokeedy chedy qokal qoky qol chey	360	985	267	31	5	25.651	11.6105
+Fake	888000	Plants A	T1	0	-	392	708	200	10	3	18.4375	5.0
+Fake	888000	Plants A	T2	0	-	416	635	190	13	2	16.5365	6.8421
+Fake	888000	Plants A	T5	0	-	452	737	213	16	2	19.1927	7.5117
+Fake	888000	Plants A	T6	0	-	384	911	251	21	4	23.724	8.3665
+Fake	888000	Plants A	T1	1	daiin	392	664	184	4	1	17.2917	2.1739
+Fake	888000	Plants A	T2	1	daiin	416	607	181	6	1	15.8073	3.3149
+Fake	888000	Plants A	T5	1	daiin	452	689	199	6	0	17.9427	3.0151
+Fake	888000	Plants A	T6	1	daiin	384	883	244	9	2	22.9948	3.6885
+Fake	888000	Plants A	T1	10	daiin chol chor chey dam chy qotchy s cthy shol	392	620	167	3	1	16.1458	1.7964
+Fake	888000	Plants A	T2	10	daiin chol chor chey dam chy qotchy s cthy shol	416	547	160	5	1	14.2448	3.125
+Fake	888000	Plants A	T5	10	daiin chol chor chey dam chy qotchy s cthy shol	452	593	170	4	0	15.4427	2.3529
+Fake	888000	Plants A	T6	10	daiin chol chor chey dam chy qotchy s cthy shol	384	787	220	7	1	20.4948	3.1818
+Fake	888000	Plants B	T1	0	-	392	1243	315	63	16	32.3698	20.0
+Fake	888000	Plants B	T2	0	-	416	1249	327	61	12	32.526	18.6544
+Fake	888000	Plants B	T5	0	-	452	1307	344	55	11	34.0365	15.9884
+Fake	888000	Plants B	T6	0	-	384	1453	344	85	11	37.8385	24.7093
+Fake	888000	Plants B	T1	1	aiin	392	1187	302	51	8	30.9115	16.8874
+Fake	888000	Plants B	T2	1	aiin	416	1209	320	56	10	31.4844	17.5
+Fake	888000	Plants B	T5	1	aiin	452	1255	336	41	7	32.6823	12.2024
+Fake	888000	Plants B	T6	1	aiin	384	1377	335	57	5	35.8594	17.0149
+Fake	888000	Plants B	T1	10	aiin chedy daiin dar or okaiin okar ykaiin chdy ar	392	905	265	11	0	23.5677	4.1509
+Fake	888000	Plants B	T2	10	aiin chedy daiin dar or okaiin okar ykaiin chdy ar	416	950	269	20	3	24.7396	7.4349
+Fake	888000	Plants B	T5	10	aiin chedy daiin dar or okaiin okar ykaiin chdy ar	452	965	271	8	1	25.1302	2.952
+Fake	888000	Plants B	T6	10	aiin chedy daiin dar or okaiin okar ykaiin chdy ar	384	1109	304	27	1	28.8802	8.8816
+Fake	888000	Baths	T1	0	-	392	1358	327	122	35	35.3646	37.3089
+Fake	888000	Baths	T2	0	-	416	1366	351	121	28	35.5729	34.4729
+Fake	888000	Baths	T5	0	-	452	1462	364	124	33	38.0729	34.0659
+Fake	888000	Baths	T6	0	-	384	1566	349	144	35	40.7812	41.2607
+Fake	888000	Baths	T1	1	shedy	392	1326	321	115	32	34.5312	35.8255
+Fake	888000	Baths	T2	1	shedy	416	1258	332	84	25	32.7604	25.3012
+Fake	888000	Baths	T5	1	shedy	452	1350	333	98	25	35.1562	29.4294
+Fake	888000	Baths	T6	1	shedy	384	1534	347	137	30	39.9479	39.4813
+Fake	888000	Baths	T1	10	shedy chedy qokain ol qokeey qokedy qokeedy qokaiin qol qotedy	392	897	258	18	5	23.3594	6.9767
+Fake	888000	Baths	T2	10	shedy chedy qokain ol qokeey qokedy qokeedy qokaiin qol qotedy	416	915	268	31	4	23.8281	11.5672
+Fake	888000	Baths	T5	10	shedy chedy qokain ol qokeey qokedy qokeedy qokaiin qol qotedy	452	961	274	15	3	25.026	5.4745
+Fake	888000	Baths	T6	10	shedy chedy qokain ol qokeey qokedy qokeedy qokaiin qol qotedy	384	1064	299	35	5	27.7083	11.7057
+Fake	888100	Plants A	T1	0	-	392	928	258	40	6	24.1667	15.5039
+Fake	888100	Plants A	T2	0	-	416	738	201	22	4	19.2188	10.9453
+Fake	888100	Plants A	T5	0	-	452	720	213	14	4	18.75	6.5728
+Fake	888100	Plants A	T6	0	-	384	797	238	16	3	20.7552	6.7227
+Fake	888100	Plants A	T1	1	daiin	392	888	249	29	4	23.125	11.6466
+Fake	888100	Plants A	T2	1	daiin	416	698	188	12	4	18.1771	6.383
+Fake	888100	Plants A	T5	1	daiin	452	708	209	12	4	18.4375	5.7416
+Fake	888100	Plants A	T6	1	daiin	384	781	234	12	1	20.3385	5.1282
+Fake	888100	Plants A	T1	10	daiin chey chol chor cheey cthey cthy dar shey dy	392	741	223	10	0	19.2969	4.4843
+Fake	888100	Plants A	T2	10	daiin chey chol chor cheey cthey cthy dar shey dy	416	582	156	4	2	15.1562	2.5641
+Fake	888100	Plants A	T5	10	daiin chey chol chor cheey cthey cthy dar shey dy	452	599	167	8	3	15.599	4.7904
+Fake	888100	Plants A	T6	10	daiin chey chol chor cheey cthey cthy dar shey dy	384	661	200	5	0	17.2135	2.5
+Fake	888100	Plants B	T1	0	-	392	1387	326	81	16	36.1198	24.8466
+Fake	888100	Plants B	T2	0	-	416	1357	349	67	13	35.3385	19.1977
+Fake	888100	Plants B	T5	0	-	452	1097	305	50	9	28.5677	16.3934
+Fake	888100	Plants B	T6	0	-	384	1130	299	57	13	29.4271	19.0635
+Fake	888100	Plants B	T1	1	chedy	392	1247	314	61	15	32.474	19.4268
+Fake	888100	Plants B	T2	1	chedy	416	1249	328	51	9	32.526	15.5488
+Fake	888100	Plants B	T5	1	chedy	452	1041	292	40	7	27.1094	13.6986
+Fake	888100	Plants B	T6	1	chedy	384	1050	283	48	11	27.3438	16.9611
+Fake	888100	Plants B	T1	10	chedy aiin daiin shedy okar chdy qokar chckhy okaiin ar	392	1043	285	33	6	27.1615	11.5789
+Fake	888100	Plants B	T2	10	chedy aiin daiin shedy okar chdy qokar chckhy okaiin ar	416	957	290	17	1	24.9219	5.8621
+Fake	888100	Plants B	T5	10	chedy aiin daiin shedy okar chdy qokar chckhy okaiin ar	452	857	251	20	1	22.3177	7.9681
+Fake	888100	Plants B	T6	10	chedy aiin daiin shedy okar chdy qokar chckhy okaiin ar	384	898	260	25	6	23.3854	9.6154
+Fake	888100	Baths	T1	0	-	392	1626	351	174	53	42.3438	49.5726
+Fake	888100	Baths	T2	0	-	416	1128	294	65	18	29.375	22.1088
+Fake	888100	Baths	T5	0	-	452	1101	301	72	15	28.6719	23.9203
+Fake	888100	Baths	T6	0	-	384	1482	343	192	51	38.5938	55.9767
+Fake	888100	Baths	T1	1	qokedy	392	1578	349	154	40	41.0938	44.1261
+Fake	888100	Baths	T2	1	qokedy	416	1108	293	58	14	28.8542	19.7952
+Fake	888100	Baths	T5	1	qokedy	452	1069	298	55	11	27.8385	18.4564
+Fake	888100	Baths	T6	1	qokedy	384	1426	342	166	41	37.1354	48.538
+Fake	888100	Baths	T1	10	qokedy shedy qokeedy chedy otedy qokain ol qotedy qokeey qol	392	1062	297	34	6	27.6562	11.4478
+Fake	888100	Baths	T2	10	qokedy shedy qokeedy chedy otedy qokain ol qotedy qokeey qol	416	870	244	16	3	22.6562	6.5574
+Fake	888100	Baths	T5	10	qokedy shedy qokeedy chedy otedy qokain ol qotedy qokeey qol	452	829	238	18	3	21.5885	7.563
+Fake	888100	Baths	T6	10	qokedy shedy qokeedy chedy otedy qokain ol qotedy qokeey qol	384	901	262	36	6	23.4635	13.7405
+Fake	888200	Plants A	T1	0	-	392	883	250	25	3	22.9948	10.0
+Fake	888200	Plants A	T2	0	-	416	778	218	17	6	20.2604	7.7982
+Fake	888200	Plants A	T5	0	-	452	734	220	13	2	19.1146	5.9091
+Fake	888200	Plants A	T6	0	-	384	637	194	22	4	16.5885	11.3402
+Fake	888200	Plants A	T1	1	daiin	392	835	245	9	1	21.7448	3.6735
+Fake	888200	Plants A	T2	1	daiin	416	742	214	5	3	19.3229	2.3364
+Fake	888200	Plants A	T5	1	daiin	452	694	208	7	1	18.0729	3.3654
+Fake	888200	Plants A	T6	1	daiin	384	585	170	10	2	15.2344	5.8824
+Fake	888200	Plants A	T1	10	daiin chor chol chey qotchy dain keey qoty s cthol	392	732	215	4	1	19.0625	1.8605
+Fake	888200	Plants A	T2	10	daiin chor chol chey qotchy dain keey qoty s cthol	416	655	187	4	3	17.0573	2.139
+Fake	888200	Plants A	T5	10	daiin chor chol chey qotchy dain keey qoty s cthol	452	610	173	3	0	15.8854	1.7341
+Fake	888200	Plants A	T6	10	daiin chor chol chey qotchy dain keey qoty s cthol	384	527	150	6	2	13.724	4.0
+Fake	888200	Plants B	T1	0	-	392	1328	334	82	17	34.5833	24.5509
+Fake	888200	Plants B	T2	0	-	416	1328	357	75	19	34.5833	21.0084
+Fake	888200	Plants B	T5	0	-	452	1267	347	64	18	32.9948	18.4438
+Fake	888200	Plants B	T6	0	-	384	1521	338	97	22	39.6094	28.6982
+Fake	888200	Plants B	T1	1	aiin	392	1268	324	68	14	33.0208	20.9877
+Fake	888200	Plants B	T2	1	aiin	416	1264	344	56	14	32.9167	16.2791
+Fake	888200	Plants B	T5	1	aiin	452	1187	334	42	12	30.9115	12.5749
+Fake	888200	Plants B	T6	1	aiin	384	1469	333	86	17	38.2552	25.8258
+Fake	888200	Plants B	T1	10	aiin daiin okaiin dar chdy chckhy or chedy otar kar	392	1012	291	27	3	26.3542	9.2784
+Fake	888200	Plants B	T2	10	aiin daiin okaiin dar chdy chckhy or chedy otar kar	416	1096	321	24	3	28.5417	7.4766
+Fake	888200	Plants B	T5	10	aiin daiin okaiin dar chdy chckhy or chedy otar kar	452	931	272	6	1	24.2448	2.2059
+Fake	888200	Plants B	T6	10	aiin daiin okaiin dar chdy chckhy or chedy otar kar	384	1129	294	35	3	29.401	11.9048
+Fake	888200	Baths	T1	0	-	392	1229	303	94	23	32.0052	31.0231
+Fake	888200	Baths	T2	0	-	416	1493	380	140	40	38.8802	36.8421
+Fake	888200	Baths	T5	0	-	452	1206	337	89	21	31.4062	26.4095
+Fake	888200	Baths	T6	0	-	384	1751	346	192	51	45.599	55.4913
+Fake	888200	Baths	T1	1	shedy	392	1193	297	83	19	31.0677	27.9461
+Fake	888200	Baths	T2	1	shedy	416	1433	376	120	30	37.3177	31.9149
+Fake	888200	Baths	T5	1	shedy	452	1182	330	80	17	30.7812	24.2424
+Fake	888200	Baths	T6	1	shedy	384	1731	346	187	47	45.0781	54.0462
+Fake	888200	Baths	T1	10	shedy qokedy qokeey chedy qokeedy ol chey dain qokain lchedy	392	1018	266	37	8	26.5104	13.9098
+Fake	888200	Baths	T2	10	shedy qokedy qokeey chedy qokeedy ol chey dain qokain lchedy	416	1028	299	23	2	26.7708	7.6923
+Fake	888200	Baths	T5	10	shedy qokedy qokeey chedy qokeedy ol chey dain qokain lchedy	452	895	246	25	2	23.3073	10.1626
+Fake	888200	Baths	T6	10	shedy qokedy qokeey chedy qokeedy ol chey dain qokain lchedy	384	1058	283	38	5	27.5521	13.4276
+Fake	888300	Plants A	T1	0	-	392	1001	256	32	5	26.0677	12.5
+Fake	888300	Plants A	T2	0	-	416	737	221	19	3	19.1927	8.5973
+Fake	888300	Plants A	T5	0	-	452	788	219	16	3	20.5208	7.3059
+Fake	888300	Plants A	T6	0	-	384	843	237	40	8	21.9531	16.8776
+Fake	888300	Plants A	T1	1	daiin	392	933	245	18	3	24.2969	7.3469
+Fake	888300	Plants A	T2	1	daiin	416	693	205	12	2	18.0469	5.8537
+Fake	888300	Plants A	T5	1	daiin	452	740	205	12	3	19.2708	5.8537
+Fake	888300	Plants A	T6	1	daiin	384	791	226	28	4	20.599	12.3894
+Fake	888300	Plants A	T1	10	daiin chol chor chey shol shor cthy dam chaiin s	392	846	235	8	0	22.0312	3.4043
+Fake	888300	Plants A	T2	10	daiin chol chor chey shol shor cthy dam chaiin s	416	603	181	4	0	15.7031	2.2099
+Fake	888300	Plants A	T5	10	daiin chol chor chey shol shor cthy dam chaiin s	452	693	193	5	0	18.0469	2.5907
+Fake	888300	Plants A	T6	10	daiin chol chor chey shol shor cthy dam chaiin s	384	691	198	11	1	17.9948	5.5556
+Fake	888300	Plants B	T1	0	-	392	1523	358	93	20	39.6615	25.9777
+Fake	888300	Plants B	T2	0	-	416	1627	381	100	24	42.3698	26.2467
+Fake	888300	Plants B	T5	0	-	452	1175	331	47	8	30.599	14.1994
+Fake	888300	Plants B	T6	0	-	384	1698	347	126	30	44.2188	36.3112
+Fake	888300	Plants B	T1	1	aiin	392	1459	355	76	11	37.9948	21.4085
+Fake	888300	Plants B	T2	1	aiin	416	1587	379	92	21	41.3281	24.2744
+Fake	888300	Plants B	T5	1	aiin	452	1119	318	34	5	29.1406	10.6918
+Fake	888300	Plants B	T6	1	aiin	384	1658	344	116	23	43.1771	33.7209
+Fake	888300	Plants B	T1	10	aiin daiin chedy shedy ar or dar qokedy chey otedy	392	1059	288	23	1	27.5781	7.9861
+Fake	888300	Plants B	T2	10	aiin daiin chedy shedy ar or dar qokedy chey otedy	416	967	283	17	3	25.1823	6.0071
+Fake	888300	Plants B	T5	10	aiin daiin chedy shedy ar or dar qokedy chey otedy	452	895	273	10	1	23.3073	3.663
+Fake	888300	Plants B	T6	10	aiin daiin chedy shedy ar or dar qokedy chey otedy	384	1018	283	21	3	26.5104	7.4205
+Fake	888300	Baths	T1	0	-	392	1533	354	163	55	39.9219	46.0452
+Fake	888300	Baths	T2	0	-	416	1609	379	160	73	41.901	42.2164
+Fake	888300	Baths	T5	0	-	452	1274	340	85	27	33.1771	25.0
+Fake	888300	Baths	T6	0	-	384	1706	352	175	42	44.4271	49.7159
+Fake	888300	Baths	T1	1	chedy	392	1429	348	126	32	37.2135	36.2069
+Fake	888300	Baths	T2	1	chedy	416	1421	363	125	38	37.0052	34.4353
+Fake	888300	Baths	T5	1	chedy	452	1222	332	59	11	31.8229	17.7711
+Fake	888300	Baths	T6	1	chedy	384	1478	348	121	15	38.4896	34.7701
+Fake	888300	Baths	T1	10	chedy qokedy shedy ol qokain otedy daiin chey qokeedy qokeey	392	901	259	23	5	23.4635	8.8803
+Fake	888300	Baths	T2	10	chedy qokedy shedy ol qokain otedy daiin chey qokeedy qokeey	416	901	265	24	6	23.4635	9.0566
+Fake	888300	Baths	T5	10	chedy qokedy shedy ol qokain otedy daiin chey qokeedy qokeey	452	902	274	17	3	23.4896	6.2044
+Fake	888300	Baths	T6	10	chedy qokedy shedy ol qokain otedy daiin chey qokeedy qokeey	384	1010	295	30	3	26.3021	10.1695
+Fake	888400	Plants A	T1	0	-	392	907	252	31	5	23.6198	12.3016
+Fake	888400	Plants A	T2	0	-	416	987	270	35	11	25.7031	12.963
+Fake	888400	Plants A	T5	0	-	452	853	253	21	6	22.2135	8.3004
+Fake	888400	Plants A	T6	0	-	384	1102	282	51	2	28.6979	18.0851
+Fake	888400	Plants A	T1	1	daiin	392	863	245	20	4	22.474	8.1633
+Fake	888400	Plants A	T2	1	daiin	416	939	261	18	3	24.4531	6.8966
+Fake	888400	Plants A	T5	1	daiin	452	805	240	12	0	20.9635	5.0
+Fake	888400	Plants A	T6	1	daiin	384	1038	271	23	1	27.0312	8.4871
+Fake	888400	Plants A	T1	10	daiin chol chor dy sho dain qokchy qotchy dol qody	392	791	223	12	2	20.599	5.3812
+Fake	888400	Plants A	T2	10	daiin chol chor dy sho dain qokchy qotchy dol qody	416	890	248	15	1	23.1771	6.0484
+Fake	888400	Plants A	T5	10	daiin chol chor dy sho dain qokchy qotchy dol qody	452	766	225	9	0	19.9479	4.0
+Fake	888400	Plants A	T6	10	daiin chol chor dy sho dain qokchy qotchy dol qody	384	990	267	9	1	25.7812	3.3708
+Fake	888400	Plants B	T1	0	-	392	1615	350	116	29	42.0573	33.1429
+Fake	888400	Plants B	T2	0	-	416	1366	342	74	17	35.5729	21.6374
+Fake	888400	Plants B	T5	0	-	452	1604	394	94	14	41.7708	23.8579
+Fake	888400	Plants B	T6	0	-	384	1909	353	149	42	49.7135	42.2096
+Fake	888400	Plants B	T1	1	aiin	392	1539	345	93	11	40.0781	26.9565
+Fake	888400	Plants B	T2	1	aiin	416	1298	335	57	11	33.8021	17.0149
+Fake	888400	Plants B	T5	1	aiin	452	1536	389	75	11	40.0	19.2802
+Fake	888400	Plants B	T6	1	aiin	384	1821	348	128	31	47.4219	36.7816
+Fake	888400	Plants B	T1	10	aiin chdy chedy chckhy daiin or ar okaiin dam otar	392	1100	291	33	2	28.6458	11.3402
+Fake	888400	Plants B	T2	10	aiin chdy chedy chckhy daiin or ar okaiin dam otar	416	1014	290	20	3	26.4062	6.8966
+Fake	888400	Plants B	T5	10	aiin chdy chedy chckhy daiin or ar okaiin dam otar	452	1135	327	22	2	29.5573	6.7278
+Fake	888400	Plants B	T6	10	aiin chdy chedy chckhy daiin or ar okaiin dam otar	384	1295	322	43	6	33.724	13.354
+Fake	888400	Baths	T1	0	-	392	1565	341	144	45	40.7552	42.2287
+Fake	888400	Baths	T2	0	-	416	1355	347	86	20	35.2865	24.7839
+Fake	888400	Baths	T5	0	-	452	1594	398	148	39	41.5104	37.1859
+Fake	888400	Baths	T6	0	-	384	1781	351	147	34	46.3802	41.8803
+Fake	888400	Baths	T1	1	qokeey	392	1529	340	135	41	39.8177	39.7059
+Fake	888400	Baths	T2	1	qokeey	416	1279	340	64	16	33.3073	18.8235
+Fake	888400	Baths	T5	1	qokeey	452	1542	390	124	32	40.1562	31.7949
+Fake	888400	Baths	T6	1	qokeey	384	1753	350	138	25	45.651	39.4286
+Fake	888400	Baths	T1	10	qokeey qokedy qokeedy chedy ol qotedy qol qokaiin qokain chey	392	1115	302	34	7	29.0365	11.2583
+Fake	888400	Baths	T2	10	qokeey qokedy qokeedy chedy ol qotedy qol qokaiin qokain chey	416	980	287	21	6	25.5208	7.3171
+Fake	888400	Baths	T5	10	qokeey qokedy qokeedy chedy ol qotedy qol qokaiin qokain chey	452	1032	308	18	4	26.875	5.8442
+Fake	888400	Baths	T6	10	qokeey qokedy qokeedy chedy ol qotedy qol qokaiin qokain chey	384	1300	314	38	3	33.8542	12.1019
+Fake	888500	Plants A	T1	0	-	392	950	258	32	7	24.7396	12.4031
+Fake	888500	Plants A	T2	0	-	416	1110	316	32	10	28.9062	10.1266
+Fake	888500	Plants A	T5	0	-	452	651	188	23	1	16.9531	12.234
+Fake	888500	Plants A	T6	0	-	384	1247	306	61	12	32.474	19.9346
+Fake	888500	Plants A	T1	1	daiin	392	934	254	28	5	24.3229	11.0236
+Fake	888500	Plants A	T2	1	daiin	416	1074	307	15	5	27.9688	4.886
+Fake	888500	Plants A	T5	1	daiin	452	623	178	14	1	16.224	7.8652
+Fake	888500	Plants A	T6	1	daiin	384	1187	300	31	5	30.9115	10.3333
+Fake	888500	Plants A	T1	10	daiin chol chor shey dam chody ol chaiin chey shor	392	813	214	21	3	21.1719	9.8131
+Fake	888500	Plants A	T2	10	daiin chol chor shey dam chody ol chaiin chey shor	416	905	262	14	4	23.5677	5.3435
+Fake	888500	Plants A	T5	10	daiin chol chor shey dam chody ol chaiin chey shor	452	525	146	4	1	13.6719	2.7397
+Fake	888500	Plants A	T6	10	daiin chol chor shey dam chody ol chaiin chey shor	384	952	261	18	2	24.7917	6.8966
+Fake	888500	Plants B	T1	0	-	392	1502	324	101	23	39.1146	31.1728
+Fake	888500	Plants B	T2	0	-	416	1398	343	98	24	36.4062	28.5714
+Fake	888500	Plants B	T5	0	-	452	1060	289	48	6	27.6042	16.609
+Fake	888500	Plants B	T6	0	-	384	1412	310	99	19	36.7708	31.9355
+Fake	888500	Plants B	T1	1	daiin	392	1486	323	100	23	38.6979	30.9598
+Fake	888500	Plants B	T2	1	daiin	416	1362	343	88	18	35.4688	25.656
+Fake	888500	Plants B	T5	1	daiin	452	1032	286	43	3	26.875	15.035
+Fake	888500	Plants B	T6	1	daiin	384	1352	305	81	18	35.2083	26.5574
+Fake	888500	Plants B	T1	10	daiin chedy aiin shedy okar okaiin qokaiin dar or qokar	392	1095	288	20	4	28.5156	6.9444
+Fake	888500	Plants B	T2	10	daiin chedy aiin shedy okar okaiin qokaiin dar or qokar	416	1082	288	38	6	28.1771	13.1944
+Fake	888500	Plants B	T5	10	daiin chedy aiin shedy okar okaiin qokaiin dar or qokar	452	753	215	9	1	19.6094	4.186
+Fake	888500	Plants B	T6	10	daiin chedy aiin shedy okar okaiin qokaiin dar or qokar	384	1024	262	23	3	26.6667	8.7786
+Fake	888500	Baths	T1	0	-	392	1574	347	157	37	40.9896	45.245
+Fake	888500	Baths	T2	0	-	416	1507	360	137	41	39.2448	38.0556
+Fake	888500	Baths	T5	0	-	452	1035	291	60	9	26.9531	20.6186
+Fake	888500	Baths	T6	0	-	384	1555	323	131	36	40.4948	40.5573
+Fake	888500	Baths	T1	1	shedy	392	1518	346	142	33	39.5312	41.0405
+Fake	888500	Baths	T2	1	shedy	416	1495	355	134	39	38.9323	37.7465
+Fake	888500	Baths	T5	1	shedy	452	1007	287	51	9	26.224	17.77
+Fake	888500	Baths	T6	1	shedy	384	1527	322	121	33	39.7656	37.5776
+Fake	888500	Baths	T1	10	shedy qokain qokedy chedy qokaiin qokeedy qokeey ol shey qokal	392	1006	289	35	5	26.1979	12.1107
+Fake	888500	Baths	T2	10	shedy qokain qokedy chedy qokaiin qokeedy qokeey ol shey qokal	416	1035	290	33	5	26.9531	11.3793
+Fake	888500	Baths	T5	10	shedy qokain qokedy chedy qokaiin qokeedy qokeey ol shey qokal	452	743	206	12	2	19.349	5.8252
+Fake	888500	Baths	T6	10	shedy qokain qokedy chedy qokaiin qokeedy qokeey ol shey qokal	384	1047	282	32	5	27.2656	11.3475
+Fake	888600	Plants A	T1	0	-	392	752	212	34	4	19.5833	16.0377
+Fake	888600	Plants A	T2	0	-	416	876	252	19	4	22.8125	7.5397
+Fake	888600	Plants A	T5	0	-	452	935	263	26	3	24.349	9.8859
+Fake	888600	Plants A	T6	0	-	384	1066	287	37	4	27.7604	12.892
+Fake	888600	Plants A	T1	1	daiin	392	708	203	14	2	18.4375	6.8966
+Fake	888600	Plants A	T2	1	daiin	416	852	249	13	3	22.1875	5.2209
+Fake	888600	Plants A	T5	1	daiin	452	843	247	12	0	21.9531	4.8583
+Fake	888600	Plants A	T6	1	daiin	384	1030	284	21	3	26.8229	7.3944
+Fake	888600	Plants A	T1	10	daiin chor chol dam chaiin dain qotchy qokchy s shol	392	648	181	5	1	16.875	2.7624
+Fake	888600	Plants A	T2	10	daiin chor chol dam chaiin dain qotchy qokchy s shol	416	765	227	5	1	19.9219	2.2026
+Fake	888600	Plants A	T5	10	daiin chor chol dam chaiin dain qotchy qokchy s shol	452	755	227	4	0	19.6615	1.7621
+Fake	888600	Plants A	T6	10	daiin chor chol dam chaiin dain qotchy qokchy s shol	384	942	268	13	3	24.5312	4.8507
+Fake	888600	Plants B	T1	0	-	392	1244	318	62	10	32.3958	19.4969
+Fake	888600	Plants B	T2	0	-	416	1537	368	107	22	40.026	29.0761
+Fake	888600	Plants B	T5	0	-	452	1386	342	76	20	36.0938	22.2222
+Fake	888600	Plants B	T6	0	-	384	1447	341	62	14	37.6823	18.1818
+Fake	888600	Plants B	T1	1	daiin	392	1200	317	56	8	31.25	17.6656
+Fake	888600	Plants B	T2	1	daiin	416	1513	367	102	19	39.401	27.7929
+Fake	888600	Plants B	T5	1	daiin	452	1294	333	53	12	33.6979	15.9159
+Fake	888600	Plants B	T6	1	daiin	384	1411	337	55	14	36.7448	16.3205
+Fake	888600	Plants B	T1	10	daiin aiin chedy dar okaiin shedy okar or ar chdy	392	993	274	22	3	25.8594	8.0292
+Fake	888600	Plants B	T2	10	daiin aiin chedy dar okaiin shedy okar or ar chdy	416	1127	312	24	5	29.349	7.6923
+Fake	888600	Plants B	T5	10	daiin aiin chedy dar okaiin shedy okar or ar chdy	452	997	288	18	0	25.9635	6.25
+Fake	888600	Plants B	T6	10	daiin aiin chedy dar okaiin shedy okar or ar chdy	384	1191	309	20	3	31.0156	6.4725
+Fake	888600	Baths	T1	0	-	392	1329	312	110	19	34.6094	35.2564
+Fake	888600	Baths	T2	0	-	416	1558	377	136	32	40.5729	36.0743
+Fake	888600	Baths	T5	0	-	452	1381	347	95	26	35.9635	27.3775
+Fake	888600	Baths	T6	0	-	384	1490	345	99	19	38.8021	28.6957
+Fake	888600	Baths	T1	1	shedy	392	1309	310	107	19	34.0885	34.5161
+Fake	888600	Baths	T2	1	shedy	416	1518	372	124	31	39.5312	33.3333
+Fake	888600	Baths	T5	1	shedy	452	1369	346	93	26	35.651	26.8786
+Fake	888600	Baths	T6	1	shedy	384	1482	344	92	16	38.5938	26.7442
+Fake	888600	Baths	T1	10	shedy chedy qokeedy ol qokain qokeey qokedy dain qokal qokaiin	392	1017	282	35	7	26.4844	12.4113
+Fake	888600	Baths	T2	10	shedy chedy qokeedy ol qokain qokeey qokedy dain qokal qokaiin	416	1062	306	20	3	27.6562	6.5359
+Fake	888600	Baths	T5	10	shedy chedy qokeedy ol qokain qokeey qokedy dain qokal qokaiin	452	1101	301	32	9	28.6719	10.6312
+Fake	888600	Baths	T6	10	shedy chedy qokeedy ol qokain qokeey qokedy dain qokal qokaiin	384	1126	301	35	4	29.3229	11.6279
+Fake	888700	Plants A	T1	0	-	392	815	235	10	2	21.224	4.2553
+Fake	888700	Plants A	T2	0	-	416	889	253	20	4	23.151	7.9051
+Fake	888700	Plants A	T5	0	-	452	1130	314	37	5	29.4271	11.7834
+Fake	888700	Plants A	T6	0	-	384	1093	301	32	6	28.4635	10.6312
+Fake	888700	Plants A	T1	1	daiin	392	807	233	9	1	21.0156	3.8627
+Fake	888700	Plants A	T2	1	daiin	416	841	238	12	3	21.901	5.042
+Fake	888700	Plants A	T5	1	daiin	452	1046	294	17	3	27.2396	5.7823
+Fake	888700	Plants A	T6	1	daiin	384	1025	282	16	4	26.6927	5.6738
+Fake	888700	Plants A	T1	10	daiin chol chor qotchy sho dain kchy okchy s shol	392	751	217	8	1	19.5573	3.6866
+Fake	888700	Plants A	T2	10	daiin chol chor qotchy sho dain kchy okchy s shol	416	777	215	9	3	20.2344	4.186
+Fake	888700	Plants A	T5	10	daiin chol chor qotchy sho dain kchy okchy s shol	452	930	257	10	2	24.2188	3.8911
+Fake	888700	Plants A	T6	10	daiin chol chor qotchy sho dain kchy okchy s shol	384	929	268	10	4	24.1927	3.7313
+Fake	888700	Plants B	T1	0	-	392	1105	294	48	6	28.776	16.3265
+Fake	888700	Plants B	T2	0	-	416	1457	359	83	18	37.9427	23.1198
+Fake	888700	Plants B	T5	0	-	452	1696	391	114	30	44.1667	29.156
+Fake	888700	Plants B	T6	0	-	384	1616	346	103	27	42.0833	29.7688
+Fake	888700	Plants B	T1	1	aiin	392	1037	277	33	3	27.0052	11.9134
+Fake	888700	Plants B	T2	1	aiin	416	1397	355	72	12	36.3802	20.2817
+Fake	888700	Plants B	T5	1	aiin	452	1600	383	88	17	41.6667	22.9765
+Fake	888700	Plants B	T6	1	aiin	384	1536	344	72	14	40.0	20.9302
+Fake	888700	Plants B	T1	10	aiin daiin chedy chdy okaiin ar dam shedy or dar	392	909	254	15	2	23.6719	5.9055
+Fake	888700	Plants B	T2	10	aiin daiin chedy chdy okaiin ar dam shedy or dar	416	1069	300	25	6	27.8385	8.3333
+Fake	888700	Plants B	T5	10	aiin daiin chedy chdy okaiin ar dam shedy or dar	452	1216	342	22	5	31.6667	6.4327
+Fake	888700	Plants B	T6	10	aiin daiin chedy chdy okaiin ar dam shedy or dar	384	1148	291	23	6	29.8958	7.9038
+Fake	888700	Baths	T1	0	-	392	1012	262	55	12	26.3542	20.9924
+Fake	888700	Baths	T2	0	-	416	1415	348	123	36	36.849	35.3448
+Fake	888700	Baths	T5	0	-	452	1560	377	126	36	40.625	33.4218
+Fake	888700	Baths	T6	0	-	384	1512	335	120	35	39.375	35.8209
+Fake	888700	Baths	T1	1	chedy	392	1000	261	48	9	26.0417	18.3908
+Fake	888700	Baths	T2	1	chedy	416	1331	335	96	22	34.6615	28.6567
+Fake	888700	Baths	T5	1	chedy	452	1432	369	79	14	37.2917	21.4092
+Fake	888700	Baths	T6	1	chedy	384	1444	334	101	22	37.6042	30.2395
+Fake	888700	Baths	T1	10	chedy qokain shedy ol qokaiin qokedy qokeedy otedy qokeey chey	392	777	207	21	3	20.2344	10.1449
+Fake	888700	Baths	T2	10	chedy qokain shedy ol qokaiin qokedy qokeedy otedy qokeey chey	416	991	288	31	5	25.8073	10.7639
+Fake	888700	Baths	T5	10	chedy qokain shedy ol qokaiin qokedy qokeedy otedy qokeey chey	452	1115	310	24	2	29.0365	7.7419
+Fake	888700	Baths	T6	10	chedy qokain shedy ol qokaiin qokedy qokeedy otedy qokeey chey	384	1141	296	43	7	29.7135	14.527
+Fake	888800	Plants A	T1	0	-	392	993	293	19	3	25.8594	6.4846
+Fake	888800	Plants A	T2	0	-	416	686	194	21	2	17.8646	10.8247
+Fake	888800	Plants A	T5	0	-	452	918	265	23	6	23.9062	8.6792
+Fake	888800	Plants A	T6	0	-	384	1145	312	43	2	29.8177	13.7821
+Fake	888800	Plants A	T1	1	daiin	392	965	281	11	3	25.1302	3.9146
+Fake	888800	Plants A	T2	1	daiin	416	642	189	8	2	16.7188	4.2328
+Fake	888800	Plants A	T5	1	daiin	452	898	263	20	6	23.3854	7.6046
+Fake	888800	Plants A	T6	1	daiin	384	1089	301	24	1	28.3594	7.9734
+Fake	888800	Plants A	T1	10	daiin chol chor cthy chey qotchy sho s dam shol	392	893	251	6	1	23.2552	2.3904
+Fake	888800	Plants A	T2	10	daiin chol chor cthy chey qotchy sho s dam shol	416	546	162	2	0	14.2188	1.2346
+Fake	888800	Plants A	T5	10	daiin chol chor cthy chey qotchy sho s dam shol	452	810	233	12	4	21.0938	5.1502
+Fake	888800	Plants A	T6	10	daiin chol chor cthy chey qotchy sho s dam shol	384	925	265	12	0	24.0885	4.5283
+Fake	888800	Plants B	T1	0	-	392	1231	323	72	20	32.0573	22.291
+Fake	888800	Plants B	T2	0	-	416	1347	336	107	22	35.0781	31.8452
+Fake	888800	Plants B	T5	0	-	452	1487	391	101	27	38.724	25.8312
+Fake	888800	Plants B	T6	0	-	384	1641	345	147	37	42.7344	42.6087
+Fake	888800	Plants B	T1	1	chedy	392	1207	321	64	17	31.4323	19.9377
+Fake	888800	Plants B	T2	1	chedy	416	1143	299	59	13	29.7656	19.7324
+Fake	888800	Plants B	T5	1	chedy	452	1395	380	75	18	36.3281	19.7368
+Fake	888800	Plants B	T6	1	chedy	384	1545	344	118	37	40.2344	34.3023
+Fake	888800	Plants B	T1	10	chedy aiin daiin okaiin or dar shedy ol okedy chckhy	392	999	276	12	1	26.0156	4.3478
+Fake	888800	Plants B	T2	10	chedy aiin daiin okaiin or dar shedy ol okedy chckhy	416	927	262	22	1	24.1406	8.3969
+Fake	888800	Plants B	T5	10	chedy aiin daiin okaiin or dar shedy ol okedy chckhy	452	1067	308	28	6	27.7865	9.0909
+Fake	888800	Plants B	T6	10	chedy aiin daiin okaiin or dar shedy ol okedy chckhy	384	1137	317	26	6	29.6094	8.2019
+Fake	888800	Baths	T1	0	-	392	1294	331	74	19	33.6979	22.3565
+Fake	888800	Baths	T2	0	-	416	1383	333	116	28	36.0156	34.8348
+Fake	888800	Baths	T5	0	-	452	1423	389	93	32	37.0573	23.9075
+Fake	888800	Baths	T6	0	-	384	1677	338	149	41	43.6719	44.0828
+Fake	888800	Baths	T1	1	chedy	392	1270	331	66	15	33.0729	19.9396
+Fake	888800	Baths	T2	1	chedy	416	1179	314	65	12	30.7031	20.7006
+Fake	888800	Baths	T5	1	chedy	452	1331	369	56	13	34.6615	15.1762
+Fake	888800	Baths	T6	1	chedy	384	1581	333	123	32	41.1719	36.9369
+Fake	888800	Baths	T1	10	chedy qokain qokedy shedy ol qokaiin qokal qokeedy otedy qotedy	392	1151	309	35	9	29.974	11.3269
+Fake	888800	Baths	T2	10	chedy qokain qokedy shedy ol qokaiin qokal qokeedy otedy qotedy	416	1008	281	25	6	26.25	8.8968
+Fake	888800	Baths	T5	10	chedy qokain qokedy shedy ol qokaiin qokal qokeedy otedy qotedy	452	1114	327	23	6	29.0104	7.0336
+Fake	888800	Baths	T6	10	chedy qokain qokedy shedy ol qokaiin qokal qokeedy otedy qotedy	384	1341	313	54	8	34.9219	17.2524
+Fake	888900	Plants A	T1	0	-	392	734	208	15	2	19.1146	7.2115
+Fake	888900	Plants A	T2	0	-	416	766	225	16	4	19.9479	7.1111
+Fake	888900	Plants A	T5	0	-	452	760	222	8	1	19.7917	3.6036
+Fake	888900	Plants A	T6	0	-	384	625	181	17	2	16.276	9.3923
+Fake	888900	Plants A	T1	1	daiin	392	726	208	12	2	18.9062	5.7692
+Fake	888900	Plants A	T2	1	daiin	416	726	205	12	3	18.9062	5.8537
+Fake	888900	Plants A	T5	1	daiin	452	744	215	7	1	19.375	3.2558
+Fake	888900	Plants A	T6	1	daiin	384	577	174	9	1	15.026	5.1724
+Fake	888900	Plants A	T1	10	daiin chol chor dain chey dy cthey shol chaiin qoky	392	604	169	4	1	15.7292	2.3669
+Fake	888900	Plants A	T2	10	daiin chol chor dain chey dy cthey shol chaiin qoky	416	639	189	9	3	16.6406	4.7619
+Fake	888900	Plants A	T5	10	daiin chol chor dain chey dy cthey shol chaiin qoky	452	685	186	3	0	17.8385	1.6129
+Fake	888900	Plants A	T6	10	daiin chol chor dain chey dy cthey shol chaiin qoky	384	505	149	6	1	13.151	4.0268
+Fake	888900	Plants B	T1	0	-	392	1029	282	48	10	26.7969	17.0213
+Fake	888900	Plants B	T2	0	-	416	1124	327	40	5	29.2708	12.2324
+Fake	888900	Plants B	T5	0	-	452	1141	311	42	6	29.7135	13.5048
+Fake	888900	Plants B	T6	0	-	384	1444	331	74	19	37.6042	22.3565
+Fake	888900	Plants B	T1	1	aiin	392	957	274	31	7	24.9219	11.3139
+Fake	888900	Plants B	T2	1	aiin	416	1072	315	30	2	27.9167	9.5238
+Fake	888900	Plants B	T5	1	aiin	452	1073	300	30	3	27.9427	10.0
+Fake	888900	Plants B	T6	1	aiin	384	1400	328	59	12	36.4583	17.9878
+Fake	888900	Plants B	T1	10	aiin chedy daiin okaiin okar dar or ar chckhy chdy	392	723	223	11	2	18.8281	4.9327
+Fake	888900	Plants B	T2	10	aiin chedy daiin okaiin okar dar or ar chckhy chdy	416	865	259	18	2	22.526	6.9498
+Fake	888900	Plants B	T5	10	aiin chedy daiin okaiin okar dar or ar chckhy chdy	452	875	257	14	2	22.7865	5.4475
+Fake	888900	Plants B	T6	10	aiin chedy daiin okaiin okar dar or ar chckhy chdy	384	1072	283	25	6	27.9167	8.8339
+Fake	888900	Baths	T1	0	-	392	1012	272	50	6	26.3542	18.3824
+Fake	888900	Baths	T2	0	-	416	1159	310	54	9	30.1823	17.4194
+Fake	888900	Baths	T5	0	-	452	1304	341	76	18	33.9583	22.2874
+Fake	888900	Baths	T6	0	-	384	1549	344	117	39	40.3385	34.0116
+Fake	888900	Baths	T1	1	chedy	392	988	266	45	6	25.7292	16.9173
+Fake	888900	Baths	T2	1	chedy	416	1075	292	44	4	27.9948	15.0685
+Fake	888900	Baths	T5	1	chedy	452	1240	329	62	16	32.2917	18.845
+Fake	888900	Baths	T6	1	chedy	384	1377	336	83	24	35.8594	24.7024
+Fake	888900	Baths	T1	10	chedy qokeey qokedy qokeedy ol qokaiin shedy qokain qol qokal	392	810	220	22	2	21.0938	10.0
+Fake	888900	Baths	T2	10	chedy qokeey qokedy qokeedy ol qokaiin shedy qokain qol qokal	416	935	264	22	2	24.349	8.3333
+Fake	888900	Baths	T5	10	chedy qokeey qokedy qokeedy ol qokaiin shedy qokain qol qokal	452	1040	286	25	7	27.0833	8.7413
+Fake	888900	Baths	T6	10	chedy qokeey qokedy qokeedy ol qokaiin shedy qokain qol qokal	384	1110	301	31	8	28.9062	10.299
+Fake	889000	Plants A	T1	0	-	392	915	272	36	1	23.8281	13.2353
+Fake	889000	Plants A	T2	0	-	416	1086	307	40	2	28.2812	13.0293
+Fake	889000	Plants A	T5	0	-	452	927	268	40	6	24.1406	14.9254
+Fake	889000	Plants A	T6	0	-	384	853	237	29	7	22.2135	12.2363
+Fake	889000	Plants A	T1	1	daiin	392	871	260	17	1	22.6823	6.5385
+Fake	889000	Plants A	T2	1	daiin	416	1042	293	28	2	27.1354	9.5563
+Fake	889000	Plants A	T5	1	daiin	452	875	259	11	3	22.7865	4.2471
+Fake	889000	Plants A	T6	1	daiin	384	805	233	8	3	20.9635	3.4335
+Fake	889000	Plants A	T1	10	daiin chol chor dam dain s chody cthy okchy shol	392	808	241	8	0	21.0417	3.3195
+Fake	889000	Plants A	T2	10	daiin chol chor dam dain s chody cthy okchy shol	416	927	268	11	2	24.1406	4.1045
+Fake	889000	Plants A	T5	10	daiin chol chor dam dain s chody cthy okchy shol	452	779	228	4	1	20.2865	1.7544
+Fake	889000	Plants A	T6	10	daiin chol chor dam dain s chody cthy okchy shol	384	764	223	8	3	19.8958	3.5874
+Fake	889000	Plants B	T1	0	-	392	1321	336	86	10	34.401	25.5952
+Fake	889000	Plants B	T2	0	-	416	1533	368	88	18	39.9219	23.913
+Fake	889000	Plants B	T5	0	-	452	1193	339	64	10	31.0677	18.8791
+Fake	889000	Plants B	T6	0	-	384	1282	319	61	15	33.3854	19.1223
+Fake	889000	Plants B	T1	1	aiin	392	1269	321	73	8	33.0469	22.7414
+Fake	889000	Plants B	T2	1	aiin	416	1469	362	74	11	38.2552	20.442
+Fake	889000	Plants B	T5	1	aiin	452	1129	326	43	7	29.401	13.1902
+Fake	889000	Plants B	T6	1	aiin	384	1206	311	53	8	31.4062	17.0418
+Fake	889000	Plants B	T1	10	aiin chedy daiin chckhy okaiin shedy dar chdy okar or	392	966	265	21	1	25.1562	7.9245
+Fake	889000	Plants B	T2	10	aiin chedy daiin chckhy okaiin shedy dar chdy okar or	416	1089	306	18	2	28.3594	5.8824
+Fake	889000	Plants B	T5	10	aiin chedy daiin chckhy okaiin shedy dar chdy okar or	452	916	270	13	2	23.8542	4.8148
+Fake	889000	Plants B	T6	10	aiin chedy daiin chckhy okaiin shedy dar chdy okar or	384	909	266	15	2	23.6719	5.6391
+Fake	889000	Baths	T1	0	-	392	1461	350	120	33	38.0469	34.2857
+Fake	889000	Baths	T2	0	-	416	1728	381	176	53	45.0	46.1942
+Fake	889000	Baths	T5	0	-	452	1227	326	60	11	31.9531	18.4049
+Fake	889000	Baths	T6	0	-	384	1464	338	113	26	38.125	33.432
+Fake	889000	Baths	T1	1	chedy	392	1345	341	72	17	35.026	21.1144
+Fake	889000	Baths	T2	1	chedy	416	1588	378	125	29	41.3542	33.0688
+Fake	889000	Baths	T5	1	chedy	452	1183	318	49	8	30.8073	15.4088
+Fake	889000	Baths	T6	1	chedy	384	1348	329	78	16	35.1042	23.7082
+Fake	889000	Baths	T1	10	chedy qokain qokedy shedy qokaiin qokeedy ol otedy qotedy dain	392	1121	314	32	6	29.1927	10.1911
+Fake	889000	Baths	T2	10	chedy qokain qokedy shedy qokaiin qokeedy ol otedy qotedy dain	416	1276	345	53	9	33.2292	15.3623
+Fake	889000	Baths	T5	10	chedy qokain qokedy shedy qokaiin qokeedy ol otedy qotedy dain	452	1063	298	23	4	27.6823	7.7181
+Fake	889000	Baths	T6	10	chedy qokain qokedy shedy qokaiin qokeedy ol otedy qotedy dain	384	1144	298	38	6	29.7917	12.7517
+Fake	889100	Plants A	T1	0	-	392	638	201	12	1	16.6146	5.9701
+Fake	889100	Plants A	T2	0	-	416	779	218	12	3	20.2865	5.5046
+Fake	889100	Plants A	T5	0	-	452	693	205	25	6	18.0469	12.1951
+Fake	889100	Plants A	T6	0	-	384	471	130	8	0	12.2656	6.1538
+Fake	889100	Plants A	T1	1	daiin	392	602	187	5	0	15.6771	2.6738
+Fake	889100	Plants A	T2	1	daiin	416	767	213	8	3	19.974	3.7559
+Fake	889100	Plants A	T5	1	daiin	452	645	185	13	2	16.7969	7.027
+Fake	889100	Plants A	T6	1	daiin	384	443	121	2	0	11.5365	1.6529
+Fake	889100	Plants A	T1	10	daiin chor chol dain chey dam sho cthor otchy shor	392	526	157	1	0	13.6979	0.6369
+Fake	889100	Plants A	T2	10	daiin chor chol dain chey dam sho cthor otchy shor	416	703	198	6	2	18.3073	3.0303
+Fake	889100	Plants A	T5	10	daiin chor chol dain chey dam sho cthor otchy shor	452	542	157	5	1	14.1146	3.1847
+Fake	889100	Plants A	T6	10	daiin chor chol dain chey dam sho cthor otchy shor	384	392	106	0	0	10.2083	0.0
+Fake	889100	Plants B	T1	0	-	392	1281	321	62	11	33.3594	19.3146
+Fake	889100	Plants B	T2	0	-	416	1233	318	60	16	32.1094	18.8679
+Fake	889100	Plants B	T5	0	-	452	1313	357	60	9	34.1927	16.8067
+Fake	889100	Plants B	T6	0	-	384	1399	337	85	16	36.4323	25.2226
+Fake	889100	Plants B	T1	1	aiin	392	1205	312	51	10	31.3802	16.3462
+Fake	889100	Plants B	T2	1	aiin	416	1149	309	48	11	29.9219	15.534
+Fake	889100	Plants B	T5	1	aiin	452	1273	352	54	6	33.151	15.3409
+Fake	889100	Plants B	T6	1	aiin	384	1347	328	73	11	35.0781	22.2561
+Fake	889100	Plants B	T1	10	aiin chedy daiin shedy chey qokar chckhy dar okaiin ar	392	897	256	16	1	23.3594	6.25
+Fake	889100	Plants B	T2	10	aiin chedy daiin shedy chey qokar chckhy dar okaiin ar	416	941	269	22	3	24.5052	8.1784
+Fake	889100	Plants B	T5	10	aiin chedy daiin shedy chey qokar chckhy dar okaiin ar	452	905	272	12	1	23.5677	4.4118
+Fake	889100	Plants B	T6	10	aiin chedy daiin shedy chey qokar chckhy dar okaiin ar	384	1003	274	32	4	26.1198	11.6788
+Fake	889100	Baths	T1	0	-	392	1226	321	80	16	31.9271	24.9221
+Fake	889100	Baths	T2	0	-	416	1257	326	83	17	32.7344	25.4601
+Fake	889100	Baths	T5	0	-	452	1360	354	101	25	35.4167	28.5311
+Fake	889100	Baths	T6	0	-	384	1414	333	104	23	36.8229	31.2312
+Fake	889100	Baths	T1	1	shedy	392	1190	311	63	12	30.9896	20.2572
+Fake	889100	Baths	T2	1	shedy	416	1237	318	77	15	32.2135	24.2138
+Fake	889100	Baths	T5	1	shedy	452	1312	349	86	23	34.1667	24.6418
+Fake	889100	Baths	T6	1	shedy	384	1330	321	75	17	34.6354	23.3645
+Fake	889100	Baths	T1	10	shedy chedy ol qokain shey qokaiin qokeey qokedy qokal qokeedy	392	894	265	18	2	23.2812	6.7925
+Fake	889100	Baths	T2	10	shedy chedy ol qokain shey qokaiin qokeey qokedy qokal qokeedy	416	841	235	14	2	21.901	5.9574
+Fake	889100	Baths	T5	10	shedy chedy ol qokain shey qokaiin qokeey qokedy qokal qokeedy	452	1037	285	28	7	27.0052	9.8246
+Fake	889100	Baths	T6	10	shedy chedy ol qokain shey qokaiin qokeey qokedy qokal qokeedy	384	971	273	15	1	25.2865	5.4945
+Fake	889200	Plants A	T1	0	-	392	678	206	15	2	17.6562	7.2816
+Fake	889200	Plants A	T2	0	-	416	946	265	25	4	24.6354	9.434
+Fake	889200	Plants A	T5	0	-	452	975	283	28	5	25.3906	9.894
+Fake	889200	Plants A	T6	0	-	384	982	260	32	5	25.5729	12.3077
+Fake	889200	Plants A	T1	1	daiin	392	646	196	10	1	16.8229	5.102
+Fake	889200	Plants A	T2	1	daiin	416	914	256	17	3	23.8021	6.6406
+Fake	889200	Plants A	T5	1	daiin	452	947	275	19	5	24.6615	6.9091
+Fake	889200	Plants A	T6	1	daiin	384	946	254	23	5	24.6354	9.0551
+Fake	889200	Plants A	T1	10	daiin chor chol dam sho cthy s shor shol chey	392	600	186	9	1	15.625	4.8387
+Fake	889200	Plants A	T2	10	daiin chor chol dam sho cthy s shor shol chey	416	833	240	7	0	21.6927	2.9167
+Fake	889200	Plants A	T5	10	daiin chor chol dam sho cthy s shor shol chey	452	854	243	14	5	22.2396	5.7613
+Fake	889200	Plants A	T6	10	daiin chor chol dam sho cthy s shor shol chey	384	816	231	9	0	21.25	3.8961
+Fake	889200	Plants B	T1	0	-	392	1197	311	74	12	31.1719	23.7942
+Fake	889200	Plants B	T2	0	-	416	1429	344	70	15	37.2135	20.3488
+Fake	889200	Plants B	T5	0	-	452	1206	332	54	13	31.4062	16.2651
+Fake	889200	Plants B	T6	0	-	384	1137	278	78	16	29.6094	28.0576
+Fake	889200	Plants B	T1	1	chedy	392	1109	295	55	11	28.8802	18.6441
+Fake	889200	Plants B	T2	1	chedy	416	1321	329	54	10	34.401	16.4134
+Fake	889200	Plants B	T5	1	chedy	452	1158	325	45	12	30.1562	13.8462
+Fake	889200	Plants B	T6	1	chedy	384	1117	277	75	16	29.0885	27.0758
+Fake	889200	Plants B	T1	10	chedy aiin shedy chckhy okedy daiin okar ol otedy qokedy	392	865	250	19	3	22.526	7.6
+Fake	889200	Plants B	T2	10	chedy aiin shedy chckhy okedy daiin okar ol otedy qokedy	416	1105	293	21	3	28.776	7.1672
+Fake	889200	Plants B	T5	10	chedy aiin shedy chckhy okedy daiin okar ol otedy qokedy	452	930	282	16	3	24.2188	5.6738
+Fake	889200	Plants B	T6	10	chedy aiin shedy chckhy okedy daiin okar ol otedy qokedy	384	869	232	29	6	22.6302	12.5
+Fake	889200	Baths	T1	0	-	392	1164	311	89	33	30.3125	28.6174
+Fake	889200	Baths	T2	0	-	416	1479	358	138	46	38.5156	38.5475
+Fake	889200	Baths	T5	0	-	452	1184	326	63	18	30.8333	19.3252
+Fake	889200	Baths	T6	0	-	384	1015	273	61	9	26.4323	22.3443
+Fake	889200	Baths	T1	1	qokedy	392	1132	309	82	26	29.4792	26.5372
+Fake	889200	Baths	T2	1	qokedy	416	1451	354	127	36	37.7865	35.8757
+Fake	889200	Baths	T5	1	qokedy	452	1168	324	61	18	30.4167	18.8272
+Fake	889200	Baths	T6	1	qokedy	384	1011	273	59	9	26.3281	21.6117
+Fake	889200	Baths	T1	10	qokedy chedy shedy qokain qokaiin ol qotedy shey qokeedy chey	392	884	264	33	7	23.0208	12.5
+Fake	889200	Baths	T2	10	qokedy chedy shedy qokain qokaiin ol qotedy shey qokeedy chey	416	1015	289	29	8	26.4323	10.0346
+Fake	889200	Baths	T5	10	qokedy chedy shedy qokain qokaiin ol qotedy shey qokeedy chey	452	956	277	31	10	24.8958	11.1913
+Fake	889200	Baths	T6	10	qokedy chedy shedy qokain qokaiin ol qotedy shey qokeedy chey	384	859	247	28	6	22.3698	11.336
+Fake	889300	Plants A	T1	0	-	392	616	176	13	7	16.0417	7.3864
+Fake	889300	Plants A	T2	0	-	416	963	266	41	7	25.0781	15.4135
+Fake	889300	Plants A	T5	0	-	452	938	259	40	11	24.4271	15.444
+Fake	889300	Plants A	T6	0	-	384	1017	262	39	6	26.4844	14.8855
+Fake	889300	Plants A	T1	1	daiin	392	588	167	5	2	15.3125	2.994
+Fake	889300	Plants A	T2	1	daiin	416	923	257	23	3	24.0365	8.9494
+Fake	889300	Plants A	T5	1	daiin	452	882	251	22	7	22.9688	8.7649
+Fake	889300	Plants A	T6	1	daiin	384	985	260	23	3	25.651	8.8462
+Fake	889300	Plants A	T1	10	daiin chol chor cthy dam chey chaiin dar otchy qokchy	392	520	143	3	0	13.5417	2.0979
+Fake	889300	Plants A	T2	10	daiin chol chor cthy dam chey chaiin dar otchy qokchy	416	823	234	10	2	21.4323	4.2735
+Fake	889300	Plants A	T5	10	daiin chol chor cthy dam chey chaiin dar otchy qokchy	452	786	223	7	2	20.4688	3.139
+Fake	889300	Plants A	T6	10	daiin chol chor cthy dam chey chaiin dar otchy qokchy	384	897	243	13	2	23.3594	5.3498
+Fake	889300	Plants B	T1	0	-	392	1038	275	46	12	27.0312	16.7273
+Fake	889300	Plants B	T2	0	-	416	1561	365	98	28	40.651	26.8493
+Fake	889300	Plants B	T5	0	-	452	1521	384	107	22	39.6094	27.8646
+Fake	889300	Plants B	T6	0	-	384	1672	351	110	31	43.5417	31.339
+Fake	889300	Plants B	T1	1	chedy	392	970	252	35	10	25.2604	13.8889
+Fake	889300	Plants B	T2	1	chedy	416	1501	356	84	23	39.0885	23.5955
+Fake	889300	Plants B	T5	1	chedy	452	1429	374	87	16	37.2135	23.262
+Fake	889300	Plants B	T6	1	chedy	384	1620	349	96	26	42.1875	27.5072
+Fake	889300	Plants B	T1	10	chedy aiin qokedy chdy daiin shedy qokar qokaiin or dar	392	826	228	21	4	21.5104	9.2105
+Fake	889300	Plants B	T2	10	chedy aiin qokedy chdy daiin shedy qokar qokaiin or dar	416	1225	323	34	8	31.901	10.5263
+Fake	889300	Plants B	T5	10	chedy aiin qokedy chdy daiin shedy qokar qokaiin or dar	452	1101	320	29	4	28.6719	9.0625
+Fake	889300	Plants B	T6	10	chedy aiin qokedy chdy daiin shedy qokar qokaiin or dar	384	1276	329	41	14	33.2292	12.462
+Fake	889300	Baths	T1	0	-	392	1072	274	65	10	27.9167	23.7226
+Fake	889300	Baths	T2	0	-	416	1427	359	97	24	37.1615	27.0195
+Fake	889300	Baths	T5	0	-	452	1456	376	112	33	37.9167	29.7872
+Fake	889300	Baths	T6	0	-	384	1525	333	134	42	39.7135	40.2402
+Fake	889300	Baths	T1	1	shedy	392	1056	273	58	8	27.5	21.2454
+Fake	889300	Baths	T2	1	shedy	416	1391	357	87	22	36.224	24.3697
+Fake	889300	Baths	T5	1	shedy	452	1416	373	90	29	36.875	24.1287
+Fake	889300	Baths	T6	1	shedy	384	1493	332	125	40	38.8802	37.6506
+Fake	889300	Baths	T1	10	shedy chedy qokeedy qokedy qokain qokeey qokaiin ol qol shey	392	844	237	17	3	21.9792	7.173
+Fake	889300	Baths	T2	10	shedy chedy qokeedy qokedy qokain qokeey qokaiin ol qol shey	416	1098	310	37	10	28.5938	11.9355
+Fake	889300	Baths	T5	10	shedy chedy qokeedy qokedy qokain qokeey qokaiin ol qol shey	452	1009	307	18	2	26.276	5.8632
+Fake	889300	Baths	T6	10	shedy chedy qokeedy qokedy qokain qokeey qokaiin ol qol shey	384	1010	290	23	7	26.3021	7.931
+Fake	889400	Plants A	T1	0	-	392	822	242	19	0	21.4062	7.8512
+Fake	889400	Plants A	T2	0	-	416	687	207	9	2	17.8906	4.3478
+Fake	889400	Plants A	T5	0	-	452	806	243	17	4	20.9896	6.9959
+Fake	889400	Plants A	T6	0	-	384	636	189	3	0	16.5625	1.5873
+Fake	889400	Plants A	T1	1	daiin	392	778	231	9	0	20.2604	3.8961
+Fake	889400	Plants A	T2	1	daiin	416	671	203	8	1	17.474	3.9409
+Fake	889400	Plants A	T5	1	daiin	452	786	237	15	3	20.4688	6.3291
+Fake	889400	Plants A	T6	1	daiin	384	620	185	2	0	16.1458	1.0811
+Fake	889400	Plants A	T1	10	daiin chol chor chey chody chy shol s cthy dol	392	688	204	6	0	17.9167	2.9412
+Fake	889400	Plants A	T2	10	daiin chol chor chey chody chy shol s cthy dol	416	615	178	6	1	16.0156	3.3708
+Fake	889400	Plants A	T5	10	daiin chol chor chey chody chy shol s cthy dol	452	688	207	8	2	17.9167	3.8647
+Fake	889400	Plants A	T6	10	daiin chol chor chey chody chy shol s cthy dol	384	591	177	2	0	15.3906	1.1299
+Fake	889400	Plants B	T1	0	-	392	1094	285	59	8	28.4896	20.7018
+Fake	889400	Plants B	T2	0	-	416	1076	308	53	16	28.0208	17.2078
+Fake	889400	Plants B	T5	0	-	452	1225	348	67	18	31.901	19.2529
+Fake	889400	Plants B	T6	0	-	384	1166	292	79	17	30.3646	27.0548
+Fake	889400	Plants B	T1	1	aiin	392	1050	281	51	5	27.3438	18.1495
+Fake	889400	Plants B	T2	1	aiin	416	1028	292	44	10	26.7708	15.0685
+Fake	889400	Plants B	T5	1	aiin	452	1165	337	56	12	30.3385	16.6172
+Fake	889400	Plants B	T6	1	aiin	384	1110	281	67	11	28.9062	23.8434
+Fake	889400	Plants B	T1	10	aiin chedy daiin or qokar okaiin chdy ar otar ol	392	789	226	12	1	20.5469	5.3097
+Fake	889400	Plants B	T2	10	aiin chedy daiin or qokar okaiin chdy ar otar ol	416	804	241	18	6	20.9375	7.4689
+Fake	889400	Plants B	T5	10	aiin chedy daiin or qokar okaiin chdy ar otar ol	452	951	291	24	2	24.7656	8.2474
+Fake	889400	Plants B	T6	10	aiin chedy daiin or qokar okaiin chdy ar otar ol	384	887	239	28	5	23.099	11.7155
+Fake	889400	Baths	T1	0	-	392	1066	277	67	16	27.7604	24.1877
+Fake	889400	Baths	T2	0	-	416	1146	311	75	11	29.8438	24.1158
+Fake	889400	Baths	T5	0	-	452	1174	324	67	19	30.5729	20.679
+Fake	889400	Baths	T6	0	-	384	1210	312	80	17	31.5104	25.641
+Fake	889400	Baths	T1	1	chedy	392	1022	272	60	13	26.6146	22.0588
+Fake	889400	Baths	T2	1	chedy	416	1054	291	52	3	27.4479	17.8694
+Fake	889400	Baths	T5	1	chedy	452	1142	318	59	15	29.7396	18.5535
+Fake	889400	Baths	T6	1	chedy	384	1126	306	69	13	29.3229	22.549
+Fake	889400	Baths	T1	10	chedy shedy qokain qokedy qokaiin ol qokal okain otedy dal	392	852	239	27	6	22.1875	11.2971
+Fake	889400	Baths	T2	10	chedy shedy qokain qokedy qokaiin ol qokal okain otedy dal	416	856	249	22	2	22.2917	8.8353
+Fake	889400	Baths	T5	10	chedy shedy qokain qokedy qokaiin ol qokal okain otedy dal	452	903	257	25	5	23.5156	9.7276
+Fake	889400	Baths	T6	10	chedy shedy qokain qokedy qokaiin ol qokal okain otedy dal	384	932	266	23	2	24.2708	8.6466
+Fake	889500	Plants A	T1	0	-	392	779	215	15	2	20.2865	6.9767
+Fake	889500	Plants A	T2	0	-	416	848	253	34	4	22.0833	13.4387
+Fake	889500	Plants A	T5	0	-	452	982	280	25	5	25.5729	8.9286
+Fake	889500	Plants A	T6	0	-	384	828	243	20	3	21.5625	8.2305
+Fake	889500	Plants A	T1	1	daiin	392	763	214	10	1	19.8698	4.6729
+Fake	889500	Plants A	T2	1	daiin	416	820	250	21	3	21.3542	8.4
+Fake	889500	Plants A	T5	1	daiin	452	958	276	12	3	24.9479	4.3478
+Fake	889500	Plants A	T6	1	daiin	384	816	240	14	1	21.25	5.8333
+Fake	889500	Plants A	T1	10	daiin chol chor dam chey s shol chaiin ytchy cthy	392	699	196	5	1	18.2031	2.551
+Fake	889500	Plants A	T2	10	daiin chol chor dam chey s shol chaiin ytchy cthy	416	724	214	11	2	18.8542	5.1402
+Fake	889500	Plants A	T5	10	daiin chol chor dam chey s shol chaiin ytchy cthy	452	878	251	5	2	22.8646	1.992
+Fake	889500	Plants A	T6	10	daiin chol chor dam chey s shol chaiin ytchy cthy	384	748	225	9	1	19.4792	4.0
+Fake	889500	Plants B	T1	0	-	392	1381	327	70	16	35.9635	21.4067
+Fake	889500	Plants B	T2	0	-	416	1362	352	69	16	35.4688	19.6023
+Fake	889500	Plants B	T5	0	-	452	1404	354	73	20	36.5625	20.6215
+Fake	889500	Plants B	T6	0	-	384	1189	304	54	9	30.9635	17.7632
+Fake	889500	Plants B	T1	1	chedy	392	1349	323	59	15	35.1302	18.2663
+Fake	889500	Plants B	T2	1	chedy	416	1290	341	49	16	33.5938	14.3695
+Fake	889500	Plants B	T5	1	chedy	452	1376	352	65	20	35.8333	18.4659
+Fake	889500	Plants B	T6	1	chedy	384	1165	300	50	5	30.3385	16.6667
+Fake	889500	Plants B	T1	10	chedy aiin okedy daiin dar ar chdy dam or okar	392	1148	302	25	5	29.8958	8.2781
+Fake	889500	Plants B	T2	10	chedy aiin okedy daiin dar ar chdy dam or okar	416	1093	304	14	3	28.4635	4.6053
+Fake	889500	Plants B	T5	10	chedy aiin okedy daiin dar ar chdy dam or okar	452	1143	315	28	3	29.7656	8.8889
+Fake	889500	Plants B	T6	10	chedy aiin okedy daiin dar ar chdy dam or okar	384	963	277	22	0	25.0781	7.9422
+Fake	889500	Baths	T1	0	-	392	1360	318	114	30	35.4167	35.8491
+Fake	889500	Baths	T2	0	-	416	1435	349	121	31	37.3698	34.6705
+Fake	889500	Baths	T5	0	-	452	1435	372	110	21	37.3698	29.5699
+Fake	889500	Baths	T6	0	-	384	1223	310	78	18	31.849	25.1613
+Fake	889500	Baths	T1	1	qokain	392	1272	304	93	26	33.125	30.5921
+Fake	889500	Baths	T2	1	qokain	416	1407	347	115	28	36.6406	33.1412
+Fake	889500	Baths	T5	1	qokain	452	1371	358	94	18	35.7031	26.257
+Fake	889500	Baths	T6	1	qokain	384	1199	306	70	17	31.224	22.8758
+Fake	889500	Baths	T1	10	qokain ol chedy qokedy shedy qokeedy daiin qokaiin chey qotedy	392	963	261	43	14	25.0781	16.4751
+Fake	889500	Baths	T2	10	qokain ol chedy qokedy shedy qokeedy daiin qokaiin chey qotedy	416	1086	306	47	10	28.2812	15.3595
+Fake	889500	Baths	T5	10	qokain ol chedy qokedy shedy qokeedy daiin qokaiin chey qotedy	452	1107	322	45	9	28.8281	13.9752
+Fake	889500	Baths	T6	10	qokain ol chedy qokedy shedy qokeedy daiin qokaiin chey qotedy	384	1005	273	30	5	26.1719	10.989

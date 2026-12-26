@@ -5748,6 +5748,30 @@
   <div class="data" data-src="data/tests/plant-star-known.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-known.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-known.py" download>Get plant-star-known.py</a> <a href="data/tests/code/plant-star-pages.py" download>plant-star-pages.py</a> <a href="data/tests/code/plant-star-chances.py" download>plant-star-chances.py</a></p>
 
+  <h2 id="plant-star-baths">Do the same sheets stand apart from the baths?</h2>
+  <p><a href="https://www.voynich.nu/hist/list/a1996.txt">René Zandbergen</a> compared one group of star pages to the baths. I wanted to see how often I could find words from a star line sitting together in the bath section.</p>
+  <p>I took the first three working pages on each of four sheets from each section. I took 190 words from each bath page and 320 from each star page. Each star line had a try against each bath sheet.</p>
+  <p>Eligible means the line had two different words I saw on the bath sheet. Possible means I found two of its words together over there. Together asks that they sit together in the same order on both sides. Pair percent is Possible out of Eligible.</p>
+  <div class="data" data-src="data/tests/plant-star-baths.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-baths.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-baths.py" download>Get plant-star-baths.py</a> <a href="data/tests/code/plant-star-inside.py" download>plant-star-inside.py</a> <a href="data/tests/code/plant-star-writer.py" download>plant-star-writer.py</a></p>
+
+  <h2 id="plant-star-source">Is it just the bath pages?</h2>
+  <p>I kept the <a href="#plant-star-baths">same star lines</a>. I tried them against plant pages in the first hand, plant pages in the second hand and the baths. I split each set into four equal groups of pages in book order and took 436 words from the beginning of each.</p>
+  <p>I compared the score on 104 and 115 to the average on the other three sheets. I checked how much bigger that gap got when I went from plant pages to baths.</p>
+  <div class="data" data-src="data/tests/plant-star-source.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-source.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-source.py" download>Get plant-star-source.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
+
+  <h2 id="plant-star-mask">What if I leave out the common words?</h2>
+  <p>I took the <a href="#plant-star-source">four groups of 436 words</a> together for each section and left out the most common word, then the ten most common. I broke ties in letter order. I left a hole where each word was and kept the star pages as they were.</p>
+  <div class="data" data-src="data/tests/plant-star-mask.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-mask.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-mask.py" download>Get plant-star-mask.py</a> <a href="data/tests/code/plant-star-source.py" download>plant-star-source.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
+
+  <h2 id="plant-star-bath-choice">What if the fake can pick its own sheet?</h2>
+  <p>I went back to the <a href="#plant-star-baths">four bath sheets</a> with all the words in. I counted chances for a match per hundred eligible lines and again per hundred familiar words. I gave each fake the sheet farthest below the average of its other three.</p>
+  <p>Lowest counts the bath sheets on which that star sheet came last. As far counts fakes with as big a gap. Both asks them to do that and come last at least as often.</p>
+  <div class="data" data-src="data/tests/plant-star-bath-choice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-bath-choice.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-bath-choice.py" download>Get plant-star-bath-choice.py</a> <a href="data/tests/code/plant-star-baths.py" download>plant-star-baths.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
