@@ -5184,6 +5184,22 @@
   <div class="data" data-src="data/tests/plant-favorite-options.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-favorite-options.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorite-options.py" download>Get plant-favorite-options.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a></p>
 
+  <h2 id="plant-favorites-here">Does it help to use a favorite twice on one page?</h2>
+  <p>I let the writer learn <a href="#plant-own-favorites">eleven favorites</a> from earlier pages. I gave the word just written no extra help. I left the <a href="#plant-favorite-options">four extra settings</a> off.</p>
+  <p>All gives a favorite half again as much weight. Here doubles its weight only if it’s already on this page. Both gives it a quarter more at first and double after that.</p>
+  <p>Miss adds up the gaps in the five shares of the book. Other misses adds up the gaps in spelling count, repeats, doubles, shared words, words used once and repeated pairs. I divided each gap by the Voynich count first.</p>
+  <p>A repeated pair is two words side by side that I’ve already seen together in that order on the page. I counted neighbors across line breaks too. Lower is closer for both kinds of miss.</p>
+  <div class="data" data-src="data/tests/plant-favorites-here.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorites-here.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorites-here.py" download>Get plant-favorites-here.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a></p>
+
+  <h2 id="plant-book-reach">How far do common words travel in Latin?</h2>
+  <p>I used Jorge Stolfi’s file of <a href="#labels-herbal">Marco Ponzi’s Latin prose</a> and the verse in <a href="#star-verse">Choulant’s edition of Macer</a>. I kept the first 60 entries with at least 40 words. Some print errors or notes may have slipped in.</p>
+  <p>I did the same with plant pages long enough in all three typed copies. I used their layouts for eight pairs of fakes. Favorites gives <a href="#plant-own-favorites">eleven words</a> half again as much weight.</p>
+  <p>I took the first 40 words and tried again with the last 40. Those can overlap. I sorted the words in each sample from most common to least and skipped the word in first place.</p>
+  <p>I counted each use after the first in an entry as a repeat. Mixed is how many I’d expect if I stirred all the words together and gave each entry 40 again. Extra is the difference per hundred uses.</p>
+  <div class="data" data-src="data/tests/plant-book-reach.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-book-reach.tsv" download>Download the scores</a> <a href="data/tests/code/plant-book-reach.py" download>Get plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
