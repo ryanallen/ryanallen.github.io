@@ -1821,6 +1821,23 @@
   <div class="data" data-src="data/tests/room-spare.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-spare.tsv" download>Download the scores</a> <a href="data/tests/code/room-spare.py" download>Get room-spare.py</a> <a href="data/tests/code/room-nearer.py" download>room-nearer.py</a> <a href="data/tests/room-nearer.tsv" download>room-nearer.tsv</a> <a href="data/tests/code/room-pile.py" download>room-pile.py</a> <a href="data/tests/code/room-share.py" download>room-share.py</a></p>
 
+  <h2 id="room-lengths">Fewer letters or narrower writing?</h2>
+  <p><a href="https://www.voynich.nu/hist/list/a1998H.txt">Jorge Stolfi</a> discussed squeezing words in at line ends in 1998. <a href="https://voynichthoughts.wordpress.com/wp-content/uploads/2012/11/the_voynich_line.pdf">Elmar Vogt</a> counted letters. He showed that the answer depends on how many words there are on the line.</p>
+  <p>I compared the last words on <a href="#room-fill">twelve lines</a> with the words inside those lines. I took out the first words. I used the boxes fitted to the big scans from <a href="#room-rail">Rozanova and Temerev’s measurements</a>.</p>
+  <p>I multiplied the difference in sign counts by the average width per sign inside the lines on that page. I counted <i>ch</i>, <i>sh</i> and the tall signs with a bar as one sign each, then split them up. What’s left over can depend on which shapes are in a word.</p>
+  <p>I compared each last word with the average box for that spelling inside lines on the same page. I also looked on other pages by the same hand. I averaged pages equally and measured widths in typical signs on each page.</p>
+  <p>I mixed up the widths for each spelling on its own page. Three times in 5,000 I got as big a drop. I also drew random widths for signs in made-up words of the same lengths. That left almost no difference.</p>
+  <p>When I cut ten pixels off the mixed boxes at the ends, I got almost the whole drop. That’s a test of what a measuring mistake could do. I don’t know whether the boxes have that mistake.</p>
+  <div class="data" data-src="data/tests/room-lengths.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-lengths.tsv" download>Download the scores</a> <a href="data/tests/code/room-lengths.py" download>Get room-lengths.py</a> <a href="data/tests/room-sizes.tsv" download>room-sizes.tsv</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
+
+  <h2 id="room-original">Was it fitting the boxes to the scans?</h2>
+  <p>I took <a href="#room-lengths">the same 66 words</a> back to Rozanova and Temerev’s measurements. I measured in the width of a typical sign in each set of boxes. I got almost the same difference either way.</p>
+  <p>I tried keeping only words that agreed with the typed copy in a run of at least five, with a match on either side. That left 43 line endings. They averaged about a quarter of a letter narrower than the same words inside a line on that page.</p>
+  <p>I also tried stopping one word sooner and comparing that word with the ones farther back. I left the first word out every time. I mixed the widths within each spelling on each page and tried taking the equivalent of ten scan pixels off the ones in the place I was checking.</p>
+  <div class="data" data-src="data/tests/room-original.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-original.tsv" download>Download the scores</a> <a href="data/tests/code/room-original.py" download>Get room-original.py</a> <a href="data/tests/code/room-lengths.py" download>room-lengths.py</a> <a href="data/tests/room-lengths.tsv" download>room-lengths.tsv</a> <a href="data/tests/code/stack-frame.py" download>stack-frame.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
