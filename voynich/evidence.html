@@ -3861,6 +3861,22 @@
   <div class="data" data-src="data/tests/plant-trades.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-trades.tsv" download>Download the scores</a> <a href="data/tests/code/plant-trades.py" download>Get plant-trades.py</a> <a href="data/tests/code/plant-sides.py" download>plant-sides.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
 
+  <h2 id="plant-places">I checked the ten spaces in the scans</h2>
+  <p>Look at <a href="https://collections.library.yale.edu/iiif/2/1006090/556,1355,1050,260/full/0/default.jpg">the green leaf on 8r</a>. The writing stops to the left of it and starts up again on the right. The same thing happens at <a href="https://collections.library.yale.edu/iiif/2/1006100/1167,2405,1050,260/full/0/default.jpg">the red stems on 14r</a>. Both pictures come from Yale’s Beinecke Library.</p>
+  <p>I took the <a href="#plant-breaks">ten places marked as picture breaks after <i>sy</i></a> and picked another space on each line at random. I preferred spaces with no break on either side of the word. I used <a href="#room-rail">the word boxes</a> to find the middle of each space. The numbers give distances in pixels from the left and the top of the scan.</p>
+  <p>I mixed up the twenty views and wrote down which ones had a plant in the middle before I looked at the list. I could see the writing, and I’d seen some of these pictures before. Three places are on the same page.</p>
+  <p>I saw a plant in all ten of the marked spaces and none of the other ten. That checks the breaks. I still have two readings of the word on 8r.</p>
+  <div class="data" data-src="data/tests/plant-places.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-places.tsv" download>Download the scores</a> <a href="data/tests/code/plant-places.py" download>Get plant-places.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/stem-words.py" download>stem-words.py</a></p>
+
+  <h2 id="plant-second">What if I just take the shorter word?</h2>
+  <p>When my writer needs a new word just before a picture, I let it make up two. “Short” takes the shorter one. “Coin” picks one at random. “Same” gives it the usual single choice. I left the copying alone.</p>
+  <p>The first six counts cover the 378 readable words inside lines that sit just before picture breaks. I counted <i>sy</i> with <i>s</i> and by itself. The other columns are the <a href="#plant-tiny">counts for the whole set of pages</a>.</p>
+  <p>I wanted to come closer on both the tiny words and the average length before a picture at least twelve times in sixteen against each of the other choices. I got closer every time on the number of tiny words. On average length I got closer once against each.</p>
+  <p>The book has 25 cases of <i>s</i> or <i>sy</i> at the break. Picking the shorter word gave me about seven.</p>
+  <div class="data" data-src="data/tests/plant-second.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-second.tsv" download>Download the scores</a> <a href="data/tests/code/plant-second.py" download>Get plant-second.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
