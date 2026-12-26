@@ -2278,6 +2278,20 @@
   <div class="data" data-src="data/tests/labels-move.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-move.tsv" download>Download the scores</a> <a href="data/tests/code/labels-move.py" download>Get labels-move.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a> <a href="data/tests/code/labels-auto.py" download>labels-auto.py</a></p>
 
+  <h2 id="room-strips">Does the height of the strip matter?</h2>
+  <p>I measured <a href="#room-dots">the same dark pixels</a> with three strip heights and tried a wider gap at the original height. I kept only words I could measure all four ways. Each line in a group compares the very same pairs. The ink score uses the middle 96% of the dark pixels.</p>
+  <p>I took the share of wins for the lower word by ink away from its share by box. Least and most drop one sheet at a time. I moved the box and ink widths together among copies of the same spelling on the page. Low and high cover the middle 95% of those trades.</p>
+  <p>For the pictures I took the four largest disagreements in the ratios of the widths on a log scale, where one measure put the wider word above and the other below. Then I took the closest agreement. I used the other pages and the original strip height for all five.</p>
+  <div class="data" data-src="data/tests/room-strips.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-strips.tsv" download>Download the scores</a> <a href="data/tests/code/room-strips.py" download>Get room-strips.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
+  <h2 id="labels-holes">Can I find the center by looking for a hole?</h2>
+  <p>I looked around the <a href="#labels-centers">automatic centers</a> in a window 121 pixels across and 81 high. I took the midpoint of the 10th and 90th percentiles of gray as the dividing line. Light pixels belong to one patch if they touch along a side. I left out patches that reach the edge.</p>
+  <p>I wanted a patch 5 to 30 pixels each way, with 18 to 500 light pixels. I took the average position of the light pixels and chose the patch nearest to the automatic center within 32 pixels. Close and outside use my marks as before. I measured the tilt only where both words had a hole.</p>
+  <p>I put a plain ring at each of my marks and ran the same test. The two radii came from 9 to 14 pixels at random. I took four pixels off each for the inside. I kept the letters on the pairs and tried all the ways of trading them.</p>
+  <div class="data" data-src="data/tests/labels-holes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-holes.tsv" download>Download the scores</a> <a href="data/tests/code/labels-holes.py" download>Get labels-holes.py</a> <a href="data/tests/code/labels-move.py" download>labels-move.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
