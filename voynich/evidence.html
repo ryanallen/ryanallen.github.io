@@ -4623,6 +4623,25 @@
   <div class="data" data-src="data/tests/star-two-forms.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-two-forms.tsv" download>Download the scores</a> <a href="data/tests/code/star-two-forms.py" download>Get star-two-forms.py</a> <a href="data/tests/code/star-preceding.py" download>star-preceding.py</a></p>
 
+  <h2 id="star-all-doubles">Which words double most?</h2>
+  <p>I used <a href="#star-set-aside">the fourteen star pages</a> with the same hand and style. I kept every clear stretch. I counted a word that came three times in a row as two doubles.</p>
+  <p>Leader is the word with the most doubles. Share tells you what fraction of all the doubles it had. I took the first word in alphabetical order when two tied.</p>
+  <p>I also counted how many doubles I’d expect for each word if I mixed the words on its page. Biggest gap gives the word that beat its own average by the most.</p>
+  <div class="data" data-src="data/tests/star-all-doubles.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-all-doubles.tsv" download>Download the scores</a> <a href="data/tests/code/star-all-doubles.py" download>Get star-all-doubles.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
+  <h2 id="star-repeat-share">What if I count just twenty doubles in each book?</h2>
+  <p>I took the average number of spellings in every possible pick of twenty doubles. I also checked how often two doubles had the same spelling. Pairs counts three identical words in a row twice. Runs counts them once.</p>
+  <p>I checked two doubles on the same page, on different pages of the same sheet and on different sheets. The last two columns count the pairs of doubles on different sheets and how many matched. A minus one means there weren’t enough to compare.</p>
+  <div class="data" data-src="data/tests/star-repeat-share.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-repeat-share.tsv" download>Download the scores</a> <a href="data/tests/code/star-repeat-share.py" download>Get star-repeat-share.py</a> <a href="data/tests/star-all-doubles.tsv" download>star-all-doubles.tsv</a> <a href="data/tests/code/star-same-length.py" download>star-same-length.py</a></p>
+
+  <h2 id="star-by-use">Which words does my fake double too little?</h2>
+  <p>I sorted the words by how often I saw them on these fourteen pages. I did the same in each fake. The last row for each book puts all the words used two to 49 times together.</p>
+  <p>Places counts words with another word right after them in the <a href="#star-all-doubles">same clear stretch</a>. I counted doubles per thousand places. Extra tells you how many more doubles I got than I’d expect after mixing the words on each page.</p>
+  <div class="data" data-src="data/tests/star-by-use.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-by-use.tsv" download>Download the scores</a> <a href="data/tests/code/star-by-use.py" download>Get star-by-use.py</a> <a href="data/tests/star-all-doubles.tsv" download>star-all-doubles.tsv</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
