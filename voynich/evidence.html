@@ -2292,6 +2292,19 @@
   <div class="data" data-src="data/tests/labels-holes.tsv">Loading…</div>
   <p class="get"><a href="data/tests/labels-holes.tsv" download>Download the scores</a> <a href="data/tests/code/labels-holes.py" download>Get labels-holes.py</a> <a href="data/tests/code/labels-move.py" download>labels-move.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a></p>
 
+  <h2 id="room-loss">What did I lose when I asked for more clear space?</h2>
+  <p>I started with the pairs I could measure <a href="#room-dots">the first way</a>. I kept the sheets where at least one pair passed <a href="#room-strips">all four ways</a>. Then I did that for pages, then for spellings on each page, then for individual copies of a word.</p>
+  <p>At each step I tried keeping the same number at random. I picked pages within a sheet, spellings within a page and copies within the same spelling and half of the page. Earlier cuts stayed in place. Low and high cover the middle 95% of tries. The program prints the ink widths for the pictured words at five different heights too.</p>
+  <div class="data" data-src="data/tests/room-loss.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-loss.tsv" download>Download the scores</a> <a href="data/tests/code/room-loss.py" download>Get room-loss.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
+  <h2 id="labels-edges">Which end is the better guide to the loop?</h2>
+  <p>I took a strip 61 pixels high across each word box. I used the same rule for dark ink as in <a href="#labels-holes">the hole test</a>. I took the left and right edges of the middle 96% of the dark pixels. Box means the center of the word box.</p>
+  <p>For each guide I measured how far across it was to <a href="#labels-centers">my mark</a> on all the other pages in that set. I took the middle distance. For height I always started at the center of the box. I rounded to whole pixels. Close means within five pixels of my mark.</p>
+  <p>The miss is the distance across in pixels. Reflected puts a pretend mark as far the other way from the middle of the box. I also traded the moves from the box center within each pair. Usual miss is the middle of the mean misses across all those trades. Trading moves can’t change the score for the box center itself.</p>
+  <div class="data" data-src="data/tests/labels-edges.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/labels-edges.tsv" download>Download the scores</a> <a href="data/tests/code/labels-edges.py" download>Get labels-edges.py</a> <a href="data/tests/code/labels-centers.py" download>labels-centers.py</a> <a href="data/tests/code/labels-auto.py" download>labels-auto.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

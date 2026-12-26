@@ -1,0 +1,13 @@
+Set	Mark	Guide	Words	Mean miss	Middle miss	Close across	Close both ways	Trades	Usual miss	Mean as small	As many close
+Earlier	Marked	Box	26	7.769231	5.0	14	13	8192	7.769231	8192	8192
+Earlier	Marked	Left	26	14.846154	11.0	3	1	8192	14.846154	4288	7168
+Earlier	Marked	Right	26	6.538462	4.0	19	17	8192	8.769231	1088	352
+Earlier	Reflected	Box	26	7.769231	5.0	14	13	8192	7.769231	8192	8192
+Earlier	Reflected	Left	26	10.153846	8.0	8	7	8192	11.923077	1792	5728
+Earlier	Reflected	Right	26	12.0	8.5	10	9	8192	11.269231	6752	5472
+Fresh	Marked	Box	20	7.8	6.5	9	8	1024	7.8	1024	1024
+Fresh	Marked	Left	20	7.6	4.5	11	10	1024	8.35	60	64
+Fresh	Marked	Right	20	8.2	4.5	13	11	1024	8.55	440	460
+Fresh	Reflected	Box	20	7.8	6.5	9	8	1024	7.8	1024	1024
+Fresh	Reflected	Left	20	14.05	10.5	4	4	1024	13.775	704	832
+Fresh	Reflected	Right	20	12.65	10.0	6	4	1024	12.7	512	440
