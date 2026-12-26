@@ -5185,6 +5185,15 @@ SAVED = {
         ("fourth", "M4", str),
         ("fifth", "M5", str),
     ], None),
+    "marks-voice": ("marks-voice", "marks-voice.py", [
+        ("rule", "Marks", str),
+        ("trial", "Try", str),
+        ("shapes", "Shapes", str),
+        ("files", "Files", str),
+        ("first", "First mark", str),
+        ("second", "Second mark", str),
+        ("rate", "Right %", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
