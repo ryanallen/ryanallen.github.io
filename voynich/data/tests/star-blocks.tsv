@@ -1,0 +1,13 @@
+Place	Moved	Ends	End dy	Has ed	Has al	Change	Orders	Scores	Tries	Here	Anywhere
+f108	Shift	Free	-16	-23	9	0.32	240	54	5000	314	3945
+f111	Shift	Free	-13	-19	4	0.24	300	24	5000	365	4595
+Opening	Shift	Free	-1	0	-1	0.013333	120	22	5000	4954	5000
+f108	Shift	Fixed	-16	-23	9	0.32	176	45	5000	127	235
+f111	Shift	Fixed	-13	-19	4	0.24	46	16	5000	227	968
+Opening	Shift	Fixed	-1	0	-1	0.013333	66	15	5000	5000	5000
+f108	Pairs	Free	-16	-23	9	0.32	57480192000	57	5000	65	368
+f111	Pairs	Free	-13	-19	4	0.24	958003200	32	5000	19	85
+Opening	Pairs	Free	-1	0	-1	0.013333	958003200	33	5000	4981	5000
+f108	Pairs	Fixed	-16	-23	9	0.32	958003200	43	5000	14	30
+f111	Pairs	Fixed	-13	-19	4	0.24	39916800	25	5000	96	448
+Opening	Pairs	Fixed	-1	0	-1	0.013333	39916800	31	5000	4991	5000
