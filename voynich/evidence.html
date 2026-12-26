@@ -2526,6 +2526,24 @@
   <div class="data" data-src="data/tests/room-take-out.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-take-out.tsv" download>Download the scores</a> <a href="data/tests/code/room-take-out.py" download>Get room-take-out.py</a> <a href="data/tests/code/room-all-eyes.py" download>room-all-eyes.py</a> <a href="data/tests/room-gap-eyes.tsv" download>room-gap-eyes.tsv</a> <a href="data/tests/room-gap-check.tsv" download>room-gap-check.tsv</a></p>
 
+  <h2 id="room-known-drop">Would I catch a real squeeze?</h2>
+  <p>I took the widths of the <a href="#room-same-line">33 endings and their matches</a> after allowing for the size of the writing on each line. I mixed up the widths among copies of the same word on the same page. Then I made the last words narrower by an amount I knew.</p>
+  <p>I tried each change on 2,000 made-up sets. Each time I traded the widths 999 more times. I counted a hit if the drop was among the biggest 50 out of the thousand, counting ties against me.</p>
+  <p>When I did nothing to the widths I got 95 hits. When I squeezed every ending by 2% I got 478. At 5% I got 1,594. At 10% I caught it every time.</p>
+  <p>I also gave each ending a one in five chance of a 10% squeeze. I caught that 505 times. A one in ten chance of a 20% squeeze gave me 480 hits.</p>
+  <p>These are the sizes and the same groups of words I measured. I don’t know what mistakes I’m making the same way every time I measure them. Mixing up the numbers can’t tell me that.</p>
+  <div class="data" data-src="data/tests/room-known-drop.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-known-drop.tsv" download>Download the scores</a> <a href="data/tests/code/room-known-drop.py" download>Get room-known-drop.py</a> <a href="data/tests/code/room-same-line.py" download>room-same-line.py</a> <a href="data/tests/code/room-all-eyes.py" download>room-all-eyes.py</a></p>
+
+  <h2 id="room-drawing">Was there a drawing in the way?</h2>
+  <p>I looked at the right side of <a href="#room-all-eyes">the 37 clear endings</a>. I put the spelling above the picture and hid my measurements. The AI had already seen these words. I mixed in seven repeats and got the same answer each time.</p>
+  <p>I wrote O if it looked as if I could fit about another word that size to the right. D means a drawing came close. E means the edge of the page or a fold came close. X means I couldn’t tell.</p>
+  <p>I had 26 with open space. The words came out about 2% narrower at the end there. I traded widths between copies of the same word on the same page. I got as much of a drop in 815 of 5,000 tries.</p>
+  <p>I saw four endings near drawings and four near an edge or fold. I couldn’t tell on three. That’s too few to say what the drawings did.</p>
+  <p>Equal as low is for made-up marks the same width for each spelling on a page. I let the width vary by the small differences I got when I read the pictures twice.</p>
+  <div class="data" data-src="data/tests/room-drawing.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-drawing.tsv" download>Download the scores</a> <a href="data/tests/code/room-drawing.py" download>Get room-drawing.py</a> <a href="data/tests/code/room-all-eyes.py" download>room-all-eyes.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
