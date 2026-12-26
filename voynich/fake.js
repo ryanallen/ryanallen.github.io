@@ -77,6 +77,8 @@ export class Writer {
     this.sigTallLine = p.sigma_g0_line * p.line;
     this.sigLen = p.sigma_len * p.line;
     this.state = seed >>> 0;
+    this.choiceState = (seed ^ 0xd54ab012) >>> 0;
+    this.yWeight = 1;
     this.spare = null;
     this.sums = new Map();
     this.marked = new Map();
@@ -227,6 +229,11 @@ export class Writer {
     return z;
   }
 
+  pageToss() {
+    this.choiceState = (Math.imul(1664525, this.choiceState) + 1013904223) >>> 0;
+    return this.choiceState >= 2147483648 ? 2 : 0.5;
+  }
+
   like(w) {
     const z = this.marks(w), p = this.p, n = this.dims;
     let v = 0;
@@ -238,7 +245,8 @@ export class Writer {
       for (let j = 0; j < far; j++) for (let i = 0; i < n; i++) s += this.used[j][i] * z[i];
       v -= p.tired * s / far;
     }
-    return Math.exp(Math.max(-6, Math.min(6, v)));
+    const weight = Math.exp(Math.max(-6, Math.min(6, v)));
+    return this.yWeight !== 1 && w.endsWith('y') ? weight * this.yWeight : weight;
   }
 
   /** Random numbers blurred so that two places a distance d apart are alike by exp(-(d / reach) squared). */
@@ -458,6 +466,14 @@ export class Writer {
   page(at) {
     const p = this.p, T = this.T, [page, sheet, lang, hand, section] = T.pages[at], info = { page, sheet, lang, hand, section };
     this.starEndings = p.starEndings && hand === '3' && section === 'stars';
+    if (p.plantY && p.plantFavorites && !p.secondTurn && !p.sheetWords) {
+      // Reserve the first draw on each sheet for the sheet comparison.
+      if (!this.sheets.has(sheet)) this.pageToss();
+      const flip = this.pageToss();
+      this.yWeight = hand === '1' && section === 'herbal' ? flip : 1;
+    } else {
+      this.yWeight = 1;
+    }
     if (!this.sheets.has(sheet)) {
       const s = { mood: this.normal(p.sigma_tau), e: p.sheet_k * this.normal(p.sigma_e), tall: this.normal(p.sigma_g0_pg) };
       for (const d of STYLE) s[d] = p.sheet_k * this.normal(p.sigma_style);
