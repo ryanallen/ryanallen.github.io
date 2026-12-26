@@ -4499,6 +4499,34 @@
   <div class="data" data-src="data/tests/star-three.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-three.tsv" download>Download the scores</a> <a href="data/tests/code/star-three.py" download>Get star-three.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a></p>
 
+  <h2 id="star-even">What happens when I take 200 words from every page?</h2>
+  <p>I took the average over all the ways I could pick 200 words from each page. I counted a word if it turned up on two or three of the pages I picked and none of the other eleven.</p>
+  <p>A word I missed elsewhere could count too. I checked the math on four tiny pages where I could list all 1,296 ways to pick the words.</p>
+  <p>On this sheet means 104r, 104v and 115v. As many counts how many of the 364 groups tied or beat it. Mixed trades words of the same length between pages. I put lengths above ten together. Shared is <a href="#star-sheet-fake">my usual fake</a>.</p>
+  <div class="data" data-src="data/tests/star-even.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-even.tsv" download>Download the scores</a> <a href="data/tests/code/star-even.py" download>Get star-even.py</a> <a href="data/tests/code/star-fair-draw.py" download>star-fair-draw.py</a> <a href="data/tests/code/star-three.py" download>star-three.py</a></p>
+
+  <h2 id="star-names">Which words did all three readers see?</h2>
+  <p>I started with <a href="#star-three">the sixteen words</a> from my first count. Across means the word turned up on both 104 and 115. The others turned up on both sides of 104.</p>
+  <p>I kept a word if the three copies agreed on at least one line on each side of the comparison, with doubtful spaces open or closed. I dropped it if any reading had it on any of the other eleven pages.</p>
+  <p>I counted only stretches of at least three clear words. The last four columns give the totals. Mixed deals the lines among the pages, keeping all the readings of a line together. I left each page the same number of lines.</p>
+  <div class="data" data-src="data/tests/star-names.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-names.tsv" download>Download the scores</a> <a href="data/tests/code/star-names.py" download>Get star-names.py</a> <a href="data/tests/code/star-sheet-fake.py" download>star-sheet-fake.py</a> <a href="data/tests/code/star-double-sites.py" download>star-double-sites.py</a></p>
+
+  <h2 id="star-whole">What if the three pages have to be on one folded sheet?</h2>
+  <p>I used <a href="#star-even">the same count</a> with 200 words from each page. I kept only groups of three from the same sheet. Where I had four pages I took the average of the four possible groups.</p>
+  <p>Lead compares the winning sheet with the average of the others. A fourth page could spoil a match if it also had the word. Smaller sheets gives the higher score out of the two sheets where I had just three pages.</p>
+  <p>I tried fresh starts for both <a href="#star-fair-draw">kinds of fake</a>. Best three gives the highest score for any three pages on one sheet.</p>
+  <div class="data" data-src="data/tests/star-whole.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-whole.tsv" download>Download the scores</a> <a href="data/tests/code/star-whole.py" download>Get star-whole.py</a> <a href="data/tests/code/star-even.py" download>star-even.py</a></p>
+
+  <h2 id="star-full-lines">Did I skip a clear word because of its neighbors?</h2>
+  <p>I went back to the <a href="#star-names">same sixteen words</a>. This time I counted a clear word even if it stood alone. I also looked for each word on the other eleven pages with the same rule.</p>
+  <p>Here means I found the word in this reading of the line. All agree means I found it in all six. The two Kept columns compare the rules for the whole word across the pages. A 1 means yes.</p>
+  <p>Look at <i>chodain</i> on 115v, line 22. The words on either side contain <a href="#stack-numbers">numbered signs</a> in RF. My rule about three clear words in a row cut out a word everyone agreed on.</p>
+  <div class="data" data-src="data/tests/star-full-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-full-lines.tsv" download>Download the scores</a> <a href="data/tests/code/star-full-lines.py" download>Get star-full-lines.py</a> <a href="data/tests/star-names.tsv" download>star-names.tsv</a> <a href="data/tests/code/star-set-aside.py" download>star-set-aside.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
