@@ -3086,6 +3086,16 @@
   <div class="data" data-src="data/tests/writer-favorites.tsv">Loading…</div>
   <p class="get"><a href="data/tests/writer-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/writer-favorites.py" download>Get writer-favorites.py</a> <a href="data/tests/code/pages-writer.py" download>pages-writer.py</a> <a href="data/tests/code/pages-fill.py" download>pages-fill.py</a> <a href="data/tests/code/pages-paras.py" download>pages-paras.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-both.py" download>pages-both.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
 
+  <h2 id="writer-middle">What if I leave the most common words alone?</h2>
+  <p>When my writer comes up with five possible words, it has to pick one. I gave a word twice its usual weight if it came up between 20 and 250 times in the spelling list. I also tried four times the weight.</p>
+  <p>I tried both rules with one extra choice. When the writer put down the same word twice in a row on a line, I gave it a 35 percent chance to try again.</p>
+  <p>I compared those with the usual writer and <a href="#writer-favorites">the one that copied extra words</a>. I also gave the extra weight to random words by mixing up the counts. Random uses four times the weight. Double random uses twice.</p>
+  <p>I picked a rule on eight plant sheets and checked it on the other seven. I’d seen all these sheets before. Doubling the weight with no extra try won on the first eight.</p>
+  <p>I scored repeats, shared words, different spellings, the top word’s share, back-to-back repeats and average length. For each I divided the size of the miss by the book’s count. I added those six numbers.</p>
+  <p>I picked the rule by scoring the averages of ten tries. The table scores each try separately. On 20 fresh tries, the new rule beat the usual writer 13 times. It also beat the matching random rule 13 times.</p>
+  <div class="data" data-src="data/tests/writer-middle.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/writer-middle.tsv" download>Download the scores</a> <a href="data/tests/code/writer-middle.py" download>Get writer-middle.py</a> <a href="data/tests/code/writer-favorites.py" download>writer-favorites.py</a> <a href="data/tests/code/pages-writer.py" download>pages-writer.py</a> <a href="data/tests/code/pages-fill.py" download>pages-fill.py</a> <a href="data/tests/code/pages-paras.py" download>pages-paras.py</a> <a href="data/tests/code/pages-faces.py" download>pages-faces.py</a> <a href="data/tests/code/pages-apart.py" download>pages-apart.py</a> <a href="data/tests/code/pages-both.py" download>pages-both.py</a> <a href="data/tests/code/grid.py" download>grid.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
