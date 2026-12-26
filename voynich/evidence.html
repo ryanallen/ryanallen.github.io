@@ -5685,6 +5685,24 @@
   <div class="data" data-src="data/tests/plant-star-across.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-across.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-across.py" download>Get plant-star-across.py</a> <a href="data/tests/code/plant-star-books.py" download>plant-star-books.py</a></p>
 
+  <h2 id="plant-star-inside">What happens inside one section?</h2>
+  <p>I took the first and last 2,400 words in each section. I gave every <a href="#plant-star-books">German file</a> and each section of sixteen new fakes the same test. First means I took the pairs from the beginning and looked for them at the end. Last goes the other way.</p>
+  <p>Pages and Sheets say how many pages or folded sheets the two samples have in common. A minus one means I didn’t count that for German. I kept the original line breaks and tried 199 mixes each way.</p>
+  <div class="data" data-src="data/tests/plant-star-inside.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-inside.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-inside.py" download>Get plant-star-inside.py</a> <a href="data/tests/code/plant-star-books.py" download>plant-star-books.py</a> <a href="data/tests/code/plant-star-fake-lines.py" download>plant-star-fake-lines.py</a></p>
+
+  <h2 id="plant-star-languages">How low can the score get in other languages?</h2>
+  <p>I gave the <a href="#plant-star-inside">two parts</a> eight words to a line. For the <a href="#recipe-word-languages">other languages and Bible translations</a> I used the first 2,400 words, skipped as many and took the next 2,400.</p>
+  <p>I kept the marks that go with the letters in the translations. I tried both directions in every sample. The same two passages count twice that way.</p>
+  <div class="data" data-src="data/tests/plant-star-languages.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-languages.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-languages.py" download>Get plant-star-languages.py</a> <a href="data/tests/code/plant-star-inside.py" download>plant-star-inside.py</a> <a href="data/tests/code/recipe-word-languages.py" download>recipe-word-languages.py</a> <a href="data/tests/code/plant-star-fake-lines.py" download>plant-star-fake-lines.py</a></p>
+
+  <h2 id="plant-star-leave">What happens if I leave out a folded sheet?</h2>
+  <p>I used the first and last 1,800 words from the <a href="#plant-star-inside">star section</a>. I left out each folded sheet in turn and took the same number of words. Some other words get into the count that way.</p>
+  <p>Loss gives the drop in extra lines per hundred compared with leaving all the sheets in. I gave each of 24 fakes a choice of any sheet to leave out.</p>
+  <div class="data" data-src="data/tests/plant-star-leave.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-leave.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-leave.py" download>Get plant-star-leave.py</a> <a href="data/tests/code/plant-star-inside.py" download>plant-star-inside.py</a> <a href="data/tests/code/recipe-word-writer.py" download>recipe-word-writer.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
