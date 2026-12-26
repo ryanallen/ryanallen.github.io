@@ -4958,6 +4958,27 @@
   <div class="data" data-src="data/tests/star-okee-options.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-options.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-options.py" download>Get star-okee-options.py</a> <a href="data/tests/code/star-okee-neighbors.py" download>star-okee-neighbors.py</a></p>
 
+  <h2 id="star-okee-equal">What if every sheet gets the same number of words?</h2>
+  <p>I left out <a href="#star-okee-options">the smallest sheet</a>. I took five examples of <i>okeey</i> or <i>okeedy</i> from each of the other seven sheets. I tried every possible draw without taking the same place twice. Then I tried three apiece.</p>
+  <p>I counted how often all four sheets in the first pile had more <i>okeedy</i> than every sheet in the other pile. I counted the reverse separately. A tie spoils the split. The last seven columns give <i>okeedy</i> out of both spellings on each sheet before I drew.</p>
+  <p>I tried all 35 ways to make two piles in the book. For <a href="#star-bath-fake">the fakes</a> I kept the bath sheets in the first pile. Minus one means at least one sheet had too few examples.</p>
+  <div class="data" data-src="data/tests/star-okee-equal.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-equal.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-equal.py" download>Get star-okee-equal.py</a> <a href="data/tests/code/star-bath-fake.py" download>star-bath-fake.py</a></p>
+
+  <h2 id="star-okee-tables">Which part of my fake gives it away?</h2>
+  <p>I tried <a href="#star-bath-fake">the same 32 starts</a> with four rules. Usual has separate lists of likely next letters for baths and stars. Shared gives both the list for the whole second spelling group. Exchanged swaps their lists.</p>
+  <p>Row shares just the part that says what can come after <i>ee</i>. I made the same change in the lists the writer uses at line ends. I kept all the other rules, including the one for how much a sheet can vary.</p>
+  <p>The weighted gap gives the difference in percentage points for <a href="#star-sheet-split">shared beginnings</a>, baths first. Minus one under Bath wins means <i>okee</i> didn’t qualify on all eight sheets.</p>
+  <div class="data" data-src="data/tests/star-okee-tables.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-tables.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-tables.py" download>Get star-okee-tables.py</a> <a href="data/tests/code/star-bath-fake.py" download>star-bath-fake.py</a></p>
+
+  <h2 id="star-okee-best">What if the fake gets to pick its best example?</h2>
+  <p>I gave each writer the choice of any <a href="#star-bath-stems">beginning</a> and any one of eight sheets to leave out. Both endings had to turn up somewhere on the seven that were left. Each sheet had to have enough examples for <a href="#star-okee-equal">the draw</a>.</p>
+  <p>I tried both directions. I kept the biggest chance of a clean split. Minus one means there was no choice that worked. For the book I also tried every way of splitting the eight sheets into two piles before dropping one.</p>
+  <p>You can <a href="data/tests/star-okee-counts.tsv" download>get the counts on every sheet</a> and try a different rule.</p>
+  <div class="data" data-src="data/tests/star-okee-best.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-best.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-best.py" download>Get star-okee-best.py</a> <a href="data/tests/code/star-okee-equal.py" download>star-okee-equal.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
