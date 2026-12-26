@@ -5465,6 +5465,26 @@
   <div class="data" data-src="data/tests/plant-letter-near.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-near.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-near.py" download>Get plant-letter-near.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a></p>
 
+  <h2 id="plant-letter-second">How well does the same guess work in the second hand?</h2>
+  <p>I tried the <a href="#plant-letter-exchange">same 15 letters</a> on working pages that <a href="#plant-ending">Lisa Fagin Davis</a> gives to the second hand. I took the last 36 words of each page. I counted which ones I saw only once in the plant sample and did the same separately for the baths.</p>
+  <p>Fronts compares the fronts of the two leaves on each sheet. Backs compares the backs. Opposite pairs a front with a back on the other leaf. Right includes all three kinds of pair. I gave each sheet the same weight.</p>
+  <p>I tried exchanging the words between leaves as before. I also made 24 books for each section with the usual writer and two practice pages from outside that section.</p>
+  <div class="data" data-src="data/tests/plant-letter-second.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-second.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-second.py" download>Get plant-letter-second.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-letter-exchange.py" download>plant-letter-exchange.py</a></p>
+
+  <h2 id="plant-letter-close">Can look-alikes give away the page?</h2>
+  <p><a href="https://arxiv.org/abs/1407.6639">Torsten Timm</a> suggested the writers copied words and changed them a little. So when I <a href="#plant-letter-home">put a pair of words back</a>, I hid the best look-alikes on both pages.</p>
+  <p>I hid any clue one change away from either word. Then I tried two changes. A change can take out a typed letter, put one in or replace it. The program uses RapidFuzz.</p>
+  <p>I also hid just as many clues at random 49 times. Cost tells how much worse I did hiding look-alikes than hiding words at random. Low and High leave one sheet out at a time. As low counts random tries that did as badly or worse.</p>
+  <div class="data" data-src="data/tests/plant-letter-close.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-close.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-close.py" download>Get plant-letter-close.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a></p>
+
+  <h2 id="plant-five-sheets">Try just five sheets in the first hand</h2>
+  <p>I tried every way of taking five of the sixteen sheets in the first hand. That gave me twenty plant pages, the same number as <a href="#plant-letter-second">in the second hand</a>. I counted which words I saw only once in each set of twenty and tried to put them back.</p>
+  <p>There are 4,368 sets of five. Many share four sheets so they tell me much the same thing. I took one random set of five for each of 24 fresh fakes.</p>
+  <div class="data" data-src="data/tests/plant-five-sheets.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-five-sheets.tsv" download>Download the scores</a> <a href="data/tests/code/plant-five-sheets.py" download>Get plant-five-sheets.py</a> <a href="data/tests/code/plant-letter-apart.py" download>plant-letter-apart.py</a> <a href="data/tests/code/plant-letter-second.py" download>plant-letter-second.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
