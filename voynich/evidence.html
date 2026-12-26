@@ -5171,6 +5171,19 @@
   <div class="data" data-src="data/tests/plant-own-favorites.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-own-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/plant-own-favorites.py" download>Get plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a> <a href="data/tests/code/plant-word-counts.py" download>plant-word-counts.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
 
+  <h2 id="plant-favorite-check">Would any list of favorites do?</h2>
+  <p>I tried my <a href="#plant-own-favorites">list of eleven favorites</a> on 16 new runs. Early gives those words half again as much weight. Skip does that unless it would give the word I just wrote on this line a better chance.</p>
+  <p>Random picks eleven places from second through twenty-third each page. Some places near the top of the list might still be empty. A word had to turn up twice before it could get a place.</p>
+  <p>I took the twelve most common words on the first ten sheets and looked for them on the next ten. In both counts how many made the top twelve twice. Later use tells what percent of the words on the later sheets came from the first list.</p>
+  <div class="data" data-src="data/tests/plant-favorite-check.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorite-check.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorite-check.py" download>Get plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a> <a href="data/tests/code/plant-word-counts.py" download>plant-word-counts.py</a></p>
+
+  <h2 id="plant-favorite-options">Would I turn it on with the other settings?</h2>
+  <p>I tried the four settings from the <a href="fake.html#sheet-words">download example</a> on twelve new runs. Usual here means those four together. I used the <a href="#plant-favorite-check">same scores</a> as before.</p>
+  <p>Separate gives the favorites a better chance only when the other rules haven’t already done it. Combine turns a double chance into a triple too. Four chances is still the most a word can get. I left the previous word alone in both.</p>
+  <div class="data" data-src="data/tests/plant-favorite-options.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorite-options.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorite-options.py" download>Get plant-favorite-options.py</a> <a href="data/tests/code/plant-favorite-check.py" download>plant-favorite-check.py</a> <a href="data/tests/code/plant-own-favorites.py" download>plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
