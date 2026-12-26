@@ -5174,6 +5174,17 @@ SAVED = {
         ("same", "Twice %", str),
         ("length", "Length", str),
     ], None),
+    "bath-six": ("bath-six", "bath-six.py", [
+        ("sheets", "Sheets", str),
+        ("seed", "Try", str),
+        ("rule", "Gaps", str),
+        ("inside", "Inside", str),
+        ("outside", "Outside", str),
+        ("lead", "Inside lead", str),
+        ("first", "M1", str),
+        ("fourth", "M4", str),
+        ("fifth", "M5", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
