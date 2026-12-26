@@ -2400,7 +2400,7 @@
   <h2 id="room-washington">Do words at the ends of lines get squeezed in English too?</h2>
   <p>I tried <a href="#room-lengths">the line end test</a> on 20 pages of English handwriting from <a href="#room-original">the George Washington collection</a>. I kept lines with at least five words in order. That gave me 588 lines in English and 379 on the 31 Voynich pages.</p>
   <p>Where does the writing usually stop on this page? I used the spot nine out of ten lines stop at or before. I called a line full if it got that far or came within a twentieth of the width of the page.</p>
-  <p>I skipped the first word. I counted the letters in the last word and took away the average for the words in between. On full lines the last word in English had about a third of a letter more. In the Voynich it had nearly one sign less. I counted signs as they’re written in the typed copy.</p>
+  <p>I skipped the first word. I counted the letters in the last word and took away the average for the words in between. On full lines the last word in English had about a third of a letter more. In the Voynich it had nearly one sign less. I counted signs as they’re written in the typed copy. The <a href="#room-line-choice">lines I couldn’t measure</a> have longer last words.</p>
   <p>For width I needed the very same spelling somewhere inside a line on that page. I kept words made entirely of letters and kept capitals. I also tried dropping punctuation at either end of the English spellings. That leaves the punctuation in the picture.</p>
   <p>On full lines I got 159 matches in English and 48 in the Voynich. The boxes around the last words were 6% narrower in English and 11% narrower in the Voynich. On lines that stopped short I got almost no difference in either book. I had very few matches there. I got a much smaller difference when I <a href="#room-all-eyes">checked the photos</a>.</p>
   <p>I tried the word just before the last one too. I compared it with the words between it and the first word. The difference on full lines was smaller in both books.</p>
@@ -2539,7 +2539,7 @@
   <p>I looked at the right side of <a href="#room-all-eyes">the 37 clear endings</a>. I put the spelling above the picture and hid my measurements. The AI had already seen these words. I mixed in seven repeats and got the same answer each time.</p>
   <p>I wrote O if it looked as if I could fit about another word that size to the right. D means a drawing came close. E means the edge of the page or a fold came close. X means I couldn’t tell.</p>
   <p>I had 26 with open space. The words came out about 2% narrower at the end there. I traded widths between copies of the same word on the same page. I got as much of a drop in 815 of 5,000 tries.</p>
-  <p>I saw four endings near drawings and four near an edge or fold. I couldn’t tell on three. That’s too few to say what the drawings did.</p>
+  <p>I saw four endings near drawings and four near an edge or fold. I couldn’t tell on three. That’s too few to say what the drawings did. The <a href="#room-line-choice">lines I couldn’t measure</a> have longer last words.</p>
   <p>Equal as low is for made-up marks the same width for each spelling on a page. I let the width vary by the small differences I got when I read the pictures twice.</p>
   <div class="data" data-src="data/tests/room-drawing.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-drawing.tsv" download>Download the scores</a> <a href="data/tests/code/room-drawing.py" download>Get room-drawing.py</a> <a href="data/tests/code/room-all-eyes.py" download>room-all-eyes.py</a></p>
@@ -2550,7 +2550,7 @@
   <p>I used the same starting places as the book. I used the middle gap on each page, counting overlaps as zero. I set the right margin where nine out of ten lines stop or fall short. I kept lines of five or more words. I worked out which lines were full again each time.</p>
   <p>Count keeps the number of words on each line. Wrap puts the first word that won’t fit on the next line. In the other two I also tried four extra words to fill the space left. Wide takes the widest one that fits. Short takes the one with the fewest signs that fits.</p>
   <p>I tried each way 1,000 times. Just starting a new line never gave me as big a drop as the book. Picking the shortest word from the inside bag usually gave me about 0.6 fewer signs. Six tries went as far as the book.</p>
-  <p>The short words came at a price. I had about 97% full lines where the book had 74%. Even just starting a new line gave me about 86%. The widths come from <a href="#room-all-eyes">boxes that can miss some of the writing</a>.</p>
+  <p>The short words came at a price. I had about 97% full lines where the book had 74%. Even just starting a new line gave me about 86%. The widths come from <a href="#room-all-eyes">boxes that can miss some of the writing</a>. The <a href="#room-line-choice">lines I couldn’t measure</a> have longer last words.</p>
   <div class="data" data-src="data/tests/room-last-count.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-last-count.tsv" download>Download the scores</a> <a href="data/tests/code/room-last-count.py" download>Get room-last-count.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a></p>
 
@@ -2559,9 +2559,20 @@
   <p>I took the <a href="https://www.voynich.nu/transcr.html">doubtful spaces</a> out and put them back in. On these lines it made no difference to the words in ZL or IT. It changed 26 lines in RF. Lines changed is for the whole set in each copy.</p>
   <p>I counted each typed sign. The last word came out between 0.83 and 0.87 signs shorter than the average inside the line. I left out the first word. I also tried counting <i>ch</i> and <i>sh</i> as one sign each. In ZL the difference came down to 0.66.</p>
   <p>I got the same final spelling and the same number of words every way I tried it on 222 lines. On 172 lines I got the same last three words. In both groups the difference was about one typed sign.</p>
-  <p>I chose a last word at random from anywhere after the first word on its line. I did that 5,000 times. I never got as big a drop on the full set. I still picked these lines because I had a box for every word.</p>
+  <p>I chose a last word at random from anywhere after the first word on its line. I did that 5,000 times. I never got as big a drop on the full set. I still picked these lines because I had a box for every word. The <a href="#room-line-choice">lines I couldn’t measure</a> have longer last words.</p>
   <div class="data" data-src="data/tests/room-six-copies.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-six-copies.tsv" download>Download the scores</a> <a href="data/tests/code/room-six-copies.py" download>Get room-six-copies.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a></p>
+
+  <h2 id="room-line-choice">What happened to the lines I left out?</h2>
+  <p>I took every paragraph line of at least five words on <a href="#room-six-copies">those 31 pages</a>. I left out strings of single signs. I used Zandbergen and Landini’s copy with doubtful spaces closed.</p>
+  <p>I had 1,228 lines. I could match every word to a box in order on 379. The last word averaged 0.66 signs less on those. I had a box I could use for the last word on another 566. I got almost the same difference.</p>
+  <p>That left 283 lines where I couldn’t use the measurement for the last word. The last word on those averaged 1.68 signs <em>more</em> than the words inside the line. Count those too and the drop across all the lines comes down to 0.12 signs.</p>
+  <p>I kept the same mark on each page for what counts as a full line. Where I could place the ending I found 739 full lines. I got 0.77 fewer signs at the end. I don’t know how many of the missing lines belong in that count.</p>
+  <p>I tried the 139 other working pages with lines I could use, wherever the lines stopped. I got about a sixth of a sign less inside paragraphs. On the lines that finish a paragraph I got more than half a sign extra.</p>
+  <p>Last puts a random word from after the first word at the end of its line. Pick takes the same number of lines per page as the ones with a box for every word. None of 2,000 picks from the whole page gave me as big a drop as the measured lines.</p>
+  <p>I also counted <i>ch</i> and <i>sh</i> as one sign each. The table calls that Joined. Partial means I could place the last word and was missing at least one match or the boxes were out of order.</p>
+  <div class="data" data-src="data/tests/room-line-choice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-line-choice.tsv" download>Download the scores</a> <a href="data/tests/code/room-line-choice.py" download>Get room-line-choice.py</a> <a href="data/tests/code/room-washington.py" download>room-washington.py</a> <a href="data/tests/code/stack-boxes.py" download>stack-boxes.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
