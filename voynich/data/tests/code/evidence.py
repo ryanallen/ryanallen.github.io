@@ -8427,6 +8427,16 @@ SAVED = {
         ("description", "Flower notes", str),
         ("other", "Fruit notes", str),
     ], None),
+    "plant-note-counts": ("plant-note-counts", "plant-note-counts.py", [
+        ("plant", "Drawing", str),
+        ("outline", "Ink outline", int),
+        ("lines", "Lines", str),
+        ("kind", "Counted", str),
+        ("number", "Number", int),
+        ("leaves", "Leaves", int),
+        ("plants", "Plants", int),
+        ("match", "Match", int),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
