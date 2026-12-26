@@ -2402,7 +2402,7 @@
   <p>Where does the writing usually stop on this page? I used the spot nine out of ten lines stop at or before. I called a line full if it got that far or came within a twentieth of the width of the page.</p>
   <p>I skipped the first word. I counted the letters in the last word and took away the average for the words in between. On full lines the last word in English had about a third of a letter more. In the Voynich it had nearly one sign less. I counted signs as they’re written in the typed copy.</p>
   <p>For width I needed the very same spelling somewhere inside a line on that page. I kept words made entirely of letters and kept capitals. I also tried dropping punctuation at either end of the English spellings. That leaves the punctuation in the picture.</p>
-  <p>On full lines I got 159 matches in English and 48 in the Voynich. The boxes around the last words were 6% narrower in English and 11% narrower in the Voynich. On lines that stopped short I got almost no difference in either book. I had very few matches there.</p>
+  <p>On full lines I got 159 matches in English and 48 in the Voynich. The boxes around the last words were 6% narrower in English and 11% narrower in the Voynich. On lines that stopped short I got almost no difference in either book. I had very few matches there. I got a much smaller difference when I <a href="#room-all-eyes">checked the photos</a>.</p>
   <p>I tried the word just before the last one too. I compared it with the words between it and the first word. The difference on full lines was smaller in both books.</p>
   <p>I averaged the changes in log width, giving each ending one vote. I turned the average back into a percent. I traded widths among copies of the same word on the same page 5,000 times. Neither book gave me as big a drop by chance for the last word on full lines. The low and high figures show the middle 95% of the trades in log widths.</p>
   <div class="data" data-src="data/tests/room-washington.tsv">Loading…</div>
@@ -2496,6 +2496,16 @@
   <p>I got 303 right out of 378 just by wrapping the words. None of 5,000 tries trading the answers between the lines got that high. If the words on a line happen to come out narrow, you can get more of them on it. That’s enough to fool my test.</p>
   <div class="data" data-src="data/tests/room-before-break.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-before-break.tsv" download>Download the scores</a> <a href="data/tests/code/room-before-break.py" download>Get room-before-break.py</a> </p>
+
+  <h2 id="room-all-eyes">How wide are all 48 endings on the photos?</h2>
+  <p>I went back to <a href="#room-washington">all 48 matches</a> on full lines. I already had <a href="#room-gap-check">55 readings</a>. I mixed up the other 85 places I needed to measure. Each strip had the spelling above it and a ruler below. The AI read the pictures again.</p>
+  <p>I got all five rows of stripes right. I got within three pixels on ten repeats. On cards 3 and 28 the word I picked missed the middle of the box. I’d marked both doubtful.</p>
+  <p>I took each ending and compared it with the same spelling inside lines on the same page. Where I had several copies I averaged their log widths. I gave each ending one vote. I tried each set on its own too. Three endings in the second set needed a match from the first.</p>
+  <p>I got about 3% less width on the photos and 11% less in the boxes. Leaving out doubtful readings gave me 37 endings and about 2% less width on the photos. The boxes still gave me about 8% less.</p>
+  <p>In 545 of 5,000 trades of widths between copies of the same word on that page I got at least as big a drop as I saw on the clear photos. With the doubtful readings in, I got 78.</p>
+  <p>Equal gives the same score from the photos and compares it with made-up marks of equal width for each word on the page. I gave each width a random error the size of one of the differences on my repeats, either way. That never gave me as big a drop. A mistake I make the same way every time won’t show up on a repeat.</p>
+  <div class="data" data-src="data/tests/room-all-eyes.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-all-eyes.tsv" download>Download the scores</a> <a href="data/tests/code/room-all-eyes.py" download>Get room-all-eyes.py</a> <a href="data/tests/room-gap-eyes.tsv" download>room-gap-eyes.tsv</a> <a href="data/tests/room-gap-check.tsv" download>room-gap-check.tsv</a> <a href="data/tests/code/room-gap-ends.py" download>room-gap-ends.py</a> <a href="data/tests/code/room-ink-ends.py" download>room-ink-ends.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
