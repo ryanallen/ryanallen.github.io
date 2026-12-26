@@ -2107,6 +2107,20 @@
   <div class="data" data-src="data/tests/room-length.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-length.tsv" download>Download the scores</a> <a href="data/tests/code/room-length.py" download>Get room-length.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a></p>
 
+  <h2 id="stack-sixth">How much does the sixth sign tell me?</h2>
+  <p>I kept a word of four signs followed by <i>q</i> on both lines. The word has to be the same. I traded just the sixth sign among places with that word and <i>q</i> in the same book. If the word after the space was a lone <i>q</i>, the next sign could be in another word. Low and high cover the middle 95% of the 2,000 shuffles.</p>
+  <p>The last two counts compare every eligible start with one on a different page in the same group. They’re the same for both distances. In A I found no pairs on one page under these rules.</p>
+  <p>I kept the <a href="#stack-fixed">separate and planted words</a>. Free sixth and Page sixth try the book’s preference for <i>o</i> on each line or once per page. All 40 pages happened to get <i>o</i> with the latter. I tried again with even chances per line and with exactly half the pages getting each sign. Independent also varies the first word.</p>
+  <div class="data" data-src="data/tests/stack-sixth.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-sixth.tsv" download>Download the scores</a> <a href="data/tests/code/stack-sixth.py" download>Get stack-sixth.py</a> <a href="data/tests/code/stack-shedy.py" download>stack-shedy.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a></p>
+
+  <h2 id="room-others">Do the other twenty pages do the same thing?</h2>
+  <p>I used the <a href="#room-length">same four checks</a> on pages with a fairly steady right edge. First takes the first twelve lines I could measure on each page. Later takes the remaining lines that met the same rules. Both lets a word early on the page match a word later on it.</p>
+  <p>Matched compares the ruler with the boxes around words on the 130 lines I measured by hand. Ruler end takes the end from the picture and the width from the box. Ruler width does the reverse. I have only the boxes for the other twenty pages.</p>
+  <p>A negative score for width goes with narrower words farther to the right. I shuffled inside each group on each page and give the middle 95% of the results.</p>
+  <div class="data" data-src="data/tests/room-others.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-others.tsv" download>Download the scores</a> <a href="data/tests/code/room-others.py" download>Get room-others.py</a> <a href="data/tests/code/room-length.py" download>room-length.py</a> <a href="data/tests/code/room-ink.py" download>room-ink.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
