@@ -5828,6 +5828,31 @@
   <div class="data" data-src="data/tests/plant-star-leaves.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-leaves.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-leaves.py" download>Get plant-star-leaves.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a> <a href="data/tests/code/plant-star-home-groups.py" download>plant-star-home-groups.py</a></p>
 
+  <h2 id="plant-star-best">How often can a fake sheet take both first places?</h2>
+  <p>I picked the sheet with the biggest lead over the other star pages in each book. I ranked it against <a href="#plant-star-home-groups">all 220 groups</a> for how many words it shared at home and for its lead.</p>
+  <p>I then left out the match between front and back. Between leaves gives the average lead in the <a href="#plant-star-leaves">four directions</a> and Least gives the smallest. I tried the usual writer and the one that changes more from sheet to sheet.</p>
+  <div class="data" data-src="data/tests/plant-star-best.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-best.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-best.py" download>Get plant-star-best.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a> <a href="data/tests/code/plant-star-leaves.py" download>plant-star-leaves.py</a></p>
+
+  <h2 id="plant-star-favorites">Does it come down to a few favorites?</h2>
+  <p>I used the <a href="#plant-star-leaves">same four directions</a> and left out words with marks in them before dividing. In the rows marked Once I counted a spelling only once on the page I started from.</p>
+  <p>I also tried leaving out the ten spellings I saw most often in the first 320 places on each of the twelve pages taken together. I broke ties in alphabetical order.</p>
+  <div class="data" data-src="data/tests/plant-star-favorites.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-favorites.py" download>Get plant-star-favorites.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
+  <h2 id="plant-star-later">Do I get the same match farther down?</h2>
+  <p>I tried the <a href="#plant-star-favorites">same four counts</a> using places 191 through 320 on both pages. I kept the same list of ten common words to set aside.</p>
+  <p>I’d already used these places on one side of the comparison. Now I was searching a shorter piece on both sides.</p>
+  <div class="data" data-src="data/tests/plant-star-later.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-later.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-later.py" download>Get plant-star-later.py</a> <a href="data/tests/code/plant-star-favorites.py" download>plant-star-favorites.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
+  <h2 id="plant-star-halves">Do the words match better in the same part of each page?</h2>
+  <p>I took the first 130 places and <a href="#plant-star-later">the later 130</a>. I left out the ten common words and counted each spelling once. I looked for the early words in the early and late parts of the other pages. Then I tried the late words both ways.</p>
+  <p>Each score gives the lead on the other leaf over the other sheets. I averaged the two scores for matching parts and subtracted the average for opposite parts.</p>
+  <p>I mixed those places on each page 999 times. Mixed gives the average difference. I counted how often that sheet got as high a difference and how often any of the four did.</p>
+  <div class="data" data-src="data/tests/plant-star-halves.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-halves.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-halves.py" download>Get plant-star-halves.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
