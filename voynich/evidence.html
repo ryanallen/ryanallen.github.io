@@ -3235,6 +3235,8 @@
   <p>I checked the print in <a href="https://www.zobodat.at/pdf/VeroeffFerd_3_52_0001-0093.pdf#page=89">Ferdinand Kogler’s edition</a>. The rule starts on page 86. On the fourth line of page 89 I get <i>Ain poxleber umb ain kreutzer</i>. Kogler prints <i>poxleber</i> as one word, with an <i>x</i>. I haven’t seen the handwriting in the town archive.</p>
   <p>For the curse, <a href="known-languages.html#goat">Sherri Mastrangelo</a> pointed to <a href="https://www.digitale-sammlungen.de/en/view/bsb00041583?page=501">page 503 of Gerd Schwerhoff’s essay</a>. There I read <i>poks lungel poks leber</i>. Footnote 19 gives the Berlin book, Ms. germ. quart. 1199, leaf 30r. I can check his spelling. I still need a picture of that leaf to check the scribe’s.</p>
 
+  <p>Sherri Mastrangelo pointed out that I can put a name to the work. The <a href="https://handschriftencensus.de/11956">Berlin entry</a> gives Hieronymus Posser’s explanation of the Ten Commandments. The <a href="https://handschriftencensus.de/werke/4874">catalog lists twelve copies</a>. I don’t know which others have the same curse.</p>
+
   <h2 id="pox-space">Is there a space in the curse?</h2>
   <p><a href="https://www.voynich.ninja/thread-6086-page-3.html">JustAnotherTheory</a> pointed in post 26 to this <a href="https://www.digitale-sammlungen.de/en/view/bsb11226021?page=13">dialogue by Georg Motschiedler</a>. The Bavarian State Library puts it in Nuremberg in 1525. Count down eight lines on the page marked B ij.</p>
   <p>Look at <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb11226021_00013/pct:7,21,80,11/1160,/0/default.jpg">the space between the two words</a> in <i>Ach daß euch pox leber schend</i>. The man has been riding in the wind and rain for days. He’s swearing.</p>
@@ -5011,6 +5013,25 @@
   <p>I used <a href="#star-okee-hold">the same guesses</a> on the book, <a href="#star-okee-german">the German texts</a> and 64 fakes. Omit leaves out the ten most common beginnings. Only the endings are made up in the two new tests.</p>
   <div class="data" data-src="data/tests/star-okee-favorites.tsv">Loading…</div>
   <p class="get"><a href="data/tests/star-okee-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-favorites.py" download>Get star-okee-favorites.py</a> <a href="data/tests/code/star-okee-german.py" download>star-okee-german.py</a></p>
+
+  <h2 id="star-okee-next">Does the next word help me guess the ending?</h2>
+  <p><a href="#star-after-y">Claire Bowern and Luke Lindemann</a> describe how often <i>qo</i> follows <i>y</i>. Both endings here have <i>y</i>. I wanted to guess whether there was a <i>d</i> before it.</p>
+  <p>I used the <a href="#star-okee-predict">same three sheets to guess the fourth</a>. Each place needed a clear word on either side. I tried the nearest typed letter either way and the whole word on either side. I gave the section twenty votes.</p>
+  <p>If a neighbor could also be tested, I hid its choice of ending. I mixed the endings within each sheet and beginning 999 times. Minus one means I didn’t count repeats in the mix. I tried 32 <a href="#star-bath-fake">ordinary fakes</a> too.</p>
+  <div class="data" data-src="data/tests/star-okee-next.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-next.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-next.py" download>Get star-okee-next.py</a> <a href="data/tests/code/star-bath-fake.py" download>star-bath-fake.py</a></p>
+
+  <h2 id="star-okee-readers">Do I still get that help without repeats?</h2>
+  <p>Apart drops <a href="#star-okee-next">places</a> with the same word on either side, even if only the <i>d</i> differs. Omit also drops the beginning <i>okee</i>. I scored the next word and its first typed letter separately against the section. Extra gives the difference in bits per word.</p>
+  <p>For two tests I mixed the endings only where the sheet, the beginning and the first letter of the next word all matched. Minus one means no mix. The last eight scores compare the word to the section on each sheet.</p>
+  <div class="data" data-src="data/tests/star-okee-readers.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-readers.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-readers.py" download>Get star-okee-readers.py</a> <a href="data/tests/code/star-okee-next.py" download>star-okee-next.py</a> <a href="data/tests/code/star-ee-once.py" download>star-ee-once.py</a></p>
+
+  <h2 id="star-okee-which">Which word on the right helps most?</h2>
+  <p>I split the <a href="#star-okee-readers">scores without repeats</a> by the word on the right and by its first letter. These are total bits saved. Rest groups words seen fewer than six times. The leader is the biggest help from a whole word, leaving Rest out.</p>
+  <p>Without means I tried the whole test again leaving out that word or every word with its first letter. RF numbers lets <a href="#end-shapes">numbered shapes</a> into the words on either side. I still needed plain letters in the middle.</p>
+  <div class="data" data-src="data/tests/star-okee-which.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/star-okee-which.tsv" download>Download the scores</a> <a href="data/tests/code/star-okee-which.py" download>Get star-okee-which.py</a> <a href="data/tests/code/star-okee-readers.py" download>star-okee-readers.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
