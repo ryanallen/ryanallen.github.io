@@ -2055,6 +2055,25 @@
   <div class="data" data-src="data/tests/room-blend.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-blend.tsv" download>Download the scores</a> <a href="data/tests/code/room-blend.py" download>Get room-blend.py</a> <a href="data/tests/code/room-order.py" download>room-order.py</a> <a href="data/tests/room-order.tsv" download>room-order.tsv</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a> <a href="data/tests/code/room-option.py" download>room-option.py</a></p>
 
+  <h2 id="stack-breaks">Where’s the space in the six signs?</h2>
+  <p>I went back to the <a href="#stack-mix">same shuffles</a>. For each match I counted the signs up to the first space on each line. Different includes a space on just one line. I left out rows with no matches in the book or the shuffles.</p>
+  <p>Low and high mark the middle 95% of shuffled counts. I counted ties at both ends. Word pairs counts the different combinations of the first word on one line and the first word on the other. I show the word just once where they’re the same. The made-up words have five letters each.</p>
+  <div class="data" data-src="data/tests/stack-breaks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-breaks.tsv" download>Download the scores</a> <a href="data/tests/code/stack-breaks.py" download>Get stack-breaks.py</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a> <a href="data/tests/stack-mix.tsv" download>stack-mix.tsv</a> <a href="data/tests/code/stack-readers.py" download>stack-readers.py</a></p>
+
+  <h2 id="room-steps">How far sideways from one end to the next?</h2>
+  <p>For each page I put the twelve ends in order from top to bottom. I measured the eleven sideways steps in average letters, ignoring which way they went. I took the mean step and the biggest step on each page and averaged each answer over eleven pages. Some pairs skip a line or more.</p>
+  <p>Relative divides the sum of squared steps by the sum of squared distances from the page’s average end. I tried this on a steady slope and a zigzag using the same positions. The zigzag scored higher.</p>
+  <p>I used the <a href="#room-blend">same fake pages</a>. Low and high mark the middle 95% of the sets. I also mixed the order of the ends separately on each page, keeping the same positions. The last column counts fakes whose score was at most what they got after mixing.</p>
+  <div class="data" data-src="data/tests/room-steps.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-steps.tsv" download>Download the scores</a> <a href="data/tests/code/room-steps.py" download>Get room-steps.py</a> <a href="data/tests/code/room-blend.py" download>room-blend.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a> <a href="data/tests/code/room-step.py" download>room-step.py</a></p>
+
+  <h2 id="room-skips">Does it matter if I skipped a line?</h2>
+  <p>I split the <a href="#room-steps">steps between ends</a> in two ways. For Numbers the short group goes to the very next line number. For Height I took the six smallest vertical gaps on each page for the short group and the other five for the long group.</p>
+  <p>Difference subtracts the average sideways step for the short group from the average for the long group. Per page does the subtraction on each page first, then averages. Long larger counts pages where the long group had the bigger average step. Low and high mark the middle 95% of 3,000 fake sets. The counts include ties.</p>
+  <div class="data" data-src="data/tests/room-skips.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-skips.tsv" download>Download the scores</a> <a href="data/tests/code/room-skips.py" download>Get room-skips.py</a> <a href="data/tests/code/room-steps.py" download>room-steps.py</a> <a href="data/tests/room-steps.tsv" download>room-steps.tsv</a> <a href="data/tests/code/room-blend.py" download>room-blend.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

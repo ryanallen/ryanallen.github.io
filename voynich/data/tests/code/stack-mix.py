@@ -39,7 +39,7 @@ def samples():
             yield name,page,[(j,i) for i in range(24) for j in range(max(0,i-5),i)]
 
 
-def shuffle(words,rng,codes):
+def shuffle(words,rng,codes,lengths=False):
     letters=[[codes.setdefault(g,len(codes)+1) for g in w] for w in words if w]
     assert letters and len(codes)<256
     # Store the first six signs of each word and the number used.
@@ -64,7 +64,7 @@ def shuffle(words,rng,codes):
         six=256*six+ids
         if "?" in codes:
             valid&=ids!=codes["?"]
-    return six,valid,lens==6
+    return six,valid,lens if lengths else lens==6
 
 
 def totals(rng,page,pairs):
