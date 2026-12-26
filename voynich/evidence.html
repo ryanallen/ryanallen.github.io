@@ -2094,6 +2094,19 @@
   <div class="data" data-src="data/tests/room-leave.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-leave.tsv" download>Download the scores</a> <a href="data/tests/code/room-leave.py" download>Get room-leave.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/room-stretch.py" download>room-stretch.py</a></p>
 
+  <h2 id="stack-fixed">Did I give my nonsense words the same chances?</h2>
+  <p>I took the <a href="#stack-shedy">same four-sign words</a>. Free mixes all the words inside each line. Last leaves the last of those inner words in place. Both leaves the first and last of them alone. The two outside words stay out of every count.</p>
+  <p>In Separate I put <i>shedy</i> anywhere except last, and a word starting with <i>qo</i> in one of the other places. Together puts the two next to each other in that order. Anywhere allows <i>shedy</i> in last place too. Low and high mark the middle 95% of shuffled counts. Only q requires the word after the space to start with <i>q</i>.</p>
+  <div class="data" data-src="data/tests/stack-fixed.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/stack-fixed.tsv" download>Download the scores</a> <a href="data/tests/code/stack-fixed.py" download>Get stack-fixed.py</a> <a href="data/tests/code/stack-shedy.py" download>stack-shedy.py</a> <a href="data/tests/stack-shedy.tsv" download>stack-shedy.tsv</a> <a href="data/tests/code/stack-mix.py" download>stack-mix.py</a></p>
+
+  <h2 id="room-length">Is it a shorter word or the same word written smaller?</h2>
+  <p>I counted the signs in the last word on each of the <a href="#room-links">measured lines</a>. Same last keeps the lines where all three typed copies agree on the last word with doubtful spaces closed up. Same three asks them to agree on the last three words with the spaces open and closed.</p>
+  <p>Sign count and Width compare each with the end of the line on that page. Same count compares widths of words with the same number of signs on the same page. Same word also requires the same spelling. Each comparison needs some difference in both measurements. I took off each group’s average before pooling the lines.</p>
+  <p>I shuffled 5,000 times inside the groups and kept the middle 95% of scores. The measurements of the ink stay the same in each copy, even where another copy puts a space somewhere else.</p>
+  <div class="data" data-src="data/tests/room-length.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-length.tsv" download>Download the scores</a> <a href="data/tests/code/room-length.py" download>Get room-length.py</a> <a href="data/tests/code/room-links.py" download>room-links.py</a> <a href="data/tests/code/room-copies.py" download>room-copies.py</a> <a href="data/tests/code/stack-edges.py" download>stack-edges.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>

@@ -1,0 +1,211 @@
+Book	Distance	Hold still	Which matches	Hits	Mixed mean	Low	High	Shuffles	As many	As few
+Voynich A	Near	Free	All	3	0.794	0.0	3.0	500	16	497
+Voynich A	Near	Free	Omit shedy	3	0.794	0.0	3.0	500	16	497
+Voynich A	Near	Free	Omit sh then q	3	0.754	0.0	3.0	500	14	498
+Voynich A	Near	Free	Omit either	3	0.754	0.0	3.0	500	14	498
+Voynich A	Near	Free	Omit sh	3	0.72	0.0	3.0	500	14	498
+Voynich A	Near	Free	Omit q	3	0.576	0.0	2.0	500	4	500
+Voynich A	Near	Free	Only q	0	0.218	0.0	1.0	500	500	399
+Voynich A	Far	Free	All	0	0.438	0.0	2.0	500	500	312
+Voynich A	Far	Free	Omit shedy	0	0.438	0.0	2.0	500	500	312
+Voynich A	Far	Free	Omit sh then q	0	0.438	0.0	2.0	500	500	312
+Voynich A	Far	Free	Omit either	0	0.438	0.0	2.0	500	500	312
+Voynich A	Far	Free	Omit sh	0	0.438	0.0	2.0	500	500	312
+Voynich A	Far	Free	Omit q	0	0.202	0.0	1.0	500	500	404
+Voynich A	Far	Free	Only q	0	0.236	0.0	1.0	500	500	387
+Voynich B	Near	Free	All	17	8.236	3.0	14.0	500	0	500
+Voynich B	Near	Free	Omit shedy	7	5.016	2.0	10.0	500	114	434
+Voynich B	Near	Free	Omit sh then q	6	5.406	2.0	10.0	500	224	351
+Voynich B	Near	Free	Omit either	6	4.624	1.0	9.0	500	154	407
+Voynich B	Near	Free	Omit sh	6	4.526	1.0	9.0	500	146	412
+Voynich B	Near	Free	Omit q	2	2.786	0.0	6.0	500	388	224
+Voynich B	Near	Free	Only q	15	5.45	1.0	10.0	500	0	500
+Voynich B	Far	Free	All	50	20.156	12.0	29.0	500	0	500
+Voynich B	Far	Free	Omit shedy	28	13.376	6.0	21.0	500	0	500
+Voynich B	Far	Free	Omit sh then q	25	15.076	8.0	23.525	500	7	496
+Voynich B	Far	Free	Omit either	23	12.258	6.0	20.0	500	0	500
+Voynich B	Far	Free	Omit sh	22	12.016	6.0	19.0	500	2	500
+Voynich B	Far	Free	Omit q	8	8.12	3.0	14.0	500	280	296
+Voynich B	Far	Free	Only q	42	12.036	6.0	20.0	500	0	500
+Separate	Near	Free	All	28	19.302	11.0	29.0	500	22	486
+Separate	Near	Free	Omit shedy	1	0.632	0.0	2.0	500	244	437
+Separate	Near	Free	Omit sh then q	12	6.536	2.0	12.0	500	21	488
+Separate	Near	Free	Omit either	1	0.632	0.0	2.0	500	244	437
+Separate	Near	Free	Omit sh	1	0.632	0.0	2.0	500	244	437
+Separate	Near	Free	Omit q	12	6.438	2.0	12.0	500	20	489
+Separate	Near	Free	Only q	16	12.864	6.0	21.0	500	125	411
+Separate	Far	Free	All	103	68.19	46.0	91.0	500	3	497
+Separate	Far	Free	Omit shedy	3	2.928	0.0	6.0	500	279	332
+Separate	Far	Free	Omit sh then q	39	22.512	14.0	32.525	500	2	500
+Separate	Far	Free	Omit either	3	2.928	0.0	6.0	500	279	332
+Separate	Far	Free	Omit sh	3	2.928	0.0	6.0	500	279	332
+Separate	Far	Free	Omit q	38	21.962	14.0	32.0	500	0	500
+Separate	Far	Free	Only q	65	46.228	25.0	69.05	500	32	475
+Together	Near	Free	All	461	18.73	11.0	27.0	500	0	500
+Together	Near	Free	Omit shedy	1	0.76	0.0	3.0	500	273	407
+Together	Near	Free	Omit sh then q	1	6.082	2.0	11.0	500	500	7
+Together	Near	Free	Omit either	1	0.76	0.0	3.0	500	273	407
+Together	Near	Free	Omit sh	1	0.76	0.0	3.0	500	273	407
+Together	Near	Free	Omit q	1	5.852	2.0	11.0	500	499	9
+Together	Near	Free	Only q	460	12.878	6.0	21.0	500	0	500
+Together	Far	Free	All	1643	68.958	48.0	91.0	500	0	500
+Together	Far	Free	Omit shedy	3	3.286	0.0	7.0	500	328	300
+Together	Far	Free	Omit sh then q	3	24.068	16.0	33.0	500	500	0
+Together	Far	Free	Omit either	3	3.286	0.0	7.0	500	328	300
+Together	Far	Free	Omit sh	3	3.286	0.0	7.0	500	328	300
+Together	Far	Free	Omit q	3	23.42	15.0	32.525	500	500	0
+Together	Far	Free	Only q	1640	45.538	26.0	67.525	500	0	500
+Anywhere	Near	Free	All	13	19.306	12.0	28.0	500	473	48
+Anywhere	Near	Free	Omit shedy	1	0.82	0.0	3.0	500	311	422
+Anywhere	Near	Free	Omit sh then q	4	6.676	3.0	12.0	500	459	100
+Anywhere	Near	Free	Omit either	1	0.82	0.0	3.0	500	311	422
+Anywhere	Near	Free	Omit sh	1	0.82	0.0	3.0	500	311	422
+Anywhere	Near	Free	Omit q	3	6.54	2.0	12.0	500	484	49
+Anywhere	Near	Free	Only q	10	12.766	6.0	21.0	500	396	153
+Anywhere	Far	Free	All	56	68.68	46.95	91.0	500	436	74
+Anywhere	Far	Free	Omit shedy	1	3.238	0.0	7.0	500	485	82
+Anywhere	Far	Free	Omit sh then q	24	23.08	15.0	33.0	500	221	323
+Anywhere	Far	Free	Omit either	1	3.238	0.0	7.0	500	485	82
+Anywhere	Far	Free	Omit sh	1	3.238	0.0	7.0	500	485	82
+Anywhere	Far	Free	Omit q	24	22.5	14.0	32.0	500	195	344
+Anywhere	Far	Free	Only q	32	46.18	27.0	68.525	500	451	59
+Voynich A	Near	Last	All	3	0.834	0.0	3.0	500	19	498
+Voynich A	Near	Last	Omit shedy	3	0.834	0.0	3.0	500	19	498
+Voynich A	Near	Last	Omit sh then q	3	0.834	0.0	3.0	500	19	498
+Voynich A	Near	Last	Omit either	3	0.834	0.0	3.0	500	19	498
+Voynich A	Near	Last	Omit sh	3	0.834	0.0	3.0	500	19	498
+Voynich A	Near	Last	Omit q	3	0.63	0.0	2.0	500	10	498
+Voynich A	Near	Last	Only q	0	0.204	0.0	1.0	500	500	409
+Voynich A	Far	Last	All	0	0.428	0.0	2.0	500	500	316
+Voynich A	Far	Last	Omit shedy	0	0.428	0.0	2.0	500	500	316
+Voynich A	Far	Last	Omit sh then q	0	0.428	0.0	2.0	500	500	316
+Voynich A	Far	Last	Omit either	0	0.428	0.0	2.0	500	500	316
+Voynich A	Far	Last	Omit sh	0	0.428	0.0	2.0	500	500	316
+Voynich A	Far	Last	Omit q	0	0.16	0.0	1.0	500	500	422
+Voynich A	Far	Last	Only q	0	0.268	0.0	1.0	500	500	372
+Voynich B	Near	Last	All	17	8.384	3.0	14.0	500	3	499
+Voynich B	Near	Last	Omit shedy	7	5.26	1.0	10.0	500	138	414
+Voynich B	Near	Last	Omit sh then q	6	5.594	2.0	10.525	500	251	335
+Voynich B	Near	Last	Omit either	6	4.64	1.0	9.0	500	165	404
+Voynich B	Near	Last	Omit sh	6	4.488	1.0	9.0	500	148	417
+Voynich B	Near	Last	Omit q	2	2.824	0.0	6.0	500	380	219
+Voynich B	Near	Last	Only q	15	5.56	1.475	11.0	500	0	500
+Voynich B	Far	Last	All	50	19.336	11.0	29.0	500	0	500
+Voynich B	Far	Last	Omit shedy	28	13.408	7.0	20.525	500	0	500
+Voynich B	Far	Last	Omit sh then q	25	14.786	8.0	23.0	500	7	497
+Voynich B	Far	Last	Omit either	23	12.122	6.0	19.0	500	1	499
+Voynich B	Far	Last	Omit sh	22	11.772	6.0	19.0	500	1	499
+Voynich B	Far	Last	Omit q	8	7.528	3.0	14.0	500	227	326
+Voynich B	Far	Last	Only q	42	11.808	5.0	20.0	500	0	500
+Separate	Near	Last	All	28	27.662	18.0	39.0	500	238	299
+Separate	Near	Last	Omit shedy	1	0.638	0.0	2.0	500	247	439
+Separate	Near	Last	Omit sh then q	12	9.572	4.0	16.0	500	129	413
+Separate	Near	Last	Omit either	1	0.638	0.0	2.0	500	247	439
+Separate	Near	Last	Omit sh	1	0.638	0.0	2.0	500	247	439
+Separate	Near	Last	Omit q	12	9.49	4.0	16.0	500	125	415
+Separate	Near	Last	Only q	16	18.172	10.475	27.0	500	352	187
+Separate	Far	Last	All	103	95.52	70.0	123.0	500	153	361
+Separate	Far	Last	Omit shedy	3	2.87	0.0	6.0	500	279	334
+Separate	Far	Last	Omit sh then q	39	31.032	20.475	43.525	500	47	464
+Separate	Far	Last	Omit either	3	2.87	0.0	6.0	500	279	334
+Separate	Far	Last	Omit sh	3	2.87	0.0	6.0	500	279	334
+Separate	Far	Last	Omit q	38	30.468	20.0	42.525	500	48	459
+Separate	Far	Last	Only q	65	65.052	41.0	95.0	500	248	263
+Together	Near	Last	All	461	27.056	18.0	37.0	500	0	500
+Together	Near	Last	Omit shedy	1	0.742	0.0	3.0	500	273	419
+Together	Near	Last	Omit sh then q	1	8.542	3.0	14.0	500	500	1
+Together	Near	Last	Omit either	1	0.742	0.0	3.0	500	273	419
+Together	Near	Last	Omit sh	1	0.742	0.0	3.0	500	273	419
+Together	Near	Last	Omit q	1	8.302	3.0	14.0	500	500	1
+Together	Near	Last	Only q	460	18.754	10.0	29.0	500	0	500
+Together	Far	Last	All	1643	98.198	72.475	126.525	500	0	500
+Together	Far	Last	Omit shedy	3	3.028	0.0	7.0	500	292	317
+Together	Far	Last	Omit sh then q	3	32.95	22.0	44.0	500	500	0
+Together	Far	Last	Omit either	3	3.028	0.0	7.0	500	292	317
+Together	Far	Last	Omit sh	3	3.028	0.0	7.0	500	292	317
+Together	Far	Last	Omit q	3	32.448	22.0	43.525	500	500	0
+Together	Far	Last	Only q	1640	65.75	40.475	93.0	500	0	500
+Anywhere	Near	Last	All	13	18.3	10.0	28.0	500	455	64
+Anywhere	Near	Last	Omit shedy	1	1.062	0.0	3.0	500	338	360
+Anywhere	Near	Last	Omit sh then q	4	6.298	2.0	11.525	500	440	125
+Anywhere	Near	Last	Omit either	1	1.062	0.0	3.0	500	338	360
+Anywhere	Near	Last	Omit sh	1	1.062	0.0	3.0	500	338	360
+Anywhere	Near	Last	Omit q	3	6.088	2.0	11.0	500	473	65
+Anywhere	Near	Last	Only q	10	12.212	6.0	21.0	500	371	184
+Anywhere	Far	Last	All	56	65.066	45.475	86.0	500	404	103
+Anywhere	Far	Last	Omit shedy	1	3.332	1.0	7.0	500	490	71
+Anywhere	Far	Last	Omit sh then q	24	22.048	13.0	31.525	500	184	353
+Anywhere	Far	Last	Omit either	1	3.332	1.0	7.0	500	490	71
+Anywhere	Far	Last	Omit sh	1	3.332	1.0	7.0	500	490	71
+Anywhere	Far	Last	Omit q	24	21.448	12.0	31.0	500	160	375
+Anywhere	Far	Last	Only q	32	43.618	24.0	66.525	500	433	78
+Voynich A	Near	Both	All	3	0.762	0.0	3.0	500	15	498
+Voynich A	Near	Both	Omit shedy	3	0.762	0.0	3.0	500	15	498
+Voynich A	Near	Both	Omit sh then q	3	0.762	0.0	3.0	500	15	498
+Voynich A	Near	Both	Omit either	3	0.762	0.0	3.0	500	15	498
+Voynich A	Near	Both	Omit sh	3	0.762	0.0	3.0	500	15	498
+Voynich A	Near	Both	Omit q	3	0.648	0.0	2.0	500	12	498
+Voynich A	Near	Both	Only q	0	0.114	0.0	1.0	500	500	447
+Voynich A	Far	Both	All	0	0.512	0.0	2.0	500	500	277
+Voynich A	Far	Both	Omit shedy	0	0.512	0.0	2.0	500	500	277
+Voynich A	Far	Both	Omit sh then q	0	0.512	0.0	2.0	500	500	277
+Voynich A	Far	Both	Omit either	0	0.512	0.0	2.0	500	500	277
+Voynich A	Far	Both	Omit sh	0	0.512	0.0	2.0	500	500	277
+Voynich A	Far	Both	Omit q	0	0.17	0.0	1.0	500	500	422
+Voynich A	Far	Both	Only q	0	0.342	0.0	1.0	500	500	335
+Voynich B	Near	Both	All	17	9.38	5.0	15.0	500	3	498
+Voynich B	Near	Both	Omit shedy	7	5.788	2.0	10.0	500	166	402
+Voynich B	Near	Both	Omit sh then q	6	5.592	2.0	10.0	500	248	345
+Voynich B	Near	Both	Omit either	6	4.996	1.0	9.0	500	191	401
+Voynich B	Near	Both	Omit sh	6	4.936	1.0	9.0	500	184	404
+Voynich B	Near	Both	Omit q	2	2.634	0.0	6.525	500	378	259
+Voynich B	Near	Both	Only q	15	6.746	3.0	12.0	500	0	500
+Voynich B	Far	Both	All	50	19.312	10.475	28.0	500	0	500
+Voynich B	Far	Both	Omit shedy	28	13.638	7.0	20.0	500	0	500
+Voynich B	Far	Both	Omit sh then q	25	14.58	8.0	22.0	500	3	497
+Voynich B	Far	Both	Omit either	23	12.35	6.0	19.0	500	2	498
+Voynich B	Far	Both	Omit sh	22	12.206	6.0	19.0	500	3	498
+Voynich B	Far	Both	Omit q	8	7.286	2.0	13.0	500	225	351
+Voynich B	Far	Both	Only q	42	12.026	5.0	19.525	500	0	500
+Separate	Near	Both	All	28	27.612	17.0	39.0	500	239	294
+Separate	Near	Both	Omit shedy	1	0.584	0.0	2.0	500	229	443
+Separate	Near	Both	Omit sh then q	12	9.248	4.0	15.0	500	103	429
+Separate	Near	Both	Omit either	1	0.584	0.0	2.0	500	229	443
+Separate	Near	Both	Omit sh	1	0.584	0.0	2.0	500	229	443
+Separate	Near	Both	Omit q	12	9.164	4.0	15.0	500	98	431
+Separate	Near	Both	Only q	16	18.448	10.0	29.0	500	359	178
+Separate	Far	Both	All	103	94.684	70.475	122.0	500	135	378
+Separate	Far	Both	Omit shedy	3	3.11	0.0	7.0	500	306	305
+Separate	Far	Both	Omit sh then q	39	30.404	20.475	41.0	500	27	478
+Separate	Far	Both	Omit either	3	3.11	0.0	7.0	500	306	305
+Separate	Far	Both	Omit sh	3	3.11	0.0	7.0	500	306	305
+Separate	Far	Both	Omit q	38	29.762	20.0	40.0	500	38	479
+Separate	Far	Both	Only q	65	64.922	41.0	94.0	500	245	267
+Together	Near	Both	All	461	36.45	25.0	49.525	500	0	500
+Together	Near	Both	Omit shedy	1	0.568	0.0	2.0	500	217	444
+Together	Near	Both	Omit sh then q	1	7.154	3.0	12.0	500	500	5
+Together	Near	Both	Omit either	1	0.568	0.0	2.0	500	217	444
+Together	Near	Both	Omit sh	1	0.568	0.0	2.0	500	217	444
+Together	Near	Both	Omit q	1	6.786	3.0	12.0	500	500	5
+Together	Near	Both	Only q	460	29.664	19.475	41.525	500	0	500
+Together	Far	Both	All	1643	134.162	99.475	168.0	500	0	500
+Together	Far	Both	Omit shedy	3	2.87	0.0	6.0	500	286	337
+Together	Far	Both	Omit sh then q	3	30.104	19.0	41.0	500	500	0
+Together	Far	Both	Omit either	3	2.87	0.0	6.0	500	286	337
+Together	Far	Both	Omit sh	3	2.87	0.0	6.0	500	286	337
+Together	Far	Both	Omit q	3	29.292	19.0	40.0	500	500	0
+Together	Far	Both	Only q	1640	104.87	70.475	139.0	500	0	500
+Anywhere	Near	Both	All	13	18.322	11.0	27.525	500	460	62
+Anywhere	Near	Both	Omit shedy	1	1.214	0.0	4.0	500	354	332
+Anywhere	Near	Both	Omit sh then q	4	6.452	2.0	12.0	500	440	121
+Anywhere	Near	Both	Omit either	1	1.214	0.0	4.0	500	354	332
+Anywhere	Near	Both	Omit sh	1	1.214	0.0	4.0	500	354	332
+Anywhere	Near	Both	Omit q	3	6.236	2.0	11.525	500	474	70
+Anywhere	Near	Both	Only q	10	12.086	5.475	20.0	500	372	177
+Anywhere	Far	Both	All	56	63.416	44.475	84.0	500	395	121
+Anywhere	Far	Both	Omit shedy	1	3.292	0.475	7.0	500	487	76
+Anywhere	Far	Both	Omit sh then q	24	21.796	13.0	31.0	500	178	361
+Anywhere	Far	Both	Omit either	1	3.292	0.475	7.0	500	487	76
+Anywhere	Far	Both	Omit sh	1	3.292	0.475	7.0	500	487	76
+Anywhere	Far	Both	Omit q	24	21.318	13.0	31.0	500	164	378
+Anywhere	Far	Both	Only q	32	42.098	25.0	61.0	500	424	87
