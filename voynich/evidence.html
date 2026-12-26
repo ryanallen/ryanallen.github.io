@@ -4396,6 +4396,26 @@
   <div class="data" data-src="data/tests/plant-equal-signs.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-equal-signs.tsv" download>Download the scores</a> <a href="data/tests/code/plant-equal-signs.py" download>Get plant-equal-signs.py</a> <a href="data/tests/code/plant-ten-signs.py" download>plant-ten-signs.py</a> <a href="data/tests/plant-ten-signs.tsv" download>plant-ten-signs.tsv</a></p>
 
+  <h2 id="plant-favorites">Is one match behind all those extra copies?</h2>
+  <p>I counted every pair of places on different sheets with <a href="#plant-equal-signs">the same run of ten signs or more</a>. I took out the run with the most pairs. Then I took out the top five.</p>
+  <p>I also looked for the most common word before I cut the lines down. I got <i>daiin</i> every time. I tried dropping every match with those five signs in it, even if they were part of a longer word.</p>
+  <div class="data" data-src="data/tests/plant-favorites.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/plant-favorites.py" download>Get plant-favorites.py</a> <a href="data/tests/code/plant-equal-signs.py" download>plant-equal-signs.py</a> <a href="data/tests/plant-equal-signs.tsv" download>plant-equal-signs.tsv</a></p>
+
+  <h2 id="plant-doubles">Is the fake using daiin too often?</h2>
+  <p>I went back to the lines before I cut them down. I had 3,592 words. I counted <i>daiin</i> and every time I got two in a row. I also counted the same ten signs even when they ran into another word.</p>
+  <p>Line mix is how many whole doubles I’d expect if I mixed up the words on each line. Page mix lets them trade places anywhere on that page. I kept the breaks in both.</p>
+  <p>I found seven places with the ten signs in the book. Only four were two whole words. I could pair those up five ways across sheets before I checked for a longer match.</p>
+  <div class="data" data-src="data/tests/plant-doubles.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-doubles.tsv" download>Download the scores</a> <a href="data/tests/code/plant-doubles.py" download>Get plant-doubles.py</a> <a href="data/tests/code/plant-ten-signs.py" download>plant-ten-signs.py</a> <a href="data/tests/code/plant-long-memory.py" download>plant-long-memory.py</a></p>
+
+  <h2 id="plant-placement">How often would I get so few doubles?</h2>
+  <p>I took the ten most common words on these lines in each copy. For each word I counted all the ways it could land on the same line or anywhere on the same page. I kept the breaks between lines.</p>
+  <p>I counted two in a row as one double and three in a row as two. I worked out how often I’d get as few doubles as I saw or fewer. I also checked how often I’d get as many or more.</p>
+  <p>I doubled the smaller chance to allow for looking both ways. I multiplied that by twenty for checking ten words two ways. I stopped at one. This only covers the checks in this table.</p>
+  <div class="data" data-src="data/tests/plant-placement.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-placement.tsv" download>Download the scores</a> <a href="data/tests/code/plant-placement.py" download>Get plant-placement.py</a> <a href="data/tests/code/plant-shifts.py" download>plant-shifts.py</a> <a href="data/tests/code/plant-doubles.py" download>plant-doubles.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
