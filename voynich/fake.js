@@ -247,6 +247,7 @@ export class Writer {
     else if (this.random() < p.recall) {
       const c = [], wt = [];
       for (const x of this.after.get(last(ws)) || []) {
+        if (p.earlierPairs && x.n === this.pageNo) continue;
         const v = x.hand === this.hand ? 2 ** (-(this.pageNo - x.n) / p.fade) : Math.abs(x.leaf - this.leaf) < 2 ? p.seen : 0;
         if (v > 1e-6) { c.push(x); wt.push(v); }
       }
