@@ -5580,6 +5580,24 @@
   <div class="data" data-src="data/tests/recipe-word-doubles.tsv">Loading…</div>
   <p class="get"><a href="data/tests/recipe-word-doubles.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-doubles.py" download>Get recipe-word-doubles.py</a> <a href="data/tests/code/recipe-word-sections.py" download>recipe-word-sections.py</a> <a href="data/tests/code/recipe-word-eight.py" download>recipe-word-eight.py</a> <a href="data/tests/code/recipe-wide.py" download>recipe-wide.py</a></p>
 
+  <h2 id="recipe-word-ends">Do the ends really beat the beginnings?</h2>
+  <p>Each row gives one match from the <a href="#recipe-word-sections">star page count</a>. I worked out how often two steps would take me to the same word. I tried all 39 choices in one block against all 39 in the other.</p>
+  <p>Change is the rise in extra matches per hundred pairs from the first 160 words to the last. I traded the two ends on some pages and counted again. Pages counts how often I got as big a rise in 999 tries. Sheets does that for all 16 ways to trade ends on whole sheets.</p>
+  <div class="data" data-src="data/tests/recipe-word-ends.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-ends.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-ends.py" download>Get recipe-word-ends.py</a> <a href="data/tests/code/recipe-word-sections.py" download>recipe-word-sections.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="recipe-word-lines">What if I count every double on the line?</h2>
+  <p>I checked all 15 star pages on the four folded sheets. I kept both words on the same line. Places gives the page, the row of text and the place of the first word in that row. Last takes just the last 160 words.</p>
+  <p>I mixed the words on each line 999 times. Same counts how often that spelling doubled on at least as many pages. Any lets each mix pick its own spelling.</p>
+  <div class="data" data-src="data/tests/recipe-word-lines.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-lines.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-lines.py" download>Get recipe-word-lines.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="recipe-word-writer">Can a fake double a word on seven pages?</h2>
+  <p>I used 32 starts of the <a href="fake.html#star-words">fake writer</a>. Its layout leaves out 115r, so I left that page out of the <a href="#recipe-word-lines">line count</a> too. I used the two preceding pages to get the writer going.</p>
+  <p>I kept the word that doubled on the most pages and took the first in letter order in a tie. Tied counts all words at the top. I mixed each line 199 times. First and Last take 160 words each.</p>
+  <div class="data" data-src="data/tests/recipe-word-writer.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/recipe-word-writer.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-writer.py" download>Get recipe-word-writer.py</a> <a href="data/tests/code/recipe-word-lines.py" download>recipe-word-lines.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/star-made-up.py" download>star-made-up.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
