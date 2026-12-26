@@ -3820,6 +3820,8 @@
   <p class="get"><a href="data/tests/plant-spellings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-spellings.py" download>Get plant-spellings.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a></p>
 
   <h2 id="plant-breaks">All ten are just before a drawing break</h2>
+  <p><a href="https://www.voynich.nu/hist/list/a1997K.txt">Jorge Stolfi</a> suggested looking at words split across plant stems in 1997. In <a href="https://www.voynich.ninja/thread-4249-page-2.html">reply 15 on Voynich Ninja</a>, asteckley checked whether joining the pieces gave a word he could find elsewhere.</p>
+  <p><a href="https://arxiv.org/abs/2404.13069">Andrew and Noah Steckley</a> showed in 2024 that words before a drawing tend to be short. I’m checking how well my writer copies that habit.</p>
   <p>In 2025 <a href="https://www.voynich.ninja/thread-4762.html">voynichrose asked about the short words by the plant on 36r</a>. In reply five RobGea counted <i>sy</i> at line ends and where pictures break into the writing. <a href="https://www.voynich.ninja/thread-5309.html">zachary.kaelan</a> also singled it out among several short words.</p>
   <p>I checked the <a href="#plant-spellings">ten I was missing</a> inside lines on the plant pages. I used the breaks Zandbergen and Landini marked in their typed copy. Only 378 of the 4,051 words sit just before a break. All ten <i>sy</i> do. Two have a break on both sides.</p>
   <p>I looked for the same spelling in two more copies. The reference copy has it on the same ten lines. Takahashi has <i>ry</i> on 8r, line 3. He has an extra <i>sy</i> on 5v, line 2, where the others have <i>c’y</i>. Counting doubtful spaces either way gives the same lists.</p>
@@ -3902,6 +3904,23 @@
   <p>There’s still plenty wrong. I got about eight copies of <i>s</i> and <i>sy</i> together where the book has 25. And I got closer on repeated pairs only six times in sixteen against the usual writer.</p>
   <div class="data" data-src="data/tests/plant-little.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-little.tsv" download>Download the scores</a> <a href="data/tests/code/plant-little.py" download>Get plant-little.py</a> <a href="data/tests/code/plant-second.py" download>plant-second.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a></p>
+
+  <h2 id="plant-away">Does the second chance work for other hands?</h2>
+  <p>I kept the <a href="#plant-little">same second chance for tiny words</a> and ran the writer through the working pages with a known hand. I used two practice pages. I counted readable words inside lines just before breaks for pictures.</p>
+  <p>“First” and “Second” are plant pages in the first and second hands. “Other” collects the remaining hands on the plants. “Rest” covers everything outside the plant section. I wanted at least 40 breaks in a group. All four groups had enough.</p>
+  <p>I wanted the tiny count and the average length each to come closer twelve times in sixteen. On the first hand’s plants they came closer sixteen and fifteen times. For the second hand it was fifteen and ten. For the remaining plant hands it was ten and eleven. Outside the plants it was eleven and eight.</p>
+  <p>Only the group I worked it out on passed both. I left it out of the public writer.</p>
+  <div class="data" data-src="data/tests/plant-away.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-away.tsv" download>Download the scores</a> <a href="data/tests/code/plant-away.py" download>Get plant-away.py</a> <a href="data/tests/code/plant-little.py" download>plant-little.py</a> <a href="data/tests/code/plant-second.py" download>plant-second.py</a></p>
+
+  <h2 id="plant-join">Does a picture split a word in two?</h2>
+  <p>I tried <a href="#plant-breaks">asteckley’s idea</a>. I joined the spellings on either side of the drawing and looked for the result written as one word on another sheet. I could read both sides in 381 places. I got eleven matches.</p>
+  <p>I tried the same thing at ordinary spaces away from pictures, matching the length in signs on each side. Then I took a whole word of the combined length, split it at the same point and put it back together. I used examples from other sheets and always looked for a match outside the example’s own sheet.</p>
+  <p>I could do both comparisons for 353 breaks. I still got eleven matches. I expected about 23 from ordinary spaces and about 80 from deliberately split words. Those last two counts average over all the choices for each break.</p>
+  <p>“Both pieces” means I found each piece on another sheet. “Edges” also matches whether the pair touches the start or end of the line at an ordinary space. “Tiny” keeps just the pairs starting with one or two signs.</p>
+  <p>Run 0 is the book. My twelve made-up books gave me three to fourteen matches each. I don’t see evidence here for routinely splitting words around drawings. Even when I split a word myself this test usually missed it.</p>
+  <div class="data" data-src="data/tests/plant-join.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-join.tsv" download>Download the scores</a> <a href="data/tests/code/plant-join.py" download>Get plant-join.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
