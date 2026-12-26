@@ -5413,6 +5413,18 @@ SAVED = {
         ("high", "High", str),
         ("above", "As wide", str),
     ], None),
+    "stem-ink": ("stem-ink", "stem-ink.py", [
+        ("group", "Pages", str),
+        ("side", "Side", str),
+        ("measure", "Measure", str),
+        ("words", "Words", str),
+        ("pages", "Page count", str),
+        ("wider", "Wider pages", str),
+        ("extra", "Extra points", str),
+        ("low", "Drop one low", str),
+        ("high", "Drop one high", str),
+        ("either", "As far", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
