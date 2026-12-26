@@ -5853,6 +5853,37 @@
   <div class="data" data-src="data/tests/plant-star-halves.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-star-halves.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-halves.py" download>Get plant-star-halves.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
 
+  <h2 id="plant-star-rare">Can a fake keep the lead when I count each spelling once?</h2>
+  <p>I took out the ten common words and counted each spelling once. I checked the <a href="#plant-star-favorites">first comparison</a> and the <a href="#plant-star-later">later one</a> in each new fake.</p>
+  <p>Lead gives the extra share of spellings I found on the other leaf over the other sheets. Least gives the smallest of the four leads. I gave the fake any of its four sheets and asked it to do both on the same one.</p>
+  <div class="data" data-src="data/tests/plant-star-rare.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-rare.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-rare.py" download>Get plant-star-rare.py</a> <a href="data/tests/code/plant-star-favorites.py" download>plant-star-favorites.py</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a></p>
+
+  <h2 id="plant-star-baseline">What if one page shares a lot with everybody?</h2>
+  <p>I took the first 320 places on each page and left out the <a href="#plant-star-favorites">ten common words</a>. I made a list of the different spellings on each page. I divided the number on both lists by the average list length and gave it as a percent.</p>
+  <p>I picked three pages. Inside is the average match between two of those three. Outside is the average for two of the nine I left out. Across takes one of each.</p>
+  <p>I added Inside and Outside and subtracted Across twice. That cancels a fixed amount that any page brings to every pair it’s in. A group can score well by sharing very little with the rest.</p>
+  <div class="data" data-src="data/tests/plant-star-baseline.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-baseline.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-baseline.py" download>Get the program</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
+  <h2 id="plant-star-minus">Can those two sheets explain each other?</h2>
+  <p>I left one whole sheet out and tried the <a href="#plant-star-baseline">same score</a>. I kept the word lists as they were. Each time I had nine pages left and 84 ways to pick three.</p>
+  <p>I ranked each of the three sheets left against all those groups. T1 has 103 and 116. T2 has 104 and 115.</p>
+  <div class="data" data-src="data/tests/plant-star-minus.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-minus.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-minus.py" download>Get plant-star-minus.py</a> <a href="data/tests/code/plant-star-baseline.py" download>Get the program for scoring pairs</a></p>
+
+  <h2 id="plant-star-two">Can two sheets come out ahead in one fake?</h2>
+  <p>I picked the two sheets with the <a href="#plant-star-baseline">highest scores</a> in each book. I kept their places among all the groups of three. I asked how often both ranks were at least as high and both scores at least as big as in the book.</p>
+  <p>I tried the usual writer and <a href="#plant-star-mood">more change from sheet to sheet</a> with the same starting numbers.</p>
+  <div class="data" data-src="data/tests/plant-star-two.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-two.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-two.py" download>Get plant-star-two.py</a> <a href="data/tests/code/plant-star-baseline.py" download>Get the program for scoring pairs</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
+  <h2 id="plant-star-fourth">Which words do the two pages I left out share?</h2>
+  <p>I used the <a href="#plant-star-baseline">same lists</a> to compare each page to the three on T1 and the three on T2. I took the first page’s score with T1 less its score with T2. Then I subtracted the same difference for the second page.</p>
+  <p>The last row for each copy uses the backs of 111 and 112. I’d used them for other tests and left them out of the twelve pages that gave me the idea.</p>
+  <div class="data" data-src="data/tests/plant-star-fourth.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-fourth.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-fourth.py" download>Get plant-star-fourth.py</a> <a href="data/tests/code/plant-star-mood.py" download>plant-star-mood.py</a> <a href="data/tests/code/plant-star-home.py" download>plant-star-home.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
