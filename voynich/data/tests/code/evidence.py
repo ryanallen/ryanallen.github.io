@@ -4961,6 +4961,16 @@ SAVED = {
         ("total", "Page error", str),
         ("width", "With widths", str),
     ], None),
+    "pages-stem": ("pages-stem", "pages-stem.py", [
+        ("test", "Test", str),
+        ("place", "Place", str),
+        ("observed", "Count or width", str),
+        ("comparison", "Comparison", str),
+        ("n", "Used", str),
+        ("omitted", "Omitted", str),
+        ("tries", "Tries", str),
+        ("below", "As small", str),
+    ], None),
     "star-spaces": ("star-spaces", "star-spaces.py", [
         ("page", "Page", str), ("line", "First line", int), ("zl", "Zandbergen and Landini", str),
         ("it", "Takahashi", str), ("comparison", "First 18 words", str),
