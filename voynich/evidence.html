@@ -3678,7 +3678,7 @@
   <h2 id="plant-four">What happens in plant books I can read?</h2>
   <p>I took the first 76 entries with at least forty words in <a href="#labels-herbal">Marco Ponzi’s Latin plant book</a> from Jorge Stolfi’s file. I took the same number of plant pages from the Voynich. I also had 28 chapters from the <a href="#plant-endings">German plant book</a> in Gaskell and Bowern’s collection.</p>
   <p>I picked forty words from each. Then I mixed four neighboring entries at a time and drew forty words from the mix. I also tried four entries picked at random. I did that 500 times. I tried the first forty words and the last forty separately too.</p>
-  <p>Neighbors means neighbors among the entries I could use. The four can be on different sheets. The Latin entries leave out the headings. For German, “Body” leaves out the heading line.</p>
+  <p>Neighbors means neighbors among the entries I could use. The four can be on different sheets. I included the Latin headings. I was wrong about that in my first account. I tried the <a href="#plant-four-headings">same entries both ways</a>. For German, “Body” leaves out the heading line.</p>
   <p>Mixing neighbors cost me 0.58 repeats per forty in the Voynich and in the German book without headings. In the Latin book I gained 0.12. At the start of the Latin chapters I gained 0.87.</p>
   <p>I tried twelve new sets each way with the <a href="#plant-both">three versions of the writer</a>. “Sheet” and “Elsewhere” both lost about 0.58 on average. The last column compares the mix of neighbors with the mix of random entries.</p>
   <div class="data" data-src="data/tests/plant-four.tsv">Loading…</div>
@@ -3693,7 +3693,7 @@
 
   <h2 id="plant-stock">Why did the Latin chapters gain repeats?</h2>
   <p>I took the <a href="#plant-four">first forty words of each chapter</a> and mixed four chapters at a time. I counted every way I could pick forty from the mix. For each spelling I subtracted how many repeats I had before mixing.</p>
-  <p>In the Latin book I gained the most with <i>accipe</i>, “take.” Next came <i>herba</i>, “herb.” Add up all the gains and I got 1.52 repeats per forty. I lost 0.66 on the rest.</p>
+  <p>In the Latin book I gained the most with <i>accipe</i>, “take.” Next came <i>herba</i>, “herb,” which I counted in the headings too. Add up all the gains and I got 1.52 repeats per forty. I lost 0.66 on the rest.</p>
   <p>I made a nonsense book by trading first words with first words, second words with second words and so on. Then I made another by mixing all the words freely. I tried each 500 times on the books in the first four rows.</p>
   <p>The last four columns give the average change for each kind of nonsense and how often it came up at least as high as the book. Neither kind ever gained as many repeats as the Latin book.</p>
   <p>The Voynich lost 0.75 repeats. Every one of those thousand mixes scored higher. My other fakes can lose that much. Both <a href="#plant-both">ways of borrowing from an earlier page</a> put the book within reach.</p>
@@ -5367,6 +5367,32 @@
   <p>Sheets counts how many gave me a better score with the words in their own places than with the trade. Low and High leave one sheet’s scores out at a time. The last two columns count ties and better scores under the same rule or any of the 17 rules.</p>
   <div class="data" data-src="data/tests/plant-letter-exchange.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-letter-exchange.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-exchange.py" download>Get plant-letter-exchange.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a> <a href="data/tests/code/plant-letter-sides.py" download>plant-letter-sides.py</a></p>
+
+  <h2 id="plant-letter-latin">How well could I put Latin words back?</h2>
+  <p>I took the <a href="#plant-letter-once">same 60 entries of 40 words</a> at a time. I tried the <a href="#plant-letter-home">pairs of words</a> across any two entries using letters in 5% to 95% of the words. I tried the first 40 and the last 40 separately.</p>
+  <p>All uses all the words I saw more than once to place the ones I saw once. Last uses repeats in the first 20 to place words in the last 20. First reverses that.</p>
+  <p>I averaged the percentage right across pairs of entries. I also guessed at random and tried trading the letter counts between entries 99 times. As good counts trades that matched or beat my score.</p>
+  <div class="data" data-src="data/tests/plant-letter-latin.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-latin.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-latin.py" download>Get plant-letter-latin.py</a> <a href="data/tests/code/plant-letter-once.py" download>plant-letter-once.py</a> <a href="data/tests/code/plant-book-reach.py" download>plant-book-reach.py</a> <a href="data/tests/code/formula.py" download>formula.py</a></p>
+
+  <h2 id="plant-y-check">Try the coin toss on twelve fresh starts</h2>
+  <p>I tried <a href="#plant-y-choice">one toss for each page</a> with twelve new starts. Page changes the weight for words ending in <i>y</i>. Other gives the same tosses to words ending in <i>n</i>. Base does neither. Plant favorites stays on.</p>
+  <p>Every score is the size of a miss. Smaller is closer. Ending miss averages the first four misses. I wanted a smaller average and at least ten wins out of twelve against Base in each typed copy.</p>
+  <div class="data" data-src="data/tests/plant-y-check.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-y-check.tsv" download>Download the scores</a> <a href="data/tests/code/plant-y-check.py" download>Get plant-y-check.py</a> <a href="data/tests/code/plant-y-choice.py" download>plant-y-choice.py</a> <a href="data/tests/code/plant-letter-settings.py" download>plant-letter-settings.py</a> <a href="data/tests/code/plant-letter-home.py" download>plant-letter-home.py</a></p>
+
+  <h2 id="plant-letter-phrase">Why did I do worse than guessing in Latin?</h2>
+  <p>In <a href="#plant-letter-latin">the prose book</a> I got only 43% when I used the last 20 words to place words in the 20 just before them. I tried that again with the same 60 entries and then with all 73 long enough in this copy without headings.</p>
+  <p>Full uses the same repeated words as before. Phrase counts only ones in runs of three words shared by two or more entries. Outside skips those runs. I kept the words I was trying to place the same. Low and High leave out one entry’s scores at a time.</p>
+  <p>I mixed the letter counts between entries 999 times. I counted scores at least as far from 50% in either direction. The last column lets each mix try both parts of the entries and all three ways of picking words.</p>
+  <div class="data" data-src="data/tests/plant-letter-phrase.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-letter-phrase.tsv" download>Download the scores</a> <a href="data/tests/code/plant-letter-phrase.py" download>Get plant-letter-phrase.py</a> <a href="data/tests/code/formula.py" download>formula.py</a> <a href="data/tests/code/plant-letter-latin.py" download>plant-letter-latin.py</a></p>
+
+  <h2 id="plant-four-headings">How much do the Latin headings change the count?</h2>
+  <p>I checked the <a href="#plant-four">three original counts</a> against the Latin text with the headings in place. All three matched. Then I used the first 72 entries long enough to try both ways in groups of four.</p>
+  <p>With keeps the headings. Without drops them. Mixed gives the entries one another’s headings at random. Loss is the number of repeats I lost in forty words by mixing neighbors. A negative number means I gained repeats. Gap compares mixing neighbors with mixing random entries.</p>
+  <div class="data" data-src="data/tests/plant-four-headings.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-four-headings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-four-headings.py" download>Get plant-four-headings.py</a> <a href="data/tests/code/plant-four.py" download>plant-four.py</a> <a href="data/tests/code/plant-endings.py" download>plant-endings.py</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
