@@ -1,0 +1,50 @@
+Entry or set	Leaf or length	First name or test	English	By plant	In first ten	In next ten	Note or matches	Used	Matches	Other hits	Other pairs	Tries	As high	Mixed mean
+69	41r	?	-	nymfete	-	nymfete	Faint red name	-	-	-	-	-	-	-
+70	41r	?	clæfre	clæfre	-	-	Torn across the names	-	-	-	-	-	-	-
+71	41r	-	-	-	isatis	-	No separate red heading	-	-	-	-	-	-	-
+72	41v	scordea	-	-	scordean	-	Last letter differs	-	-	-	-	-	-	-
+73	41v	uerbascus	?	felt wyrt?	uerbascum	-	Doubtful endings on English name	-	-	-	-	-	-	-
+74	42r	heraclea	-	-	-	heraclean	End changes	-	-	-	-	-	-	-
+75	42r	cæledonia?	?	?	-	-	Holes through the line	-	-	-	-	-	-	-
+76	42v	solata	solosæte	?	solate	solosæte	End changes	-	-	-	-	-	-	-
+77	42v	senecio	grunde swylige	grunde swylige	senecio grunde swylige	-	Name around the stem	-	-	-	-	-	-	-
+78	43r	filix	fearn	fern	filice	fearn	Missing a in picture	-	-	-	-	-	-	-
+79	43r	gramen	cwice	cwice	gramen	cwice	Continues on 43v	-	-	-	-	-	-	-
+80	43v	gladiolum	glædene	glædene	-	gladiolum	English follows the cut	-	-	-	-	-	-	-
+81	43v	?	?	boðen	ros marim boþen	-	Faint list and different th	-	-	-	-	-	-	-
+82	44r	pastinaca siluatica	feld moru	feld moru	pastinace siluatice feld	moru	English crosses cut	-	-	-	-	-	-	-
+83	44r	?	dolh rune	dolh rune?	perdicalis dolh rune	-	Shortened red name	-	-	-	-	-	-	-
+84	44v	mercurialis	cedelc	cedelc	mercurialis	cedelc	Word split by drawing	-	-	-	-	-	-	-
+85	44v	radiola	efor fearn	efor fearn	radiolum efor fearn	-	End changes	-	-	-	-	-	-	-
+86	45r	?	wudu ceruille	wudu ceruille	-	wudu cerfillan	Different ending	-	-	-	-	-	-	-
+87	45r	sabina	sauinæ	sauine	-	-	Name at edge of cut, skip	-	-	-	-	-	-	-
+88	45v	canis caput	hundes heafod	hundes heafod	-	canis caput hundes heafod	Two words	-	-	-	-	-	-	-
+89	45v	?	bremel	bræmel	-	bremel	Different vowel in picture	-	-	-	-	-	-	-
+90	46r	?	?	gearwe	millefolium gearwe	-	Faded red letters	-	-	-	-	-	-	-
+91	47r	-	-	rude	-	rutam rudan	No separate red heading	-	-	-	-	-	-	-
+92	47v	mentastrus	-	-	mentastrum	-	Picture on 47r	-	-	-	-	-	-	-
+93	47v	ebulus	weal wyrt?	?	-	ebulum ællen wyrte	Two possible labels	-	-	-	-	-	-	-
+First	All	Opening	-	-	-	-	77 79 80 84 88	14	5	0	182	5000	0	-
+First	All	Second ten	-	-	-	-	80 88	14	2	0	182	5000	29	-
+First	All	Name put in	-	-	-	-	72 73 74 76 77 78 79 80 82 84 85 88 92 93	14	14	0	182	5000	0	-
+First	All	Scrambled	-	-	-	-	-	14	-	-	-	5000	-	4.0536
+First	One long word	Opening	-	-	-	-	77 79 80 84	12	4	0	132	5000	0	-
+First	One long word	Second ten	-	-	-	-	80	12	1	0	132	5000	418	-
+First	One long word	Name put in	-	-	-	-	72 73 74 76 77 78 79 80 84 85 92 93	12	12	0	132	5000	0	-
+First	One long word	Scrambled	-	-	-	-	-	12	-	-	-	5000	-	4.0
+English	All	Opening	-	-	-	-	76 77 78 79 82 83 84 85 88 89	12	10	1	132	5000	0	-
+English	All	Second ten	-	-	-	-	76 78 79 84 88 89	12	6	0	132	5000	0	-
+English	All	Name put in	-	-	-	-	76 77 78 79 80 82 83 84 85 86 88 89	12	12	1	132	5000	0	-
+English	All	Scrambled	-	-	-	-	-	12	-	-	-	5000	-	5.2526
+English	One long word	Opening	-	-	-	-	76 78 79 84 89	6	5	0	30	5000	7	-
+English	One long word	Second ten	-	-	-	-	76 78 79 84 89	6	5	0	30	5000	5	-
+English	One long word	Name put in	-	-	-	-	76 78 79 80 84 89	6	6	0	30	5000	10	-
+English	One long word	Scrambled	-	-	-	-	-	6	-	-	-	5000	-	5.0
+Drawing	All	Opening	-	-	-	-	69 77 79 82 84 85 88 90	14	8	0	182	5000	0	-
+Drawing	All	Second ten	-	-	-	-	69 79 84 88	14	4	0	182	5000	0	-
+Drawing	All	Name put in	-	-	-	-	69 77 78 79 80 81 82 84 85 86 88 89 90 91	14	14	0	182	5000	0	-
+Drawing	All	Scrambled	-	-	-	-	-	14	-	-	-	5000	-	4.1922
+Drawing	One long word	Opening	-	-	-	-	69 79 84 90	9	4	0	72	5000	2	-
+Drawing	One long word	Second ten	-	-	-	-	69 79 84	9	3	0	72	5000	11	-
+Drawing	One long word	Name put in	-	-	-	-	69 78 79 80 81 84 89 90 91	9	9	0	72	5000	0	-
+Drawing	One long word	Scrambled	-	-	-	-	-	9	-	-	-	5000	-	4.0
