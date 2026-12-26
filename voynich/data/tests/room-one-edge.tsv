@@ -1,0 +1,73 @@
+Marks	Group	Edges changed	Endings	Log change	Change %
+Photo	All	Neither	18	-0.229504	-20.507236
+Photo	All	Left	18	-0.250036	-22.12273
+Photo	All	Right	18	-0.044806	-4.381702
+Photo	All	Both	18	-0.044565	-4.358662
+Photo	All	Shade too	18	-0.04536	-4.434657
+Photo	All	Three	18	-0.137085	-12.810403
+Photo	All	Ends	18	-0.060895	-5.907763
+Photo	All	Inside	18	-0.213175	-19.198495
+Photo	Clear	Neither	11	-0.184181	-16.821504
+Photo	Clear	Left	11	-0.18961	-17.27182
+Photo	Clear	Right	11	-0.019346	-1.916015
+Photo	Clear	Both	11	-0.023952	-2.366781
+Photo	Clear	Shade too	11	-0.024636	-2.433545
+Photo	Clear	Three	11	-0.03295	-3.241326
+Photo	Clear	Ends	11	-0.037591	-3.68932
+Photo	Clear	Inside	11	-0.170543	-15.679297
+Photo	Omit three	Neither	8	0.00329	0.329527
+Photo	Omit three	Left	8	-0.001329	-0.13284
+Photo	Omit three	Right	8	0.004972	0.498418
+Photo	Omit three	Both	8	0.000362	0.036157
+Photo	Omit three	Shade too	8	-0.000313	-0.031255
+Photo	Omit three	Three	8	0.00329	0.329527
+Photo	Omit three	Ends	8	-0.003091	-0.308643
+Photo	Omit three	Inside	8	0.006743	0.676534
+Gap 5	All	Neither	18	-0.179056	-16.394075
+Gap 5	All	Left	18	-0.192836	-17.53832
+Gap 5	All	Right	18	0.011967	1.203863
+Gap 5	All	Both	18	-0.001814	-0.181231
+Gap 5	All	Shade too	18	-0.001814	-0.181231
+Gap 5	All	Three	18	-0.128605	-12.067882
+Gap 5	All	Ends	18	0.019414	1.960401
+Gap 5	All	Inside	18	-0.200284	-18.15018
+Gap 5	Clear	Neither	11	-0.14154	-13.197973
+Gap 5	Clear	Left	11	-0.152331	-14.12959
+Gap 5	Clear	Right	11	0.008308	0.83427
+Gap 5	Clear	Both	11	-0.002483	-0.247951
+Gap 5	Clear	Shade too	11	-0.002483	-0.247951
+Gap 5	Clear	Three	11	-0.058984	-5.727857
+Gap 5	Clear	Ends	11	0.013136	1.322292
+Gap 5	Clear	Inside	11	-0.157159	-14.543187
+Gap 5	Omit three	Neither	8	-0.080394	-7.724692
+Gap 5	Omit three	Left	8	-0.092336	-8.820136
+Gap 5	Omit three	Right	8	0.012134	1.220755
+Gap 5	Omit three	Both	8	0.000191	0.019116
+Gap 5	Omit three	Shade too	8	0.000191	0.019116
+Gap 5	Omit three	Three	8	-0.080394	-7.724692
+Gap 5	Omit three	Ends	8	0.018772	1.894968
+Gap 5	Omit three	Inside	8	-0.098975	-9.423449
+Gap 11	All	Neither	18	-0.213083	-19.191065
+Gap 11	All	Left	18	-0.234123	-20.873582
+Gap 11	All	Right	18	0.021289	2.151685
+Gap 11	All	Both	18	0.000248	0.024792
+Gap 11	All	Shade too	18	0.000248	0.024792
+Gap 11	All	Three	18	-0.149228	-13.862725
+Gap 11	All	Ends	18	0.031454	3.195378
+Gap 11	All	Inside	18	-0.244289	-21.673847
+Gap 11	Clear	Neither	11	-0.211015	-19.023783
+Gap 11	Clear	Left	11	-0.227839	-20.374794
+Gap 11	Clear	Right	11	0.017393	1.754486
+Gap 11	Clear	Both	11	0.000568	0.05681
+Gap 11	Clear	Shade too	11	0.000568	0.05681
+Gap 11	Clear	Three	11	-0.106525	-10.104759
+Gap 11	Clear	Ends	11	0.026057	2.639975
+Gap 11	Clear	Inside	11	-0.236504	-21.061731
+Gap 11	Omit three	Neither	8	-0.153397	-14.221085
+Gap 11	Omit three	Left	8	-0.171519	-15.761584
+Gap 11	Omit three	Right	8	0.01699	1.713532
+Gap 11	Omit three	Both	8	-0.001132	-0.113136
+Gap 11	Omit three	Shade too	8	-0.001132	-0.113136
+Gap 11	Omit three	Three	8	-0.153397	-14.221085
+Gap 11	Omit three	Ends	8	0.028904	2.932571
+Gap 11	Omit three	Inside	8	-0.183433	-16.759227

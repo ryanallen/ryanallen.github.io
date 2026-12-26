@@ -2467,6 +2467,26 @@
   <div class="data" data-src="data/tests/room-gap-check.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-gap-check.tsv" download>Download the scores</a> <a href="data/tests/code/room-gap-check.py" download>Get room-gap-check.py</a> <a href="data/tests/code/room-gap-eyes.py" download>room-gap-eyes.py</a> <a href="data/tests/room-gap-eyes.tsv" download>room-gap-eyes.tsv</a> <a href="data/tests/code/room-gap-ends.py" download>room-gap-ends.py</a></p>
 
+  <h2 id="room-other-words">Does the extra room show up in the other words?</h2>
+  <p>I tried checking <a href="#room-expect">my guess about space</a> against the other words on each line. I left out the first and last words and every copy of the one I’d been comparing. I needed at least three others on each line.</p>
+  <p>I divided the width of each word’s box by the width I expected from other lines on that page. I took the middle result on each line. The table tells how often the line I thought had more room came out wider. Word is for the ink of the word I started with. Others is for the boxes around its neighbors.</p>
+  <p>I gave ties half a point and left out pairs where I’d guessed the same amount of room. I averaged by spelling on the page, then by page on the sheet and then by sheet. I marked a big gap wherever I could see two boxes in a row with more than two ordinary signs’ worth of space between them.</p>
+  <p>I tried keeping the usual widths, letting the spaces take up any difference. I also tried making all the widths follow the room I’d guessed. I tried both again with the widths wandering at random by about 5%. The last two columns compare those tries with the neighbors.</p>
+  <p>I had 907 pairs. The other words came out wider where I expected about 59% of the time. In 185 of 2,000 tries I did at least that well just letting the widths wander.</p>
+  <p>Where I guessed one line had over 10% more room, I got about 81% right on 436 pairs. None of the tries with just the random changes got that high. I’d given the pretend writers the breaks between lines. I need to let them choose where to stop.</p>
+  <div class="data" data-src="data/tests/room-other-words.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-other-words.tsv" download>Download the scores</a> <a href="data/tests/code/room-other-words.py" download>Get room-other-words.py</a> <a href="data/tests/code/room-clearance.py" download>room-clearance.py</a> <a href="data/tests/code/room-strips.py" download>room-strips.py</a> <a href="data/tests/code/room-dots.py" download>room-dots.py</a></p>
+
+  <h2 id="room-one-edge">Which end of the word did I get wrong?</h2>
+  <p>I took the <a href="#room-gap-check">same strips</a> and moved just one edge at a time. I used the first rule for telling ink from paper. Shade too means I worked that out again using the new edges.</p>
+  <p>On the eleven clear comparisons I started with nearly 17% less width at the ends of full lines. If I moved only the left edge, I still got about 17% less. If I moved only the right edge, I got about 2% less.</p>
+  <p>I picked out the three clear endings where the program had missed a lot of ink. Those are cards 31, 38 and 59. Moving both edges on just those three took the drop down to about 3%. Leave the three out and the other eight were almost even to begin with. I picked them after seeing the scores.</p>
+  <p>I tried rows of stripes again. I used the middle width I’d read for that word on the page and centered the stripes between the edges I’d picked. I left five or eleven pixels between the stripes.</p>
+  <p>The ruler found a drop of about 13% with the closer stripes and 19% with the others. Neither set got narrower at all. Once I gave it the right edge of each row it came within two percentage points of the right answer both times.</p>
+  <p>In the table, Ends means I gave it both edges for the last words only. Inside means I gave it both edges for just the copies inside the lines.</p>
+  <div class="data" data-src="data/tests/room-one-edge.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-one-edge.tsv" download>Download the scores</a> <a href="data/tests/code/room-one-edge.py" download>Get room-one-edge.py</a> <a href="data/tests/room-gap-check.tsv" download>room-gap-check.tsv</a> <a href="data/tests/room-gap-eyes.tsv" download>room-gap-eyes.tsv</a> <a href="data/tests/code/room-gap-pairs.py" download>room-gap-pairs.py</a> <a href="data/tests/code/room-gap-ends.py" download>room-gap-ends.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
