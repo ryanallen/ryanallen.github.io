@@ -5618,6 +5618,24 @@
   <div class="data" data-src="data/tests/recipe-word-alone.tsv">Loading…</div>
   <p class="get"><a href="data/tests/recipe-word-alone.tsv" download>Download the scores</a> <a href="data/tests/code/recipe-word-alone.py" download>Get recipe-word-alone.py</a> <a href="data/tests/code/recipe-word-first.py" download>recipe-word-first.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
 
+  <h2 id="plant-star-next">Do the same words travel together?</h2>
+  <p>I took 80 plant pages in the first hand and the <a href="#recipe-word-writer">fourteen star pages</a>. On each side I counted words with a neighbor there on the same line in both sections. I skipped pairs containing a numbered mark.</p>
+  <p>I gave each word one point if I found the same neighbor in both sections. I counted doubles separately. Rare means no more than three uses in either section. I mixed the lines <a href="#recipe-word-first">as before</a> and left words with numbers in place.</p>
+  <p>I counted the chances again after each mix. Expected gives the average percent of words that matched. High and Low count how often I got that percent or higher, or that percent or lower, in 499 mixes.</p>
+  <div class="data" data-src="data/tests/plant-star-next.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-next.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-next.py" download>Get plant-star-next.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
+  <h2 id="plant-star-writer">How often do neighbors stay together in a fake?</h2>
+  <p>I had the <a href="fake.html">usual writer</a> make 80 plant pages and fourteen star pages in that order. I took the <a href="#plant-star-next">same count of shared neighbors</a> from 24 starts.</p>
+  <div class="data" data-src="data/tests/plant-star-writer.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-writer.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-writer.py" download>Get plant-star-writer.py</a> <a href="data/tests/code/plant-star-next.py" download>plant-star-next.py</a> <a href="data/tests/code/first-warm.py" download>first-warm.py</a></p>
+
+  <h2 id="plant-star-copies">Do the other readers see the pair too?</h2>
+  <p>I started with Takahashi’s copy and kept every pair of different words I saw in both <a href="#plant-star-next">plants and stars</a>. I checked the same lines in the two other copies. Both means I found the two words together. String means I only found the letters after taking out spaces.</p>
+  <p>I counted a pair once on each line. Rare marks a pair with a word I saw at most three times in each section.</p>
+  <div class="data" data-src="data/tests/plant-star-copies.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-star-copies.tsv" download>Download the scores</a> <a href="data/tests/code/plant-star-copies.py" download>Get plant-star-copies.py</a> <a href="data/tests/code/plant-star-next.py" download>plant-star-next.py</a> <a href="data/tests/code/texts_all.py" download>texts_all.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
