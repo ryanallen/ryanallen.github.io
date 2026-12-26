@@ -1511,7 +1511,7 @@
 
   <h2 id="room-hard">Can both guesses be way off?</h2>
   <p>I took <a href="#room-marks">one line on each page</a> where the last dark mark had been farthest from the box. I’d seen these strips before. I put the ruler underneath and read them with the guesses hidden. These are deliberately hard cases.</p>
-  <p>The two guesses agreed on eleven lines. I could read ten of them. With <a href="#room-below">the right line on f83v</a> I get three within five pixels and six off by more than 35. The table below keeps my first readings.</p>
+  <p>The two guesses agreed on eleven lines. I could read ten of them. After <a href="#room-twice">checking the last words</a>, I get none within five pixels and eight off by more than 35. The table below keeps my first readings.</p>
   <p>On page 111 they both took the page number for the end of the line. They agreed to the pixel and missed by 179. They did the same on page 108. On page 107 they gave two different wrong answers.</p>
   <p>I drew the number 21 at different heights past a row of strokes. The guesses agreed ten times. They got all ten right. My drawing missed something that mattered on the page.</p>
   <div class="data" data-src="data/tests/room-hard.tsv">Loading…</div>
@@ -1529,7 +1529,7 @@
   <p>I let the right margin move up to five letters each way on 800 made-up pages. I tried <a href="#room-steady">the same rule for a steady edge</a>. With twelve line ends 26 pages slipped through. With three random lines and a little reading error I let 246 through.</p>
   <p>I had three ordinary ruler readings on 27 pages I’d picked by their boxes. All passed. I’d already picked pages with steady edges and left out the worst disagreement on each. Three readings can’t check that choice very well.</p>
   <p>In the rows marked Pair I measured how far apart two ends were in letters. On the same page I got about one letter on average. Taking the second end from another page I got about a letter and a half. I measured from the middle of each page’s twelve box ends.</p>
-  <p>I put the hard lines in their own rows. Using <a href="#room-below">line 3 on f83v</a>, I get 1.69 letters on average between the ends of a hard line and an ordinary one on the same page. The table keeps my first readings. The other rows give the spread of a set of ends, measured by the standard deviation.</p>
+  <p>I put the hard lines in their own rows. After <a href="#room-twice">checking the last words</a>, I get 1.64 letters on average between the ends of a hard line and an ordinary one on the same page. The table keeps my first readings. The other rows give the spread of a set of ends, measured by the standard deviation.</p>
   <div class="data" data-src="data/tests/room-three.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-three.tsv" download>Download the scores</a> <a href="data/tests/code/room-three.py" download>Get room-three.py</a> <a href="data/tests/code/room-edge.py" download>room-edge.py</a> <a href="data/tests/room-steady.tsv" download>room-steady.tsv</a> <a href="data/tests/room-ruler.tsv" download>room-ruler.tsv</a> <a href="data/tests/room-agree.tsv" download>room-agree.tsv</a> <a href="data/tests/room-hard.tsv" download>room-hard.tsv</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a></p>
 
@@ -1868,6 +1868,7 @@
   <p class="get"><a href="data/tests/room-correct.tsv" download>Download the scores</a> <a href="data/tests/code/room-correct.py" download>Get room-correct.py</a> <a href="data/tests/room-misses.tsv" download>room-misses.tsv</a> <a href="data/tests/room-ruler.tsv" download>room-ruler.tsv</a> <a href="data/tests/room-agree.tsv" download>room-agree.tsv</a> <a href="data/tests/room-hard.tsv" download>room-hard.tsv</a> <a href="data/tests/code/room-pile.py" download>room-pile.py</a></p>
 
   <h2 id="room-below">What did I count on f83v?</h2>
+  <p>This table changes just one line. Here’s what I got <a href="#room-twice">checking all ten</a>.</p>
   <p>I had two readings 89 pixels apart. In the <a href="meaning.html#room-below">wider view</a>, the third line stops at about 2,500 pixels from the left. The fourth gets to 2,589. I tried both readings and moved each one five pixels either way.</p>
   <p>The close and far counts use the second guess on the ten <a href="#room-hard">difficult lines</a> I could read where both guesses agreed. Hard pairs gives the average distance in letter widths for <a href="#room-three">84 pairs</a>. The last two columns give the spread on f83v and the middle spread across <a href="#room-fill">31 pages</a>.</p>
   <div class="data" data-src="data/tests/room-below.tsv">Loading…</div>
@@ -1879,6 +1880,13 @@
   <p>I used the same 500 sets of made-up pages at each setting. Both counts how many sets came out at least as straight with no more ends in the busiest strip a third of a letter wide. I used the middle page for each measure.</p>
   <div class="data" data-src="data/tests/room-eleven.tsv">Loading…</div>
   <p class="get"><a href="data/tests/room-eleven.tsv" download>Download the scores</a> <a href="data/tests/code/room-eleven.py" download>Get room-eleven.py</a> <a href="data/tests/room-pile.tsv" download>room-pile.tsv</a> <a href="data/tests/code/room-pile.py" download>room-pile.py</a> <a href="data/tests/room-share.tsv" download>room-share.tsv</a> <a href="data/tests/code/room-sizes.py" download>room-sizes.py</a></p>
+
+  <h2 id="room-twice">How many of my four hits were on the right line?</h2>
+  <p>I compared <a href="#room-eleven">the eleven pages</a> with 51 earlier readings on 48 of the same lines. I came within a pixel 47 times. Three misses over five pixels sent me back to the picture. The tail of the word above touches the end of <i>qol</i> on f81v. On f103v and f107v I’d measured the next line down.</p>
+  <p>So I went back through all ten of the <a href="#room-hard">difficult lines</a> I could place where the two computer guesses agreed. In the Wide rows I used the last words to find the line. The misses in pixels compare the second guess with each of my readings. I got zero within five and eight off by more than 35. Moving any reading five pixels either way leaves both counts alone.</p>
+  <p>For 31 pages, the score is the average distance in letters between the ends of a difficult line and an ordinary one on the same page. For eleven pages, it counts how many of 500 made-up sets came out as straight with as few ends in the narrow strip. Earlier puts back the older readings on 48 lines, using <a href="#room-misses">the word pairs</a> where I had two.</p>
+  <div class="data" data-src="data/tests/room-twice.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/room-twice.tsv" download>Download the scores</a> <a href="data/tests/code/room-twice.py" download>Get room-twice.py</a> <a href="data/tests/code/room-eleven.py" download>room-eleven.py</a> <a href="data/tests/room-hard.tsv" download>room-hard.tsv</a> <a href="data/tests/room-cluster.tsv" download>room-cluster.tsv</a> <a href="data/tests/room-three.tsv" download>room-three.tsv</a> <a href="data/tests/room-misses.tsv" download>room-misses.tsv</a> <a href="data/tests/room-agree.tsv" download>room-agree.tsv</a> <a href="data/tests/room-ruler.tsv" download>room-ruler.tsv</a></p>
 
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
