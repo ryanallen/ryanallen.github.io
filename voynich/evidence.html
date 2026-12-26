@@ -3819,6 +3819,31 @@
   <div class="data" data-src="data/tests/plant-spellings.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-spellings.tsv" download>Download the scores</a> <a href="data/tests/code/plant-spellings.py" download>Get plant-spellings.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a></p>
 
+  <h2 id="plant-breaks">All ten are just before a drawing break</h2>
+  <p>In 2025 <a href="https://www.voynich.ninja/thread-4762.html">voynichrose asked about the short words by the plant on 36r</a>. In reply five RobGea counted <i>sy</i> at line ends and where pictures break into the writing. <a href="https://www.voynich.ninja/thread-5309.html">zachary.kaelan</a> also singled it out among several short words.</p>
+  <p>I checked the <a href="#plant-spellings">ten I was missing</a> inside lines on the plant pages. I used the breaks Zandbergen and Landini marked in their typed copy. Only 378 of the 4,051 words sit just before a break. All ten <i>sy</i> do. Two have a break on both sides.</p>
+  <p>I looked for the same spelling in two more copies. The reference copy has it on the same ten lines. Takahashi has <i>ry</i> on 8r, line 3. He has an extra <i>sy</i> on 5v, line 2, where the others have <i>c’y</i>. Counting doubtful spaces either way gives the same lists.</p>
+  <p>The table covers two-sign words starting with the sign <i>s</i> or ending in <i>y</i>. “Between breaks” is part of “Before a break.” Some spellings are scarce. There’s only one <i>ly</i> to check.</p>
+  <p>Quim Quadrada’s <a href="fake.html#rules">rule for finishing a word</a> can change <i>s</i> to <i>sy</i> just before a picture. I left the picture breaks out when I rebuilt the lines for these tests. The writer on the site already has that rule.</p>
+  <div class="data" data-src="data/tests/plant-breaks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-breaks.tsv" download>Download the scores</a> <a href="data/tests/code/plant-breaks.py" download>Get plant-breaks.py</a> <a href="data/tests/code/plant-size.py" download>plant-size.py</a> <a href="data/tests/code/labels-readers.py" download>labels-readers.py</a></p>
+
+  <h2 id="plant-around">What if I put the picture breaks back?</h2>
+  <p>I put the breaks back on the <a href="#plant-breaks">same plant pages</a>. I tried three ways. “None” leaves them out. “Book” puts them where the typed copy marks them. “Moved” puts the same number at random spaces on each line. Some stay put.</p>
+  <p>I counted breaks after readable words inside lines. A moved break can land after the first word or an unreadable word. That leaves fewer to count. “Same place” counts how many of the breaks I gave the writer landed on actual ones.</p>
+  <p>“Once” uses the usual odds for tiny words. “Twice” <a href="#plant-tiny">doubles their weight</a>. I counted <i>sy</i> before the breaks in the real book and the ones I gave the writer. The last columns use the same counts as the test of tiny words.</p>
+  <p>I got just one <i>sy</i> in twelve whole tries with the right breaks and the usual odds. Double weight gave me five in twelve tries. I was looking for ten in each try.</p>
+  <div class="data" data-src="data/tests/plant-around.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-around.tsv" download>Download the scores</a> <a href="data/tests/code/plant-around.py" download>Get plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a> <a href="data/tests/code/plant-tiny.py" download>plant-tiny.py</a></p>
+
+  <h2 id="plant-tail">Does the writer even get a chance to add the y?</h2>
+  <p>I counted <i>s</i> and <i>sy</i> together inside lines. Run 0 is the book. The other runs are made up with the right breaks and the usual weight on tiny words. I did the same for <i>r</i> and <i>ry</i>, then <i>l</i> and <i>ly</i>.</p>
+  <p>Just before a break I got 15 copies of <i>s</i> and ten of <i>sy</i> in the book. Elsewhere inside lines I got 47 copies of <i>s</i> and no <i>sy</i>. Those are spellings. I don’t know if the person writing made one out of the other.</p>
+  <p>I left the words in place and moved the breaks at random along each line 999 times. The last two columns count how often that gave me at least as many of the two forms together, then just the form with <i>y</i>. I picked <i>sy</i> because it stood out.</p>
+  <p>My writer got 89 copies of the two forms together before breaks in 16 tries. Just eleven had the <i>y</i>. Even counting all 89 as <i>sy</i> would only get me about six a book. I need to look at how the writer picks a word there.</p>
+  <div class="data" data-src="data/tests/plant-tail.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-tail.tsv" download>Download the scores</a> <a href="data/tests/code/plant-tail.py" download>Get plant-tail.py</a> <a href="data/tests/code/plant-around.py" download>plant-around.py</a> <a href="data/tests/code/plant-breaks.py" download>plant-breaks.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
