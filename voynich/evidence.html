@@ -5153,6 +5153,16 @@
   <div class="data" data-src="data/tests/plant-word-counts.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-word-counts.tsv" download>Download the scores</a> <a href="data/tests/code/plant-word-counts.py" download>Get plant-word-counts.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
 
+  <h2 id="plant-word-ranks">Do my fake books just have shorter pages?</h2>
+  <p>Claire Bowern and Luke Lindemann <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-linguistics-011619-030613">compare the top hundred words</a> with those in four languages in figure 7.</p>
+  <p>I gave every copy and each of the <a href="#plant-word-counts">24 fake books</a> the same number of words on each page. I went with the shortest copy of that page. I took words at random 32 times and averaged the results.</p>
+  <p>I sorted spellings from the one used most to the one used least. Percent tells how much of the book the words at those ranks take up. Used 50 times counts spellings I found at least 50 times in the whole sample.</p>
+  <p>Repeats gives the percent of uses after the first on a page. Extra tells how many percentage points that is above what I’d expect if I mixed all the words and filled the same pages again.</p>
+  <p>I also gave each of the top twelve words as many uses as the least common of the twelve in any book that round. Pages reached is the average number of pages I’d expect those uses to cover. Mixed lets them fall anywhere.</p>
+  <p>For both averages I counted ways to miss each page. If I keep five uses out of twenty and three are on the page, I miss it when I draw all five from the other seventeen.</p>
+  <div class="data" data-src="data/tests/plant-word-ranks.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-word-ranks.tsv" download>Download the scores</a> <a href="data/tests/code/plant-word-ranks.py" download>Get plant-word-ranks.py</a> <a href="data/tests/code/plant-word-counts.py" download>plant-word-counts.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
