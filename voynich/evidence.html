@@ -5163,6 +5163,14 @@
   <div class="data" data-src="data/tests/plant-word-ranks.tsv">Loading…</div>
   <p class="get"><a href="data/tests/plant-word-ranks.tsv" download>Download the scores</a> <a href="data/tests/code/plant-word-ranks.py" download>Get plant-word-ranks.py</a> <a href="data/tests/code/plant-word-counts.py" download>plant-word-counts.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a> <a href="data/tests/code/plant-chol-size.py" download>plant-chol-size.py</a></p>
 
+  <h2 id="plant-own-favorites">What if the writer remembers its own favorites?</h2>
+  <p>I let the fake writer count the words it had written on earlier plant pages in the first hand. I only let it pick favorites it had used twice or more. I left the most common word alone.</p>
+  <p>First gives a better chance to words in second through twelfth place. Later does the same for the next eleven. Half means half again as much weight. Double means twice the weight. I did this when it chose among five words it had made up.</p>
+  <p>I sorted the finished words by how often they turned up. The first five scores give their shares of the whole book in percent. Miss adds up how far each share fell from the <a href="#plant-word-ranks">Voynich</a> in percentage points. Lower is closer.</p>
+  <p>Repeats counts the percent of words already used on the page. Doubles counts the percent of neighboring pairs on a page that are the same word. For Shared I paired pages on different leaves and averaged the percent of distinct spellings found on both.</p>
+  <div class="data" data-src="data/tests/plant-own-favorites.tsv">Loading…</div>
+  <p class="get"><a href="data/tests/plant-own-favorites.tsv" download>Download the scores</a> <a href="data/tests/code/plant-own-favorites.py" download>Get plant-own-favorites.py</a> <a href="data/tests/code/plant-word-ranks.py" download>plant-word-ranks.py</a> <a href="data/tests/code/plant-word-counts.py" download>plant-word-counts.py</a> <a href="data/tests/code/plant-leaf-search.py" download>plant-leaf-search.py</a> <a href="data/tests/code/plant-edge-guess.py" download>plant-edge-guess.py</a></p>
+
   <h2 id="copy-or-subject">Copying, or a subject that changes?</h2>
   <p>This compares words of four letters or more in neighboring paragraphs with pages at least five apart. A 2 means it happens twice as often next door. The last two columns divide the near misses by the same words. A low number there means the words come back unchanged. Five fakes are from quimqu’s program and 16 are from mine.</p>
   <div class="data" data-src="data/tests/copy-or-subject.tsv">Loading…</div>
