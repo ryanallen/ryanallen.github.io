@@ -112,7 +112,7 @@ body:not(.playing) #load{transition:opacity .5s}
 // The first picture is already behind the title. Only fetch another while it is visible.
 (() => {
  const cover = document.getElementById("load"), first = Number(cover.dataset.scene);
- const order = [1,4,2,5,3].filter(n => n !== first).concat(first);
+ const order = [1,4,2,3].filter(n => n !== first).concat(first);
  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
  let index = 0, timer, busy = false;
  const showing = () => !document.hidden && !document.body.classList.contains("playing") && !reduce.matches;
