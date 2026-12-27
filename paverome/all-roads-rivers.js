@@ -82,12 +82,21 @@ riverLife = (() => {
 			}
 		return {falls,rapids};
 	}
+	// The sidecar can arrive before a cached page has the shared climate
+	// lookup. Use the older city's dry belts in that case.
+	function bankClimate(x,z) {
+		if (typeof landClimate === "function") return landClimate(x,z,WATER);
+		const [lon,lat]=toLonLat(x,z);
+		const nile=lat>13 && lat<31.8 && Math.abs(lon-(lat>24 ? 33-.31*(lat-24) : 32))<(lat>29 ? 2.3 : 1.5);
+		return {nile,dry:typeof isDry==="function" && isDry(x,z)};
+	}
 	// Root fans on a patch of bank. Thin them from the outside in. The
 	// scattered first layer remains when the fine stems close up at a distance.
 	function stand(x,z,nx,nz,fx,fz,seed) {
 		const random = rand(seed), tone = random(), span = 11 + 13*random(), width = 4 + 12*random();
+		const climate=bankClimate(x,z), nile=climate.nile>.2;
 		const lift = width * (.08 + .58*random()), count = Math.ceil(span*width*3.4);
-		const items = [], fine = [], iris = [], wood = [], trees = [];
+		const items = [], fine = [], iris = [], wood = [], trees = [], umbels = [];
 		for (let k = 0; k < count; k++) {
 			const angle = 6.283*random(), radius = Math.sqrt(random());
 			const u = span*Math.cos(angle)*radius, v = width*Math.sin(angle)*radius + lift + 1.65*Math.sin(u*.43+tone*9);
@@ -101,24 +110,27 @@ riverLife = (() => {
 			if (pocket < -.54) continue;
 			const size = (3.17 + .76*tone + .96*(random()-.5)) * (1-.49*edge) * (1-.69*dry) * (1+.32*pocket);
 			const bed = k < .25*count ? items : fine;
-			bed.push(X,Z,h,Math.min(4.25,size),age,tone+(bed===fine ? 1 : 0),fx,fz);
-			if (h > -.1 && h < 1.12 && edge > .3 && age < .069 && tone > .38)
+			if (nile && bed===items && h>-.73 && h<.74 && size>1.85 && age<.16)
+				umbels.push(X,Z,h,Math.min(4.65,size*1.25),age,tone,fx,fz);
+			bed.push(X,Z,h,Math.min(4.25,size)*(nile ? .57 : 1),age,tone+(bed===fine ? 1 : 0),fx,fz);
+			if (!nile && h > -.1 && h < 1.12 && edge > .3 && age < .069 && tone > .38)
 				iris.push(X,Z,h,1.1+random()*.46,random(),1+tone,fx,fz);
 		}
 		if (!items.length) return;
 		// Wet timber lies parallel to the strand. Trees take root on the land side.
 		const place = (out,u,v,size,yaw) => {
 			const X=x+.001*(nz*u+nx*v), Z=z+.001*(nz*v-nx*u);
+			if (out===trees && (nile ? landCode(X,Z)<0 : climate.dry>.45)) return;
 			out.push(X,Z,(rawHeight(X,Z)-WATER)*1000,size,yaw/77,tone,0,0);
 		};
 		const yaw=Math.atan2(-nz,-nx);
 		if (random()<.21) place(wood,span*(random()-.5)*2,random()*3,.7+random(),yaw+1.35+random()*.45);
-		if (random()<.34) place(trees,span*(random()-.5),4+random()*12,.8+random()*.98,yaw+random()-.5);
+		if (random()<(nile ? .64 : .34)) place(trees,span*(random()-.5),4+random()*12,.8+random()*.98,yaw+random()-.5);
 		// Clumps of short sedge and young willows bridge the sand and the meadow.
 		const patches = Math.floor(random()*4);
 		for (let k=0;k<patches;k++) {
 			const u=(random()-.5)*span*2, v=8+random()*24, scale=.6+random()*.85;
-			if (random()<.36) place(trees,u,v,.19+random()*.31,random()*6.28);
+			if (random()<.36) place(trees,u,v,(nile ? .51 : .19)+random()*.31,random()*6.28);
 			for (let m=0;m<56;m++) {
 				const a=random()*6.28, r=scale*Math.sqrt(random()), U=u+Math.cos(a)*r*7, V=v+Math.sin(a)*r*4;
 				const X=x+.001*(nz*U+nx*V), Z=z+.001*(nz*V-nx*U);
@@ -126,7 +138,7 @@ riverLife = (() => {
 				if (h>.3 && h<3.8) items.push(X,Z,h,(.6+random()*.94)*scale,random(),tone*.62,0,0);
 			}
 		}
-		return {x,z,reed:true,items:new Float32Array(items),fine:new Float32Array(fine),iris,wood,trees};
+		return {x,z,reed:true,items:new Float32Array(items),fine:new Float32Array(fine),iris,wood,trees,nile,umbels};
 	}
 	function bank(i, j) {
 		const key = i * 65536 + j;
@@ -811,6 +823,62 @@ void main(){
 					ix.push(i,i+1,i+2,i+1,i+2,i+3);
 				}
 			}
+		} else if (type==="papyrus" || type==="papyrusClose") {
+			// A tall triangular culm, bracts below the crown, then a loose
+			// globe of threadlike rays. The two younger shoots stay lower.
+			const near=type==="papyrusClose";
+			for (const [x,h,z] of near ? [[-.091,.78,.076],[.065,.86,-.075],[.03,1,.016]] : [[.03,1,.016]]) {
+				const fill=near && h===1;
+				if (!fill) stem([[0,-.058,0,.008],[x*.35,h*.59,z*.32,.006],[x,h,z,.004]],[.09,.155,.019],3);
+				const n=near ? 53 : 24;
+				for(let j=0;j<n;j++) {
+					const a=j*2.4+z*35+(fill ? .97 : 0), c=Math.cos(a), s=Math.sin(a);
+					const bract=!fill && j<4, t=j/n;
+					const r=(.072+.064*rng())*Math.sqrt(1-t*t), y=bract ? -.058 : .129*t-.022+.022*rng();
+					const col=bract ? [.027,.088,.008] : [.058+rng()*.069,.116+rng()*.08,.014];
+					const p=(u,v,w,color=col)=>point(x+c*u-s*w,h+v,z+s*u+c*w,color);
+					const k=p(0,0,0), b=bract ? .009 : near ? .0019 : .003;
+					const m=.56*y+.018*(1-t);
+					p(.59*r,m,b); p(.59*r,m-.0016,-b); p(r,y,0);
+					ix.push(k,k+1,k+2,k+1,k+2,k+3);
+					if (!bract && j%2===0) {
+						const straw=[.196+.14*rng(),.154+.084*rng(),.019];
+						for (const side of [-1,1]) {
+							const q=p(r+.01,y+.005,side*.006,straw);
+							p(r+.006,y+.008,side*.004,straw);
+							p(r+.019,y+.016*rng(),side*.016,straw);
+							ix.push(k+3,q,q+1,q,q+1,q+2);
+						}
+					}
+				}
+			}
+		} else if (type==="palm") {
+			// Date palms: rings of old leaf bases on a slender leaning
+			// trunk and a high crown of feathered, arching fronds.
+			const trunk=[[0,-.56,0,.46]];
+			for(let i=0;i<=22;i++) {
+				const f=i/22, x=1.54*f*f, y=f*10.6;
+				trunk.push([x,y,0,.223+.1*(1-f)**3],[x+.012,y+.115,0,.286+.035*f]);
+			}
+			stem(trunk,[.134,.083,.036],8);
+			for (let j=0;j<29;j++) {
+				const tier=j/29, a=j*2.4, c=Math.cos(a), s=Math.sin(a);
+				const reach=(3.54+1.34*rng())*Math.sin(.8+2.14*tier);
+				const lift=2.3+tier*3, sag=5.35-4.65*tier;
+				const tint=j<4 ? [.21,.136,.038] : [.034+.052*tier,.081+.09*tier,.022+.035*tier];
+				const p=(u,w,drop,l)=>point(1.55+c*reach*u-s*w,10.52+lift*u-sag*u*u-drop,s*reach*u+c*w,tint,l);
+				for(let i=0;i<15;i++) {
+					const t=i/15, b=(.46+.19*rng())*(1-t**3)*Math.min(1,t*7+.22);
+					const k=p(t,0,0,.76);
+					p(t+1/15,0,0,1.17);
+					for (const d of [-1,1]) {
+						const rise=.14+.28*rng(), l=.53+rng()*.49;
+						const tip=p(t+.103,d*b,rise,l);
+						p(t+.139,d*b*.93,rise*.85,l+.22);
+						ix.push(k,k+1,tip,tip,k+1,tip+1);
+					}
+				}
+			}
 		} else if (type==="log") {
 			stem([[-1.9,-.14,0,.02],[-1.45,.08,0,.16],[.4,.19,.11,.115],[1.55,.06,.18,.074],[1.68,.04,.18,.01]]);
 			stem([[-1.4,.08,0,.106],[-1.9,.37,.14,.067],[-2.21,.43,.28,.009]]);
@@ -880,6 +948,8 @@ void main(){
 		return mesh(v,ix);
 	}
 	const iris = shorePlant("iris"), logs = shorePlant("log"), willow = shorePlant("willow");
+	// Keep the Nile geometry out of the initial Rome view.
+	let palm, papyrus, shoots;
 	const fronds = fernMesh();
 	const quad = () => vao([[R.quad.bufs[0],[2]], [null,[4,4]]]);
 	const fans = rushes(false), close = rushes(true), rocks = stones(), foamQuad = quad(), leaves = quad();
@@ -942,6 +1012,7 @@ void main(){
 		revision = cityRev;
 		dirty = false;
 		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = willow.tips.n = 0;
+		if (palm) palm.n = papyrus.n = shoots.n = 0;
 		if (y < .54) pierWakes(x,z);
 		for (const g of active) {
 			const d = Math.hypot(g.x-x,g.z-z,y);
@@ -953,9 +1024,22 @@ void main(){
 			} else if (g.reed) {
 				add(fans,g.items);
 				if (d < .32) add(fans,g.fine);
-				if (d < .16) { add(close,g.items); add(close,g.fine); }
+				if (!g.nile && d < .16) { add(close,g.items); add(close,g.fine); }
 				if (d < .32 && g.iris.length) add(iris,g.iris);
-				if (g.trees.length) {
+				if (g.nile) {
+					if (!palm) {
+						palm=shorePlant("palm"); papyrus=shorePlant("papyrus"); shoots=shorePlant("papyrusClose");
+						palm.n=papyrus.n=shoots.n=0;
+					}
+					if (g.trees.length) add(palm,g.trees);
+					if (g.umbels.length) {
+						add(papyrus,g.umbels);
+						if (d<.27) {
+							g.shoots ??= g.umbels.map((v,i) => i%8===5 ? 1+v : v);
+							add(shoots,g.shoots);
+						}
+					}
+				} else if (g.trees.length) {
 					add(willow,g.trees);
 					if (d < .32) {
 						// Use the bank pass's existing near-detail fade.
@@ -971,6 +1055,7 @@ void main(){
 			}
 		}
 		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, willow.tips, logs]) upload(m);
+		if (palm) { upload(palm); upload(papyrus); upload(shoots); }
 	}
 	function prepare(at) {
 		live = false;
@@ -1001,7 +1086,7 @@ void main(){
 		}
 		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
-		for (const m of [rocks, logs, willow, willow.tips, close, fans, fronds, iris]) if (m.n) {
+		for (const m of [rocks, logs, willow, willow.tips, palm, papyrus, shoots, close, fans, fronds, iris]) if (m?.n) {
 			gl.bindVertexArray(m.vao);
 			gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,m.n);
 		}
