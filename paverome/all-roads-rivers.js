@@ -82,6 +82,52 @@ riverLife = (() => {
 			}
 		return {falls,rapids};
 	}
+	// Root fans on a patch of bank. Thin them from the outside in. The
+	// scattered first layer remains when the fine stems close up at a distance.
+	function stand(x,z,nx,nz,fx,fz,seed) {
+		const random = rand(seed), tone = random(), span = 11 + 13*random(), width = 4 + 12*random();
+		const lift = width * (.08 + .58*random()), count = Math.ceil(span*width*3.4);
+		const items = [], fine = [], iris = [], wood = [], trees = [];
+		for (let k = 0; k < count; k++) {
+			const angle = 6.283*random(), radius = Math.sqrt(random());
+			const u = span*Math.cos(angle)*radius, v = width*Math.sin(angle)*radius + lift + 1.65*Math.sin(u*.43+tone*9);
+			const X = x+.001*(nz*u+nx*v), Z = z+.001*(nz*v-nx*u);
+			const c = landCode(X,Z);
+			if (c < -1.22 || c > 3.3) continue;
+			const h = c <= 2 ? c*(c < 0 ? .8 : .6) : (rawHeight(X,Z)-WATER)*1000;
+			const age = random(), edge = smoothstep(.55,1,radius), dry = smoothstep(.48,1.45,h);
+			if (random() < edge*.75 + .23*dry) continue;
+			const pocket = noised(X*153,Z*153)[0];
+			if (pocket < -.54) continue;
+			const size = (3.17 + .76*tone + .96*(random()-.5)) * (1-.49*edge) * (1-.69*dry) * (1+.32*pocket);
+			const bed = k < .25*count ? items : fine;
+			bed.push(X,Z,h,Math.min(4.25,size),age,tone+(bed===fine ? 1 : 0),fx,fz);
+			if (h > -.1 && h < 1.12 && edge > .3 && age < .069 && tone > .38)
+				iris.push(X,Z,h,1.1+random()*.46,random(),1+tone,fx,fz);
+		}
+		if (!items.length) return;
+		// Wet timber lies parallel to the strand. Trees take root on the land side.
+		const place = (out,u,v,size,yaw) => {
+			const X=x+.001*(nz*u+nx*v), Z=z+.001*(nz*v-nx*u);
+			out.push(X,Z,(rawHeight(X,Z)-WATER)*1000,size,yaw/77,tone,0,0);
+		};
+		const yaw=Math.atan2(-nz,-nx);
+		if (random()<.21) place(wood,span*(random()-.5)*2,random()*3,.7+random(),yaw+1.35+random()*.45);
+		if (random()<.34) place(trees,span*(random()-.5),4+random()*12,.8+random()*1.23,yaw+random()-.5);
+		// Clumps of short sedge and young willows bridge the sand and the meadow.
+		const patches = Math.floor(random()*4);
+		for (let k=0;k<patches;k++) {
+			const u=(random()-.5)*span*2, v=8+random()*24, scale=.6+random()*.85;
+			if (random()<.36) place(trees,u,v,.19+random()*.31,random()*6.28);
+			for (let m=0;m<56;m++) {
+				const a=random()*6.28, r=scale*Math.sqrt(random()), U=u+Math.cos(a)*r*7, V=v+Math.sin(a)*r*4;
+				const X=x+.001*(nz*U+nx*V), Z=z+.001*(nz*V-nx*U);
+				const h=(rawHeight(X,Z)-WATER)*1000;
+				if (h>.3 && h<3.8) items.push(X,Z,h,(.6+random()*.94)*scale,random(),tone*.62,0,0);
+			}
+		}
+		return {x,z,reed:true,items:new Float32Array(items),fine:new Float32Array(fine),iris,wood,trees};
+	}
 	function bank(i, j) {
 		const key = i * 65536 + j;
 		if (tiles.has(key)) return tiles.get(key);
@@ -106,43 +152,36 @@ riverLife = (() => {
 			const slope = Math.hypot(gx, gz);
 			if (slope < .005) continue;
 			const nx = gx / slope, nz = gz / slope;
-			const reed = patch > -.21 && slope < 1.5 && r > .25;
-			if (!reed && patch < -.6 && r < .76) continue;
-			const size = reed ? 3 + roll() * 5 : 1.1 + roll() * 2.6, items = [], count = reed ? size * size * 2.2 : 6 + roll() * 15;
-			const run = Math.hypot(fx, fz), tone = roll(), shift = reed ? roll() * 4 : roll() ** 2 * 23;
+			const seed = i * 359 ^ j * 691 ^ n * 997 ^ d;
+			if (patch > -.22 && slope < 1.62 && r > .19) {
+				const bed = stand(x,z,nx,nz,fx,fz,seed);
+				if (bed) groups.push(bed);
+				if (r > .32) continue;
+			} else if (patch < -.6 && r < .76) continue;
+			const size = 1.35 + roll()*3.3, items = [], count = 9 + roll()*17;
+			const run = Math.hypot(fx, fz), shift = roll()**2 * 23;
 			for (let k = 0; k < count; k++) {
-				const angle = roll() * 6.283, rad = Math.sqrt(roll()), along = Math.cos(angle) * rad * size * (reed ? 1.42 : 1), deep = Math.sin(angle) * rad * size * .55 + shift;
-				const X = x + (nz * along - nx * deep) * .001, Z = z - (nx * along + nz * deep) * .001, c = landCode(X, Z);
+				const angle = roll()*6.283, rad = Math.sqrt(roll()), along = Math.cos(angle)*rad*size*1.6, deep = Math.sin(angle)*rad*size*.71 + shift;
+				const X = x + (nz*along - nx*deep)*.001, Z = z - (nx*along + nz*deep)*.001, c = landCode(X,Z);
 				if (c < -2.45 || c > 1.15) continue;
-				const h = c * (c < 0 ? .8 : .6), seed = roll(), scale = (1.2 - rad * .4) * (.65 + roll() * .65);
-				if (reed) {
-					if (h < -.64 || h > .45) continue;
-					items.push([X, Z, h, scale * (1.45 + tone * .7), seed, tone, fx, fz]);
-				} else {
-					const radius = k === 0 ? size * (.55 + shift * .035) : .08 + roll() ** 3 * size * .42;
-					const height = radius * (.34 + seed * .57);
-					if (h + height < -.15) continue;
-					items.push([X, Z, h, radius, seed, height, run ? fx / run : 0, run ? fz / run : 0]);
-				}
+				const h = c*(c < 0 ? .8 : .6), tint = roll();
+				const radius = k < 5 ? size*(.28 + roll()*.27 + shift*.025) : .08 + roll()**3*size*.45;
+				const height = radius * (.45 + tint*.52);
+				if (h + height < -.15) continue;
+				items.push([X,Z,h,radius,tint,height,run ? fx/run : 0,run ? fz/run : 0]);
 			}
 			// A ribbon of smaller, flatter stones runs along the bank round exposed rocks.
-			if (!reed && shift < 4 && items.length) {
-				const gravel = rand(i * 359 ^ j * 691 ^ n * 997 ^ d);
-				for (let k = 0; k < 32; k++) {
-					const s = (gravel() - .5) * size * .004, h = (gravel() - .28) * .003;
+			if (shift < 4 && items.length) {
+				const gravel = rand(seed);
+				for (let k = 0; k < 68; k++) {
+					const s = (gravel() - .5) * size * .005, h = (gravel() - .19) * .009;
 					const X = x + nz*s + nx*h, Z = z - nx*s + nz*h, c = landCode(X,Z);
 					if (c < -.09 || c > .9) continue;
-					const radius = .045 + gravel() ** 2 * .21;
+					const radius = .045 + gravel() ** 2 * .34;
 					items.push([X, Z, c * (c < 0 ? .8 : .6), radius, gravel(), radius * .28, fx, fz]);
 				}
 			}
-			if (items.length) {
-				if (reed) {
-					const data = new Float32Array(items.length*8);
-					for (let k = 0; k < items.length; k++) data.set(items[k], k*8);
-					groups.push({ x, z, reed, items:data });
-				} else groups.push({ x, z, reed, items });
-			}
+			if (items.length) groups.push({x,z,items});
 		}
 		// Use a separate seed so adding litter never moves an established stand.
 		const drift = [], toss = rand(i * 47911 ^ j * 38933 ^ 2743);
@@ -208,13 +247,13 @@ riverLife = (() => {
 	// One instanced fan per root. The first three blades stay at distance, widening as the fine ones fold away.
 	function rushes(detail) {
 		const vertices = [], indices = [], roll = rand(183);
-		for (let i = 0; i < 15; i++) {
-			const a = i * 2.4, len = .46 + .52 * roll(), arc = (1.25 - len) * (.42 + roll() * .43), hue = roll();
+		for (let i = 0; i < 12; i++) {
+			const a = i * 2.4, len = .58 + .45 * roll(), arc = (1.25 - len) * (.42 + roll() * .43), hue = roll();
 			if ((i >= 3) !== detail) continue;
-			const start = vertices.length / 8, steps = detail ? 4 : 2;
+			const start = vertices.length / 8, steps = detail ? 3 : 2;
 			for (let k = 0; k <= steps; k++) {
 				const f = k / steps, spread = .024 + arc * f * f;
-				for (const side of [-1, 1]) vertices.push(spread, len * f - .09 - .15 * arc * f ** 4, side * (.019 + .015 * f) * (1 - f ** 3), a, hue, f, detail ? 1 : 0, i);
+				for (const side of [-1, 1]) vertices.push(spread, len * f - .09 - .15 * arc * f ** 4, side * (.025 + .018 * f) * (1 - f ** 3), a, hue, f, detail ? 1 : 0, i);
 				const n = start + 2 * k;
 				if (k) indices.push(n - 2, n - 1, n);
 				if (k && k < steps) indices.push(n, n - 1, n + 1);
@@ -222,12 +261,12 @@ riverLife = (() => {
 		}
 		if (detail) {
 			// Round brown spike, pale tip and a slim stalk sharing a single bending axis.
-			const rings = [[-.09,.012],[.84,.011],[.847,.029],[.868,.036],[.999,.032],[1.014,.023],[1.02,.005],[1.09,.001]];
+			const rings = [[-.06,.008],[.838,.007],[.842,.016],[.853,.019],[.948,.017],[.956,.014],[.961,.004],[1.014,.001]];
 			for (let k = 0; k < rings.length; k++) {
 				const [y, w] = rings[k], base = vertices.length / 8;
 				for (let j = 0; j < 6; j++) {
 					const a = j * Math.PI / 3, p = base + j, q = base + (j + 1) % 6;
-					vertices.push(Math.cos(a) * w, y, Math.sin(a) * w, a, .5, y, 2, k);
+					vertices.push(w, y, 0, a, .5, y, 2, k);
 					if (k) indices.push(p - 6, q - 6, p, p, q - 6, q);
 				}
 			}
@@ -240,7 +279,7 @@ riverLife = (() => {
 			const base = vertices.length / 8;
 			for (let k = 0; k < sides; k++) {
 				const a = k * Math.PI * 2 / sides + roll() * .28, w = r * (.85 + roll() * .26), p = base + k, q = base + (k + 1) % sides;
-				vertices.push(Math.cos(a) * w, y + r * (roll() - .5) * .23, Math.sin(a) * w, a, r, y, 3, k);
+				vertices.push(Math.cos(a) * w, y + r * (roll() - .5) * .23, Math.sin(a) * w, 0, r, y, 3, k);
 				if (base) indices.push(p - sides, p, q, q, q - sides, p - sides);
 			}
 		}
@@ -269,46 +308,43 @@ out float vRock, vHeight;
 void main(){
 	vec2 p = iRoot.xy - uTerrOff;
 	vec3 base = vec3(p.x, WATER + iRoot.z * .001 - groundCurve(p), p.y);
-	float d = distance(base,uCamPos), size = iRoot.w, seed = iInfo.x, t = aLeaf.y;
-	bool rock = aLeaf.z > 2.5, head = aLeaf.z > 1.5;
-	float fade = 1.0 - smoothstep(1.02, 1.42, d);
-	gl_Position = vec4(2.0,2.0,2.0,1.0);
-	if (fade <= 0.0 || clearBank(p)) return;
+	float d = distance(base,uCamPos), size = iRoot.w, seed = iInfo.x, t = aLeaf.y, kind = aLeaf.z;
+	float fade = 1.0-smoothstep(1.05,1.42,d);
+	gl_Position = vec4(2,2,2,1);
+	if (fade<=0.0 || clearBank(p)) return;
 	vec3 pos;
-	vRock = rock ? 1.0 : 0.0;
-	if (rock){
-		float a = seed * 31.0;
-		mat2 r = mat2(cos(a),sin(a),-sin(a),cos(a));
-		vec2 q = r * (aPoint.xz * vec2(1.0, .62 + seed * .37) + vec2(.17,-.09) * t);
-		pos.xz = q * size;
-		pos.y = aPoint.y * iInfo.y;
-		vN = normalize(vec3(q.x, t * 1.12, q.y));
-		vAlb = mix(vec3(.068,.064,.058), vec3(.24,.2,.15), fract(seed * 4.6));
-		fade *= 1.0 - smoothstep(.5,1.3,d / size);
+	vRock = step(2.5,kind);
+	float a = seed*77.0+aPoint.w;
+	mat2 r = mat2(cos(a),sin(a),-sin(a),cos(a));
+	if (kind==3.0){
+		vec2 q = r*(aPoint.xz*vec2(1,.62+seed*.37)+vec2(.17,-.09)*t);
+		pos.xz = q*size;
+		pos.y = aPoint.y*iInfo.y;
+		vN = vec3(q.x,t*1.12,q.y);
+		vAlb = mix(vec3(.068,.064,.058),vec3(.24,.2,.15),fract(seed*4.6));
+		fade *= 1.0-smoothstep(.5,1.3,d/size);
 	}else{
-		float detail = 1.0 - smoothstep(.039, .082, d), a = seed * 77.0 + aPoint.w;
-		mat2 r = mat2(cos(a),sin(a),-sin(a),cos(a));
-		float straw = smoothstep(.78, .97, fract(seed * 3.0 + aLeaf.x));
-		float age = saturate(.58 * iInfo.y + .25 * aLeaf.x + .27 * seed);
-		vec3 green = mix(vec3(.009,.032,.009),vec3(.095,.134,.022),age);
-		vAlb = mix(green, vec3(.225,.158,.058), straw) * (.3 + t * .86);
-		if (head){
-			if (seed > .46) return;
-			float h = (.87 + seed * .5) * size;
-			pos.xz = r * vec2(aPoint.x * cos(aPoint.w) + aPoint.z * sin(aPoint.w), 0.0) + vec2(-.11,.05) * t;
-			pos.y = t * h;
-			vN = vec3(r[0].x,.12,r[0].y);
-			vAlb = aLeaf.w > 5.5 ? vec3(.31,.19,.054) : aLeaf.w > 1.5 ? mix(vec3(.025,.008,.003),vec3(.071,.019,.006),seed * 2.0) : vec3(.095,.125,.024);
+		float detail = 1.0-smoothstep(.036,.078,d);
+		vec2 axis = r[0];
+		vN = vec3(axis.x,.15+t*aPoint.x,axis.y);
+		pos.y = aPoint.y*size;
+		if (kind< -1.5){
+			vAlb = aLeaf.xyw;
+			pos.xz = axis*aPoint.x*size;
+		}else if (kind==2.0){
+			if (seed>.39 || size<2.05) return;
+			pos.xz = axis*aPoint.x+vec2(-.11,.05)*t;
+			vAlb = aLeaf.w>5.5 ? vec3(.15,.106,.042) : aLeaf.w<1.5 ? vec3(.08,.115,.019) : seed<.05 ? vec3(.32,.26,.16) : vec3(.034,.021,.012);
 		}else{
 			float width = aPoint.z;
-			if (aLeaf.z == 0.0) width *= 1.0 + (1.0-detail) * 4.3 + 12.0 * smoothstep(.07,.55,d);
-			pos.xz = r * vec2(aPoint.x * size, width);
-			pos.y = aPoint.y * size;
-			vN = normalize(vec3(r[0].x, .14 + t * aPoint.x * 2.0, r[0].y));
+			if(kind==0.0) width *= 1.0+5.0*(1.0-detail)+38.0*smoothstep(.08,.5,d);
+			pos.xz = r*vec2(aPoint.x*size,width);
+			vec3 green = mix(vec3(.011,.043,.008),vec3(.127,.173,.026),.8*fract(iInfo.y)+seed*.2);
+			vAlb = mix(green,vec3(.29,.212,.074),smoothstep(.72,.99,fract(seed*3.0+aLeaf.x)))*(.29+t*.91);
 		}
-		if (aLeaf.z > .5) fade *= detail;
-		float wind = gustAt(iRoot.xy,uTime) + .22 * sin(uTime * 2.2 + dot(p,vec2(430.0,190.0)) + seed * 2.0);
-		pos.xz += (.084 * iInfo.zw + uWindDir.xz * (.04 + .18 * uWindAmt * wind)) * pos.y * pos.y;
+		if (kind>.5) fade *= detail;
+		if (iInfo.y>=1.0) fade *= 1.0-smoothstep(.1,.24,d);
+		pos.xz += (.056*iInfo.zw + uWindDir.xz*(.021+.14*uWindAmt*gustAt(iRoot.xy,uTime)))*pos.y*min(kind< -1.5 ? .47 : 2.5,pos.y);
 	}
 	vHeight = iRoot.z + pos.y * fade;
 	vW = base + pos * (.001 * fade);
@@ -331,7 +367,7 @@ void main(){
 		vec3 p = vec3(vW.x + uTerrOff.x, vHeight * .001, vW.z + uTerrOff.y);
 		alb = bedrock(p * 4000.0, n, px * 4.0) * (0.61 + 3.6 * alb);
 		float wet = 1.0 - smoothstep(.025,.155,vHeight + .07 * m.x);
-		float moss = smoothstep(.18,.68,m.x + .23 * grit.x + n.y * .5 - .22) * (1.0 - wet);
+		float moss = smoothstep(.09,.62,m.x + .23 * grit.x + n.y * .57 - .19) * (1.0 - wet);
 		damp = max(wet, damp);
 		alb = mix(alb,vec3(.045,.069,.014),moss) * (.78 + .19 * m.x + .29 * grit.x) * (1.0 - .62 * damp);
 	}else{
@@ -397,9 +433,9 @@ void main(){
 	float rim = 1.0-smoothstep(.01,.23+px+.045*trail,abs(edge));
 	float boil = 1.0-smoothstep(.38,2.45,length((vP-vec2(.64,0.0))*vec2(.76,1.24)));
 	float lace = smoothstep(-.3,.72,.71*ripple+.9*bits+.48*curl);
-	float opacity = (.025+.42*lace)*(rim+.87*boil)*(1.0-smoothstep(.1,5.9,x));
+	float opacity = (.045+.56*lace)*(rim+.87*boil)*(1.0-smoothstep(.1,5.9,x));
 	if (vForce<.0) opacity = (.057+.56*lace)*(1.0-smoothstep(.0,1.0,length(vP*vec2(.42,1.5))));
-	opacity *= wet*abs(vForce)*(1.0-smoothstep(.16,1.12,px))*(1.0-smoothstep(.25,.48,d/min(vRadius,1.0)));
+	opacity *= wet*abs(vForce)*(1.0-smoothstep(.16,1.12,px))*(1.0-smoothstep(.29,.52,d/min(vRadius,1.0)));
 	if (opacity < .001) discard;
 	vec3 sunlight = uSunIllum * uSunBright * transmittanceToSun(vW + vec3(0.0,Rg,0.0),uSunDir) * cloudShadowAt(vW,-1.0) * terrainShadowAt(vW,.002);
 	vec3 white = skyFill() + sunlight * max(.18,uSunDir.y) / PI;
@@ -741,6 +777,71 @@ void main(){
 		}
 		return mesh(v,ix);
 	}
+	// A curved trunk, branches and root toes share the same tapered tubes
+	// as washed-up timber. Polar coordinates let the bank shader turn each
+	// crown toward the river without a second lighting or shadow program.
+	function shorePlant(type) {
+		const v = [], ix = [], rng = rand(735), bark = [.069,.044,.026];
+		function point(x,y,z,color,light=1) {
+			v.push(Math.hypot(x,z),y,0,Math.atan2(z,x),color[0]*light,color[1]*light,-2,color[2]*light);
+			return v.length/8-1;
+		}
+		function stem(path,color=bark,N=6) {
+			const [x,y,z] = path[0], end = path[path.length-1];
+			const dx=end[0]-x, dz=end[2]-z, a=Math.atan2(dz,dx), b=Math.atan2(Math.hypot(dx,dz),end[1]-y);
+			const c=Math.cos(a), s=Math.sin(a);
+			for (let k=0;k<path.length;k++) {
+				const [X,Y,Z,r] = path[k], base=v.length/8;
+				for (let j=0;j<N;j++) {
+					const u=Math.cos(j*6.283/N)*r, w=Math.sin(j*6.283/N)*r, h=u*Math.cos(b);
+					const p=point(X+c*h-s*w,Y-u*Math.sin(b),Z+s*h+c*w,color,.48+rng()*.79), q=base+(j+1)%N;
+					if (k) ix.push(p-N,q-N,p,p,q-N,q);
+				}
+			}
+		}
+		if (type==="iris") {
+			for (let k=0;k<4;k++) {
+				const x=rng()*.45, z=rng()*.55, h=.74+.49*rng();
+				stem([[0,0,0,.009],[x*.76,h*.73,z,.007],[x,h,z,.006]],[.09,.17,.011],4);
+				for (let j=0;j<6;j++) {
+					const a=j*2.4, c=Math.cos(a), s=Math.sin(a);
+					const petal=(u,y,w)=>point(x+c*u-s*w,h+y,z+s*u+c*w,[.73,.46,.008]);
+					const i=petal(0,0,0);
+					petal(.046,.042,.029); petal(.046,.042,-.029); petal(.077,j%2 ? .109 : -.028,0);
+					ix.push(i,i+1,i+2,i+1,i+2,i+3);
+				}
+			}
+		} else if (type==="log") {
+			stem([[-1.9,-.14,0,.02],[-1.45,.08,0,.16],[.4,.19,.11,.115],[1.55,.06,.18,.074],[1.68,.04,.18,.01]]);
+			stem([[-1.4,.08,0,.106],[-1.9,.37,.14,.067],[-2.21,.43,.28,.009]]);
+			stem([[.31,.18,.11,.081],[.75,.45,-.32,.047],[1.21,.54,-.54,.008]]);
+		} else {
+			stem([[0,-.36,0,.71],[.3,.72,0,.46],[.84,2.1,-.15,.33],[.91,3.25,0,.17],[1.7,5.4,0,.06]]);
+			for (let i=0;i<10;i++) {
+				const a=i*2.4, x=Math.cos(a), z=Math.sin(a);
+				stem([[.3,.66,0,.21],[x*.79,.14,z*.79,.15],[x*1.86,-.25,z*1.86,.024]]);
+				const h=4.65+rng()*2.54, w=1.5+rng()*2;
+				stem([[.84,1.82+rng(),0,.19],[1.21+x*w*.62,h-.93,z*w*.62,.13],[1.53+x*w,h,z*w,.031]]);
+				// Drooping sprays are broad in the crown, splitting at their tips.
+				for (let k=0;k<39;k++) {
+					const t=rng()*6.283, u=Math.cos(t), b=Math.sin(t), r=1.76*Math.sqrt(rng()), len=.77+rng()*2.46;
+					const X=1.53+x*w, Z=z*w, Y=h+rng()*.75;
+					const tint = [.047+rng()*.051,.098+rng()*.062,.021+rng()*.022];
+					let prev;
+					for (let j=0;j<=5;j++) {
+						const f=j/5, d=r*(.08+Math.sin(f*2.05))+.12*rng(), y=Y+.61*Math.sin(f*4.5)-len*f*f;
+						const width=(.12+rng()*.32)*(1-f*.96);
+						const p=point(X+u*d-b*width,y,Z+b*d+u*width,tint,1.06-f*.44);
+						point(X+u*d+b*width,y-.05,Z+b*d-u*width,tint,.71-rng()*.28);
+						if (j) ix.push(prev,prev+1,p,p,prev+1,p+1);
+						prev=p;
+					}
+				}
+			}
+		}
+		return mesh(v,ix);
+	}
+	const iris = shorePlant("iris"), logs = shorePlant("log"), willow = shorePlant("willow");
 	const fronds = fernMesh();
 	const quad = () => vao([[R.quad.bufs[0],[2]], [null,[4,4]]]);
 	const fans = rushes(false), close = rushes(true), rocks = stones(), foamQuad = quad(), leaves = quad();
@@ -802,7 +903,7 @@ void main(){
 		if (!dirty && revision === cityRev) return;
 		revision = cityRev;
 		dirty = false;
-		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = 0;
+		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = 0;
 		if (y < .54) pierWakes(x,z);
 		for (const g of active) {
 			const d = Math.hypot(g.x-x,g.z-z,y);
@@ -813,14 +914,18 @@ void main(){
 				if (d < .34) add(leaves,g.drift);
 			} else if (g.reed) {
 				add(fans,g.items);
-				if (d < .15) add(close,g.items);
+				if (d < .32) add(fans,g.fine);
+				if (d < .16) { add(close,g.items); add(close,g.fine); }
+				if (d < .32 && g.iris.length) add(iris,g.iris);
+				if (g.trees.length) add(willow,g.trees);
+				if (g.wood.length) add(logs,g.wood);
 			} else for (const a of g.items) {
 				if (d > 1.3 * a[3]+.08) continue;
 				add(rocks,a);
 				if (a[2] <= .02 && a[2]+a[5] > .02 && d < .56) add(foamQuad,a);
 			}
 		}
-		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds]) upload(m);
+		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, logs]) upload(m);
 	}
 	function prepare(at) {
 		live = false;
@@ -851,7 +956,7 @@ void main(){
 		}
 		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
-		for (const m of [rocks, close, fans, fronds]) if (m.n) {
+		for (const m of [rocks, logs, willow, close, fans, fronds, iris]) if (m.n) {
 			gl.bindVertexArray(m.vao);
 			gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,m.n);
 		}
