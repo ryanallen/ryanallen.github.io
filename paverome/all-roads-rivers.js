@@ -113,7 +113,7 @@ riverLife = (() => {
 		};
 		const yaw=Math.atan2(-nz,-nx);
 		if (random()<.21) place(wood,span*(random()-.5)*2,random()*3,.7+random(),yaw+1.35+random()*.45);
-		if (random()<.34) place(trees,span*(random()-.5),4+random()*12,.8+random()*1.23,yaw+random()-.5);
+		if (random()<.34) place(trees,span*(random()-.5),4+random()*12,.8+random()*.98,yaw+random()-.5);
 		// Clumps of short sedge and young willows bridge the sand and the meadow.
 		const patches = Math.floor(random()*4);
 		for (let k=0;k<patches;k++) {
@@ -816,28 +816,66 @@ void main(){
 			stem([[-1.4,.08,0,.106],[-1.9,.37,.14,.067],[-2.21,.43,.28,.009]]);
 			stem([[.31,.18,.11,.081],[.75,.45,-.32,.047],[1.21,.54,-.54,.008]]);
 		} else {
-			stem([[0,-.36,0,.71],[.3,.72,0,.46],[.84,2.1,-.15,.33],[.91,3.25,0,.17],[1.7,5.4,0,.06]]);
-			for (let i=0;i<10;i++) {
-				const a=i*2.4, x=Math.cos(a), z=Math.sin(a);
-				stem([[.3,.66,0,.21],[x*.79,.14,z*.79,.15],[x*1.86,-.25,z*1.86,.024]]);
-				const h=4.65+rng()*2.54, w=1.5+rng()*2;
-				stem([[.84,1.82+rng(),0,.19],[1.21+x*w*.62,h-.93,z*w*.62,.13],[1.53+x*w,h,z*w,.031]]);
-				// Drooping sprays are broad in the crown, splitting at their tips.
-				for (let k=0;k<39;k++) {
-					const t=rng()*6.283, u=Math.cos(t), b=Math.sin(t), r=1.76*Math.sqrt(rng()), len=.77+rng()*2.46;
-					const X=1.53+x*w, Z=z*w, Y=h+rng()*.75;
-					const tint = [.047+rng()*.051,.098+rng()*.062,.021+rng()*.022];
-					let prev;
-					for (let j=0;j<=5;j++) {
-						const f=j/5, d=r*(.08+Math.sin(f*2.05))+.12*rng(), y=Y+.61*Math.sin(f*4.5)-len*f*f;
-						const width=(.12+rng()*.32)*(1-f*.96);
-						const p=point(X+u*d-b*width,y,Z+b*d+u*width,tint,1.06-f*.44);
-						point(X+u*d+b*width,y-.05,Z+b*d-u*width,tint,.71-rng()*.28);
-						if (j) ix.push(prev,prev+1,p,p,prev+1,p+1);
-						prev=p;
+			// A low fork supports spreading limbs, with higher, shorter branches
+			// filling the top. Bend the trunk and the lower limbs over the water.
+			stem([[0,-.5,0,.8],[.28,1,0,.51],[.93,2.77,-.22,.4],[.82,4,.08,.33],[1.4,6.5,0,.17],[1.28,8.4,.12,.07]],bark,9);
+			const fine = rand(829), detail = [], faces = [];
+			const leaf = (x,y,z,color,l) => {
+				detail.push(Math.hypot(x,z),y,0,Math.atan2(z,x),color[0]*l,color[1]*l,-2,color[2]*l);
+				return detail.length/8-1;
+			};
+			for (let i=0;i<16;i++) {
+				const a=i*2.4+.27*rng(), x=Math.cos(a), z=Math.sin(a), tier=i/15;
+				if (i<9) stem([[.3,.84,0,.25],[x*.92,.17,z*.92,.19],[x*2.26,-.29,z*2.26,.021]]);
+				const h=5.1+tier*4.5+rng()*1.37, w=(4.6+1.5*rng())*Math.sqrt(1-tier*tier);
+				const X=1.78+x*w, Z=z*w, Y=2.24+tier*4.6;
+				const base=.86+.52*Math.max(0,(Y-4)/2.5);
+				stem([[base,Y,0,.24],[base+x*w*.46,Y+1.41,z*w*.54,.18],[1.42+x*w*.76,h-.53,z*w*.7,.105],[X,h,Z,.054]]);
+				for (let k=0;k<6;k++) {
+					const t=a+2.4*k, u=Math.cos(t), b=Math.sin(t), r=.54+1.53*rng();
+					const U=X+u*r, V=Z+b*r, H=h+.32+rng()*1.62;
+					stem([[X,h,Z,.054],[X+u*r*.58,H-.15,Z+b*r*.58,.037],[U,H,V,.019]],bark,4);
+					const tint=[.064+rng()*.055,.114+rng()*.067,.029+rng()*.034];
+					// Each spray arches out before it falls. Its individual,
+					// lance-shaped leaves and finer twigs appear close to the eye.
+					for (let l=0;l<6;l++) {
+						const az=t+l*2.4, c=Math.cos(az), s=Math.sin(az);
+						const reach=.66+rng()*1.37, drop=Math.min(H-.64,1.42+rng()*5.9);
+						const at = f => {
+							const d=reach*(1-Math.exp(-f*5)), bend=.19*Math.sin(9*f+az)*f;
+							return [U+c*d-s*bend,H+.53*Math.sin(f*3.5)-drop*f*f,V+s*d+c*bend];
+						};
+						let prev;
+						for (let j=0;j<=8;j++) {
+							const f=j/8, [A,B,C]=at(f), width=(.076+.23*rng())*(1-.96*f*f);
+							const p=point(A-s*width,B,C+c*width,tint,.79+.48*rng()-.29*f);
+							point(A+s*width,B-.09,C-c*width,tint,.36+.48*rng());
+							if (j) ix.push(prev,prev+1,p,p,prev+1,p+1);
+							prev=p;
+							if (j<7) {
+								const d=(j%2 ? 1 : -1)*width*1.85;
+								const tip=point(A+s*d+.12*c,B-.22-.59*rng(),C-c*d+.12*s,tint,.59+.65*rng());
+								ix.push(p,p+1,tip);
+							}
+						}
+						if (l>2) continue;
+						const strand=.54+fine()*1.33, side=fine()<.5 ? 1 : -1;
+						for (let j=0;j<=14;j++) {
+							const f=j/14, [A,B,C]=at(.25+f*.75), skew=side*(.04+.34*f);
+							const px=A-s*skew, py=B-f*strand*.62, pz=C+c*skew;
+							const p=leaf(px-.013*c,py,pz-.013*s,tint,.49);
+							leaf(px+.013*c,py,pz+.013*s,tint,.88);
+							if (j) faces.push(p-3,p-2,p,p,p-2,p+1);
+							const d=(j%2 ? 1 : -1)*(.09+.18*fine());
+							leaf(px-s*d,py-.16-.28*fine(),pz+c*d,tint,.92+fine()*.48);
+							faces.push(p,p+1,p+2);
+						}
 					}
 				}
 			}
+			const tree = mesh(v,ix);
+			tree.tips = mesh(detail,faces);
+			return tree;
 		}
 		return mesh(v,ix);
 	}
@@ -903,7 +941,7 @@ void main(){
 		if (!dirty && revision === cityRev) return;
 		revision = cityRev;
 		dirty = false;
-		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = 0;
+		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = willow.tips.n = 0;
 		if (y < .54) pierWakes(x,z);
 		for (const g of active) {
 			const d = Math.hypot(g.x-x,g.z-z,y);
@@ -917,7 +955,14 @@ void main(){
 				if (d < .32) add(fans,g.fine);
 				if (d < .16) { add(close,g.items); add(close,g.fine); }
 				if (d < .32 && g.iris.length) add(iris,g.iris);
-				if (g.trees.length) add(willow,g.trees);
+				if (g.trees.length) {
+					add(willow,g.trees);
+					if (d < .32) {
+						// Use the bank pass's existing near-detail fade.
+						g.tips ??= g.trees.map((v,i) => i%8 === 5 ? 1+v : v);
+						add(willow.tips,g.tips);
+					}
+				}
 				if (g.wood.length) add(logs,g.wood);
 			} else for (const a of g.items) {
 				if (d > 1.3 * a[3]+.08) continue;
@@ -925,7 +970,7 @@ void main(){
 				if (a[2] <= .02 && a[2]+a[5] > .02 && d < .56) add(foamQuad,a);
 			}
 		}
-		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, logs]) upload(m);
+		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, willow.tips, logs]) upload(m);
 	}
 	function prepare(at) {
 		live = false;
@@ -956,7 +1001,7 @@ void main(){
 		}
 		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
-		for (const m of [rocks, logs, willow, close, fans, fronds, iris]) if (m.n) {
+		for (const m of [rocks, logs, willow, willow.tips, close, fans, fronds, iris]) if (m.n) {
 			gl.bindVertexArray(m.vao);
 			gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,m.n);
 		}
