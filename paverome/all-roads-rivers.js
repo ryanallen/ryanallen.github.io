@@ -177,6 +177,7 @@ void main(){
 }`, `#HEAD#
 in vec3 vN, vAlb, vW;
 in float vRock, vHeight;
+${BEDROCK}
 layout(location = 0) out vec4 oC;
 void main(){
 	vec3 eye = uCamPos - vW, view = normalize(eye), n = normalize(vN), alb = vAlb;
@@ -187,6 +188,9 @@ void main(){
 		float px = length(eye) * uPix * 1000.0;
 		vec3 m = noised(q * 3.1) + .37 * noised(q * 11.7), grit = noised(q * 37.0) * (1.0 - smoothstep(.009,.042,px));
 		n = normalize(mix(n,facet,.56) + vec3(m.y,0.0,m.z) * .061 + vec3(grit.y,0.0,grit.z) * .05);
+		// The same fractures at boulder scale. Keep each stone's own mineral tint.
+		vec3 p = vec3(vW.x + uTerrOff.x, vHeight * .001, vW.z + uTerrOff.y);
+		alb = bedrock(p * 4000.0, n, px * 4.0) * (0.61 + 3.6 * alb);
 		float wet = 1.0 - smoothstep(.025,.155,vHeight + .07 * m.x);
 		float moss = smoothstep(.18,.68,m.x + .23 * grit.x + n.y * .5 - .22) * (1.0 - wet);
 		damp = max(wet, damp);
