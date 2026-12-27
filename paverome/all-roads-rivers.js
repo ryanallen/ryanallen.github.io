@@ -2,6 +2,68 @@
 // Loaded after the first full landscape. All positions are world km, dimensions in metres.
 riverLife = (() => {
 	const tiles = new Map(), cell = .12;
+	// The mapped rivers lie at sea level. A high bank can carry a tributary
+	// down rock shelves to the main channel without cutting the saved terrain.
+	function tributary(i,j,river) {
+		const seed = hash2i(i,j);
+		if (seed > .35) return;
+		for (let u = -1; u <= 1; u++) for (let v = -1; v <= 1; v++)
+			if (u*v === 0 && hash2i(i+u,j+v) < seed) return;
+		const X = i*cell, Z = j*cell, c = landCode(X,Z);
+		if (Math.abs(c) > 26 || X*X+Z*Z < .76) return;
+		for (const side of [0,1]) {
+			const ex = side ? cell : 0, ez = side ? 0 : cell, b = landCode(X+ex,Z+ez);
+			if ((c < 0) === (b < 0) || Math.abs(b-c) < 7) continue;
+			let l = 0, r = 1;
+			for (let k = 0; k < 11; k++) {
+				const t = (l+r)*.5;
+				if ((landCode(X+ex*t,Z+ez*t) < 0) === (c < 0)) l=t; else r=t;
+			}
+			const x = X+ex*l, z = Z+ez*l, gx = landCode(x+.006,z)-landCode(x-.006,z), gz = landCode(x,z+.006)-landCode(x,z-.006);
+			const slope = Math.hypot(gx,gz);
+			if (slope < 1.05) continue;
+			const nx = gx/slope, nz = gz/slope;
+			if (landCode(x-.018*nx,z-.018*nz) > -1.5) continue;
+			const rise = m => (rawHeight(x+m*nx*.001,z+m*nz*.001)-WATER)*1000;
+			const h = rise(54);
+			if (h < (river > .24 ? 5.55 : 7.2) || rise(94) < h+1 || rise(24) > h*.82) continue;
+			const brush = noised(x*.35+11.3,z*.35-2.7)[0]*.5 + noised(x*1.9+3.1,z*1.9+5.9)[0]*.18;
+			if (brush > .11 && h < 15) continue;
+			const rng = rand(i*61379 ^ j*41927), rapid = h < 10 && rng() < .43;
+			const height = Math.min(37,h*.89), width = (4.7 + rng()*4.3 + height*.24);
+			return {x,z,rapid,site:new Float32Array([x,z,height,width,nx,nz,rng(),rapid ? 1 : 0])};
+		}
+	}
+	const streams = new Map();
+	function siteAt(i,j,river) {
+		const key = i*65536+j;
+		if (!streams.has(key)) {
+			if (streams.size > 2400) streams.delete(streams.keys().next().value);
+			streams.set(key,tributary(i,j,river ?? riverAt((i+.5)*cell,(j+.5)*cell)[2]));
+		}
+		return streams.get(key);
+	}
+	function openSite(g) {
+		if (g.rev !== cityRev) {
+			const x = g.x + .019*g.site[4], z = g.z + .019*g.site[5];
+			g.visible = !levelAt(x,z) && ![...nearEdges(x,z,.079)].some(e => gapTo(e,x,z) < .06 + HW[e.kind]);
+			g.rev = cityRev;
+		}
+		return g.visible;
+	}
+	function waterfall(x,z) {
+		let falls = 0, rapids = 0;
+		for (let i = Math.floor((x-.21)/cell); i <= (x+.21)/cell; i++)
+			for (let j = Math.floor((z-.21)/cell); j <= (z+.21)/cell; j++) {
+				const g = siteAt(i,j);
+				if (g && openSite(g)) {
+					const d = dist2(x,z,g.x,g.z), gain = 1-smoothstep(.012,.14 + g.site[2]*.0018,d);
+					if (!g.rapid) falls = Math.max(falls,gain);
+					rapids = Math.max(rapids,gain*(g.rapid ? 1 : .32));
+				}
+			}
+		return {falls,rapids};
+	}
 	function bank(i, j) {
 		const key = i * 65536 + j;
 		if (tiles.has(key)) return tiles.get(key);
@@ -9,6 +71,8 @@ riverLife = (() => {
 		const groups = [], roll = rand(i * 62141 ^ j * 81929 ^ 19791);
 		tiles.set(key, groups);
 		const river = riverAt((i + .5) * cell, (j + .5) * cell)[2];
+		const site = siteAt(i,j,river);
+		if (site) groups.push(site);
 		if (river < .16) return groups;
 		// Trace the natural waterline, once per crossing. A dug channel cannot seed a bed.
 		const codes = new Float32Array(81), step = cell / 8;
@@ -54,9 +118,66 @@ riverLife = (() => {
 					items.push([X, Z, c * (c < 0 ? .8 : .6), radius, gravel(), radius * .28, fx, fz]);
 				}
 			}
-			if (items.length) groups.push({ x, z, reed, items: reed ? new Float32Array(items.flat()) : items });
+			if (items.length) {
+				if (reed) {
+					const data = new Float32Array(items.length*8);
+					for (let k = 0; k < items.length; k++) data.set(items[k], k*8);
+					groups.push({ x, z, reed, items:data });
+				} else groups.push({ x, z, reed, items });
+			}
 		}
+		// Use a separate seed so adding litter never moves an established stand.
+		const drift = [], toss = rand(i * 47911 ^ j * 38933 ^ 2743);
+		for (let b = 1; b < 8; b += 2) for (let a = 1; a < 8; a += 2) {
+			if (codes[b*9+a] > -.18) continue;
+			const x = i * cell + a * step, z = j * cell + b * step;
+			const [u, v] = riverAt(x,z), len = Math.hypot(u,v);
+			if (len < .46) continue;
+			const dx = u / len, dz = v / len;
+			for (let k = 0; k < 7; k++) {
+				const X = x + (toss() - .5)*.03, Z = z + (toss() - .5)*.03;
+				const depth = -.8 * landCode(X,Z);
+				if (depth < .14) continue;
+				const speed = (.72 + 3.1*smoothstep(.28,3.4,depth)) * (.82 + .25*toss());
+				const size = toss() < .17 ? -.21 - toss()*.25 : .085 + toss()*.085;
+				drift.push(X,Z,speed,size,toss(),toss(),dx,dz);
+			}
+		}
+		if (drift.length) groups.push({x:(i+.5)*cell,z:(j+.5)*cell,drift:new Float32Array(drift)});
 		return groups;
+	}
+	// The ends of adjacent spans share one pier. Match the pointed cutwaters
+	// in the arch and timber models, skipping the clear span over a canal.
+	let piers;
+	function pierWakes(x,z) {
+		if (!edges.size) return;
+		if (piers && piers.rev === cityRev && dist2(x,z,piers.x,piers.z) < .16) {
+			add(foamQuad,piers.data);
+			return;
+		}
+		const data = [], seen = new Set();
+		for (const e of nearEdges(x,z,.71)) {
+			if (isCanal(e) || !e.form) continue;
+			const st = e.len / e.n, mid = (x-e.a.x)*e.dx + (z-e.a.z)*e.dz;
+			for (let i = Math.max(0,Math.ceil((mid-.71)/st)); i <= Math.min(e.n,(mid+.71)/st); i++) {
+				const s = i*st, f = e.form[i], last = e.form[i-1];
+				if (f !== ARCH && f !== TIMBER && last !== ARCH && last !== TIMBER) continue;
+				if (e.g[i] >= WATER || e.cross?.some(c => Math.abs(s-c[0]) < c[3]*1.12)) continue;
+				const X = e.a.x + s*e.dx, Z = e.a.z + s*e.dz;
+				// End piers stand on sand in slow, shallow water.
+				if (dist2(x,z,X,Z) > .71 || landCode(X,Z) > -1.6) continue;
+				const node = i === 0 ? e.a : i === e.n ? e.b : null;
+				if (node && seen.has(node)) continue;
+				if (node) seen.add(node);
+				const [u,v] = riverAt(X,Z), len = Math.hypot(u,v);
+				if (len < .4) continue;
+				const tip = (HW[e.kind]*2 + .001) * .61 * Math.sign(e.dx*v - e.dz*u);
+				const birth = e.birth + Math.max(0,s - st*.5)/.9 - .3;
+				data.push(X-e.dz*tip,Z+e.dx*tip,-1,st*100,birth,-1,u/len,v/len);
+			}
+		}
+		piers = {x,z,rev:cityRev,data};
+		add(foamQuad,data);
 	}
 	function reeds(x, z) {
 		let strength = 0;
@@ -207,17 +328,29 @@ void main(){
 	oC = vec4(col,length(eye));
 }`, "riverbank");
 
+	// Use the composite's water intersection and the actual scene depth.
+	// Distance along a grazing ray can be large even on barely wet sand.
+	const wetDepth = `
+uniform sampler2D uSceneDepth;
+float submerged(float sd,vec3 rd){
+	float t = raySphere2(uCamPos + vec3(0.0,Rg,0.0),rd,Rg+WATER).x;
+	if (sd >= 6e4 || t <= 0.0 || t >= sd) discard;
+	vec3 p = uCamPos+rd*sd;
+	return smoothstep(.000055,.00036,WATER-p.y-groundCurve(p.xz));
+}`;
 	const wake = program(roots(1) + `
 layout(location = 0) in vec2 aCorner;
+uniform float uTime;
 out vec2 vP;
 out float vRadius, vForce;
 void main(){
 	vec2 p = iRoot.xy - uTerrOff;
-	if (clearBank(p)){ gl_Position = vec4(2.0,2.0,2.0,1.0); return; }
+	bool pier = iInfo.y < 0.0;
+	if (!pier && clearBank(p)){ gl_Position = vec4(2.0,2.0,2.0,1.0); return; }
 	vec2 d = iInfo.zw;
 	// Only the part of the rock above water parts the current. Still shallows barely froth.
-	vRadius = iRoot.w * mix(.51,1.0,smoothstep(.0,.85,1.0 + iRoot.z / iInfo.y));
-	vForce = smoothstep(.0,.6,-iRoot.z) * smoothstep(.0,.22,iRoot.z + iInfo.y);
+	vRadius = iInfo.y <= 0.0 ? iRoot.w : iRoot.w * mix(.51,1.0,smoothstep(.0,.85,1.0 + iRoot.z / iInfo.y));
+	vForce = pier ? smoothstep(.02,.54,uTime-iInfo.x) : .065 + .935 * smoothstep(.0,.6,-iRoot.z) * smoothstep(.0,.22,iRoot.z + iInfo.y);
 	vP = vec2(aCorner.y * 8.0 - 1.6,aCorner.x * 3.4);
 	p += (d * vP.x + vec2(-d.y,d.x) * vP.y) * vRadius * .001;
 	vW = vec3(p.x,WATER - groundCurve(p),p.y);
@@ -226,35 +359,305 @@ void main(){
 in vec3 vW;
 in vec2 vP;
 in float vRadius, vForce;
-uniform sampler2D uSceneDepth;
+${wetDepth}
 uniform float uTime;
 out vec4 o;
 void main(){
-	float d = length(vW - uCamPos);
-	float gap = texelFetch(uSceneDepth,ivec2(gl_FragCoord.xy),0).a - d;
-	float px = max(fwidth(vP.y),fwidth(vP.x));
-	if (gap <= 0.0 || px > 1.4) discard;
-	float x = vP.x, y = abs(vP.y), t = uTime * 1.75 / (.4 + vRadius);
-	vec2 q = vec2(x - t,vP.y);
-	float ripple = noised(q * vec2(1.35,3.8)).x, flecks = noised(q * 12.0).x * (1.0 - smoothstep(.03,.15,px));
-	float trail = max(x,0.0), curl = noised(q * vec2(.48,1.9)).x;
-	float edge = length(vec2(min(0.0,x),y)) - .83 - trail * (.31 + .055 * curl) + .14 * ripple + .073 * flecks;
-	float rim = 1.0 - smoothstep(.012,.22 + px + .04 * trail,abs(edge));
-	float boil = (1.0 - smoothstep(.75,1.54,length(vP))) * .67;
-	float broken = smoothstep(-.57,.6,.82 * ripple + .87 * flecks + .32 * curl);
-	float opacity = (.09 + .46 * broken) * (rim + boil) * (1.0 - smoothstep(.27,5.9,x));
-	opacity *= (.065 + .935 * vForce) * smoothstep(0.0,.00024,gap) * (1.0 - smoothstep(.16,1.12,px)) * (1.0 - smoothstep(.25,.48,d / min(vRadius,1.0)));
+	float d = length(vW-uCamPos), px = max(fwidth(vP.y),fwidth(vP.x));
+	float wet = submerged(texelFetch(uSceneDepth, ivec2(gl_FragCoord.xy),0).a,(vW-uCamPos)/d);
+	if (wet<=0.0 || px>1.12) discard;
+	float x = vP.x, trail = max(x,0.0), t = uTime*1.75/(.4+vRadius);
+	vec2 q = vec2(x-t,vP.y);
+	float ripple = noised(q*vec2(1.35,3.8)).x, curl = noised(q*vec2(.48,1.9)).x;
+	float bits = noised(q*vec2(9.0,13.0)).x*(1.0-smoothstep(.03,.15,px));
+	float edge = length(vec2(min(x,0.0),vP.y))-.82-trail*(.27+.07*curl)+.21*ripple+.12*bits;
+	float rim = 1.0-smoothstep(.01,.23+px+.045*trail,abs(edge));
+	float boil = 1.0-smoothstep(.38,2.45,length((vP-vec2(.64,0.0))*vec2(.76,1.24)));
+	float lace = smoothstep(-.3,.72,.71*ripple+.9*bits+.48*curl);
+	float opacity = (.025+.42*lace)*(rim+.87*boil)*(1.0-smoothstep(.1,5.9,x));
+	opacity *= wet*vForce*(1.0-smoothstep(.16,1.12,px))*(1.0-smoothstep(.25,.48,d/min(vRadius,1.0)));
+	if (opacity < .001) discard;
 	vec3 sunlight = uSunIllum * uSunBright * transmittanceToSun(vW + vec3(0.0,Rg,0.0),uSunDir) * cloudShadowAt(vW,-1.0) * terrainShadowAt(vW,.002);
 	vec3 white = skyFill() + sunlight * max(.18,uSunDir.y) / PI;
 	o = vec4(white,1.0) * saturate(opacity);
 }`, "rockFoam");
 
-	const fans = rushes(false), close = rushes(true), rocks = stones(), foamQuad = vao([[R.quad.bufs[0],[2]], [null,[4,4]]]);
+	// A drifting leaf turns as the water carries it. Overlapping short journeys
+	// fade at both ends so nothing teleports upstream or beaches itself.
+	const litter = program(roots(1) + `
+layout(location = 0) in vec2 aCorner;
+uniform float uTime;
+out vec2 vP;
+flat out vec3 vLeaf;
+void main(){
+	float u = fract(iInfo.x + uTime * iRoot.z / 24.0);
+	vec2 d = iInfo.zw, side = vec2(-d.y,d.x);
+	float a = iInfo.y*18.0 + u*3.0 + .46*sin(uTime*1.32 + iInfo.x*75.0);
+	vec2 p = iRoot.xy - uTerrOff + d * ((u-.5)*.024) + side * (.00038*sin(a + u*7.0));
+	float alpha = smoothstep(.0,.12,min(u,1.0-u)) * (1.0-smoothstep(.08,.19,length(vec3(p-uCamPos.xz,WATER-uCamPos.y))));
+	if (alpha < .001 || clearBank(p)){ gl_Position = vec4(2.0,2.0,2.0,1.0); return; }
+	vP = vec2(aCorner.x,aCorner.y*2.0-1.0);
+	vLeaf = vec3(iRoot.w,iInfo.y,alpha);
+	p += mat2(cos(a),sin(a),-sin(a),cos(a)) * vP * vec2(1.04,.58) * abs(iRoot.w)*.001;
+	vW = vec3(p.x,WATER-groundCurve(p),p.y);
+	gl_Position = uViewProj*vec4(vW,1.0);
+}`, `#HEAD#
+in vec3 vW;
+in vec2 vP;
+flat in vec3 vLeaf;
+${wetDepth}
+out vec4 o;
+void main(){
+	float wet = submerged(texelFetch(uSceneDepth, ivec2(gl_FragCoord.xy),0).a,normalize(vW-uCamPos));
+	float x = vP.x, y = vP.y + .1*sin(3.0*x), px = max(fwidth(x),fwidth(y));
+	float edge = abs(y) - .82*(1.0-abs(x)*abs(x));
+	vec3 alb = mix(vec3(.19,.067,.009),vec3(.49,.32,.039),vLeaf.y);
+	alb *= .68 + .32*smoothstep(-.08,.08,y) + .31*(1.0-smoothstep(.0,.08,abs(y)));
+	if (vLeaf.x < 0.0){
+		edge = min(max(abs(y)-.086,abs(x)-.92),max(abs(y-x*.84)-.05,abs(x-.26)-.28));
+		alb = vec3(.085,.039,.012);
+	}
+	float opacity = (1.0-smoothstep(-px*.53,px*.53,edge)) * vLeaf.z * wet;
+	if (opacity < .005) discard;
+	vec3 sun = uSunIllum * uSunBright * transmittanceToSun(vW+vec3(0.0,Rg,0.0),uSunDir)
+		* cloudShadowAt(vW,-1.0) * terrainShadowAt(vW,.002);
+	o = vec4(alb * (skyFill() + sun * max(.11,uSunDir.y)/PI),1.0) * opacity;
+}`, "drift");
+
+	// The same cross sections form the rocky ledge and the water above it.
+	// Negative rows follow the fall, positive rows run uphill from the lip.
+	function channel() {
+		const v = [], ix = [];
+		for (const rock of [1,0]) {
+			const across = rock ? 44 : 58, down = rock ? 12 : 22, up = 74;
+			for (let j = -down; j <= up; j++) for (let k = 0; k <= across; k++) {
+				const n = v.length/8, m = n-across-1;
+				v.push(2*k/across-1,j/(j<0?down:up),rock,0,0,0,0,0);
+				if (j > -down && k) ix.push(m-1,m,n,n,n-1,m-1);
+			}
+		}
+		return mesh(v,ix);
+	}
+	const cascade = program(roots(2) + `
+layout(location = 0) in vec4 aPoint;
+uniform float uTime;
+out vec4 vRun;
+flat out vec3 vSite;
+void main(){
+	float rock = aPoint.z, u = aPoint.x, f = aPoint.y;
+	float h = iRoot.z, w = iRoot.w, seed = iInfo.z*16.0, rapid = iInfo.w;
+	vec2 uphill = iInfo.xy, side = vec2(-uphill.y,uphill.x);
+	float lip = h * mix(1.0,.24,rapid), t = max(-f,0.0), s = max(f,0.0);
+	float across = u*mix(1.0,2.55,rock), a = abs(across);
+	float dx = across*w*(1.0-.54*s+.04*sin(21.0*s+seed)) + w*.31*sin(10.0*s)*s;
+	float span = noised(vec2(dx*.27,seed)).x, ridge = noised(vec2(dx*.54+s,seed+3.1)).x;
+	float lipZ = .87*span + .31*ridge;
+	float z = 56.0*s + lipZ;
+	float steps = s*4.0 + .065*span;
+	float rise = mix(s, (floor(steps)+smoothstep(.27,.59,fract(steps)))*.25, rapid*.87);
+	float y = lip + (1.16*h-lip)*rise;
+	// Raise the upper shelves over the meadow, then tuck the spring into stone.
+	y += rapid * 1.87*smoothstep(.06,.53,s);
+	float turbulence = smoothstep(.0,.3,s) * rapid;
+	if (rock > .5){
+		float wall = smoothstep(.72,1.07,a + .15*ridge);
+		float bank = noised(vec2(dx,z-t*lip)*.17+seed).x;
+		float joint = noised(vec2(dx*.27,t*3.4+seed)).x;
+		z -= .24 + t*(.44 + .24*sin(t*24.0+dx)) + bank*.34;
+		z -= wall*(bank*1.5 + joint*1.9 + .7*t + span*.21*w);
+		y -= .31 + t*(lip+2.2);
+		y += wall * (1.5 + bank*1.7 + span*1.4 + .064*h);
+		y += bank*(.43+.46*rapid) + ridge*.32;
+		y -= smoothstep(1.09,2.27,a+.12*joint) * (h+7.0);
+		y += smoothstep(.79,.92,s)*1.22 - smoothstep(.89,1.0,s)*6.5;
+	}else{
+		// The sheet clears the lip at constant horizontal speed. Vertical
+		// distance grows with time squared, so the white threads lengthen.
+		float flight = sqrt(2.0*lip/9.81), jump = (4.9 + span*1.55 + .85*ridge)*flight;
+		z -= t*jump;
+		y -= (lip+.48)*t*t;
+		float clock = uTime + s*10.0 - t*flight;
+		float ripple = noised(vec2(dx*1.4,clock*2.8)).x;
+		z += ripple*t*.36;
+		y += .08*ripple + turbulence*.085*sin(dx*2.0+clock*7.0);
+		y -= smoothstep(.83,1.0,s)*4.3;
+		dx *= 1.0 + .12*t*t;
+		dx += t*(.44*span+.26*ridge+.18*ripple);
+	}
+	vec2 p = iRoot.xy-uTerrOff + .001*(uphill*z + side*dx);
+	float fade = 1.0-smoothstep(1.08,1.42,length(vec3(p-uCamPos.xz,WATER-uCamPos.y)));
+	vW = vec3(p.x,WATER-groundCurve(p)+.001*(y-(1.0-fade)*(h+4.0)),p.y);
+	vRun = vec4(across,f,y,dx + seed*5.0);
+	vSite = vec3(rock,rapid,lip);
+	gl_Position = uViewProj*vec4(vW,1.0);
+}`, `#HEAD#
+${BEDROCK}
+uniform float uTime;
+in vec3 vW;
+in vec4 vRun;
+flat in vec3 vSite;
+layout(location = 0) out vec4 oC;
+void main(){
+	vec3 eye = uCamPos-vW, view = normalize(eye);
+	float d = length(eye), px = d*uPix*1000.0, x = vRun.x, f = vRun.y, y = vRun.z, dx = vRun.w;
+	vec3 n = normalize(cross(dFdx(vW),dFdy(vW)));
+	if (dot(n,view)<0.0) n = -n;
+	vec3 sun = uSunIllum*uSunBright*transmittanceToSun(vW+vec3(0.0,Rg,0.0),uSunDir)*cloudShadowAt(vW,-1.0)
+		* cascadeShadow(vW,vec3(0.0,1.0,0.0),1.6,true);
+	vec3 sky = skyFill(), col;
+	if (vSite.x > .5){
+		vec3 p = vec3((vW.x+uTerrOff.x)*1000.0,y,(vW.z+uTerrOff.y)*1000.0);
+		vec3 stone = bedrock(p*2.75,n,px*2.75);
+		float moss = noised(p.xz*.65 + .17*y).x + .38*noised(p.xz*3.3 + y).x;
+		float wet = 1.0 - smoothstep(.67,1.38,abs(x)+moss*.17);
+		wet = max(wet,1.0-smoothstep(.1,.82,y));
+		stone = mix(stone,vec3(.042,.067,.012),smoothstep(.0,.74,moss + .42*n.y)*.94);
+		col = stone*(sky*.82 + sun*max(dot(n,uSunDir),0.0)/PI)*(.82-.57*wet);
+		col += sun*wet*.035*pow(saturate(dot(reflect(-uSunDir,n),view)),32.0);
+	}else{
+		float drop = max(-f,0.0), s = max(0.0,f), flight = sqrt(2.0*vSite.z/9.81);
+		float clock = uTime + s*10.0 - drop*flight, edge = 1.0-abs(x);
+		float rolling = noised(vec2(dx*.84,clock*1.9)).x;
+		float twist = dx + .17*rolling + .18*sin(dx*.62+clock*1.7);
+		float vein = noised(vec2(twist*2.8,clock*3.1)).x;
+		float fine = noised(vec2(twist*13.0,clock*11.0)).x * (1.0-smoothstep(.025,.13,px));
+		float stream = noised(vec2(dx*.5,8.3+s*6.0)).x + .18*vein;
+		float spray = noised(vec2(twist*6.5,clock*6.0)).x;
+		float gaps = stream+.18*rolling+.16*spray+.1*fine;
+		if (edge+.09*gaps+.046*rolling < .054 || gaps < mix(-.85,-.43,smoothstep(.0,.36,drop))) discard;
+		float ledge = smoothstep(.04,.48,1.0-abs(2.0*fract(4.0*s+.11)-1.0)) * vSite.y;
+		float tumble = max(1.0-smoothstep(.0,.07,f),ledge*.88);
+		float air = saturate(.12+.46*tumble+.16*drop+.28*vein+.25*rolling+.19*spray+.23*fine+.26*stream);
+		vec3 top = vec3(.017,.078,.085)*(sky+sun*.17) + sky*.14;
+		vec3 white = (sky*.68+sun*(.041+.17*abs(dot(n,uSunDir))))*vec3(.77,.89,.91);
+		col = mix(top*(1.0-.82*drop),white,air*air);
+		col += sun*.045*pow(saturate(dot(reflect(-uSunDir,normalize(n+vec3(vein*.3,0.0,rolling*.29))),view)),22.0);
+	}
+	oC = vec4(col,d);
+}`,"cascades");
+
+	// One surface patch for the pool. The rest face the eye and rise from
+	// the impact in slow veils of mist or in short ballistic arcs.
+	function sprayMesh() {
+		const v = [], ix = [], rng = rand(867);
+		for (let i = 0; i < 184; i++) {
+			const n = i*4, a = rng(), b = rng(), c = rng(), e = rng();
+			for (let k = 0; k < 4; k++) v.push((k%2)*2-1,(k>>1)*2-1,i===0 ? 0 : i<28 ? 1 : 2,0,a,b,c,e);
+			ix.push(n,n+1,n+2,n+1,n+2,n+3);
+		}
+		return mesh(v,ix);
+	}
+	const spray = program(roots(2)+`
+layout(location = 0) in vec4 aPoint;
+layout(location = 1) in vec4 aRand;
+uniform float uTime;
+out vec2 vP;
+flat out vec3 vMist;
+void main(){
+	float h = iRoot.z*mix(1.0,.24,iInfo.w), w = iRoot.w, radius = sqrt(h);
+	vec2 up = iInfo.xy, side = vec2(-up.y,up.x);
+	vec2 pool = iRoot.xy-uTerrOff - up * (.0049*sqrt(2.0*h/9.81));
+	float d = length(vec3(pool-uCamPos.xz,WATER-uCamPos.y));
+	vP = aPoint.xy;
+	vW = vec3(pool.x,WATER-groundCurve(pool),pool.y);
+	float opacity = 1.0-smoothstep(.66,1.13,d);
+	if (aPoint.z < .5){
+		vW.xz += .001*(vP.x*side*(w+radius*2.9) + vP.y*up*(3.5+radius*2.35));
+	}else{
+		bool mist = aPoint.z<1.5;
+		float duration = mist ? 1.5+1.8*aRand.w : .41+.66*aRand.w;
+		float age = fract(uTime/duration+aRand.x), t = age*duration;
+		float y = mist ? radius*(.16+age*(.55+.55*aRand.y)) : 4.9*t*(duration-t);
+		vec2 p = side*(aRand.y-.5)*w*1.92 + up*(aRand.z-.87)*t*3.8;
+		if (mist) p += uWindDir.xz*t*.79;
+		float size = mist ? radius*(.45+.78*age) : .016+.047*aRand.z;
+		opacity *= sin(PI*age)*(mist ? .21 : .78)*(1.0-smoothstep(mist ? .29 : .03,mist ? .83 : .14,d));
+		vW += .001*(vec3(p.x,y,p.y) + size*(uCamRight*vP.x + uCamUp*vP.y*(mist ? .85 : 1.82)));
+	}
+	vMist = vec3(aPoint.z,opacity,aRand.x);
+	gl_Position = uViewProj*vec4(vW,1.0);
+}`,`#HEAD#
+in vec3 vW;
+in vec2 vP;
+flat in vec3 vMist;
+uniform float uTime;
+${wetDepth}
+out vec4 o;
+void main(){
+	vec3 eye = uCamPos-vW;
+	float sd = texelFetch(uSceneDepth, ivec2(gl_FragCoord.xy),0).a, gap = sd - length(eye);
+	if (gap<=0.0 || vMist.y<.001) discard;
+	vec3 sun = uSunIllum*uSunBright*transmittanceToSun(vW+vec3(0.0,Rg,0.0),uSunDir)*cloudShadowAt(vW,-1.0);
+	sun *= cascadeShadow(vW,vec3(0.0,1.0,0.0),1.6,true);
+	vec3 white = skyFill()*.78+sun*.115;
+	float alpha = vMist.y;
+	if (vMist.x < .5){
+		vec2 q = vP*vec2(1.0,1.27);
+		float r = length(vec2(max(abs(q.x)-.45,0.0)*1.7,q.y)), t = uTime;
+		if (r>1.0) discard;
+		vec2 uv = q*vec2(14.0,8.0);
+		float noise = noised(uv + vec2(.16,-.6)*t).x, fine = noised(uv*4.0 + t*.41).x;
+		float crest = .5+.5*sin(r*32.0-t*4.0+noise*2.4);
+		float foam = smoothstep(.21,.95,.74-.71*r+.42*noise+.41*fine+.46*crest);
+		alpha *= (1.0-smoothstep(.48,1.0,r)) * (.48+.42*foam);
+		white = mix(vec3(.013,.069,.066)*(skyFill()+sun*.13),white,foam);
+		alpha *= submerged(sd,-normalize(eye));
+	}else{
+		float m = dot(vP,vP);
+		if (m>=1.0) discard;
+		alpha *= (1.0-m)*(1.0-m) * smoothstep(.0,vMist.x<1.5 ? .002 : .00007,gap);
+		if (vMist.x < 1.5){
+			alpha *= 1.0+.58*noised(vP*3.8+vMist.z*15.0).x;
+			// The droplets return sunlight to the observer in a cone of about 42 degrees.
+			float theta = acos(clamp(dot(normalize(eye),uSunDir),-1.0,1.0));
+			vec3 band = (theta-vec3(.741,.724,.704))/.016;
+			white += exp(-band*band)*vec3(1.0,1.35,2.3)*(1.0-smoothstep(.25,.53,uSunDir.y))*(1.0-uNight)*dot(sun,vec3(.12));
+		}
+	}
+	o = vec4(white,1.0)*alpha;
+}`,"plungePool");
+
+	const shelf = channel(), sprayCloud = sprayMesh();
+	const cliffShadow = program(cascade.vs, FS_SHADOWDEPTH, "cliffShadow");
+	// Scatter fractured blocks around the foot and the flanks of the ledge.
+	function ledge(g) {
+		const [x,z,h,w,nx,nz,seed] = g.site;
+		add(shelf,g.site);
+		if (!g.blocks) {
+			const rng = rand(seed*1e7|0), blocks = [];
+			for (let i = 0; i < 96; i++) {
+				const sign = i%2 ? -1 : 1, foot = i<33;
+				const face = i>=69, dx = sign*w*(foot ? .49+rng()*1.32 : .97+rng()*1.05);
+				const along = foot ? -rng()*12 : face ? rng()*5-2 : rng()*45;
+				const X = x+.001*(nx*along-nz*dx), Z = z+.001*(nz*along+nx*dx);
+				const radius = .42 + rng()**1.8 * (foot ? 3.7 : 5.6) + (face ? h*.093 : 0);
+				const y = face ? .06 : (rawHeight(X,Z)-WATER)*1000;
+				const tall = radius*(.5+.74*rng()) + (face ? Math.min(radius*1.45,h*rng()**1.5*.67) : 0);
+				if (y+tall < -.24) continue;
+				blocks.push(X,Z,y,radius,rng(),tall,-nx,-nz);
+			}
+			if (g.rapid) for (let i = 0; i < 18; i++) {
+				const s = .07+rng()*.72, dx = (rng()-.5)*w*(1.7-s) + w*.31*Math.sin(10*s)*s;
+				const y = h*(.24+.92*Math.round(4*s)/4) + 1.87*smoothstep(.06,.53,s);
+				const radius = .42+rng()*1.26;
+				blocks.push(x+.001*(nx*s*56-nz*dx),z+.001*(nz*s*56+nx*dx),y-radius*.5,radius,rng(),radius,-nx,-nz);
+			}
+			g.blocks = new Float32Array(blocks);
+		}
+		add(rocks,g.blocks);
+	}
+
+	const quad = () => vao([[R.quad.bufs[0],[2]], [null,[4,4]]]);
+	const fans = rushes(false), close = rushes(true), rocks = stones(), foamQuad = quad(), leaves = quad();
 	const shade = program(solid.vs, FS_SHADOWDEPTH, "bankShadow");
-	buildProgram(shade);
-	buildProgram(solid);
-	buildProgram(wake);
-	let ready = false, previous, pending = [], active = [], dirty = true, live = false;
+	// Queue only the programs with visible instances. Keep banks live while
+	// a first waterfall links on the driver's background thread.
+	function linked(p) {
+		if (!p.p) { buildProgram(p); return false; }
+		if (!p.ready && programReady(p)) { finishProgram(p); p.ready = true; }
+		return p.ready;
+	}
+	let previous, pending = [], active = [], dirty = true, live = false, revision = -1;
 	function add(m, data) {
 		const end = m.n * 8 + data.length;
 		if (!m.data || m.data.length < end) {
@@ -273,10 +676,11 @@ void main(){
 	// Survey nearby banks first. Keep terrain samples and instance lists across frames.
 	function collect(at) {
 		const x = at.eye[0] + TOFF[0], z = at.eye[2] + TOFF[1], y = at.eye[1] - WATER, [dx,dy,dz] = at.fw;
-		if (!previous || Math.hypot(previous.x-x, previous.y-y, previous.z-z) > .018 || previous.dx*dx + previous.dy*dy + previous.dz*dz < .997 || previous.tan !== at.tan * at.aspect) {
+		// Lists include 48 m of travel beyond the shader fades, plus the group radius.
+		if (!previous || Math.hypot(previous.x-x, previous.y-y, previous.z-z) > .048 || previous.dx*dx + previous.dy*dy + previous.dz*dz < .997 || previous.tan !== at.tan * at.aspect) {
 			previous = {x,y,z,dx,dy,dz,tan:at.tan * at.aspect};
 			active = []; pending = []; dirty = true;
-			const reach = Math.sqrt(Math.max(0,1.48 ** 2 - y*y)), spread = Math.hypot(at.tan,at.tan * at.aspect) + .23;
+			const reach = Math.sqrt(Math.max(0,1.51 ** 2 - y*y)), spread = Math.hypot(at.tan,at.tan * at.aspect) + .23;
 			for (let i = Math.floor((x-reach)/cell); i <= (x+reach)/cell; i++) for (let j = Math.floor((z-reach)/cell); j <= (z+reach)/cell; j++) {
 				const u = (i+.5)*cell-x, v = (j+.5)*cell-z, depth = dx*u + dz*v - dy*y;
 				if (depth < -.16 || u*u+v*v > (reach+.1)**2 || u*u+v*v+y*y-depth*depth > (.17 + Math.max(depth,0)*spread)**2) continue;
@@ -287,44 +691,65 @@ void main(){
 			pending.sort((a,b)=>b.d-a.d);
 		}
 		if (pending.length) {
-			const until = performance.now()+.28;
+			const until = performance.now()+.18;
 			do {
 				const {i,j} = pending.pop(), groups = bank(i,j);
 				if (groups.length) { active.push(...groups); dirty = true; }
 			} while (pending.length && performance.now() < until);
 		}
-		if (!dirty) return;
+		if (!dirty && revision === cityRev) return;
+		revision = cityRev;
 		dirty = false;
-		fans.n = close.n = rocks.n = foamQuad.n = 0;
+		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = 0;
+		if (y < .54) pierWakes(x,z);
 		for (const g of active) {
 			const d = Math.hypot(g.x-x,g.z-z,y);
-			if (d > 1.48) continue;
-			if (g.reed) {
+			if (d > 1.51) continue;
+			if (g.site) {
+				if (openSite(g)) ledge(g);
+			} else if (g.drift) {
+				if (d < .34) add(leaves,g.drift);
+			} else if (g.reed) {
 				add(fans,g.items);
-				if (d < .12) add(close,g.items);
+				if (d < .15) add(close,g.items);
 			} else for (const a of g.items) {
-				if (d > 1.3 * a[3]+.05) continue;
+				if (d > 1.3 * a[3]+.08) continue;
 				add(rocks,a);
-				if (a[2] <= .02 && a[2]+a[5] > .02 && d < .53) add(foamQuad,a);
+				if (a[2] <= .02 && a[2]+a[5] > .02 && d < .56) add(foamQuad,a);
 			}
 		}
-		for (const m of [fans, close, rocks, foamQuad]) upload(m);
+		sprayCloud.n = shelf.n;
+		sprayCloud.data = shelf.data;
+		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud]) upload(m);
 	}
 	function prepare(at) {
 		live = false;
 		if (at.eye[1] > WATER + 1.46) return;
-		if (!ready) {
-			if (!programReady(solid) || !programReady(wake) || !programReady(shade)) return;
-			finishProgram(solid); finishProgram(wake); finishProgram(shade); ready = true;
-		}
 		const loading = pending.length;
 		collect(at);
-		if (loading && !pending.length) shadowKeys[0] = shadowKeys[1] = null;
-		if (!fans.n && !rocks.n) return;
+		let refresh = loading && !pending.length;
+		if (fans.n || rocks.n) {
+			linked(solid);
+			if (!shade.ready && linked(shade)) refresh = true;
+		}
+		if (foamQuad.n) linked(wake);
+		if (leaves.n) linked(litter);
+		if (shelf.n) {
+			linked(cascade);
+			if (!cliffShadow.ready && linked(cliffShadow)) refresh = true;
+			linked(spray);
+		}
+		if (refresh) shadowKeys[0] = shadowKeys[1] = null;
 		live = true;
 	}
 	function draw(vp, prog = solid) {
-		if (!live) return;
+		const cliff = prog===shade ? cliffShadow : cascade;
+		if (live && shelf.n && cliff.ready) {
+			use(cliff,{uViewProj:vp});
+			gl.bindVertexArray(shelf.vao);
+			gl.drawElementsInstanced(gl.TRIANGLES,shelf.count,gl.UNSIGNED_SHORT,0,shelf.n);
+		}
+		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
 		for (const m of [rocks, close, fans]) if (m.n) {
 			gl.bindVertexArray(m.vao);
@@ -332,13 +757,20 @@ void main(){
 		}
 	}
 	function foam(vp) {
-		if (!live || !foamQuad.n) return;
-		use(wake,{uViewProj:vp, uSceneDepth:R.tDepth});
-		gl.bindVertexArray(foamQuad.vao);
+		if (!live || (!foamQuad.n && !leaves.n && !shelf.n)) return;
 		gl.enable(gl.BLEND);
 		gl.blendFuncSeparate(gl.ONE,gl.ONE_MINUS_SRC_ALPHA,gl.ZERO,gl.ONE);
-		gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,foamQuad.n);
+		for (const [prog, m] of [[wake,foamQuad],[litter,leaves]]) if (m.n && prog.ready) {
+			use(prog,{uViewProj:vp, uSceneDepth:R.tDepth});
+			gl.bindVertexArray(m.vao);
+			gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,m.n);
+		}
+		if (shelf.n && cascade.ready && spray.ready) {
+			use(spray,{uViewProj:vp,uSceneDepth:R.tDepth});
+			gl.bindVertexArray(sprayCloud.vao);
+			gl.drawElementsInstanced(gl.TRIANGLES,sprayCloud.count,gl.UNSIGNED_SHORT,0,shelf.n);
+		}
 		gl.disable(gl.BLEND);
 	}
-	return { prepare, draw, shadow: vp => draw(vp, shade), foam, reeds };
+	return { prepare, draw, shadow: vp => draw(vp, shade), foam, reeds, waterfall };
 })();
