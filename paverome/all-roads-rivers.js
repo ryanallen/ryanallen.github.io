@@ -1113,6 +1113,13 @@ void main(){
 		if (refresh) shadowKeys[0] = shadowKeys[1] = null;
 		live = true;
 	}
+	// The list is sent up to the last plant that can show. A willow is the tallest, at under 20 m.
+	function reaching(S, m) {
+		const a = (m === thinNear ? willow : m).data;
+		if (!a) return m.n;
+		for (let i = m.n - 1; i >= 0; i--) { const x = a[i*8] - TOFF[0], z = a[i*8+1] - TOFF[1]; if (ballSeen(S, x, WATER + a[i*8+2] * .001 + .008 - curv(x,z), z, .03)) return i + 1; }
+		return 0;
+	}
 	function draw(vp, prog = solid, wide) {
 		const cliff = prog===shade ? cliffShadow : cascade;
 		if (live && shelf.n && cliff.ready) {
@@ -1122,9 +1129,11 @@ void main(){
 		}
 		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
+		const S = sides(vp).slice(0, prog===shade ? 4 : 5);
 		for (const m of [rocks, logs, wide ? thinNear : willow, wide ? null : willow.tips, thin, palm, papyrus, shoots, close, fans, fronds, iris]) if (m?.n) {
 			gl.bindVertexArray(m.vao);
-			gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,m.n);
+			const n = reaching(S, m);
+			if (n) gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,n);
 		}
 	}
 	function foam(vp) {
