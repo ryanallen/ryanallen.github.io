@@ -1029,7 +1029,7 @@ void main(){
 			} else if (g.drift) {
 				if (d < .34) add(leaves,g.drift);
 			} else if (g.crop) {
-				add(fans,g.items);
+				add(fans,plain && d > .22 ? g.half : g.items);
 				if (d < (plain ? .1 : .3)) add(fans,g.fine);
 				if (d < (plain ? .03 : .1)) { add(close,g.items); add(close,g.fine); }
 				if (d < (plain ? .018 : .05)) { add(fans,g.thick); add(close,g.thick); }
