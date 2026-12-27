@@ -796,6 +796,8 @@ void main(){
 	// as washed-up timber. Polar coordinates let the bank shader turn each
 	// crown toward the river without a second lighting or shadow program.
 	function shorePlant(type) {
+		// A willow for further off: the same tree with a third of its sprays, three times as wide, and no twigs.
+		const thin = type==="willowThin";
 		const v = [], ix = [], rng = rand(735), bark = [.069,.044,.026];
 		function point(x,y,z,color,light=1) {
 			v.push(Math.hypot(x,z),y,0,Math.atan2(z,x),color[0]*light,color[1]*light,-2,color[2]*light);
@@ -809,8 +811,10 @@ void main(){
 				const [X,Y,Z,r] = path[k], base=v.length/8;
 				for (let j=0;j<N;j++) {
 					const u=Math.cos(j*6.283/N)*r, w=Math.sin(j*6.283/N)*r, h=u*Math.cos(b);
-					const p=point(X+c*h-s*w,Y-u*Math.sin(b),Z+s*h+c*w,color,.48+rng()*.79), q=base+(j+1)%N;
-					if (k) ix.push(p-N,q-N,p,p,q-N,q);
+					const shade=.48+rng()*.79, M=thin ? 3 : N;
+					if (thin && (N<6 || j%(N/3))) continue;
+					const p=point(X+c*h-s*w,Y-u*Math.sin(b),Z+s*h+c*w,color,shade), q=base+(p-base+1)%M;
+					if (k) ix.push(p-M,q-M,p,p,q-M,q);
 				}
 			}
 		}
@@ -919,6 +923,16 @@ void main(){
 						let prev;
 						for (let j=0;j<=8;j++) {
 							const f=j/8, [A,B,C]=at(f), width=(.076+.23*rng())*(1-.96*f*f);
+							if (thin) {
+								const lit=.79+.48*rng()-.29*f, dim=.36+.48*rng();
+								if (j<7) { rng(); rng(); }
+								if (l%3 || j%2) continue;
+								const p=point(A-s*width*3,B,C+c*width*3,tint,lit);
+								point(A+s*width*3,B-.09,C-c*width*3,tint,dim);
+								if (j) ix.push(prev,prev+1,p,p,prev+1,p+1);
+								prev=p;
+								continue;
+							}
 							const p=point(A-s*width,B,C+c*width,tint,.79+.48*rng()-.29*f);
 							point(A+s*width,B-.09,C-c*width,tint,.36+.48*rng());
 							if (j) ix.push(prev,prev+1,p,p,prev+1,p+1);
@@ -929,7 +943,7 @@ void main(){
 								ix.push(p,p+1,tip);
 							}
 						}
-						if (l>2) continue;
+						if (thin || l>2) continue;
 						const strand=.54+fine()*1.33, side=fine()<.5 ? 1 : -1;
 						for (let j=0;j<=14;j++) {
 							const f=j/14, [A,B,C]=at(.25+f*.75), skew=side*(.04+.34*f);
@@ -945,12 +959,15 @@ void main(){
 				}
 			}
 			const tree = mesh(v,ix);
+			if (thin) return tree;
 			tree.tips = mesh(detail,faces);
 			return tree;
 		}
 		return mesh(v,ix);
 	}
-	const iris = shorePlant("iris"), logs = shorePlant("log"), willow = shorePlant("willow");
+	const iris = shorePlant("iris"), logs = shorePlant("log"), willow = shorePlant("willow"), thin = shorePlant("willowThin");
+	// The near willows again as thin ones, from the same list, for the wide shadow map.
+	const thinNear = Object.assign(vao([[thin.bufs[0],[4,4]],[willow.bufs[1],[4,4]]]),{count:thin.count}); gl.bindVertexArray(thinNear.vao); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,thin.index); gl.bindVertexArray(null);
 	// Keep the Nile geometry out of the initial Rome view.
 	let palm, papyrus, shoots;
 	const fronds = fernMesh();
@@ -1011,11 +1028,11 @@ void main(){
 				if (groups.length) { active.push(...groups); dirty = true; }
 			} while (pending.length && performance.now() < until);
 		}
-		const plain = P.quality === "Low", rev = cityRev + (plain ? .5 : 0); // the lowest quality draws fewer of a farm's plants
+		const plain = P.quality === "Low", tall = S.H, rev = `${cityRev} ${plain} ${tall}`, full = Math.max(.25,Math.min(.9,.3*tall/828)); // the lowest quality draws fewer of a farm's plants
 		if (!dirty && revision === rev) return;
 		revision = rev;
 		dirty = false;
-		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = willow.tips.n = 0;
+		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = thin.n = iris.n = logs.n = willow.tips.n = 0;
 		if (palm) palm.n = papyrus.n = shoots.n = 0;
 		if (y < .54) pierWakes(x,z);
 		const sown = typeof farmPlants === "function" ? [...farmPlants(x,z,1.45)] : [];
@@ -1033,7 +1050,7 @@ void main(){
 				if (d < (plain ? .1 : .3)) add(fans,g.fine);
 				if (d < (plain ? .03 : .1)) { add(close,g.items); add(close,g.fine); }
 				if (d < (plain ? .018 : .05)) { add(fans,g.thick); add(close,g.thick); }
-				if (g.trees.length) add(willow,g.trees);
+				if (g.trees.length) add(d < full ? willow : thin,g.trees);
 				if (g.umbels.length) {
 					if (!palm) { palm=shorePlant("palm"); papyrus=shorePlant("papyrus"); shoots=shorePlant("papyrusClose"); palm.n=papyrus.n=shoots.n=0; }
 					add(papyrus,g.umbels);
@@ -1058,7 +1075,7 @@ void main(){
 						}
 					}
 				} else if (g.trees.length) {
-					add(willow,g.trees);
+					add(d < Math.max(full,.32) ? willow : thin,g.trees);
 					if (d < .32) {
 						// Use the bank pass's existing near-detail fade.
 						g.tips ??= g.trees.map((v,i) => i%8 === 5 ? 1+v : v);
@@ -1072,7 +1089,8 @@ void main(){
 				if (a[2] <= .02 && a[2]+a[5] > .02 && d < .56) add(foamQuad,a);
 			}
 		}
-		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, willow.tips, logs]) upload(m);
+		for (const m of [fans, close, rocks, foamQuad, leaves, shelf, sprayCloud, fronds, iris, willow, willow.tips, thin, logs]) upload(m);
+		thinNear.n = willow.n;
 		if (palm) { upload(palm); upload(papyrus); upload(shoots); }
 	}
 	function prepare(at) {
@@ -1095,7 +1113,7 @@ void main(){
 		if (refresh) shadowKeys[0] = shadowKeys[1] = null;
 		live = true;
 	}
-	function draw(vp, prog = solid) {
+	function draw(vp, prog = solid, wide) {
 		const cliff = prog===shade ? cliffShadow : cascade;
 		if (live && shelf.n && cliff.ready) {
 			use(cliff,{uViewProj:vp});
@@ -1104,7 +1122,7 @@ void main(){
 		}
 		if (!live || !prog.ready || (!fans.n && !rocks.n)) return;
 		use(prog,{ uViewProj:vp, uWindAmt:.25 + P.wind/22 });
-		for (const m of [rocks, logs, willow, willow.tips, palm, papyrus, shoots, close, fans, fronds, iris]) if (m?.n) {
+		for (const m of [rocks, logs, wide ? thinNear : willow, wide ? null : willow.tips, thin, palm, papyrus, shoots, close, fans, fronds, iris]) if (m?.n) {
 			gl.bindVertexArray(m.vao);
 			gl.drawElementsInstanced(gl.TRIANGLES,m.count,gl.UNSIGNED_SHORT,0,m.n);
 		}
@@ -1125,5 +1143,5 @@ void main(){
 		}
 		gl.disable(gl.BLEND);
 	}
-	return { prepare, draw, shadow: vp => draw(vp, shade), foam, reeds, waterfall };
+	return { prepare, draw, shadow: (vp, wide) => draw(vp, shade, wide), foam, reeds, waterfall };
 })();
