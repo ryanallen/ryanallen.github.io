@@ -90,7 +90,7 @@ h1{font:400 min(24vh,21vw)/.76 Forum,Georgia,serif;margin:0 0 5vh;letter-spacing
 #saves div{display:flex;align-items:center;justify-content:space-between;gap:16px}
 #saves button{padding:11px}
 #saves svg{width:22px;height:22px;stroke-width:1.5}
-body:not(.ready) #menu,body:not(.ready) #saves{display:none}
+body:not(.ready) #menu,body:not(.ready) #saves,body:not(.ready) #credits,.listing #credits{display:none}
 .need{position:fixed;left:0;top:0;width:52px;height:52px;pointer-events:none;filter:drop-shadow(0 2px 5px #140c06b0);will-change:transform}
 .need svg{width:52px;height:52px}
 .need .face{fill:#2a1a10e0;stroke:#d9b46b;stroke-width:2.500}
@@ -105,7 +105,11 @@ body:not(.ready) #menu,body:not(.ready) #saves{display:none}
 [hidden]{display:none!important}
 .ready #wait{display:none}
 .playing #title{opacity:0}
-.playing #menu,.playing #saves{pointer-events:none;visibility:hidden}
+.playing #menu,.playing #saves,.playing #credits{pointer-events:none;visibility:hidden}
+#credits{position:absolute;right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));padding:12px;color:inherit;opacity:.4;pointer-events:auto;transition:opacity .15s;filter:drop-shadow(0 0 2px #17141099)}
+#credits:hover,#credits:focus-visible{opacity:1}
+#credits:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+#credits svg{width:20px;height:20px;stroke-width:1.500}
 #load{position:fixed;inset:0;background:#0e1731;transition:opacity .8s,visibility 0s .8s;pointer-events:none}
 #load img,#load>div{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
 #load[data-scene="1"]>img,#load [data-scene="1"] img{object-position:31% 30%}
@@ -138,7 +142,7 @@ body:not(.playing) #load{transition:opacity .5s}
 <div class="words"><button id="bundo">Undo</button><button id="home">Menu</button></div>
 </div>
 <div id="toast" role="status"></div>
-<div id="title"><h1>Pave<br>Rome</h1><div id="wait">Loading</div><div id="saves"></div><div id="menu" class="words"><button id="cont" hidden>Continue</button><button id="fresh">New</button><button id="older" hidden>Load</button></div></div>
+<div id="title"><h1>Pave<br>Rome</h1><div id="wait">Loading</div><div id="saves"></div><div id="menu" class="words"><button id="cont" hidden>Continue</button><button id="fresh">New</button><button id="older" hidden>Load</button></div><a id="credits" href="credits.html" target="_blank" rel="noopener" aria-label="Credits"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h11v13.500a2.500 2.500 0 01-2.500 2.500H4.500A2.500 2.500 0 002 15.500V14h9v1.500a2.500 2.500 0 002.500 2.500M5 2v12M8 6h5M8 9.500h5"/></svg></a></div>
 <script>
 // Leave the first view on screen while the smaller pictures decode at low priority.
 (() => {
