@@ -319,11 +319,12 @@ out vec3 vN, vAlb;
 out float vRock, vHeight;
 void main(){
 	vec2 p = iRoot.xy - uTerrOff;
+	bool sown = iInfo.x >= 2.0; // a farm's own plants stand on its painted ground
 	vec3 base = vec3(p.x, WATER + iRoot.z * .001 - groundCurve(p), p.y);
-	float d = distance(base,uCamPos), size = iRoot.w, seed = iInfo.x, t = aLeaf.y, kind = aLeaf.z;
+	float d = distance(base,uCamPos), size = iRoot.w, seed = sown ? iInfo.x - 2.0 : iInfo.x, t = aLeaf.y, kind = aLeaf.z;
 	float fade = 1.0-smoothstep(1.05,1.42,d);
 	gl_Position = vec4(2,2,2,1);
-	if (fade<=0.0 || clearBank(p)) return;
+	if (fade<=0.0 || !sown && clearBank(p)) return;
 	vec3 pos;
 	vRock = step(2.5,kind);
 	float a = seed*77.0+aPoint.w;
@@ -349,10 +350,12 @@ void main(){
 			vAlb = aLeaf.w>5.5 ? vec3(.15,.106,.042) : aLeaf.w<1.5 ? vec3(.08,.115,.019) : seed<.05 ? vec3(.32,.26,.16) : vec3(.034,.021,.012);
 		}else{
 			float width = aPoint.z;
+			if (sown && size<1.2) width *= .5;
 			if(kind==0.0) width *= 1.0+5.0*(1.0-detail)+38.0*smoothstep(.08,.5,d);
 			pos.xz = r*vec2(aPoint.x*size,width);
 			vec3 green = mix(vec3(.011,.043,.008),vec3(.127,.173,.026),.8*fract(iInfo.y)+seed*.2);
-			vAlb = mix(green,vec3(.29,.212,.074),smoothstep(.72,.99,fract(seed*3.0+aLeaf.x)))*(.29+t*.91);
+			vAlb = mix(green,vec3(.29,.212,.074),iInfo.y<0.0 ? .8 : smoothstep(sown ? .93 : .72,.99,fract(seed*3.0+aLeaf.x)))*(.29+t*.91);
+			if (sown) vAlb *= 1.45;
 		}
 		if (kind>.5) fade *= detail;
 		if (iInfo.y>=1.0) fade *= 1.0-smoothstep(.1,.24,d);
@@ -1008,19 +1011,34 @@ void main(){
 				if (groups.length) { active.push(...groups); dirty = true; }
 			} while (pending.length && performance.now() < until);
 		}
-		if (!dirty && revision === cityRev) return;
-		revision = cityRev;
+		const plain = P.quality === "Low", rev = cityRev + (plain ? .5 : 0); // the lowest quality draws fewer of a farm's plants
+		if (!dirty && revision === rev) return;
+		revision = rev;
 		dirty = false;
 		fans.n = close.n = rocks.n = foamQuad.n = leaves.n = shelf.n = sprayCloud.n = fronds.n = willow.n = iris.n = logs.n = willow.tips.n = 0;
 		if (palm) palm.n = papyrus.n = shoots.n = 0;
 		if (y < .54) pierWakes(x,z);
-		for (const g of active) {
-			const d = Math.hypot(g.x-x,g.z-z,y);
+		const sown = typeof farmPlants === "function" ? [...farmPlants(x,z,1.45)] : [];
+		if (sown.includes(null)) dirty = true; // some plots are still being laid
+		for (const g of [...active, ...sown]) {
+			if (!g) continue;
+			const d = Math.hypot(g.x-x,g.z-z,g.crop ? 0 : y);
 			if (d > 1.51) continue;
 			if (g.site) {
 				if (openSite(g)) ledge(g,d);
 			} else if (g.drift) {
 				if (d < .34) add(leaves,g.drift);
+			} else if (g.crop) {
+				add(fans,g.items);
+				if (d < (plain ? .1 : .3)) add(fans,g.fine);
+				if (d < (plain ? .03 : .1)) { add(close,g.items); add(close,g.fine); }
+				if (d < (plain ? .018 : .05)) { add(fans,g.thick); add(close,g.thick); }
+				if (g.trees.length) add(willow,g.trees);
+				if (g.umbels.length) {
+					if (!palm) { palm=shorePlant("palm"); papyrus=shorePlant("papyrus"); shoots=shorePlant("papyrusClose"); palm.n=papyrus.n=shoots.n=0; }
+					add(papyrus,g.umbels);
+					if (d < .27) add(shoots,g.umbels);
+				}
 			} else if (g.reed) {
 				add(fans,g.items);
 				if (d < .32) add(fans,g.fine);
