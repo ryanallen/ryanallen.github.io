@@ -1,3 +1,82 @@
+// The passage that closes behind you like a throat. It belongs to the story in quest.js and is packed into the same file.
+// How far shut each ring is follows from one thing only: how far behind the player it lies, on the sword's side. Nothing on the way out ever closes, and a ring opens ahead of anybody who turns back. So nobody can be caught in it, and there is nothing to save.
+const THROAT = (() => {
+	const STEP = .75, FROM = -12.55, N = 15, NEAR = .75, FULL = 2.1; // a ring to each rib: they stand every 0.75 m, the first just past the house. A ring starts to close this far behind the player, and is shut by there.
+	let lastZ;
+	const want = new Float32Array(20), now_ = new Float32Array(20), speed = new Float32Array(N + 1);
+	const ringZ = k => FROM - k * STEP, ease = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+	// The most a ring may be shut with the player at z. The picture lags a little, as muscle does, but never past this.
+	const most = (k, z) => ease((z - ringZ(k) - NEAR) / (FULL - NEAR)) + .6 * ease((z - ringZ(k) - FULL) / 1.5); // past 1 the bones are home and only the skin goes on, until nothing is left of the way
+	// The bones that reach across, sculpted once and stood in many places: root at 0, tip along +x, a meter long, bowed along +y. They grow out of both walls by turns, swing in from behind the wall and end up in the far one.
+	const ACROSS = 6, spots = Array.from({ length: (N + 1) * ACROSS }, () => new Float32Array(16)), some = x => { x = Math.sin(x * 12.9898 + 4.1) * 43758.5453; return x - Math.floor(x); };
+	function bones(middle) {
+		const out = []; let layers = 0;
+		for (let k = 0; k <= N && layers < 4; k++) {
+			const c = Math.min(1, now_[k]); if (c < .02) continue; layers++;
+			const z = ringZ(k), [mx, my] = middle(z), lean = (k % 2 ? 1 : -1) * (.3 + .25 * some(k + .5));
+			for (let j = 0; j < ACROSS; j++) {
+				const n = k * ACROSS + j, a = some(n), b = some(n + .37), side = (j + k) % 2 ? 1 : -1, in_ = ease(c * 1.18 - .18 * a), away_ = 1 - in_;
+				const high = (j + .5) / ACROSS * 2.3 - 1.15 + (b - .5) * .14, wide = 1.2 * Math.sqrt(Math.max(.12, 1 - high * high / 2.1)), t = (side > 0 ? Math.PI : 0) + lean * (.75 + .5 * a) + away_ * (.36 + .18 * b) * side, long = 2.45 + .35 * a, fat = 1.3 + .32 * b;
+				const x = mx + side * (wide + .14 + away_ * 2.2) , y = my + high + side * Math.sin(lean) * wide * .8 - away_ * .3, up = b > .5 ? 1 : -1, zz = z + (j % 3 - 1) * .15 + (a - .5) * .1, cs = Math.cos(t), sn = Math.sin(t);
+				const m = spots[n]; m.set([cs * long, sn * long, 0, 0, -sn * fat * up, cs * fat * up, 0, 0, 0, 0, fat, 0, x, y, zz, 1]); out.push(m);
+			}
+		}
+		return out;
+	}
+	return {
+		bones, STEP, FROM, N, ringZ, amount: now_, most,
+		// z: where the player stands along the passage. on: the sword is out. Calls shut(k) as a ring closes and open(k) as one gives way.
+		step(dt, z, on, shut, open) {
+			if (on ? lastZ === z : !this.on && lastZ === undefined) return;
+			lastZ = on ? z : undefined;
+			let any = false;
+			for (let k = 0; k <= N; k++) {
+				const top = on ? most(k, z) : 0, was = want[k]; want[k] = top;
+				if (was < .5 && top >= .5) shut?.(k); else if (was >= .5 && top < .5) open?.(k);
+				speed[k] += ((top - now_[k]) * 150 - speed[k] * 15) * Math.min(dt, .03); now_[k] = Math.max(0, now_[k] + speed[k] * Math.min(dt, .03));
+				if (now_[k] > top) { now_[k] = top; speed[k] = Math.min(0, speed[k]); }
+				any ||= now_[k] > .001;
+			}
+			this.on = any;
+		},
+		// A bowed shaft with stacked rings on each swollen joint. Distances along it are fractions of its length.
+		shaft() {
+			const v = [], i = [], sides = 14;
+			for (let k = 0; k <= 96; k++) {
+				const t = k / 96, y = .09 * Math.sin(Math.PI * t), slope = .09 * Math.PI * Math.cos(Math.PI * t);
+				const d = Math.min(Math.abs(t - .31), Math.abs(t - .68));
+				const collar = Math.exp(-410 * d * d) * (.024 + .012 * Math.cos(188 * d));
+				const radius = (.057 + .012 * Math.cos(t * 12) + collar) * Math.sqrt(Math.min(1, (1 - t) * 22));
+				for (let j = 0; j <= sides; j++) {
+					const a = 2 * Math.PI * j / sides, c = Math.cos(a), s = Math.sin(a), r = radius * (1 + .035 * Math.cos(5 * a + t * 12));
+					const m = v.length / 8, b = m - sides - 1;
+					v.push(t, y + c * r, s * r, -slope * c + .8 * Math.sin(188 * d) * Math.exp(-410 * d * d) * Math.sign((t < .5 ? t - .31 : t - .68)), c, s, t, j / sides);
+					if (j && k) i.push(b - 1, b, m, b - 1, m, m - 1);
+				}
+			}
+			return { v: new Float32Array(v), i: new Uint32Array(i) };
+		},
+		// The bands draw inward behind the reaching bones. The floor and everything ahead stay put.
+		PULL: `
+uniform vec4 uShut[5];
+uniform int uThroat;
+float ringShut(int i){ return uShut[i >> 2][i & 3]; }
+vec3 pulled(vec3 p){
+	float k = (${FROM} - p.z) / ${STEP};
+	if (uThroat == 0 || k < 0.0 || k > ${N}.0) return p;
+	int i = min(int(k), ${N-1});
+	float c = mix(ringShut(i), ringShut(i + 1), smoothstep(0.0, 1.0, k - float(i)));
+	if (c <= 0.0) return p;
+	float t = -12.5 - p.z;
+	vec2 mid = vec2(0.8 * sin(t * 0.3) * smoothstep(0.0, 4.0, t) * (1.0 - smoothstep(10.0, 13.0, t)), -5.08 - 1.3 * smoothstep(1.0, 11.0, t));
+	vec2 q = p.xy - mid;
+	float fold = 0.09 * sin(atan(q.y, q.x) * 9.0 + p.z * 4.0);
+	p.xy = mid + q * max(0.0, 1.0 - c * (0.24 + fold) - 0.81 * smoothstep(1.0, 1.55, c));
+	return p;
+}`
+	};
+})();
+
 "use strict";
 // The Stone's Shadow, part one. A road falls in, and under it is a house of Mithras with a black stone in it. Where the stone's shadow falls, the wall is not a wall.
 // The page loads this file only when a story is asked for. The story is in lore/story.md. Nothing here puts a word on the screen.
@@ -548,6 +627,15 @@ vec3 lightAway(vec3 p, Skin s, vec3 n, vec3 rd, int m, float ao, float graze){
 	if ((m >= 38 && m <= 40) || (m == 20 && p.z < -24.39)) return cliffLight(p, s, n, rd, m, ao, graze);
 	float bone = m == 34 ? 1.0 : 0.0;
 	if (m == 35) return poolLight(p, rd);
+	if (m == 43){
+		// Only the raised rings and the wet side facing the sword catch a sharp reflection.
+		vec3 toBlade = uBladeQ - p, lamp = normalize(toBlade);
+		float fall = 1.0 / (0.9 + dot(toBlade, toBlade));
+		float wet = pow(saturate(dot(reflect(rd, s.n), lamp)), 42.0);
+		float rim = pow(1.0 - saturate(dot(n, -rd)), 4.0);
+		vec3 ivory = mix(vec3(0.16, 0.084, 0.046), s.c, 0.33);
+		return ivory * (0.24 + 5.4 * fall * saturate(dot(s.n, lamp))) + vec3(1.0, 0.76, 0.48) * (1.9 * wet * fall + 0.055 * rim);
+	}
 	if (m == 41) return idolLight(p, s, rd, ao, graze * 63.0);
 	if (m == 42) return pitchLight(p, s.n, rd);
 	if (m == 34 || m == 36){
@@ -775,11 +863,11 @@ vec3 abyss(vec3 o, vec3 rd, out float far){
 		if (d < 0.004 * t + 0.03){ far = t; break; } t += max(d, 0.12); if (t > 560.0) return farThing(rd, haze);
 	}
 	if (far > 560.0) return farThing(rd, haze);
-	vec3 p = o + rd * far; float road = roadsAt(p.xz), fog = 1.0 - exp(-far * 0.0032); vec3 c;
+	vec3 p = o + rd * far; float road = roadsAt(p.xz), fog = 1.0 - exp(-far * mix(0.0032, 0.0014, road)); vec3 c;
 	vec2 e = vec2(0.5, 0.0); vec3 n;
 	#define TALL(q) ((1.0 - smoothstep(0.02, 0.55, roadsAt(q))) * (5.0 + 4.0 * (nq((q) * 0.05) + 0.5 * nq((q) * 0.13)) + 2.2 * ridge((q).x / 9.0 + 0.3 * sin((q).y * 0.07)) * ridge((q).y / 11.0)))
 	n = normalize(vec3(TALL(p.xz - e.xy) - TALL(p.xz + e.xy), 2.0 * e.x, TALL(p.xz - e.yx) - TALL(p.xz + e.yx)));
-	float glow = smoothstep(0.12, 0.85, road); c = vec3(0.035) * (0.4 + n.y) * COLD + COLD * pow(1.0 - max(dot(n, -rd), 0.0), 3.0) * 0.16; vec2 g = vec2(roadsAt(p.xz + vec2(3.0, 0.0)) - roadsAt(p.xz - vec2(3.0, 0.0)), roadsAt(p.xz + vec2(0.0, 3.0)) - roadsAt(p.xz - vec2(0.0, 3.0))); c += COLD * max(0.0, dot(n.xz, g)) * 0.7 + COLD * road * 0.12; c += (COLD + 0.08) * glow * (0.55 + 0.75 * glow) + COLD * smoothstep(0.03, 0.4, road) * 0.16; c *= mix(1.0, 0.0, 0.0) * (0.03 + 0.97 * uLit.z);
+	float glow = smoothstep(0.12, 0.85, road); c = vec3(0.035) * (0.4 + n.y) * COLD + COLD * pow(1.0 - max(dot(n, -rd), 0.0), 3.0) * 0.16; vec2 g = vec2(roadsAt(p.xz + vec2(3.0, 0.0)) - roadsAt(p.xz - vec2(3.0, 0.0)), roadsAt(p.xz + vec2(0.0, 3.0)) - roadsAt(p.xz - vec2(0.0, 3.0))); c += COLD * max(0.0, dot(n.xz, g)) * 0.7 + COLD * road * 0.12; c += (COLD + 0.08) * glow * (0.55 + 0.43 * glow) + COLD * smoothstep(0.03, 0.4, road) * 0.16; c *= mix(1.0, 0.0, 0.0) * (0.03 + 0.97 * uLit.z);
 	return mix(c, haze, fog);
 }
 #define EYE_RAY vec2 uv = gl_FragCoord.xy / uSize; vec3 w = viewRay(uv), rd = vec3(uTurnQ.x * w.x - uTurnQ.y * w.z, w.y, uTurnQ.y * w.x + uTurnQ.x * w.z)
@@ -797,7 +885,7 @@ vec3 wayOf(uint k){ vec2 e = unpackSnorm2x16(k); vec3 n = vec3(e, 1.0 - abs(e.x)
 float curls(vec2 q){ return nq(q * 1.1 + vec2(uTime * 0.035, uTime * 0.06)) + 0.5 * nq(q * 2.7 + vec2(-uTime * 0.05, uTime * 0.09)); }
 vec4 lowMist(vec3 rd, float from, float far){
 	float top = F + 0.83 + (uAway > 0 ? sink(uEyeQ.z) * step(uEyeQ.z, END) * step(0.0, -rd.z) : 0.0), a = from, b = min(far, from + 19.0); if (rd.z < -0.001) b = min(b, (-33.2 - uEyeQ.z) / rd.z); if (rd.y < -0.001) a = max(a, (top - uEyeQ.y) / rd.y); else if (uEyeQ.y > top) return vec4(0.0, 0.0, 0.0, 1.0);
-	if (a >= b) return vec4(0.0, 0.0, 0.0, 1.0); float dt = (b - a) / 12.0, jit = 0.46 + 0.08 * hash12(gl_FragCoord.xy), clear = 1.0; vec3 c = vec3(0.0), lit = vec3(0.55, 0.74, 0.62) * (0.15 + 0.85 * uLit.z);
+	if (a >= b) return vec4(0.0, 0.0, 0.0, 1.0); float dt = (b - a) / 12.0, jit = 0.46 + 0.08 * hash12(gl_FragCoord.xy), clear = 1.0; vec3 c = vec3(0.0), lit = mix(vec3(0.55, 0.74, 0.62), vec3(0.21, 0.19, 0.16), smoothstep(22.0, 27.0, -uEyeQ.z)) * (0.15 + 0.85 * uLit.z);
 	for (int i = 0; i < 11 + uOne; i++){
 		vec3 q = uEyeQ + rd * (a + dt * (float(i) + jit));
 		float ledge = 1.0 - smoothstep(-26.5, -24.0, q.z);
@@ -824,7 +912,10 @@ vec4 deepMist(vec3 o, vec3 rd, float far){
 	float dt = (b - a) / 9.0, jit = hash12(gl_FragCoord.xy + 7.0), clear = 1.0; vec3 c = vec3(0.0);
 	for (int i = 0; i < 8 + uOne; i++){
 		vec3 q = o + rd * (a + dt * (float(i) + jit)); float n = nq(q.xz * 0.045 + vec2(uTime * 0.012, 0.0)) + 0.5 * nq(q.xz * 0.12 - vec2(0.0, uTime * 0.02)), h = q.y - ABYSS, thick = smoothstep(4.6 + 2.2 * n, 0.0, h) * saturate(0.55 + 0.8 * n), road = roadsAt(q.xz);
-		float k = exp(-thick * 0.03 * dt); c += clear * (1.0 - k) * COLD * vec3(0.7, 1.0, 0.8) * (0.03 + 0.4 * road * exp(-max(h, 0.0) * 0.5) * uLit.z); clear *= k;
+		// Mist drifts between the streets. Leave the bright core of each road clear.
+		float k = exp(-thick * (1.0 - smoothstep(0.03, 0.60, road)) * 0.022 * dt);
+		c += clear * (1.0 - k) * vec3(0.20, 0.18, 0.15) * (0.1 + 0.9 * uLit.z);
+		clear *= k;
 	}
 	return vec4(c, clear);
 }
@@ -978,6 +1069,16 @@ void main(){
 		float scatter = glow * (1.0 - 0.74 * smoothstep(0.0, 0.85, rd.z));
 		c = mix(c, PALE * (0.035 + 0.85 * scatter) * uLit.z, 1.0 - exp(-max(0.0, t - 2.5) * (0.017 + 0.052 * scatter)));
 	}
+	if (other && uAway > 0 && uEyeQ.z > -25.0 && (m == 20 || m == 34 || m == 36)){
+		// Light through the skin falls on the inner edges of the ribs. The broad faces take warm reflected light.
+		float reach = uLit.z * smoothstep(-25.0, -21.0, uEyeQ.z) * (1.0 - smoothstep(0.0, 0.85, rd.z));
+		float depth = smoothstep(1.2, 6.0, t);
+		c += reach * (vec3(0.030, 0.019, 0.022) * (0.72 + 0.36 * lie.w) + c * (0.38 + 0.66 * depth));
+		if (m == 36 && s.shine < 0.10){
+			float web = smoothstep(0.25, 0.73, nq(vec2(p.z * 1.6, p.y * 3.1 + p.x))) * smoothstep(0.72, 1.13, abs(p.x - bend(p.z)));
+			c += reach * web * vec3(0.13, 0.21, 0.16) * (0.18 + 0.82 * depth);
+		}
+	}
 	if (other){ vec4 low = lowMist(rd, (g.y & 2048u) > 0u ? uintBitsToFloat(g.w) : 0.0, far); c = c * low.a + low.rgb; }
 	// The lamp in the upper room is seen through the same mist as the steps in front of it.
 	if (!other && uAway > 0 && rd.z > 0.0){
@@ -986,15 +1087,22 @@ void main(){
 		c = mix(c, PALE * 0.21, (0.26 + 0.24 * rise) * air * uLit.z);
 	}
 	if (uLit.x > 0.02) c *= 1.0 - 0.995 * seam;
-	c += airOn(rd, from, far); oC = vec4(max(c, 0.0) / uExposure * 0.62, said(far)); deepen(w, far);
+	c += airOn(rd, from, far);
+	if (other && m == 34){
+		// Even through mist the wet bone keeps its brown color.
+		float green = max(0.0, c.g - dot(c.rb, vec2(0.65, 0.35)));
+		c += green * vec3(0.84, -0.53, 0.22);
+	}
+	oC = vec4(max(c, 0.0) / uExposure * 0.62, said(far)); deepen(w, far);
 }`;
 	// The sculpted pieces, in meters round the hole. A pixel keeps how far, which way, what color, and how rough, how much metal, whether the shadow can open it, and what it is.
 	const VS_GEO = HEADER + `
 layout(location = 0) in vec3 aP; layout(location = 1) in vec3 aN; layout(location = 2) in vec2 aUv; layout(location = 3) in float aSoft;
-uniform float uTime; uniform int uSoft;
+uniform float uTime; uniform int uSoft, uDrawIn;
+${THROAT.PULL}
 uniform mat4 uPlaceQ; uniform vec3 uEyeQ, uCamFwd, uCamRight, uCamUp; uniform vec2 uTurnQ, uTanHalf; out vec3 vP, vN; out vec2 vUv;
 vec3 turnQ(vec3 w){ return vec3(uTurnQ.x * w.x - uTurnQ.y * w.z, w.y, uTurnQ.y * w.x + uTurnQ.x * w.z); }
-void main(){ vP = (uPlaceQ * vec4(aP, 1.0)).xyz; vN = transpose(inverse(mat3(uPlaceQ))) * aN; vUv = aUv; if (uSoft > 0 && aSoft > 0.0){ float side = sin(vP.x * 2.1 + vP.y * 1.7) * 1.2, a = 0.5 + 0.5 * sin(vP.z * 1.05 + uTime * 0.7 + side), b = 0.5 + 0.5 * sin(vP.z * 1.5 + uTime * 1.5 + side); vP += normalize(vN) * 0.08 * aSoft * mix(a * a, b * b, smoothstep(-16.0, -28.0, vP.z)); } vec3 d = vP - uEyeQ; float w = dot(d, turnQ(uCamFwd)); gl_Position = vec4(dot(d, turnQ(uCamRight)) / uTanHalf.x, dot(d, turnQ(uCamUp)) / uTanHalf.y, w - 0.04, w); }`;
+void main(){ vP = (uPlaceQ * vec4(aP, 1.0)).xyz; vN = transpose(inverse(mat3(uPlaceQ))) * aN; vUv = aUv; if (uSoft > 0 && aSoft > 0.0){ float side = sin(vP.x * 2.1 + vP.y * 1.7) * 1.2, a = 0.5 + 0.5 * sin(vP.z * 1.05 + uTime * 0.7 + side), b = 0.5 + 0.5 * sin(vP.z * 1.5 + uTime * 1.5 + side); vP += normalize(vN) * 0.08 * aSoft * mix(a * a, b * b, smoothstep(-16.0, -28.0, vP.z)); } if (uDrawIn > 0) vP = pulled(vP); vec3 d = vP - uEyeQ; float w = dot(d, turnQ(uCamFwd)); gl_Position = vec4(dot(d, turnQ(uCamRight)) / uTanHalf.x, dot(d, turnQ(uCamUp)) / uTanHalf.y, w - 0.04, w); }`;
 	const FS_GEO = HEADER + `
 in vec3 vP, vN; in vec2 vUv; uniform vec3 uEyeQ; uniform sampler2D uBaseQ, uBumpQ; uniform highp usampler2D uHitQ; uniform int uPast, uWhat, uOpens, uHave; uniform float uTime;
 layout(location = 0) out uvec4 oGeo;
@@ -1019,7 +1127,7 @@ void main(){
 	}
 	// Keep the angle of the bone before the normal map so its rim stays continuous at a distance.
 	uint graze = uWhat == 34 ? uint(63.0 * (1.0 - clamp(dot(n, uEyeQ - vP) / t, 0.0, 1.0)) + 0.5) : 0u;
-	vec2 e = b.xy * 2.0 - 1.0; if (k > 0.0) n = normalize((T * e.x + B * e.y) / sqrt(k) + n * sqrt(max(0.05, 1.0 - dot(e, e))));
+	vec2 e = b.xy * 2.0 - 1.0; if (uWhat == 43) e *= 0.34; if (k > 0.0) n = normalize((T * e.x + B * e.y) / sqrt(k) + n * sqrt(max(0.05, 1.0 - dot(e, e))));
 	n /= abs(n.x) + abs(n.y) + abs(n.z); vec2 o = n.z >= 0.0 ? n.xy : (1.0 - abs(n.yx)) * vec2(n.x < 0.0 ? -1.0 : 1.0, n.y < 0.0 ? -1.0 : 1.0);
 	// Bone and iron share the last quarter of the cliff texture.
 	uint material = uint(uWhat);
@@ -1168,7 +1276,9 @@ void main(){ EYE_RAY; SEEN; if (!gap) discard; float a; vec3 c = abyss(p, rd, a)
 				const size = [0, 1, 2].map(k => Math.abs(m[k]) * half[0] + Math.abs(m[4+k]) * half[1] + Math.abs(m[8+k]) * half[2]);
 				return { center, radius: Math.hypot(...size) + .09 };
 			});
-			piece(name, { v, i, base, bump, soft, drips: o.drips, places: o.places, bounds }); await new Promise(requestAnimationFrame);
+			piece(name, { v, i, base, bump, soft, drips: o.drips, places: o.places, bounds });
+			if (name === "passage-rib") piece("reach", { ...THROAT.shaft(), base, bump, what: 43, far: true, many: () => THROAT.on ? THROAT.bones(z => [bend(z), F + 1.12 + sink(z)]) : [] });
+			await new Promise(requestAnimationFrame);
 		}
 		window.SHADOWPIECES = 0;
 	}
@@ -1295,9 +1405,9 @@ void main(){ EYE_RAY; SEEN; if (!gap) discard; float a; vec3 c = abyss(p, rd, a)
 		const sculpt = (fb, past) => {
 			gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.viewport(0, 0, W, H); gl.enable(gl.DEPTH_TEST); gl.depthMask(true); gl.depthFunc(gl.LESS); gl.clearBufferuiv(gl.COLOR, 0, [0, 0, 0, 0]); gl.clearBufferfv(gl.DEPTH, 0, [1]);
 			for (const p of Object.values(pieces)) if (!!p.far === (S.away !== past)) {
-				use(progs[4], { ...vals, uPast: past ? 1 : 0, uBaseQ: p.base, uBumpQ: p.bump, uSoft: p.far ? 1 : 0, uWhat: p.what, uOpens: Number(p.opens) || 0 });
+				use(progs[4], { ...vals, uPast: past ? 1 : 0, uBaseQ: p.base, uBumpQ: p.bump, uSoft: p.far ? 1 : 0, uDrawIn: +(p === pieces["passage-rib"] || p.what === 36 || p === pieces["passage-spine"]), uShut: THROAT.amount, uThroat: +THROAT.on, uWhat: p.what, uOpens: Number(p.opens) || 0 });
 				gl.bindVertexArray(p.vao);
-				const places = p.places || [p.at()];
+				const places = p.many ? p.many() : p.places || [p.at()];
 				for (let k = 0; k < places.length; k++) {
 					const j = p.far && forward[2] > 0 ? places.length - 1 - k : k;
 					if (p.bounds && outside(p.bounds[j])) continue;
@@ -1362,6 +1472,8 @@ void main(){ EYE_RAY; SEEN; if (!gap) discard; float a; vec3 c = abyss(p, rd, a)
 	function enter() { const [x, z] = toLocal(cam.wx, cam.wz); S.under = true; S.vy = 0; S.feet = (stride.feet - S.y0) / M; S.eye = S.feet + 1.9; S.climb = 0; S.lx = x; S.lz = z; soundUnder(true); }
 	function surface(x, z) { S.under = S.away = false; [cam.wx, cam.wz] = toWorld(x, z); stride.feet = walkFloor(cam.wx, cam.wz); stride.air = false; stride.vx = stride.vz = 0; cam.wy = stride.feet + .0019; soundUnder(false); if (S.blade >= 1 && !S.done) { S.done = true; S.shake = 1.6; turnSound(); } keepTale(); }
 	// Takes the walking over from the game while the player is under the road.
+	const shutSound = k => { const v = 1 / (1 + .35 * Math.max(0, S.lz - THROAT.ringZ(k) - 1)), a = part(k * .618); if (!S.away || v < .3) return; tone(0, .55, 74 - 10 * a, 36, .34 * v); noise(0, .6, 520 - 120 * a, 110, .26 * v, 1.1); for (let i = 0; i < 3; i++) noise(.14 + .07 * i + .04 * a, .05, 1500 + 500 * a, 700, .07 * v, 5); };
+	const openSound = k => { if (S.away && S.lz - THROAT.ringZ(k) < 3) noise(0, .7, 130, 420, .12, .9); };
 	function walk(dt, forward, side, slow) {
 		if (quest.long?.busy && quest.long.walk(dt, forward, side, slow)) return true;
 		if (S.state !== "open") return false;
@@ -1428,6 +1540,7 @@ void main(){ EYE_RAY; SEEN; if (!gap) discard; float a; vec3 c = abyss(p, rd, a)
 			if (S.under && !cam.walk) { S.under = S.away = false; S.climb = 0; if (S.held) { S.held = false; S.lamp = LAMP.slice(); } soundUnder(false); keepTale(); }
 			S.close = (S.close || 0) + ((S.under ? 1 : 0) - (S.close || 0)) * (1 - Math.exp(-dt * 2.5));
 			S.shake = Math.max(0, S.shake - dt); { const near = smoothstep(.15, .9, nearStone()); S.dread += clamp(near - S.dread, -dt * .5, dt * (.08 + .14 * near)); } quest.birds += ((S.under ? 0 : 1) - quest.birds) * Math.min(1, dt * 3); hum(); dripSounds();
+			THROAT.step(dt, S.lz, S.under && S.blade >= 1, shutSound, openSound);
 			for (let i = agents.length; i--;) if (Math.hypot(agents[i].x - S.x, agents[i].z - S.z) < 6 * M) agents.splice(i, 1);
 			if (!S.asked) { S.asked = true; loadPieces().catch(() => {}); } // without the file the plain shapes stay
 			if (!S.under) return;
