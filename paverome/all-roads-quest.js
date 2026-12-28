@@ -1030,7 +1030,9 @@ void main(){
 		vec3 plane = normalize(vN) * (dot(vN, cross(px, py)) < 0.0 ? -1.0 : 1.0);
 		graze = uint(63.0 * clamp(dot(plane, normalize(vec3(0.78, 0.46, -0.59))), 0.0, 1.0) + 0.5);
 	}
-	oGeo = uvec4(floatBitsToUint(t), packSnorm2x16(o), four(a), four(vec4(b.b, b.a, 0.0, 0.0)) | (uint(uOpens) << 16) | (graze << 18) | material << 24);
+	// Keep the sign in each 16-bit half. Metal can return zero for packSnorm2x16 in this pass.
+	uvec2 bits = uvec2(ivec2(roundEven(clamp(o, -1.0, 1.0) * 32767.0)));
+	oGeo = uvec4(floatBitsToUint(t), (bits.x & 65535u) | (bits.y << 16), four(a), four(vec4(b.b, b.a, 0.0, 0.0)) | (uint(uOpens) << 16) | (graze << 18) | material << 24);
 }`;
 	const VS_MASK = HEADER + `
 layout(location = 0) in vec3 aP; uniform mat4 uPlaceQ; uniform vec3 uLampQ, uMaskX, uMaskY, uMaskZ;
