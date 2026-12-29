@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Whole Home Safety Inspection Report</title>
+<style>
+:root {
+  --ink: #17191c; --soft: #555c64; --line: #d9dde1; --page: #f3f4f5; --card: #fff;
+  --good: #0f7a43; --good-bg: #e6f4ec;
+  --concern: #f5bd02; --concern-bg: #fff6d6; --concern-ink: #6b5000;
+  --hazard: #c51f1f; --hazard-bg: #fdecec;
+  --bar: 64px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid #1d62d6; outline-offset: 2px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: 23px; line-height: 1.25; letter-spacing: -.01em; }
+h3 { font-size: 18px; line-height: 1.35; }
+
+.bar { position: sticky; top: 0; z-index: 5; min-height: var(--bar); background: var(--ink); color: #fff; display: flex; align-items: center; gap: 16px; padding: 8px max(16px, calc((100vw - 1120px) / 2 + 16px)); }
+.progress { flex: 1; min-width: 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.track { height: 6px; margin-top: 5px; border-radius: 3px; background: #454a50; overflow: hidden; max-width: 320px; }
+.track i { display: block; height: 100%; width: 0; background: #fff; }
+.btn { min-height: 48px; padding: 0 20px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-weight: 600; white-space: nowrap; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 28px 16px 80px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; color: var(--soft); font-size: 16px; }
+.legend span::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; background: var(--c); }
+.cols { display: grid; gap: 28px; margin-top: 24px; }
+nav { min-width: 0; }
+nav ul { list-style: none; margin: 0; padding: 0 0 6px; display: flex; gap: 8px; overflow-x: auto; }
+nav a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 0 14px; border-radius: 8px; background: #fff; border: 1px solid var(--line); color: var(--ink); text-decoration: none; white-space: nowrap; font-size: 15px; }
+nav small { color: var(--soft); font-size: 14px; font-variant-numeric: tabular-nums; }
+nav .red small { color: var(--hazard); font-weight: 700; }
+@media (min-width: 960px) {
+  .cols { grid-template-columns: 236px minmax(0, 1fr); }
+  nav ul { position: sticky; top: calc(var(--bar) + 20px); flex-direction: column; gap: 2px; }
+  nav a { background: none; border-color: transparent; }
+  nav a:hover { background: #fff; }
+}
+
+section { scroll-margin-top: calc(var(--bar) + 16px); margin-bottom: 40px; }
+section > h2 { margin-bottom: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.fields { padding: 20px; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.fields + .items { margin-top: 12px; }
+label.f { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; font-weight: 600; font-size: 16px; }
+label.f small { font-weight: 400; color: var(--soft); font-size: 15px; }
+input[type=text], input[type=date], textarea { width: 100%; min-height: 48px; padding: 11px 12px; border: 1px solid #a9b0b7; border-radius: 8px; background: #fff; font-weight: 400; font-size: 17px; }
+textarea { resize: vertical; display: block; }
+
+.item { padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: 0; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; }
+.row p { color: var(--soft); font-size: 15px; }
+.pick { display: flex; gap: 8px; flex: none; }
+.pick button { min-height: 52px; min-width: 88px; padding: 0 14px; border-radius: 8px; border: 2px solid var(--c); background: #fff; font-weight: 650; }
+.pick .good { --c: var(--good); } .pick .concern { --c: var(--concern); } .pick .hazard { --c: var(--hazard); }
+.pick button[aria-pressed=true] { background: var(--c); color: #fff; }
+.pick .concern[aria-pressed=true] { color: var(--ink); }
+.pick .cam { --c: var(--line); min-width: 52px; padding: 0; display: grid; place-items: center; }
+@media (max-width: 700px) {
+  .row { flex-direction: column; align-items: stretch; }
+  .pick button:not(.cam) { flex: 1; min-width: 0; padding: 0 6px; }
+}
+.why { margin-top: 14px; padding: 16px; border-radius: 8px; background: var(--hazard-bg); }
+.why.concern { background: var(--concern-bg); }
+.why b { display: block; color: var(--hazard); margin-bottom: 2px; }
+.why.concern b { color: var(--concern-ink); }
+.why textarea { margin-top: 12px; }
+.shots { display: flex; flex-wrap: wrap; gap: 12px; }
+.shots:not(:empty) { margin-top: 14px; }
+.shot { position: relative; }
+.shot img { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 8px; }
+.shot button { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(23,25,28,.85); color: #fff; font-size: 22px; line-height: 1; }
+.foot { display: flex; flex-wrap: wrap; gap: 12px; }
+.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+#msg { margin-top: 16px; padding: 14px 16px; border-radius: 8px; background: var(--hazard-bg); color: var(--hazard); font-weight: 600; }
+
+#report { background: #fff; max-width: 900px; margin: 28px auto 80px; padding: clamp(20px, 5vw, 48px); border-radius: 12px; border: 1px solid var(--line); }
+.meta { margin-top: 8px; color: var(--soft); }
+.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 24px 0 36px; }
+.totals div { padding: 14px 16px; border-radius: 8px; background: var(--b); color: var(--c); font-weight: 600; line-height: 1.3; }
+.totals strong { display: block; font-size: 34px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.block { margin-bottom: 36px; }
+.block > h2 { padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.line { padding: 14px 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.tag { flex: none; padding: 3px 12px; border-radius: 5px; background: var(--c); color: var(--t, #fff); font-size: 15px; font-weight: 650; }
+.t-good { --c: var(--good); } .t-concern { --c: var(--concern); --t: var(--ink); } .t-hazard { --c: var(--hazard); }
+.line p { margin-top: 6px; max-width: 65ch; white-space: pre-wrap; overflow-wrap: anywhere; }
+.line .where { color: var(--soft); font-size: 15px; margin: 0; }
+#report .shot img { width: 210px; height: 210px; }
+
+dialog { border: 0; border-radius: 12px; padding: 24px; max-width: 400px; }
+dialog::backdrop { background: rgba(0,0,0,.5); }
+dialog p { margin: 8px 0 20px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; font-size: 11pt; }
+  .bar, #form, dialog { display: none !important; }
+  #report, #report[hidden] { display: block !important; border: 0; padding: 0; margin: 0; max-width: none; }
+  .tag, .totals div { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .block > h2 { break-after: avoid; }
+  #report .shot img { width: 48mm; height: 48mm; }
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="progress"><span id="count"></span><div class="track"><i id="fill"></i></div></div>
+  <button class="btn" id="print" hidden>Print or save PDF</button>
+  <button class="btn" id="mode">Show report</button>
+</header>
+
+<main>
+  <div id="form" class="wrap">
+    <h1>Whole Home Safety Inspection Report</h1>
+    <div class="legend">
+      <span style="--c:var(--good)">Good condition, no attention needed this visit</span>
+      <span style="--c:var(--concern)">Area of concern</span>
+      <span style="--c:var(--hazard)">Safety hazard</span>
+    </div>
+    <p id="msg" role="alert" hidden></p>
+    <div class="cols">
+      <nav aria-label="Sections"><ul id="nav"></ul></nav>
+      <div>
+        <div id="sections"></div>
+        <div class="foot">
+          <button class="btn primary" id="done">Show report</button>
+          <button class="btn" id="reset">Start a new report</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <article id="report" hidden></article>
+</main>
+
+<dialog id="sure" aria-labelledby="sure-h">
+  <h2 id="sure-h">Start a new report?</h2>
+  <p>This clears every answer, note and photo on this one. Save it as a PDF first if you need it.</p>
+  <div class="foot">
+    <button class="btn primary" id="yes">Clear it</button>
+    <button class="btn" id="no">Keep it</button>
+  </div>
+</dialog>
+<input type="file" id="file" accept="image/*" multiple hidden>
+
+<script>
+// Each check is [id, question, why it is red, optional small print].
+// To change what a customer reads when an item is red, edit the third part.
+const SECTIONS = [
+  { id: 'home', name: 'About the job', fields: [
+    ['job', 'Job number'], ['date', 'Date', '', 'date'],
+    ['noticed', 'When did you notice the problem?'],
+    ['doing', 'What were you doing when it happened?'],
+    ['lastwork', 'When was the last time you had electrical work done in the home?'],
+    ['when', 'When would you like to take care of this?'],
+    ['else', 'Is there anything else you would like me to look at today?'],
+    ['years', 'How many years have you lived in this home?'],
+    ['maintrip', 'Has the main circuit breaker ever tripped?'],
+    ['trips', 'Do you have any breakers that trip under heavy usage?'],
+    ['kids', 'Do you ever have small children in the house?'],
+  ] },
+  { id: 'service', name: 'Main electrical service', fields: [
+    ['service-equip', 'Age, equipment type and brand, ampere rating'],
+  ], checks: [
+    ['disconnect', 'Is there a main disconnect?', 'There is no single switch to shut off all the power. In an emergency that costs time.'],
+    ['mast', 'Condition of mast/riser?', 'The mast holds up the wires that bring power to your home. If it is damaged or loose, those live wires can come down or let water in.'],
+    ['secured', 'All components secured properly?', 'Loose service equipment can shift and pull on live wires and connections.'],
+    ['aer', 'Are AER conductors sized correctly?', 'The wires bringing power in are the wrong size for this service. Wires that are too small overheat.'],
+    ['eyebolt', 'Condition of eyebolt?', 'The eyebolt anchors the overhead power line to your home. If it fails, the line can pull loose.'],
+    ['weatherhead', 'Condition of weatherhead?', 'The weatherhead keeps rain out of the pipe your power wires run through. When it is damaged, water can get down into the meter and panel.'],
+    ['ser', 'Is SER in good condition?', 'The cable that carries all the power into your home is worn or damaged. That can expose live wire and let water in.'],
+    ['driploop', 'Is there a proper drip loop on SER cable?', 'A drip loop makes rain fall off the wire before it reaches your home. Without one, water can follow the wire into the equipment.'],
+    ['meter', 'Is the meter socket in good condition?', 'A damaged meter socket can make a poor connection, which leads to heat, arcing and loss of power.'],
+    ['taps', 'There are no taps on main wires?', 'Something is connected to the main wires ahead of the main breaker, so the breaker cannot protect it or shut it off.'],
+  ] },
+  { id: 'panel', name: 'Main electrical panel', fields: [
+    ['panel-equip', 'Age, equipment type and brand, ampere rating'],
+    ['hot', 'Are any breakers running at a temperature 30° higher than ambient?', 'If so, which breakers and what do they control?'],
+    ['subpanel', 'Does the home have a subpanel?'],
+  ], checks: [
+    ['mainbreaker', 'Is the panel protected by a main breaker?', 'Without a main breaker, nothing in the panel limits the total load or shuts everything off at once.'],
+    ['bars', 'Wiring connected to neutral/ground bars?', 'Neutral and ground wires are not landed on their bars properly. A loose one can cause shock, flickering lights and damaged appliances.'],
+    ['afci', 'Are the AFCI breakers working correctly?', 'These breakers shut off power when they sense arcing, which is a common cause of electrical fires. They are missing or not working.'],
+    ['gfi', 'Are the GFI breakers working correctly?', 'These breakers cut power quickly to protect people from shock, mostly around water. They are missing or not working.'],
+    ['modern', 'Is the panel of modern manufacture?', 'A breaker box should be refurbished or replaced every 20 to 25 years. Breakers sit in the ON position for decades while they heat up and cool down every day. Like a door left shut for 20 years, an old breaker may stick and fail to trip when there is a fault.'],
+    ['water', 'Are there signs of water entering the panel?', 'Water inside a panel causes rust, bad connections and short circuits.'],
+    ['corrosion', 'Are there signs of corrosion?', 'Corrosion eats into the metal bar and wires inside the breaker box. That leads to bad connections, arcing, heat buildup and, in time, electrical failure.'],
+    ['sec', 'Is SEC correct size for panel rating?', 'The main wires feeding the panel do not match its rating. Wires that are too small can overheat before the breaker trips.'],
+    ['ul', 'Are all breakers UL listed for this panel?', 'Some breakers were not tested or approved for this panel. They may fit poorly, run hot or fail to trip.'],
+    ['breakersize', 'Are all breakers sized correctly for wire?', 'A breaker that is too big for its wire lets the wire overheat inside the wall before it trips.'],
+    ['al120', 'Aluminum wiring used on 120 volt circuits?', 'Aluminum wire on these circuits tends to loosen at its connections over time. Loose connections get hot and can start a fire.'],
+    ['doubletap', 'Are there any double tapped wires?', 'Two wires are under one screw made for one. They can work loose, arc and overheat.'],
+    ['bonded', 'Is the panel properly bonded for safety?', 'Without proper bonding, metal parts can stay live after a fault and the breaker may not trip.'],
+    ['connectors', 'Proper connectors on wires at panel?', 'Without the right connectors, the sharp metal edge of the panel can cut into the wires.'],
+    ['tight', 'Are all connections tight?', 'Loose connections arc and heat up. That damages the panel and can start a fire.'],
+    ['antiox', 'Is there anti-oxidant on all AL wire?', 'Bare aluminum builds up a coating that makes a poor, hot connection. The compound that prevents it is missing.'],
+    ['cover', 'Is the panel cover in good condition?', 'The cover keeps people away from live parts and helps contain sparks. A damaged or missing one does neither.'],
+    ['labeled', 'Is the panel properly labeled?', 'Without clear labels, nobody can quickly shut off the right circuit in an emergency or before a repair.'],
+    ['kos', 'Are all KOs sealed?', 'There are open holes in the panel. Fingers, pests and debris can reach live parts, and sparks can get out.'],
+    ['onewire', 'One wire connected to each breaker/fuse?', 'More than one wire is on a breaker or fuse made for one. The connection can loosen and the circuit can be overloaded.'],
+    ['separated', 'Are grounds and neutrals separated?', 'When grounds and neutrals are mixed where they should be apart, normal current can flow on metal parts people touch.'],
+    ['burning', 'Signs of burning/discoloration on breakers or busbar?', 'Burn marks or discoloration are a strong sign of a failing breaker or an overload. This can permanently damage the breaker box, the breakers and whatever they power.'],
+  ] },
+  { id: 'surge', name: 'Surge suppression', checks: [
+    ['surge-main', 'Is there a main surge suppression device?', 'Nothing is protecting the whole home from power surges, which can ruin appliances and electronics in an instant.'],
+    ['surge-ac', 'Are A/C units protected by surge suppression?', 'The A/C has costly electronics and motors, and a power surge can damage them.'],
+    ['surge-cable', 'Are cable lines protected by surge suppression?', 'A surge can also come in on the cable line and damage TVs, modems and anything connected to them.'],
+  ] },
+  { id: 'ground', name: 'Grounding system', checks: [
+    ['rod', 'Is there a ground rod present?', 'No ground rod was found. It gives lightning and large surges a path into the earth instead of through your home.'],
+    ['rods2', 'Are there 2 ground rods?', 'One rod alone often does not make a good enough connection to the earth. A second rod fixes that.'],
+    ['rodwire', 'Is the wire to the ground rods the correct size?', 'The ground wire is the wrong size, so it may not hold up when a large surge or lightning hits.'],
+    ['rodclamp', 'Does the ground rod have the proper clamp?', 'The wrong clamp can corrode or come loose underground, which disconnects your grounding without any sign of it.'],
+    ['waterground', 'Is there a water pipe ground?', 'Metal water pipes that are not grounded can become live during a fault and shock anyone who touches a faucet.'],
+    ['valve', 'Does the water ground go to the valve?', 'The ground is not connected at the right spot on the water line, so a repair or plastic pipe can break the path.'],
+    ['waterwire', 'Is the water ground wire the correct size?', 'The wire is the wrong size to safely carry a fault away from your water pipes.'],
+    ['waterclamp', 'Is the water pipe ground clamp in good condition?', 'A corroded or loose clamp means the water pipe ground may not work when it is needed.'],
+    ['groundconn', 'Is the connector for the ground wires approved?', 'The connector is not made for this job. It can corrode or loosen and break the ground path.'],
+    ['gas', 'Is there a gas pipe ground?', 'Metal gas pipe that is not bonded can become live during a fault or a lightning strike, and a spark near gas is dangerous.'],
+  ] },
+  { id: 'smoke', name: 'Smoke and CO detectors', checks: [
+    ['smoke-age', 'Are smoke detectors 10+ years old?', 'Smoke detectors are only good for 10 years, no matter the brand or type. After that they may not sense smoke.', 'Date of manufacture?'],
+    ['smoke-work', 'Are all smoke detectors operational?', 'One or more smoke detectors did not work, so that part of the home has no warning if there is a fire.'],
+    ['co-age', 'Are CO detectors 7+ years old?', 'These CO detectors are past their life, which is about 7 years from the date they were made. You cannot see, taste or smell carbon monoxide. It can come from a cracked furnace, a leaky water heater flue or a running car. Every level of the home should have a working CO detector.', 'Date of manufacture?'],
+    ['smoke-wired', 'Are all smoke detectors hard-wired?', 'Hard-wired detectors are linked together. When one senses smoke they all go off, which gives everyone more time to get out.'],
+    ['smoke-color', 'Are smoke detectors showing signs of discoloration?', 'Yellowed or stained detectors are usually old or have been through heat or smoke. They should not be relied on.'],
+    ['smoke-dual', 'Are smoke detectors dual sensing?', 'One type of sensor is better at fast, flaming fires and the other at slow, smoldering ones. These detectors only have one.', 'Photoelectric and ionization both present?'],
+  ] },
+  { id: 'hvac', name: 'Furnace and A/C wiring', checks: [
+    ['ac-breaker', 'Is A/C breaker sized correctly?', 'A breaker that is too large will not protect the A/C or its wiring. One that is too small will keep tripping.'],
+    ['ac-wiring', 'Is A/C wiring done correctly?', 'The A/C draws a lot of power. Wiring problems here can overheat and damage the unit.'],
+    ['ac-disc', 'Is A/C disconnect switch sized correctly?', 'The shutoff at the unit is the wrong size for the load, so it can overheat or fail.'],
+    ['furnace-breaker', 'Is furnace breaker sized correctly?', 'The breaker does not match the furnace, so it may not shut off when it should.'],
+    ['furnace-circuit', 'Is furnace on a dedicated circuit?', 'The furnace shares its circuit. Something else on it can trip the breaker and leave you without heat.'],
+  ] },
+  { id: 'wiring', name: 'General wiring conditions', checks: [
+    ['threewire', 'Are all outlets grounded 3 wire type?', 'Outlets without a ground leave people and electronics with less protection when something goes wrong.'],
+    ['alwire', 'Is house wired with AL wire?', 'Aluminum house wiring tends to loosen at outlets and switches. Those loose connections get hot and can start a fire.'],
+    ['backstab', 'Are the devices back stabbed wired?', 'The wires were pushed into the back of the outlet or switch instead of being held under a screw. As they heat up and cool down they work loose, which can cause arcing, sparks and overheating. We recommend replacing these devices and connecting them under the screws.'],
+    ['switches', 'Are all switches properly grounded?', 'Every switch should be grounded so you do not get shocked if the switch fails.'],
+    ['outlets', 'Are all outlets operational?', 'A dead outlet can mean a loose or broken connection inside the wall.'],
+    ['plates', 'All cover plates are on?', 'A missing cover plate leaves live parts within reach, especially for small children.'],
+    ['splices', 'Are there any open splices?', 'Wires are joined outside of a covered box. If the joint sparks or gets hot, nothing contains it.'],
+    ['polarity', 'Is the polarity correct on all outlets?', 'The wires are swapped on an outlet. Parts of a lamp or appliance can stay live even when it is switched off.'],
+    ['lights', 'Are all lights and fans operational?', 'A light or fan that does not work can point to a failed switch, a loose wire or a bad fixture.'],
+    ['exposed', 'Is there any unprotected exposed surface wiring?', 'Wiring out in the open can be cut, pinched or worn through, which exposes live wire.'],
+    ['cords', 'Are extension cords being used for wiring?', 'Extension cords are for short term use. Used as permanent wiring they can overheat and wear out where you cannot see it.'],
+    ['window-ac', 'Are window A/C units on dedicated circuits?', 'A window A/C draws a lot of power. Sharing a circuit can overload it.'],
+    ['bath', 'Are bathroom outlets GFCI protected?', 'Outlets near water need GFCI protection, which cuts the power quickly before a shock can seriously hurt someone.'],
+    ['gfci', 'Are all GFCI devices working properly?', 'A GFCI device failed its test. The outlet may still have power but no longer protects you from shock.'],
+  ] },
+  { id: 'kitchen', name: 'Kitchen', checks: [
+    ['kitchen2', 'Are there 2 circuits for kitchen outlets?', 'Kitchen appliances draw a lot of power. With only one circuit for the outlets, it is easy to overload.'],
+    ['kitchen-gfci', 'Are kitchen outlets GFCI protected?', 'Kitchen outlets are close to water and need GFCI protection, which cuts the power quickly before a shock can seriously hurt someone.'],
+    ['kitchen-ded', 'Are all kitchen appliances on dedicated circuits?', 'Large appliances that share a circuit can overload it, trip breakers and overheat the wiring.'],
+  ] },
+  { id: 'outside', name: 'Outside wiring', checks: [
+    ['out', 'Is there an outside outlet?', 'With no outside outlet, people run extension cords through doors and windows, which can damage the cord and cause a shock.'],
+    ['out-gfci', 'Is the outside outlet GFCI protected?', 'Outside outlets get wet. Without GFCI protection there is a serious risk of shock.'],
+    ['out-cover', 'Does the outlet have an in-use cover?', 'Without a cover that closes over a plugged in cord, rain can get into the outlet while you use it.'],
+    ['security', 'Are there security lights?', 'Security lights are missing or not working, which leaves the outside of the home dark.', 'If so, do they work?'],
+    ['doorbell', 'Does the doorbell system work?', 'The doorbell did not work. The cause may be the button, the wiring or the transformer that powers it.'],
+  ] },
+  { id: 'notes', name: 'Additional notes', fields: [
+    ['findings', 'Notes and other findings', '', 'long'],
+    ['homeowner', 'Instructions for homeowner', '', 'long'],
+  ] },
+];
+const LABEL = { good: 'Good', concern: 'Concern', hazard: 'Hazard' };
+const CHECKS = SECTIONS.flatMap(s => (s.checks || []).map(c => ({ id: c[0], q: c[1], why: c[2], sub: c[3], sec: s })));
+
+const $ = id => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else if (k in n) n[k] = v;
+    else n.setAttribute(k, v);
+  }
+  n.append(...kids.filter(k => k != null && k !== ''));
+  return n;
+}
+
+// Everything stays in this browser. Answers are one record, each photo is its own.
+const blank = () => ({ marks: {}, notes: {}, fields: { date: new Date().toLocaleDateString('en-CA') }, shots: {} });
+let state = blank();
+const photos = {};
+let db = null, timer = 0;
+const warn = text => { $('msg').textContent = text; $('msg').hidden = false; };
+const openDb = () => new Promise((ok, no) => {
+  const r = indexedDB.open('home-inspection', 1);
+  r.onupgradeneeded = () => r.result.createObjectStore('kv');
+  r.onsuccess = () => ok(r.result);
+  r.onerror = () => no(r.error);
+});
+function put(run) {
+  if (!db) return;
+  const t = db.transaction('kv', 'readwrite');
+  t.onabort = () => warn('This device is out of room, so the last change was not saved. Save the report as a PDF now.');
+  run(t.objectStore('kv'));
+}
+function saveNow() { clearTimeout(timer); timer = 0; put(s => s.put(state, 'answers')); }
+function save() { clearTimeout(timer); timer = setTimeout(saveNow, 250); }
+addEventListener('pagehide', () => timer && saveNow());
+document.addEventListener('visibilitychange', () => document.hidden && timer && saveNow());
+async function load() {
+  db = await openDb();
+  await new Promise((ok, no) => {
+    const r = db.transaction('kv').objectStore('kv').openCursor();
+    r.onsuccess = () => {
+      const c = r.result;
+      if (!c) return ok();
+      if (c.key === 'answers') state = c.value; else photos[c.key] = c.value;
+      c.continue();
+    };
+    r.onerror = () => no(r.error);
+  });
+}
+
+function field([id, label, hint, kind]) {
+  const input = el(kind === 'long' ? 'textarea' : 'input', { value: state.fields[id] || '', oninput: e => { state.fields[id] = e.target.value; save(); } });
+  if (kind === 'long') input.rows = 4; else input.type = kind || 'text';
+  return el('label', { className: 'f' }, el('span', {}, label, hint ? el('small', {}, el('br'), hint) : null), input);
+}
+
+function shotList(id, canRemove) {
+  return (state.shots[id] || []).filter(k => photos[k]).map((k, i) => el('div', { className: 'shot' },
+    el('img', { src: photos[k], alt: 'Photo ' + (i + 1) }),
+    canRemove ? el('button', { type: 'button', 'aria-label': 'Remove photo ' + (i + 1), onclick: () => {
+      state.shots[id] = state.shots[id].filter(x => x !== k);
+      delete photos[k];
+      put(s => s.delete(k)); saveNow(); draw[id]();
+    } }, '×') : null));
+}
+
+const draw = {};
+function check(c) {
+  const btns = Object.keys(LABEL).map(m => el('button', { type: 'button', className: m, onclick: () => {
+    if (state.marks[c.id] === m) delete state.marks[c.id]; else state.marks[c.id] = m;
+    save(); draw[c.id](); tally();
+  } }, LABEL[m]));
+  const cam = el('button', { type: 'button', className: 'cam', 'aria-label': 'Add a photo: ' + c.q, onclick: () => { target = c.id; $('file').click(); } });
+  cam.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg>';
+  const title = el('b'), text = el('span');
+  const note = el('textarea', { rows: 2, placeholder: 'Add a note', 'aria-label': 'Note: ' + c.q, value: state.notes[c.id] || '', oninput: e => { state.notes[c.id] = e.target.value; save(); } });
+  const why = el('div', {}, title, text, note);
+  const shots = el('div', { className: 'shots' });
+  draw[c.id] = () => {
+    const m = state.marks[c.id];
+    btns.forEach(b => b.setAttribute('aria-pressed', b.className === m));
+    why.className = 'why ' + (m || '');
+    why.hidden = m !== 'hazard' && m !== 'concern';
+    title.textContent = m === 'hazard' ? 'Why this is red' : 'Area of concern';
+    text.textContent = m === 'hazard' ? c.why : '';
+    shots.replaceChildren(...shotList(c.id, true));
+  };
+  draw[c.id]();
+  return el('div', { className: 'item', role: 'group', 'aria-label': c.q },
+    el('div', { className: 'row' }, el('div', {}, el('h3', {}, c.q), c.sub ? el('p', {}, c.sub) : null), el('div', { className: 'pick' }, ...btns, cam)),
+    why, shots);
+}
+
+function build() {
+  $('nav').replaceChildren(...SECTIONS.map(s => el('li', {}, el('a', { href: '#' + s.id, id: 'nav-' + s.id }, s.name, el('small')))));
+  $('sections').replaceChildren(...SECTIONS.map(s => el('section', { id: s.id }, el('h2', {}, s.name),
+    s.fields ? el('div', { className: 'card fields' }, ...s.fields.map(field)) : null,
+    s.checks ? el('div', { className: 'card items' }, ...CHECKS.filter(c => c.sec === s).map(check)) : null)));
+  tally();
+}
+
+function tally() {
+  const done = CHECKS.filter(c => state.marks[c.id]).length;
+  $('count').textContent = done + ' of ' + CHECKS.length + ' checked';
+  $('fill').style.width = done / CHECKS.length * 100 + '%';
+  for (const s of SECTIONS) {
+    if (!s.checks) continue;
+    const marks = s.checks.map(c => state.marks[c[0]]).filter(Boolean);
+    const red = marks.filter(m => m === 'hazard').length;
+    const a = $('nav-' + s.id);
+    a.className = red ? 'red' : '';
+    a.lastChild.textContent = red ? red + ' red' : marks.length + '/' + s.checks.length;
+  }
+}
+
+function report() {
+  const by = m => CHECKS.filter(c => state.marks[c.id] === m);
+  const f = state.fields;
+  const line = (c, where) => {
+    const m = state.marks[c.id], note = (state.notes[c.id] || '').trim();
+    return el('div', { className: 'line' },
+      el('div', { className: 'head' }, el('div', {}, where ? el('p', { className: 'where' }, c.sec.name) : null, el('h3', {}, c.q)), el('span', { className: 'tag t-' + m }, LABEL[m])),
+      m === 'hazard' ? el('p', {}, c.why) : null,
+      m !== 'good' && note ? el('p', {}, 'Note: ' + note) : null,
+      el('div', { className: 'shots' }, ...shotList(c.id)));
+  };
+  const answer = ([id, label]) => el('div', { className: 'line' }, el('h3', {}, label), el('p', {}, f[id].trim()));
+  const total = (m, text) => el('div', { style: `--b:var(--${m}-bg);--c:var(--${m === 'concern' ? 'concern-ink' : m})` }, el('strong', {}, String(by(m).length)), text);
+  const date = f.date ? new Date(f.date + 'T12:00').toLocaleDateString('en-US', { dateStyle: 'long' }) : '';
+  const bad = [...by('hazard'), ...by('concern')];
+  const blocks = SECTIONS.map(s => {
+    const lines = [
+      ...(s.fields || []).filter(([id]) => id !== 'job' && id !== 'date' && (f[id] || '').trim()).map(answer),
+      ...CHECKS.filter(c => c.sec === s && state.marks[c.id] === 'good').map(c => line(c)),
+    ];
+    return lines.length ? el('div', { className: 'block' }, el('h2', {}, s.name), ...lines) : null;
+  });
+  $('report').replaceChildren(...[
+    el('h1', {}, 'Whole Home Safety Inspection Report'),
+    el('p', { className: 'meta' }, [(f.job || '').trim() && 'Job ' + f.job.trim(), date].filter(Boolean).join(', ')),
+    el('div', { className: 'totals' }, total('hazard', 'Safety hazards'), total('concern', 'Areas of concern'), total('good', 'Good condition')),
+    bad.length ? el('div', { className: 'block' }, el('h2', {}, 'Needs attention'), ...bad.map(c => line(c, true))) : null,
+    ...blocks,
+  ].filter(Boolean));
+}
+
+function show(on) {
+  if (on) report();
+  $('report').hidden = !on; $('form').hidden = on; $('print').hidden = !on;
+  $('mode').textContent = on ? 'Back to form' : 'Show report';
+  scrollTo({ top: on ? 0 : show.y || 0, behavior: 'instant' });
+}
+$('mode').onclick = () => { const on = $('report').hidden; if (on) show.y = scrollY; show(on); };
+$('done').onclick = () => { show.y = 0; show(true); };
+$('print').onclick = () => print();
+addEventListener('beforeprint', report);
+
+let target = null;
+$('file').onchange = async e => {
+  const files = [...e.target.files], id = target;
+  e.target.value = '';
+  for (const file of files) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = new Image(); img.src = url; await img.decode();
+      const k = Math.min(1, 1200 / Math.max(img.naturalWidth, img.naturalHeight));
+      const cv = el('canvas', { width: Math.round(img.naturalWidth * k), height: Math.round(img.naturalHeight * k) });
+      cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+      const key = 'photo-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7);
+      photos[key] = cv.toDataURL('image/jpeg', .8);
+      (state.shots[id] ||= []).push(key);
+      put(s => s.put(photos[key], key));
+    } catch { warn('That photo could not be opened. Try taking it again.'); }
+    finally { URL.revokeObjectURL(url); }
+  }
+  saveNow(); draw[id]();
+};
+
+$('reset').onclick = () => $('sure').showModal();
+$('no').onclick = () => $('sure').close();
+$('yes').onclick = () => {
+  clearTimeout(timer); timer = 0;
+  state = blank();
+  for (const k in photos) delete photos[k];
+  put(s => s.clear());
+  $('sure').close(); build(); scrollTo({ top: 0, behavior: 'instant' });
+};
+
+load().catch(() => warn('This browser will not save the report. Keep this page open until you have saved the PDF.')).then(build);
+</script>
+</body>
+</html>
