@@ -350,9 +350,14 @@ dialog div { display: grid; gap: 10px; }
 </main>
 <div id="dock"></div>
 
+<dialog id="pdf" aria-labelledby="pdf-h" aria-describedby="pdf-info">
+  <h3 id="pdf-h">PDF export is unavailable</h3>
+  <p id="pdf-info">You can still review and edit your report here.</p>
+  <form method="dialog"><div><button class="btn" autofocus>Close</button></div></form>
+</dialog>
 <dialog id="sure" aria-labelledby="sure-h">
   <h3 id="sure-h">Start a new report?</h3>
-  <p>This clears every answer, note and photo on this one. Save it as a PDF first if you need it.</p>
+  <p>This clears every answer, note and photo on this report. You can’t undo this.</p>
   <div><button class="btn" id="yes">Clear it</button><button class="btn quiet" id="no">Keep it</button></div>
 </dialog>
 <input type="file" id="file" accept="image/*" multiple hidden>
@@ -521,7 +526,7 @@ const openDb = () => new Promise((ok, no) => {
 function put(run) {
   if (!db) return;
   const t = db.transaction('kv', 'readwrite');
-  t.onabort = () => warn('This device is out of room, so the last change was not saved. Save the report as a PDF now.');
+  t.onabort = () => warn('This device is out of room, so the last change was not saved. Keep this page open and free up space before trying again.');
   run(t.objectStore('kv'));
 }
 function saveNow() { clearTimeout(timer); timer = 0; put(s => s.put(state, 'answers')); }
@@ -852,7 +857,7 @@ function tally() {
   highlight(s?.checks ? Array.from($('sec-' + here).querySelectorAll('.item')).find(item => !state.marks[item.dataset.check]) : null);
   // The buttons at the bottom
   let dock;
-  if (v === 'report') dock = [btn('Back', { href: here ? '#' + here : '#', className: 'btn quiet' }), btn('Print or save PDF', { onclick: () => print() })];
+  if (v === 'report') dock = [btn('Back', { href: here ? '#' + here : '#', className: 'btn quiet' }), btn('Save as PDF', { 'aria-haspopup': 'dialog', onclick: () => $('pdf').showModal() })];
   else if (v === 'house') {
     const next = done ? AREAS.find(a => tallyOf(a).done < tallyOf(a).all) : SECTIONS[0];
     dock = next ? [done ? btn('Report', { href: '#report', className: 'btn quiet' }) : null, btn(done ? 'Continue' : 'Start inspection', { href: '#' + next.id })] : [btn('See the report', { href: '#report' })];
@@ -970,7 +975,7 @@ $('yes').onclick = () => {
   $('sure').close(); spot.house = 0; build();
 };
 
-load().catch(() => warn('This browser will not save the report. Keep this page open until you have saved the PDF.')).then(build);
+load().catch(() => warn('This browser will not save the report. Keep this page open to avoid losing your work.')).then(build);
 </script>
 </body>
 </html>
