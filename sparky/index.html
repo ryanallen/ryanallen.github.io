@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#101317">
+<meta name="theme-color" content="#10151d">
 <title>Whole Home Safety Inspection Report</title>
 <link rel="preload" href="/sparky/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -14,10 +14,19 @@
   --ink: #17191c; --soft: #555c64; --line: #d9dde1; --page: #f3f4f5;
   --good: #0f7a43; --concern: #f5bd02; --hazard: #c51f1f;
   --good-bg: #e6f4ec; --concern-bg: #fff6d6; --hazard-bg: #fdecec; --concern-ink: #6b5000;
-  --night: #101317; --night-line: #2b3138; --night-soft: #a3adb7;
+  --night: #10151d; --night-line: #29323f; --night-soft: #aab9cb;
+  --blue: #74dbff; --surface: #1b2430; --edge: #364253;
   --good-lit: #3ecf85; --concern-lit: #ffc928; --hazard-lit: #ff5a50;
   --dock: calc(76px + env(safe-area-inset-bottom));
   --ease: cubic-bezier(.22, 1, .36, 1);
+}
+@media screen {
+  :root {
+    color-scheme: dark;
+    --ink: #f0f4fa; --soft: var(--night-soft); --line: var(--night-line); --page: var(--night);
+    --good: #57dda2; --concern: #ffce61; --hazard: #ff827a;
+    --concern-ink: var(--concern); --concern-bg: #332b1e; --hazard-bg: #372327;
+  }
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -32,14 +41,20 @@ p { font-weight: 500; }
 h1 { font-size: clamp(33px, 9vw, 40px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
 h3 { font-size: 19px; line-height: 1.28; }
 
-.btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 20px; border-radius: 10px; border: 0; background: var(--ink); color: #fff; font-weight: 600; font-size: 18px; text-decoration: none; }
-.btn.quiet { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 20px; border-radius: 10px; border: 0; background: var(--blue); color: var(--night); font-weight: 600; font-size: 18px; text-decoration: none; }
+.btn.quiet { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--edge); }
 .btn:active, .pick button:active { transform: scale(.97); }
 
 /* House side */
 #side { background: var(--night); color: #fff; }
 .title { padding: calc(22px + env(safe-area-inset-top)) 20px 0; }
 .stage { height: 292px; overflow: hidden; }
+.title + .stage { margin-top: 12px; }
+.stage svg { mask-image: linear-gradient(transparent, black 8%); }
+@media (max-width: 999px) {
+  [data-view=area] .title + .stage { margin-top: 0; }
+  [data-view=area] .stage svg { mask-image: none; }
+}
 .stage svg, .plan svg { display: block; width: 100%; height: 100%; }
 .sum { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 20px 16px; font-variant-numeric: tabular-nums; }
 .sum b { font-size: 21px; font-weight: 600; }
@@ -47,7 +62,7 @@ h3 { font-size: 19px; line-height: 1.28; }
 .dots span { display: flex; align-items: center; gap: 6px; color: var(--night-soft); font-size: 16px; }
 .dots span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
 #nav { list-style: none; margin: 0; padding: 0 20px; }
-#nav a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 9px 12px; padding: 14px 0; min-height: 62px; border-top: 1px solid var(--night-line); color: #fff; text-decoration: none; font-weight: 600; font-size: 19px; line-height: 1.2; }
+#nav a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 9px 12px; padding: 14px 0; min-height: 62px; border-top: 1px solid var(--night-line); color: #d0dae7; transition: color .2s, background-color .2s; text-decoration: none; font-weight: 600; font-size: 19px; line-height: 1.2; }
 #nav small { font-size: 16px; font-weight: 500; color: var(--night-soft); font-variant-numeric: tabular-nums; }
 #nav .hazard small { color: var(--hazard-lit); font-weight: 600; } #nav .concern small { color: var(--concern-lit); font-weight: 600; } #nav .good small { color: var(--good-lit); font-weight: 600; }
 .ticks { display: flex; gap: 3px; grid-column: 1 / -1; }
@@ -56,27 +71,67 @@ h3 { font-size: 19px; line-height: 1.28; }
 .reset { margin: 18px 20px 28px; min-height: 48px; padding: 0; border: 0; background: none; color: var(--night-soft); text-decoration: underline; text-underline-offset: 4px; }
 
 /* House drawing */
-.art { fill: none; stroke: #7d8893; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .5s; }
+.art { fill: none; stroke: #9eb5cf; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .5s; }
 .shell { fill: none; stroke: #c3cbd3; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
 .earth { stroke: #4a535c; stroke-width: 3; fill: none; }
 .lit { fill: transparent; transition: fill .7s; }
-.wire { fill: none; stroke: #39424b; stroke-width: 3; }
+.wire { fill: none; stroke: #536984; stroke-width: 3; }
 .live { fill: none; stroke: var(--z); stroke-width: 4; stroke-dasharray: 1 1; transition: stroke-dashoffset .8s var(--ease), stroke .3s; }
 .pin .halo { fill: none; }
-.pin .dot { fill: #8b96a1; transition: fill .3s; }
+.pin .dot { fill: #7992ad; transition: fill .3s; }
 .pin text { font: 600 25px Barlow, sans-serif; text-anchor: middle; fill: #101317; }
 .pin path { fill: none; stroke: #101317; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
 [data-s=none] { --z: #dfe6ec; }
 [data-s=part] { --z: #dfe6ec; } [data-s=part] .art { stroke: #dfe6ec; } [data-s=part] .dot { fill: #fff; }
-[data-s=good] { --z: var(--good-lit); } [data-s=good] .lit { fill: #f6dfa6; } [data-s=good] .art { stroke: #fffaf0; } [data-s=good] .in { stroke: #5b4716; }
+[data-s=good] { --z: var(--good-lit); } [data-s=good] .lit { fill: #3ecf8536; } [data-s=good] .art { stroke: #fffaf0; }
 [data-s=concern] { --z: var(--concern-lit); } [data-s=concern] .lit { fill: rgba(255, 190, 0, .2); } [data-s=concern] .art { stroke: #ffe59a; }
 [data-s=hazard] { --z: var(--hazard-lit); } [data-s=hazard] .lit { fill: rgba(255, 70, 60, .24); } [data-s=hazard] .art { stroke: #ffb4ae; }
-[data-s=good] .in + .pin .dot { fill: var(--good); } [data-s=good] .in + .pin path { stroke: #fff; }
+
 [data-s=good] .dot, [data-s=concern] .dot, [data-s=hazard] .dot { fill: var(--z); }
-.zone.now .hit { stroke: #fff; stroke-width: 2.5; stroke-dasharray: 7 7; }
+
 .hit { fill: transparent; }
-.zone { outline: none; } .zone:focus-visible .hit { stroke: #4b8df8; stroke-width: 5; }
-[data-s=hazard] .pin .halo { fill: var(--hazard-lit); animation: halo 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.wash { opacity: 0; transition: opacity .45s; }
+.now .wash { opacity: .55; }
+.now .beam { opacity: 1; }
+.beam { opacity: .32; transition: opacity .46s; }
+[data-s=good] .beam { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .now .beam { transform-origin: top; transform-box: fill-box; animation: lamp .64s .32s var(--ease) backwards; }
+  @keyframes lamp { from { opacity: .16; transform: scaleY(.4); } }
+}
+.current-line { fill: none; stroke: var(--blue); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1 1; opacity: 0; }
+.spark { stroke: #fff; fill: none; stroke-width: 7; stroke-linecap: round; stroke-dasharray: .035 1; opacity: 0; pointer-events: none; }
+.now .spark { animation: spark .95s ease-in-out forwards; }
+@keyframes spark {
+  from { stroke-dashoffset: .035; opacity: 0; }
+  14%, 84% { opacity: 1; }
+  to { stroke-dashoffset: -1; opacity: 0; }
+}
+.now .current-line { opacity: 1; animation: feed .8s var(--ease); }
+.zone.now .art { stroke: #bbf3ff; stroke-width: 3.5; }
+.zone.now[data-s=none] .dot, .zone.now[data-s=part] .dot { fill: var(--blue); }
+.zone:hover .art, .zone:focus-visible .art { stroke: white; }
+.now .rotor { transform-origin: 727px 441px; animation: spin 2s linear infinite; }
+.now .signal { animation: signal 1.8s ease-in-out infinite; }
+.locator { visibility: hidden; transition: transform .45s cubic-bezier(.24,.08,.18,1); }
+.locator.on { visibility: visible; }
+.ping { stroke: #acfbff; stroke-width: 2.5; fill: none; }
+.locator.on .ping { animation: ping 2s ease-out infinite; }
+.ridge { fill: none; stroke: #a8efff; stroke-width: 5; stroke-linecap: round; stroke-dasharray: .09 1; opacity: 0; pointer-events: none; }
+.stage .ridge { animation: spark 1.25s cubic-bezier(.24,.08,.18,1); }
+.stage .glass { animation: windows .75s .2s var(--ease) backwards; }
+@keyframes windows { from { opacity: .15; } }
+.stage .zone[data-s=good] .mark { animation: pop .54s var(--ease); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes signal { 50% { opacity: .25; } }
+@keyframes ping { from { opacity: 1; transform: scale(.6); } to { opacity: 0; transform: scale(1.65); } }
+@media (prefers-reduced-motion: no-preference) {
+  .zone.now .art { animation: ignite .82s ease-out; }
+  @keyframes ignite { 40% { stroke: #fff; stroke-width: 5; } }
+}
+.zone { outline: none; } .zone:focus-visible .hit { stroke: var(--blue); stroke-width: 5; }
+[data-s=hazard] .pin .halo { fill: var(--hazard-lit); opacity: 0; animation: halo 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes halo { from { opacity: .5; transform: scale(1); } to { opacity: 0; transform: scale(2.1); } }
 
 /* Checks */
@@ -84,34 +139,52 @@ h3 { font-size: 19px; line-height: 1.28; }
 .head-bar { position: sticky; top: 0; z-index: 5; background: var(--night); color: #fff; padding: 8px 16px 12px; }
 .head-bar > div:first-child { display: flex; align-items: center; gap: 12px; min-height: 48px; }
 .head-bar a { flex: none; display: grid; place-items: center; width: 48px; height: 48px; margin-left: -8px; color: #fff; }
-.head-bar h2 { flex: 1; font-size: 23px; line-height: 1.1; letter-spacing: -.01em; }
+.head-bar h2 { flex: 1; padding-block: 6px; font-size: clamp(20px,5.8vw,23px); line-height: 1.1; letter-spacing: -.01em; }
 .head-bar span { color: var(--night-soft); font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 section { padding: 0 0 24px; animation: in .45s var(--ease); }
 @keyframes in { from { opacity: 0; transform: translateY(18px); } }
-.fields { padding: 20px 16px; display: grid; gap: 26px 18px; background: #fff; }
-.items + .fields { margin-top: 10px; }
+.fields { padding: 20px 16px; display: grid; gap: 26px 18px; }
+.items + .fields { padding-top: 28px; }
 .f { display: flex; flex-direction: column; gap: 9px; font-weight: 600; line-height: 1.3; min-width: 0; }
 .ctl { display: grid; gap: 10px; }
 .f small { display: block; font-weight: 500; color: var(--soft); font-size: 16px; }
-input[type=text], select, textarea { width: 100%; min-height: 52px; padding: 12px; border: 1px solid #a9b0b7; border-radius: 10px; background: #fff; font-weight: 500; font-size: 18px; -webkit-appearance: none; appearance: none; }
+input[type=text], select, textarea { width: 100%; min-height: 52px; padding: 12px; border: 1px solid var(--edge); border-radius: 9px; background: var(--surface); color: var(--ink); font-weight: 500; font-size: 18px; -webkit-appearance: none; appearance: none; }
 textarea { resize: vertical; display: block; }
-select { padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23555c64' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--ink); }
+select { padding-right: 44px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23afbdcd' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--ink); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips button, .face { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; min-width: 58px; padding: 0 17px; border: 0; border-radius: 10px; background: #eceef0; color: var(--ink); font-weight: 600; font-size: 17px; line-height: 1.2; }
-.chips [aria-pressed=true], .day.on .face { background: var(--ink); color: #fff; }
+.chips button, .face { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; min-width: 58px; padding: 0 17px; border: 0; border-radius: 10px; background: var(--surface); color: var(--ink); font-weight: 600; font-size: 17px; line-height: 1.2; }
+.chips [aria-pressed=true], .day.on .face { background: var(--blue); color: var(--night); }
 .day { position: relative; } .day input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; font-size: 18px; -webkit-appearance: none; appearance: none; }
 .day:focus-within .face { outline: 3px solid #4b8df8; outline-offset: 2px; }
-.ctl > .day .face { justify-content: flex-start; background: #fff; box-shadow: inset 0 0 0 1px #a9b0b7; font-size: 18px; min-height: 52px; }
-.items { background: #fff; }
-.item { padding: 16px; border-bottom: 1px solid var(--line); }
+.ctl > .day .face { justify-content: flex-start; background: var(--surface); box-shadow: inset 0 0 0 1px var(--edge); font-size: 18px; min-height: 52px; }
+.item { position: relative; padding: 16px; border-bottom: 1px solid var(--line); transition: background-color .22s; scroll-margin-top: 90px; }
+.item.current { background: #152534; }
+.item.current h3 { color: #f8fbff; }
+.item.current::before { content: ""; position: absolute; inset: 16px auto 16px 0; width: 3px; border-radius: 3px; background: var(--blue); animation: lightUp .32s var(--ease); }
+@keyframes lightUp { from { transform: scaleY(0); } }
+#area-t .current:not(.good,.concern,.hazard) { background: #244457; box-shadow: inset 0 0 0 1px var(--blue); }
+#area-t .current { transform: scaleY(1.5); border-radius: 2px; }
+#area-n { color: var(--blue); }
+#nav a[aria-current] { color: var(--blue); background: #1b3041; }
+#nav a[aria-current] small { font-weight: 600; }
+#nav a.none[aria-current] small, #nav a.part[aria-current] small { color: var(--blue); }
+@media (hover:hover) {
+  #nav a:hover, .cam:hover, .chips button[aria-pressed=false]:hover, .btn.quiet:hover { background-color: #243343; color: #fff; }
+  .pick button:hover { box-shadow: inset 0 0 0 1px var(--c); color: var(--c); }
+  .btn:hover { background-color: #a7eaff; }
+}
 .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
 .row p { color: var(--soft); font-size: 16px; }
 .cam { width: 48px; height: 48px; margin: -6px -8px -6px 0; border: 0; border-radius: 10px; background: none; color: var(--soft); display: grid; place-items: center; }
-.pick { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.pick button { min-height: 56px; border-radius: 10px; border: 0; box-shadow: inset 0 0 0 2px var(--c); background: #fff; font-weight: 600; font-size: 18px; transition: background .15s, transform .15s; }
+.pick { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+.pick button { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 50px; padding: 0 3px; border-radius: 9px; border: 0; box-shadow: inset 0 0 0 1px var(--edge); background: var(--surface); font-weight: 600; font-size: 17px; transition: background .18s, color .18s, box-shadow .18s, transform .15s; }
 .good { --c: var(--good); } .concern { --c: var(--concern); } .hazard { --c: var(--hazard); }
-.pick button[aria-pressed=true] { background: var(--c); color: #fff; }
-.pick .concern[aria-pressed=true] { color: var(--ink); }
+.pick button svg { color: var(--c); flex: none; }
+.pick button[aria-pressed=true] { background: var(--c); box-shadow: none; color: var(--night); }
+.pick button[aria-pressed=true] svg { color: inherit; animation: pop .46s var(--ease); }
+@keyframes pop { 0% { transform: scale(.45); } 50% { transform: scale(1.24); } }
+@media (max-width: 355px) { .pick button svg { display: none; } }
+@media (max-width: 400px) { .pick button { font-size: 16px; gap: 4px; } }
 .why { margin-top: 12px; padding: 16px; border-radius: 10px; background: var(--hazard-bg); animation: in .35s var(--ease); }
 .why.concern { background: var(--concern-bg); }
 .why b { display: block; font-weight: 600; color: var(--hazard); margin-bottom: 2px; }
@@ -133,15 +206,12 @@ select { padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xm
   .folded .cam { margin: 0; }
 }
 
-#dock { position: fixed; z-index: 6; inset: auto 0 0; display: flex; gap: 10px; padding: 11px 16px calc(11px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); }
+#dock { position: fixed; z-index: 6; inset: auto 0 0; display: flex; gap: 10px; padding: 11px 16px calc(11px + env(safe-area-inset-bottom)); background: var(--night); border-top: 1px solid var(--line); }
 #dock .btn { flex: 1; min-width: 0; line-height: 1.15; text-align: center; }
 #dock .btn.quiet { flex: 0 0 auto; }
 #dock .btn.done { background: var(--good); }
-[data-view=house] #dock { background: var(--night); border-color: var(--night-line); }
-[data-view=house] #dock .btn { background: #fff; color: var(--ink); }
-[data-view=house] #dock .btn.quiet { background: #2b3138; color: #fff; box-shadow: none; }
 body { padding-bottom: var(--dock); }
-#msg { position: relative; z-index: 7; padding: 14px 20px; background: var(--hazard); color: #fff; font-weight: 600; }
+#msg { position: relative; z-index: 7; padding: 14px 20px; background: var(--hazard); color: var(--night); font-weight: 600; }
 
 /* Phone and upright tablet: the house, or one area */
 @media (max-width: 999px) {
@@ -152,7 +222,7 @@ body { padding-bottom: var(--dock); }
 }
 @media (min-width: 700px) {
   .row { grid-template-columns: minmax(0, 1fr) auto auto; gap: 16px; }
-  .pick { grid-column: auto; grid-template-columns: repeat(3, 96px); }
+  .pick { grid-column: auto; grid-template-columns: repeat(3, clamp(100px, 7.5vw, 124px)); }
   .cam { order: 3; margin: 0; }
   .item, .fields { padding-inline: 28px; } .head-bar { padding-inline: 28px; }
   .fields { grid-template-columns: 1fr 1fr; } .full { grid-column: 1 / -1; }
@@ -165,20 +235,37 @@ body { padding-bottom: var(--dock); }
 }
 @media (min-width: 1000px) {
   body { padding: 0; }
-  #form { display: grid; grid-template-columns: minmax(400px, 36vw) minmax(0, 1fr); }
-  #side { position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  h1 { font-size: 30px; } .title { padding-top: 22px; } .stage { height: clamp(210px, 100vh - 585px, 340px); } .sum { padding-block: 8px; }
+  #form { display: grid; grid-template-columns: clamp(360px, 36vw, 700px) minmax(0, 1fr); max-width: 1980px; margin-inline: auto; }
+  #side { position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--line); scrollbar-width: thin; scrollbar-color: var(--edge) transparent; }
+  h1 { font-size: clamp(23px, 1.85vw, 33px); } .title { padding-top: 26px; } .stage { height: clamp(238px, 100vh - 557px, min(25vw, 480px)); } .sum { padding-block: 8px; }
   #nav a { min-height: 0; padding: 6px 10px 7px; margin: 0 -10px; gap: 4px; font-size: 17px; border-radius: 8px; border-color: transparent; } #nav .ticks i { height: 4px; }
-  #nav a[aria-current] { background: #262c33; }
+  .head-bar { padding-block: 13px 18px; }
+  .head-bar h2 { font-size: clamp(26px, 2vw, 34px); }
+  .item { padding-block: 15px; }
+  .title + .stage { margin-top: 14px; }
+  @media (min-height: 1050px) {
+    #nav a { padding-block: 9px; gap: 7px; font-size: 18px; }
+    .sum { padding-block: 15px; }
+  }
+  #sections { padding-inline: clamp(12px, 2vw, 46px); }
+  .item, .fields { padding-inline: 16px; }
+  .head-bar { padding-inline: clamp(12px, 2vw, 46px); }
   .head-bar a { display: none; }
   #work { min-height: 100vh; }
-  section, .head-bar > * { max-width: 900px; margin-inline: auto; }
-  #dock { position: static; background: none; border: 0; max-width: 900px; margin-inline: auto; padding: 0 28px 40px; justify-content: flex-end; }
+  section, .head-bar > * { max-width: 1180px; margin-inline: auto; }
+  #dock { position: static; background: none; border: 0; max-width: 1180px; margin-inline: auto; padding: 18px 28px 40px; justify-content: flex-end; }
   #dock .btn { flex: 0 0 auto; padding-inline: 28px; }
 }
 
+@media (min-width: 1000px) and (min-height: 560px) {
+  #side { display: flex; flex-direction: column; overflow: hidden; }
+  .stage { flex-shrink: 0; }
+  #side nav { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--edge) transparent; }
+  .reset { margin-block: 9px 12px; }
+}
+
 /* Report */
-#report { background: #fff; min-height: 100vh; animation: in .5s var(--ease); }
+#report { background: var(--night); min-height: 100vh; animation: in .5s var(--ease); }
 #report > * { max-width: 860px; margin-inline: auto; padding-inline: 20px; }
 #report .cover { max-width: none; background: var(--night); color: #fff; padding: calc(24px + env(safe-area-inset-top)) max(20px, calc((100vw - 820px) / 2)) 20px; }
 .meta { margin-top: 10px; color: var(--night-soft); }
@@ -210,6 +297,11 @@ body { padding-bottom: var(--dock); }
 @media (min-width: 700px) { .ok { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1000px) { [data-view=report] #dock { max-width: 860px; padding-inline: 20px; } }
 
+@media screen {
+  .tag, .concern .tag { color: var(--night); }
+  textarea::placeholder, input::placeholder { color: var(--soft); }
+  dialog { background: var(--surface); color: var(--ink); }
+}
 dialog { border: 0; border-radius: 14px; padding: 24px; width: min(400px, calc(100vw - 32px)); }
 dialog::backdrop { background: rgba(0,0,0,.6); }
 dialog p { margin: 8px 0 20px; }
@@ -238,8 +330,10 @@ dialog div { display: grid; gap: 10px; }
       <div class="title"><h1>Whole Home Safety Inspection Report</h1></div>
       <div class="stage" id="stage"></div>
       <div class="sum" id="sum"></div>
-      <nav aria-label="Areas"><ul id="nav"></ul></nav>
-      <button class="reset" id="reset">Start a new report</button>
+      <nav aria-label="Areas">
+        <ul id="nav"></ul>
+        <button class="reset" id="reset">Start a new report</button>
+      </nav>
     </div>
     <div id="work">
       <div class="head-bar">
@@ -450,37 +544,80 @@ async function load() {
 
 // The house. Each zone has its art, a pin, the wire that feeds it and where the camera sits when it is open.
 const ZONES = {
-  service: { hit: [18, 70, 166, 322], pin: [98, 250], cam: [215, 240, 640], wire: 'M44 112C80 172 128 176 158 150C150 172 166 186 172 160V330',
-    art: '<path d="M44 470V84M22 112H66M28 96H60"/><path d="M172 330V146q0-12-10-10"/><rect x="152" y="330" width="34" height="50" rx="4"/><circle cx="169" cy="350" r="10"/>' },
+  service: { hit: [18, 70, 166, 349], pin: [98, 250], cam: [130, 245, 640], wire: 'M44 112C80 172 128 176 158 150C150 172 166 186 172 160V330',
+    art: '<path d="M44 470V84M22 112H66M28 96H60"/><path d="M172 330V146q0-12-10-10"/><rect x="152" y="330" width="34" height="50" rx="4"/><circle cx="169" cy="350" r="10"/><path d="M169 350l5-4m-11 23h12M166 218h12M166 276h12"/><rect x="154" y="384" width="30" height="28" rx="3"/><path d="M164 403l9-11"/>' },
   panel: { room: [194, 316, 88, 150], pin: [238, 340], cam: [268, 385, 390], wire: 'M186 366H214',
     art: '<rect x="212" y="362" width="52" height="84" rx="4"/><path d="M238 372V436M220 380h12M220 394h12M220 408h12M220 422h12M244 380h12M244 394h12M244 408h12M244 422h12"/>' },
   surge: { room: [286, 316, 60, 150], pin: [316, 348], cam: [290, 385, 390], wire: 'M264 408H300',
-    art: '<rect x="300" y="386" width="32" height="44" rx="4"/><path d="M318 394l-7 14h10l-7 14"/>' },
+    art: '<rect x="300" y="386" width="32" height="44" rx="4"/><path class="signal" d="M318 394l-7 14h10l-7 14"/>' },
   ground: { hit: [118, 474, 190, 80], pin: [276, 516], cam: [225, 475, 390], wire: 'M169 380V496H222',
     art: '<path d="M169 478V550M222 488V550M160 496h18M213 496h18"/>' },
   smoke: { room: [194, 196, 202, 112], pin: [352, 246], cam: [300, 250, 390], wire: 'M226 362V312H200V202H280',
-    art: '<path d="M280 198h34v7q0 6-6 6h-22q-6 0-6-6zM284 222q13 9 26 0M276 233q21 14 42 0"/><path d="M212 306V268M212 292h92v14M212 280h26v12"/>' },
+    art: '<path d="M280 198h34v7q0 6-6 6h-22q-6 0-6-6z"/><path class="signal" d="M284 222q13 9 26 0M276 233q21 14 42 0"/><path d="M212 306V268M212 292h92v14M212 280h26v12"/>' },
   hvac: { hit: [668, 404, 116, 66], pin: [768, 398], cam: [680, 420, 390], wire: 'M250 446V460H646V442H694',
-    art: '<rect x="694" y="414" width="66" height="54" rx="4"/><circle cx="727" cy="441" r="18"/><path d="M727 441v-14M727 441l12 8M727 441l-12 8"/>' },
+    art: '<rect x="694" y="414" width="66" height="54" rx="4"/><circle cx="727" cy="441" r="18"/><path class="rotor" d="M727 441v-14M727 441l12 8M727 441l-12 8"/>' },
   wiring: { room: [404, 196, 232, 112], pin: [596, 236], cam: [515, 250, 420], wire: 'M238 362V308H400V202H470',
     art: '<path d="M470 198v24M452 242q18-34 36 0zM420 306v-30q0-6 6-6h14v18h70v-18h14q6 0 6 6v30M440 288v18M510 288v18"/><rect x="592" y="272" width="16" height="22" rx="3"/><path d="M597 279v5M603 279v5"/>' },
   kitchen: { room: [350, 316, 286, 150], pin: [486, 346], cam: [490, 385, 420], wire: 'M254 362V314H440V376',
     art: '<path d="M366 466V418H566V466M432 418v48M500 418v48M380 376h26l8 22h-42z"/><rect x="432" y="378" width="16" height="22" rx="3"/><path d="M437 385v5M443 385v5"/><rect x="582" y="346" width="44" height="120" rx="4"/><path d="M582 390h44M590 362v14M590 402v18M512 418v-14h28v14M540 408h8"/>' },
   outside: { hit: [646, 232, 138, 164], pin: [738, 300], cam: [690, 330, 420], wire: 'M262 362V320H644V292',
-    art: '<path d="M641 292h16M651 292l-7 18h28l-7-18zM658 292v-8"/><path d="M646 326l-6 30M660 328v34M674 326l12 28" stroke-dasharray="6 8"/>' },
+    art: '<path d="M641 292h16M651 292l-7 18h28l-7-18zM658 292v-8"/><path d="M646 326l-6 30M660 328v34M674 326l12 28" stroke-dasharray="6 8"/><rect x="647" y="376" width="16" height="22" rx="3"/><path d="M652 382v6M658 382v6"/>' },
 };
 function house(focusable) {
   const names = Object.fromEntries(AREAS.map(a => [a.id, a.name]));
   const box = r => `x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"`;
   const z = Object.entries(ZONES);
-  const stars = [[250, 60], [96, 40], [560, 46], [690, 90], [742, 40], [330, 28], [620, 130], [770, 170], [210, 110]].map(s => `<circle cx="${s[0]}" cy="${s[1]}" r="1.8" fill="#5d6873"/>`).join('');
-  return `<svg viewBox="0 0 800 560" role="${focusable ? 'group' : 'img'}" aria-label="Cutaway of the home showing each area inspected">${stars}
+  const key = focusable ? 'home' : 'plan';
+  const stars = [[250,60],[96,40],[560,46],[663,129],[742,40],[330,28],[620,130],[770,170],[210,110],[488,45],[139,90],[60,210],[709,175],[560,82],[312,99],[395,42],[103,300],[759,233]].map(([x,y],i) =>
+    `<circle cx="${x}" cy="${y}" r="${i%3+1}" fill="#b3d3ff" opacity="${.45+i%4/8}"/>`).join('');
+  const trees = [[23,100],[90,156],[123,86],[671,112],[768,171],[705,103]].map(([x,h]) =>
+    `<path transform="translate(${x} 470) scale(${h/100})" d="M0-100L-16-59H-9L-22-30H-13L-27-7H-3V0H3V-7H27L13-30H22L9-59H16Z"/>`).join('');
+  return `<svg viewBox="0 0 800 560" role="${focusable ? 'group' : 'img'}" aria-label="Cutaway of the home showing each area inspected">
+    <defs>
+      <radialGradient id="${key}-sky"><stop stop-color="#235c91"/><stop offset=".55" stop-color="#19365b"/><stop offset="1" stop-color="#10151d" stop-opacity="0"/></radialGradient>
+      <radialGradient id="${key}-light"><stop stop-color="#54dfff" stop-opacity=".65"/><stop offset="1" stop-color="#329aff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${key}-glass" x2="0" y2="1"><stop stop-color="#284476"/><stop offset="1" stop-color="#639ccd"/></linearGradient>
+      <linearGradient id="${key}-beam" x2="0" y2="1"><stop stop-color="#ffd987" stop-opacity=".7"/><stop offset="1" stop-color="#ffbf67" stop-opacity="0"/></linearGradient>
+      <pattern id="${key}-soil" width="22" height="16" patternUnits="userSpaceOnUse"><path d="M1 3h5m9 8h3" stroke="#354355" stroke-width="2"/></pattern>
+    </defs>
+    <ellipse cx="400" cy="344" rx="505" ry="355" fill="url(#${key}-sky)"/>
+    ${stars}
+    <circle cx="696" cy="80" r="75" fill="url(#${key}-light)" opacity=".34"/>
+    <path fill="#d5eeff" d="M695 54a27 27 0 1 0 27 37a27 27 0 0 1-27-37"/>
+    <g fill="#1b3047">${trees}</g>
+    <path fill="#10151d" d="M-600 470H1400V800H-600Z"/>
+    <path fill="url(#${key}-soil)" d="M58 479H750L605 517H100Z"/>
     <path class="earth" d="M0 470H800"/>
-    ${z.map(([id, o]) => o.room ? `<g data-z="${id}"><rect class="lit" ${box(o.room)}/></g>` : '').join('')}
+    <path fill="#192b42" d="M190 470V194L415 74L640 194V470Z"/>
+    <path fill="#203753" d="M190 194L415 74L640 194ZM350 315H640V467H350Z"/>
+    <path fill="#3a516b" d="M520 131V88H556V150Z"/>
+    <path stroke="#557398" stroke-width="4" fill="none" d="M187 182L415 61L648 185M234 193L415 97L600 193M415 97V194M513 89H564"/>
+    <g class="glass" fill="url(#${key}-glass)" stroke="#587997" stroke-width="3">
+      <rect x="237" y="220" width="34" height="47" rx="2"/><rect x="532" y="222" width="44" height="55" rx="2"/>
+      <rect x="506" y="337" width="52" height="46" rx="2"/>
+      <circle cx="415" cy="156" r="23"/>
+    </g>
+    <path fill="none" stroke="#1c334f" stroke-width="4" d="M254 220V267M237 243H271M554 222V277M532 249H576M532 337V383M506 360H558M415 133V179M392 156H438"/>
+    <path fill="#365471" d="M212 292H304V307H212ZM424 305V259Q424 256 431 256H515Q521 256 521 263V305ZM366 419H566V466H366ZM582 346H626V466H582Z"/>
+    <path fill="none" stroke="#7793af" stroke-width="3" d="M440 274H509M476 257V274M380 429h17m46 0h16m51 0h16M314 303h49m-25 0v-25m-9 0h20l-4-11h-12Z"/>
+    <g fill="url(#${key}-beam)">
+      <path class="beam" data-z="wiring" d="M452 242h36l32 66h-100Z"/>
+      <path class="beam" data-z="kitchen" d="M372 398h42l17 22h-76Z"/>
+      <path class="beam" data-z="outside" d="M645 310h27l36 100h-67Z"/>
+    </g>
+    <path stroke="#ffe3a0" stroke-linecap="round" stroke-width="5" d="M456 243h28M376 398h34M648 310h21"/>
+    ${z.map(([id,o]) => {
+      const [x,y,w,h] = o.room || o.hit;
+      return `<g data-z="${id}">${o.room ? `<rect class="lit" ${box(o.room)}/>` : ''}
+        <ellipse class="wash" cx="${x+w/2}" cy="${y+h/2}" rx="${w*.82}" ry="${h*.72}" fill="url(#${key}-light)"/></g>`;
+    }).join('')}
     <path class="shell" d="M190 470V194L415 74L640 194V470M156 212L190 194M640 194L674 212M190 194H640M190 312H640M400 194V312M348 312V470M284 316V470M520 130V88H556V149"/>
-    ${z.map(([id, o]) => `<g data-z="${id}"><path class="wire" d="${o.wire}"/><path class="live" pathLength="1" d="${o.wire}"/></g>`).join('')}
-    ${z.map(([id, o]) => `<a class="zone" data-z="${id}" ${focusable ? `href="#${id}"` : `href="#report" data-to="${id}"`} aria-label="${names[id]}"><rect class="hit" rx="6" ${box(o.hit || o.room)}/><g class="art${o.room ? ' in' : ''}">${o.art}</g>
-      <g class="pin" transform="translate(${o.pin})"><circle class="halo" r="19"/><circle class="dot" r="6"/><g class="mark"></g></g></a>`).join('')}</svg>`;
+    <path class="ridge" pathLength="1" d="M190 470V194L415 74L640 194V470"/>
+    ${z.map(([id,o]) => `<g data-z="${id}"><path class="wire" d="${o.wire}"/><path class="current-line" pathLength="1" d="${o.wire}"/><path class="live" pathLength="1" d="${o.wire}"/><path class="spark" pathLength="1" d="${o.wire}"/></g>`).join('')}
+    ${z.map(([id,o]) => `<a class="zone" data-z="${id}" ${focusable ? `href="#${id}"` : `href="#report" data-to="${id}"`} aria-label="${names[id]}"><rect class="hit" rx="6" ${box(o.hit || o.room)}/><g class="art${o.room ? ' in' : ''}">${o.art}</g>
+      <g class="pin" transform="translate(${o.pin})"><circle class="halo" r="19"/><circle class="dot" r="6"/><g class="mark"></g></g></a>`).join('')}
+    ${focusable ? `<g class="locator" pointer-events="none"><circle r="44" fill="url(#home-light)"/><circle class="ping" r="16"/><circle r="5" fill="#fff"/></g>` : ''}
+    </svg>`;
 }
 const tallyOf = s => {
   const marks = s.checks.map(c => state.marks[c[0]]);
@@ -492,11 +629,12 @@ function light(root) {
   for (const a of AREAS) {
     const t = tallyOf(a);
     for (const n of root.querySelectorAll(`[data-z=${a.id}]`)) {
-      n.dataset.s = t.state;
+      const changed = n.dataset.s !== t.state;
+      if (changed) n.dataset.s = t.state;
       const live = n.querySelector('.live');
       if (live) { live.style.strokeDashoffset = 1 - t.done / t.all; live.style.visibility = t.done ? '' : 'hidden'; }
       const pin = n.querySelector('.pin');
-      if (!pin) continue;
+      if (!pin || (!changed && !t.hazard && !t.concern)) continue;
       const big = ['good', 'concern', 'hazard'].includes(t.state);
       pin.querySelector('.dot').setAttribute('r', big ? 19 : 6);
       pin.querySelector('.mark').innerHTML = t.state === 'good' ? '<path d="M-8 1l6 6 11-13"/>' : big ? `<text y="9">${t.hazard + t.concern}</text>` : '';
@@ -510,10 +648,12 @@ function camera(id, jump) {
   if (!svg) return;
   let to = [0, 14, 800, 546];
   if (id && ZONES[id] && !wide.matches) {
-    const [x, y, w] = ZONES[id].cam, h = w * (phone.matches ? 184 : 230) / st.clientWidth, k = Math.max(1, 184 / h);
-    to = [x - w * k / 2, Math.min(y - h * k / 2, 560 - h * k), w * k, h * k];
-  } else if (id && !wide.matches) to = [0, 150, 800, 330];
+    const [x, y, w] = ZONES[id].cam, h = w * (phone.matches ? 184 : 230) / st.clientWidth;
+    const k = Math.max(1, (id === 'service' ? 400 : 184) / h);
+    to = [(id === 'service' ? Math.max(x, w * k * .35) : x) - w * k / 2, Math.min(y - h * k / 2, 560 - h * k), w * k, h * k];
+  }
   const from = view, t0 = performance.now(), me = ++run;
+  if (from.every((n,i) => n === to[i])) return;
   const step = now => {
     if (me !== run) return;
     const t = jump || still.matches ? 1 : Math.min(1, (now - t0) / 750), e = 1 - (1 - t) ** 4;
@@ -583,6 +723,43 @@ function shotList(id, canRemove) {
     } }, '×') : null));
 }
 
+const symbols = {
+  good: 'M4 12l5 5L20 6',
+  concern: 'M12 3L2 20h20ZM12 9v4m0 3v.25',
+  hazard: 'M8 2h8l6 6v8l-6 6H8l-6-6V8ZM12 7v6m0 4v.25'
+};
+const devices = {
+  service: [169,350], panel: [238,403], surge: [316,408], ground: [192,496],
+  smoke: [297,207], hvac: [727,441], wiring: [600,283], kitchen: [440,389], outside: [658,310]
+};
+const detail = {
+  disconnect: [169,398], mast: [172,244], secured: [172,218], aer: [96,161], eyebolt: [158,150], weatherhead: [166,136],
+  ser: [172,300], driploop: [162,174], meter: [169,350], taps: [172,265],
+  mainbreaker: [238,375], bars: [238,422], sec: [199,366], connectors: [215,366],
+  rod: [169,528], rods2: [222,528], rodclamp: [169,496], lights: [470,241],
+  'ac-wiring': [673,442], 'kitchen-ded': [600,397], out: [655,385], 'out-gfci': [655,385], 'out-cover': [655,385]
+};
+let currentItem;
+function highlight(item) {
+  currentItem?.classList.remove('current');
+  currentItem = item;
+  item?.classList.add('current');
+  const ticks = $('area-t').children;
+  const i = item ? Array.prototype.indexOf.call(item.parentElement.children, item) : -1;
+  for (let j = 0; j < ticks.length; j++) ticks[j].classList.toggle('current', j === i);
+  const marker = $('stage').querySelector('.locator');
+  const point = detail[item?.dataset.check] || devices[here];
+  marker.classList.toggle('on', !!point);
+  if (point) marker.style.transform = 'translate(' + point[0] + 'px,' + point[1] + 'px)';
+}
+function showCheck(e) {
+  const item = e.target.closest('.item');
+  if (item && item !== currentItem) highlight(item);
+}
+$('sections').addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && (e.movementX || e.movementY)) showCheck(e); });
+$('sections').addEventListener('pointerdown', showCheck);
+$('sections').addEventListener('focusin', showCheck);
+
 const draw = {};
 let hold = 0;
 function check(c) {
@@ -591,8 +768,20 @@ function check(c) {
     const on = state.marks[c.id] !== m, y = pick.getBoundingClientRect().top;
     if (on) state.marks[c.id] = m; else delete state.marks[c.id];
     save(); draw[c.id](); tally();
+    if (!on || m !== 'good') highlight(item);
+    if (on && !still.matches) {
+      const spark = $('stage').querySelector('.now .spark');
+      for (const animation of spark.getAnimations()) {
+        if (animation.playState === 'finished') animation.play();
+      }
+      const pin = $('stage').querySelector('.zone.now .dot');
+      pin?.animate([{ stroke: 'white', strokeWidth: 3 }, { stroke: 'transparent', strokeWidth: 36 }], { duration: 540, easing: 'ease-out' });
+      $('area-t').children[Array.prototype.indexOf.call(item.parentElement.children,item)]?.animate(
+        [{ transform: 'scaleY(2)' }, { transform: 'none' }], { duration: 360, easing: 'ease-out' });
+    }
     if (on && m === 'good' && phone.matches) follow(item, y);
   } }, LABEL[m]));
+  for (const b of btns) b.insertAdjacentHTML('afterbegin', `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${symbols[b.className]}"/></svg>`);
   const pick = el('div', { className: 'pick' }, ...btns);
   const cam = el('button', { type: 'button', className: 'cam', 'aria-label': 'Add a photo: ' + c.q, onclick: () => { target = c.id; $('file').click(); } });
   cam.innerHTML = CAM;
@@ -602,6 +791,7 @@ function check(c) {
   const shots = el('div', { className: 'shots' });
   const item = el('div', { className: 'item', role: 'group', 'aria-label': c.q },
     el('div', { className: 'row' }, el('div', {}, el('h3', {}, c.q), c.sub ? el('p', {}, c.sub) : null), cam, pick), why, shots);
+  item.dataset.check = c.id;
   draw[c.id] = () => {
     const m = state.marks[c.id];
     item.classList.toggle('folded', m === 'good');
@@ -659,6 +849,7 @@ function tally() {
     $('area-n').textContent = t ? `${t.done} of ${t.all}` : '';
     $('area-t').replaceChildren(...(t ? ticks(t) : []));
   }
+  highlight(s?.checks ? Array.from($('sec-' + here).querySelectorAll('.item')).find(item => !state.marks[item.dataset.check]) : null);
   // The buttons at the bottom
   let dock;
   if (v === 'report') dock = [btn('Back', { href: here ? '#' + here : '#', className: 'btn quiet' }), btn('Print or save PDF', { onclick: () => print() })];
@@ -683,21 +874,31 @@ function route() {
   $('form').hidden = v === 'report'; $('report').hidden = v !== 'report';
   if (v === 'report') report();
   (wide.matches && v === 'area' ? $('work') : document.body).append($('dock'));
+  const shown = v === 'house' ? AREAS.find(a => tallyOf(a).done < a.checks.length) : s;
   for (const x of SECTIONS) {
     $('sec-' + x.id).hidden = x !== s;
-    $('nav-' + x.id).toggleAttribute('aria-current', x === s);
-    $('stage').querySelector(`.zone[data-z=${x.id}]`)?.classList.toggle('now', x === s);
+    if (x === s) $('nav-' + x.id).setAttribute('aria-current', 'step');
+    else $('nav-' + x.id).removeAttribute('aria-current');
   }
+  for (const node of $('stage').querySelectorAll('[data-z]')) node.classList.toggle('now', node.dataset.z === shown?.id);
   tally();
   if (v !== 'report') camera(here, was === null || was === 'report');
   scrollTo({ top: v === 'house' ? spot.house || 0 : 0, behavior: 'instant' });
+  if (wide.matches && s) {
+    const link = $('nav-' + here), nav = link.closest('nav');
+    const { top, bottom } = link.getBoundingClientRect(), box = nav.getBoundingClientRect();
+    if (top < box.top) nav.scrollTop += top - box.top;
+    if (bottom > box.bottom) nav.scrollTop += bottom - box.bottom;
+  }
   if (was !== null && v === 'area') $('area').focus({ preventScroll: true });
   was = v;
 }
 addEventListener('scroll', () => { if (document.body.dataset.view === 'house') spot.house = scrollY; }, { passive: true });
 addEventListener('hashchange', route);
 wide.addEventListener('change', route);
-phone.addEventListener('change', () => camera(here, true));
+addEventListener('resize', () => {
+  if (!wide.matches && document.body.dataset.view === 'area') camera(here, true);
+});
 
 function report() {
   const f = state.fields, n = m => CHECKS.filter(c => state.marks[c.id] === m).length;
