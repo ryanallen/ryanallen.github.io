@@ -88,12 +88,20 @@ h3 { font-size: 19px; line-height: 1.28; }
 .head-bar span { color: var(--night-soft); font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 section { padding: 0 0 24px; animation: in .45s var(--ease); }
 @keyframes in { from { opacity: 0; transform: translateY(18px); } }
-.fields { padding: 20px 16px; display: grid; gap: 18px; background: #fff; }
-.fields + .items, .items + .fields { margin-top: 10px; }
-label.f { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; font-weight: 600; line-height: 1.3; }
-label.f small { display: block; font-weight: 500; color: var(--soft); font-size: 16px; }
-input[type=text], input[type=date], textarea { width: 100%; min-height: 52px; padding: 12px; border: 1px solid #a9b0b7; border-radius: 10px; background: #fff; font-weight: 500; font-size: 18px; -webkit-appearance: none; appearance: none; }
+.fields { padding: 20px 16px; display: grid; gap: 26px 18px; background: #fff; }
+.items + .fields { margin-top: 10px; }
+.f { display: flex; flex-direction: column; gap: 9px; font-weight: 600; line-height: 1.3; min-width: 0; }
+.ctl { display: grid; gap: 10px; }
+.f small { display: block; font-weight: 500; color: var(--soft); font-size: 16px; }
+input[type=text], select, textarea { width: 100%; min-height: 52px; padding: 12px; border: 1px solid #a9b0b7; border-radius: 10px; background: #fff; font-weight: 500; font-size: 18px; -webkit-appearance: none; appearance: none; }
 textarea { resize: vertical; display: block; }
+select { padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23555c64' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--ink); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button, .face { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; min-width: 58px; padding: 0 17px; border: 0; border-radius: 10px; background: #eceef0; color: var(--ink); font-weight: 600; font-size: 17px; line-height: 1.2; }
+.chips [aria-pressed=true], .day.on .face { background: var(--ink); color: #fff; }
+.day { position: relative; } .day input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; font-size: 18px; -webkit-appearance: none; appearance: none; }
+.day:focus-within .face { outline: 3px solid #4b8df8; outline-offset: 2px; }
+.ctl > .day .face { justify-content: flex-start; background: #fff; box-shadow: inset 0 0 0 1px #a9b0b7; font-size: 18px; min-height: 52px; }
 .items { background: #fff; }
 .item { padding: 16px; border-bottom: 1px solid var(--line); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
@@ -147,7 +155,7 @@ body { padding-bottom: var(--dock); }
   .pick { grid-column: auto; grid-template-columns: repeat(3, 96px); }
   .cam { order: 3; margin: 0; }
   .item, .fields { padding-inline: 28px; } .head-bar { padding-inline: 28px; }
-  .fields { grid-template-columns: 1fr 1fr; }
+  .fields { grid-template-columns: 1fr 1fr; } .full { grid-column: 1 / -1; }
   .title, .sum, #nav { padding-inline: 28px; } .reset { margin-inline: 28px; }
   h1 { font-size: 46px; } #dock { padding-inline: 28px; }
 }
@@ -256,23 +264,17 @@ dialog div { display: grid; gap: 10px; }
 <input type="file" id="file" accept="image/*" multiple hidden>
 
 <script>
+// Each field is [id, label, small print, kind, answers, what to ask after Yes].
+const DAY = 'Pick a date', OTHER = 'Other';
+const YEARS = ['Not sure', ...Array.from({ length: new Date().getFullYear() - 1939 }, (_, i) => String(new Date().getFullYear() - i))];
+const BRANDS = ['Square D QO', 'Square D Homeline', 'Eaton', 'Cutler-Hammer', 'Siemens', 'GE', 'Murray', 'ITE', 'Bryant', 'Challenger', 'Federal Pacific', 'Zinsco', 'Not sure', OTHER];
 // Each check is [id, question, why it is red, optional small print].
 // To change what a customer reads when an item is red, edit the third part.
 const SECTIONS = [
-  { id: 'home', name: 'About the job', fields: [
-    ['job', 'Job number'], ['date', 'Date', '', 'date'],
-    ['noticed', 'When did you notice the problem?'],
-    ['doing', 'What were you doing when it happened?'],
-    ['lastwork', 'When was the last time you had electrical work done in the home?'],
-    ['when', 'When would you like to take care of this?'],
-    ['else', 'Is there anything else you would like me to look at today?'],
-    ['years', 'How many years have you lived in this home?'],
-    ['maintrip', 'Has the main circuit breaker ever tripped?'],
-    ['trips', 'Do you have any breakers that trip under heavy usage?'],
-    ['kids', 'Do you ever have small children in the house?'],
-  ] },
   { id: 'service', name: 'Main electrical service', fields: [
-    ['service-equip', 'Age, equipment type and brand, ampere rating'],
+    ['service-amps', 'Ampere rating', '', 'pick', ['100', '125', '150', '200', '225', '400', OTHER]],
+    ['service-year', 'Year it was made', '', 'select', YEARS],
+    ['service-brand', 'Brand and type', '', 'select', BRANDS],
   ], checks: [
     ['disconnect', 'Is there a main disconnect?', 'There is no single switch to shut off all the power. In an emergency that costs time.'],
     ['mast', 'Condition of mast/riser?', 'The mast holds up the wires that bring power to your home. If it is damaged or loose, those live wires can come down or let water in.'],
@@ -286,9 +288,12 @@ const SECTIONS = [
     ['taps', 'There are no taps on main wires?', 'Something is connected to the main wires ahead of the main breaker, so the breaker cannot protect it or shut it off.'],
   ] },
   { id: 'panel', name: 'Main electrical panel', fields: [
-    ['panel-equip', 'Age, equipment type and brand, ampere rating'],
-    ['hot', 'Are any breakers running at a temperature 30° higher than ambient?', 'If so, which breakers and what do they control?'],
-    ['subpanel', 'Does the home have a subpanel?'],
+    ['panel-same', 'Same equipment as the main service?', '', 'pick', ['Same', 'Different']],
+    ['panel-amps', 'Ampere rating', '', 'pick', ['100', '125', '150', '200', '225', '400', OTHER]],
+    ['panel-year', 'Year it was made', '', 'select', YEARS],
+    ['panel-brand', 'Brand and type', '', 'select', BRANDS],
+    ['hot', 'Are any breakers running at a temperature 30° higher than ambient?', '', 'pick', ['No', 'Yes'], 'Which breakers and what do they control?'],
+    ['subpanel', 'Does the home have a subpanel?', '', 'pick', ['No', 'Yes']],
   ], checks: [
     ['mainbreaker', 'Is the panel protected by a main breaker?', 'Without a main breaker, nothing in the panel limits the total load or shuts everything off at once.'],
     ['bars', 'Wiring connected to neutral/ground bars?', 'Neutral and ground wires are not landed on their bars properly. A loose one can cause shock, flickering lights and damaged appliances.'],
@@ -372,6 +377,18 @@ const SECTIONS = [
     ['out-cover', 'Does the outlet have an in-use cover?', 'Without a cover that closes over a plugged in cord, rain can get into the outlet while you use it.'],
     ['security', 'Are there security lights?', 'Security lights are missing or not working, which leaves the outside of the home dark.', 'If so, do they work?'],
     ['doorbell', 'Does the doorbell system work?', 'The doorbell did not work. The cause may be the button, the wiring or the transformer that powers it.'],
+  ] },
+  { id: 'home', name: 'About the job', fields: [
+    ['date', 'Date', '', 'date'], ['job', 'Job number'],
+    ['noticed', 'When did you notice the problem?', '', 'pick', ['Today', 'This week', 'This month', 'Longer ago', DAY]],
+    ['doing', 'What were you doing when it happened?', '', 'pick', ['Nothing special', 'Running an appliance', 'Plugging something in', 'Using a light or switch', 'During a storm', OTHER]],
+    ['lastwork', 'When was the last time you had electrical work done in the home?', '', 'pick', ['In the past year', '1 to 5 years ago', 'Over 5 years ago', 'Never', 'Not sure']],
+    ['when', 'When would you like to take care of this?', '', 'pick', ['Today', 'This week', 'This month', 'Not sure yet', DAY]],
+    ['else', 'Is there anything else you would like me to look at today?', '', 'pick', ['No', 'Yes'], 'What should I look at?'],
+    ['years', 'How many years have you lived in this home?', '', 'pick', ['Under 1', '1 to 5', '6 to 10', '11 to 20', 'Over 20']],
+    ['maintrip', 'Has the main circuit breaker ever tripped?', '', 'pick', ['No', 'Yes', 'Not sure']],
+    ['trips', 'Do you have any breakers that trip under heavy usage?', '', 'pick', ['No', 'Yes', 'Not sure'], 'Which ones?'],
+    ['kids', 'Do you ever have small children in the house?', '', 'pick', ['No', 'Yes', 'Sometimes']],
   ] },
   { id: 'notes', name: 'Additional notes', fields: [
     ['findings', 'Notes and other findings', '', 'long'],
@@ -508,11 +525,54 @@ function camera(id, jump) {
 }
 
 const CAM = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg>';
-function field([id, label, hint, kind]) {
-  const input = el(kind === 'long' ? 'textarea' : 'input', { value: state.fields[id] || '', oninput: e => { state.fields[id] = e.target.value; save(); } });
-  if (kind === 'long') input.rows = 5; else input.type = kind || 'text';
-  return el('label', { className: 'f' }, el('span', {}, label, hint ? el('small', {}, hint) : null), input);
+const isDay = v => /^\d{4}-\d\d-\d\d$/.test(v || '');
+const sayDay = v => isDay(v) ? new Date(v + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', month: 'long', day: 'numeric', year: 'numeric' }) : v || '';
+// The phone's own date picker, laid over a button that shows the date in words.
+function day(id, label, text, changed) {
+  const input = el('input', { type: 'date', 'aria-label': label, value: isDay(state.fields[id]) ? state.fields[id] : '',
+    onclick: () => { try { input.showPicker(); } catch {} },
+    onchange: () => { state.fields[id] = input.value; save(); changed(); } });
+  const face = el('span', { className: 'face' }, text);
+  face.insertAdjacentHTML('afterbegin', '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.5h16M8.5 3.5V8M15.5 3.5V8"/></svg>');
+  return el('div', { className: 'day' }, face, input);
 }
+function field([id, label, hint, kind, answers, ask]) {
+  const f = state.fields, box = el('div', { className: 'ctl' });
+  const write = (key, props) => el(props.rows ? 'textarea' : 'input', { value: f[key] || '', ...props, oninput: e => { f[key] = e.target.value; save(); } });
+  let other = false;
+  const paint = focus => {
+    const v = f[id] || '';
+    if (kind === 'date') box.replaceChildren(day(id, label, sayDay(v) || DAY, paint));
+    else if (kind === 'select') {
+      other ||= !!v && !answers.includes(v);
+      const s = el('select', { 'aria-label': label, onchange: () => { other = s.value === OTHER; f[id] = other ? '' : s.value; save(); paint(other); } },
+        el('option', { value: '' }, 'Choose'), ...answers.map(a => el('option', { value: a }, a)));
+      s.value = other ? OTHER : v;
+      box.replaceChildren(s);
+    } else if (kind === 'pick') {
+      other ||= answers.includes(OTHER) && !!v && !answers.includes(v);
+      box.replaceChildren(el('div', { className: 'chips' }, ...answers.map(a => {
+        if (a === DAY) {
+          const d = day(id, label, isDay(v) ? sayDay(v) : DAY, paint);
+          d.classList.toggle('on', isDay(v));
+          return d;
+        }
+        const on = a === OTHER ? other : v === a && !other;
+        return el('button', { type: 'button', 'aria-pressed': String(on), onclick: () => {
+          other = a === OTHER && !on;
+          f[id] = on || a === OTHER ? '' : a;
+          save(); paint(other || (ask && f[id] === 'Yes'));
+        } }, a);
+      })));
+      if (ask && v === 'Yes') box.append(write(id + '-more', { type: 'text', placeholder: ask, 'aria-label': ask }));
+    } else box.replaceChildren(write(id, kind === 'long' ? { rows: 5, 'aria-label': label } : { type: 'text', 'aria-label': label }));
+    if (other) box.append(write(id, { type: 'text', placeholder: 'Type it in', 'aria-label': label + ' Other' }));
+    if (focus === true) box.lastChild.focus({ preventScroll: true });
+  };
+  paint();
+  return el('div', { className: 'f' + (kind === 'pick' ? ' full' : ''), role: 'group', 'aria-label': label }, el('span', {}, label, hint ? el('small', {}, hint) : null), box);
+}
+const answerOf = ([id, , , , , ask]) => { const f = state.fields; return [sayDay((f[id] || '').trim()), ask && f[id] === 'Yes' && (f[id + '-more'] || '').trim()].filter(Boolean).join('. '); };
 function shotList(id, canRemove) {
   return (state.shots[id] || []).filter(k => photos[k]).map((k, i) => el('div', { className: 'shot' },
     el('img', { src: photos[k], alt: 'Photo ' + (i + 1) }),
@@ -559,7 +619,11 @@ function check(c) {
 function follow(item, y) {
   let next = item.nextElementSibling;
   while (next && next.querySelector('[aria-pressed=true]')) next = next.nextElementSibling;
-  if (!next) return;
+  if (!next) {
+    const more = item.parentElement.nextElementSibling;
+    if (more) more.scrollIntoView({ behavior: still.matches ? 'instant' : 'smooth', block: 'center' });
+    return;
+  }
   hold = performance.now() + 260;
   scrollBy({ top: next.querySelector('.pick').getBoundingClientRect().top - y, behavior: still.matches ? 'instant' : 'smooth' });
 }
@@ -569,9 +633,8 @@ function build() {
   $('stage').innerHTML = house(true);
   $('nav').replaceChildren(...SECTIONS.map(s => el('li', {}, el('a', { href: '#' + s.id, id: 'nav-' + s.id }, el('span', {}, s.name), el('small'), s.checks ? el('div', { className: 'ticks' }) : null))));
   $('sections').replaceChildren(...SECTIONS.map(s => el('section', { id: 'sec-' + s.id, 'aria-label': s.name },
-    s.fields ? el('div', { className: 'fields' }, ...(s.checks ? s.fields.slice(0, 1) : s.fields).map(field)) : null,
     s.checks ? el('div', { className: 'items' }, ...CHECKS.filter(c => c.sec === s).map(check)) : null,
-    s.checks && s.fields?.length > 1 ? el('div', { className: 'fields' }, ...s.fields.slice(1).map(field)) : null)));
+    s.fields ? el('div', { className: 'fields' }, ...s.fields.map(field)) : null)));
   route();
 }
 
@@ -664,7 +727,7 @@ function report() {
       }),
       ok.length ? el('h3', { className: 'okh' }, 'In good condition') : null,
       ok.length ? el('ul', { className: 'ok' }, ...ok.map(c => el('li', {}, c.q, photosOf(c)))) : null,
-      ...said.map(([id, label]) => el('div', { className: 'said' }, el('h3', {}, label), el('p', {}, f[id].trim())))) };
+      ...said.map(x => el('div', { className: 'said' }, el('h3', {}, x[1]), el('p', {}, answerOf(x))))) };
   }).filter(Boolean);
   $('report').replaceChildren(
     el('div', { className: 'cover' }, el('h1', {}, 'Whole Home Safety Inspection Report'),
